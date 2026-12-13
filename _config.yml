@@ -1,0 +1,11 @@
+title: Security Clearance Space Jobs
+description: US space and aerospace jobs that name a Secret, Top Secret or TS/SCI clearance, with entry-level cleared roles first, updated daily by SpaceJobs.Now.
+theme: jekyll-theme-primer
+url: https://spacejobsnow.github.io
+baseurl: /Cleared-Space-Jobs
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+exclude:
+  - scripts
