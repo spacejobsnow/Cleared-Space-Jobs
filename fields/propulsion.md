@@ -1,11 +1,11 @@
 ---
 title: "Cleared propulsion jobs in space"
-description: "40 open propulsion roles at US space companies (True Anomaly, Ursa Major, L3Harris, Northrop Grumman, Voyager Technologies), that name a security clearance, updated daily."
+description: "40 open propulsion roles at US space companies (True Anomaly, Ursa Major, Northrop Grumman, L3Harris, Voyager Technologies), that name a security clearance, updated daily."
 ---
 
 # Cleared propulsion jobs in space
 
-**40 open at 16 companies, most at True Anomaly, Ursa Major, L3Harris, Northrop Grumman, Voyager Technologies. Updated 13 Dec 2026.**
+**40 open at 16 companies, most at True Anomaly, Ursa Major, Northrop Grumman, L3Harris, Voyager Technologies. Updated 13 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/propulsion?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
