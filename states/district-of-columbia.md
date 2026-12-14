@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Washington, DC"
-description: "107 open space roles in Washington, DC (SpaceX, True Anomaly, Anduril, Quindar, Bluestaq), that name a security clearance, updated daily."
+description: "106 open space roles in Washington, DC (SpaceX, True Anomaly, Anduril, Quindar, Trinzic), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Washington, DC
 
-**107 open at 22 companies, most at SpaceX, True Anomaly, Anduril, Quindar, Bluestaq. Updated 13 Dec 2026.**
+**106 open at 22 companies, most at SpaceX, True Anomaly, Anduril, Quindar, Trinzic. Updated 14 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/district-of-columbia?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -90,8 +90,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **SpaceX** | [Security Software Engineer (Starshield)](https://spacejobs.now/jobs/spacex/security-software-engineer-starshield?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more | $130,000–$160,000/yr | Sep 10 |
 | **Spire Global** | [Program Coordinator - Federal Programs](https://spacejobs.now/jobs/spire/program-coordinator-federal-programs?utm_source=github&utm_medium=cleared-list) | Washington, District of Columbia | $90,000–$130,000/yr | Sep 7 |
 | **True Anomaly** | [Chief Engineer, Ground Software](https://spacejobs.now/jobs/true-anomaly/chief-engineer-ground-software?utm_source=github&utm_medium=cleared-list) | Denver, CO and 2 more | $190,000–$305,000/yr | Sep 1 |
-| **Bluestaq** | [Senior Software Engineer](https://spacejobs.now/jobs/bluestaq/senior-software-engineer?utm_source=github&utm_medium=cleared-list) | Washington, DC | $110,000–$170,000/yr | Sep 1 |
-| **Bluestaq** | [Principal Software Engineer](https://spacejobs.now/jobs/bluestaq/principal-software-engineer?utm_source=github&utm_medium=cleared-list) | Washington, DC | $180,000–$310,000/yr | Sep 1 |
+| **Bluestaq** | [Senior Software Engineer](https://spacejobs.now/jobs/bluestaq/senior-software-engineer?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more | $110,000–$170,000/yr | Sep 1 |
 | **K2 Space** | [Director of Congressional Affairs](https://spacejobs.now/jobs/k2-space/director-of-congressional-affairs?utm_source=github&utm_medium=cleared-list) | Washington, DC | $190,000–$270,000/yr | Aug 26 |
 | **SpaceX** | [Product Security Engineer (Starshield)](https://spacejobs.now/jobs/spacex/product-security-engineer-starshield?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more | $130,000–$160,000/yr | Aug 21 |
 | **SpaceX** | [Sr. Security Software Engineer (Starshield)](https://spacejobs.now/jobs/spacex/sr-security-software-engineer-starshield?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more | $170,000–$265,000/yr | Aug 21 |

@@ -1,11 +1,11 @@
 ---
 title: "Cleared launch and mission operations jobs in space"
-description: "111 open launch and mission operations roles at US space companies (Northrop Grumman, L3Harris, CACI, Peraton, ASRC Federal), that name a security clearance, updated daily."
+description: "113 open launch and mission operations roles at US space companies (Northrop Grumman, L3Harris, CACI, Peraton, Viasat), that name a security clearance, updated daily."
 ---
 
 # Cleared launch and mission operations jobs in space
 
-**111 open at 31 companies, most at Northrop Grumman, L3Harris, CACI, Peraton, ASRC Federal. Updated 13 Dec 2026.**
+**113 open at 31 companies, most at Northrop Grumman, L3Harris, CACI, Peraton, Viasat. Updated 14 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/launch-mission-ops?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -32,6 +32,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Boeing** | [Associate Spacecraft Operations Systems Engineer](https://spacejobs.now/jobs/boeing/associate-spacecraft-operations-systems-engineer?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM | $85,000–$115,000/yr | Dec 2 |
 | **Northrop Grumman** | [Vehicle Engineer Level 1/2 - Spacecraft Operations - Colorado Springs](https://spacejobs.now/jobs/northrop-grumman/vehicle-engineer-level-1-2-spacecraft-operations-colorado-springs?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $71,500–$107,000/yr | Dec 1 |
 | **Lockheed Martin** | [Satellite Mission Engr Stf - E4](https://spacejobs.now/jobs/lockheed-martin/satellite-mission-engr-stf-e4?utm_source=github&utm_medium=cleared-list) | White Sands, NM and 2 more | $104,900–$219,100/yr | Nov 30 |
+| **Northrop Grumman** | [Principal Engineer Level 3/4](https://spacejobs.now/jobs/northrop-grumman/principal-engineer-level-3-4?utm_source=github&utm_medium=cleared-list) | McLean, VA | $102,000–$153,500/yr | Nov 27 |
 | **True Anomaly** | [Operations Engineer](https://spacejobs.now/jobs/true-anomaly/operations-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $70,000–$100,000/yr | Nov 24 |
 | **Millennium Space Systems** | [Launch Operations Engineer](https://spacejobs.now/jobs/millennium-space-systems/launch-operations-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA |  | Nov 24 |
 | **CACI** | [Real-Time Operations Mission Lead](https://spacejobs.now/jobs/caci/real-time-operations-mission-lead?utm_source=github&utm_medium=cleared-list) | Springfield, VA | $94,400–$198,200/yr | Nov 24 |
@@ -52,6 +53,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [Systems Engineer Level 4 - Activation Team Mission Operations Lead](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-level-4-activation-team-mission-operations-lead?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $142,200–$213,400/yr | Nov 13 |
 | **Northrop Grumman** | [Systems Engineer Level 5 - Activation Team Mission Operations Lead](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-level-5-activation-team-mission-operations-lead?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $177,000–$265,600/yr | Nov 13 |
 | **Viasat** | [Aviation Network Technician](https://spacejobs.now/jobs/viasat/aviation-network-technician?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $29.57–$46.63/hr | Nov 11 |
+| **Lockheed Martin** | [Satellite Mission Engr - E2](https://spacejobs.now/jobs/lockheed-martin/satellite-mission-engr-e2?utm_source=github&utm_medium=cleared-list) | Fort Belvoir, VA | $79,300–$147,300/yr | Nov 11 |
 | **Iridium** | [Engineer II, Ground System Operator](https://spacejobs.now/jobs/iridium/engineer-ii-ground-system-operator?utm_source=github&utm_medium=cleared-list) | Grand Forks, ND | $76,000–$95,000/yr | Nov 10 |
 | **Stellar Solutions** | [Lessons Learned Analyst / Exercise Plans Branch](https://spacejobs.now/jobs/stellar-solutions/lessons-learned-analyst-exercise-plans-branch?utm_source=github&utm_medium=cleared-list) | Springfield, VA | $150,000–$175,000/yr | Nov 9 |
 | **Omitron** | [Junior Orbital Analyst](https://spacejobs.now/jobs/omitron/junior-orbital-analyst?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $90,000–$130,000/yr | Nov 9 |

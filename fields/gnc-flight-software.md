@@ -1,11 +1,11 @@
 ---
 title: "Cleared flight software and gnc jobs in space"
-description: "159 open flight software and gnc roles at US space companies (Northrop Grumman, Lockheed Martin, SpaceX, Rocket Lab, True Anomaly), that name a security clearance, updated daily."
+description: "159 open flight software and gnc roles at US space companies (Northrop Grumman, Lockheed Martin, SpaceX, True Anomaly, Rocket Lab), that name a security clearance, updated daily."
 ---
 
 # Cleared flight software and gnc jobs in space
 
-**159 open at 29 companies, most at Northrop Grumman, Lockheed Martin, SpaceX, Rocket Lab, True Anomaly. Updated 13 Dec 2026.**
+**159 open at 29 companies, most at Northrop Grumman, Lockheed Martin, SpaceX, True Anomaly, Rocket Lab. Updated 14 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/gnc-flight-software?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,6 +13,7 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **NASA Jet Propulsion Laboratory (JPL)** | [Cleared Guidance and Control Engineer III - TS/SCI](https://spacejobs.now/jobs/jpl/cleared-guidance-and-control-engineer-iii-ts-sci?utm_source=github&utm_medium=cleared-list) | Pasadena, CA | $145,808–$182,728/yr | Dec 13 |
 | **Rocket Lab** | [Senior Software Engineer II](https://spacejobs.now/jobs/rocket-lab/senior-software-engineer-ii?utm_source=github&utm_medium=cleared-list) | Pasadena, CA | $150,000–$202,000/yr | Dec 11 |
 | **SpaceX** | [New Graduate Software Engineer (Starshield)](https://spacejobs.now/jobs/spacex/new-graduate-software-engineer-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $125,000–$160,000/yr | Dec 11 |
 | **SpaceX** | [GNC Engineer, Fleet Management (Starshield)](https://spacejobs.now/jobs/spacex/gnc-engineer-fleet-management-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $135,000–$160,000/yr | Dec 11 |
@@ -21,14 +22,14 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [GNC Engineer: Nav Modeling Analysis & Sim (Secret) - Level 3/4 (Chandler)](https://spacejobs.now/jobs/northrop-grumman/gnc-engineer-nav-modeling-analysis-sim-secret-level-3-4-chandler?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $101,500–$152,500/yr | Dec 10 |
 | **Northrop Grumman** | [GNC Engineer: State Estimation and Tracking (Secret) – Level 3/4 (Chandler)](https://spacejobs.now/jobs/northrop-grumman/gnc-engineer-state-estimation-and-tracking-secret-level-3-4-chandler?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $101,500–$152,500/yr | Dec 10 |
 | **Northrop Grumman** | [GNC Engineers (Secret) Level 3/4 (Chandler)](https://spacejobs.now/jobs/northrop-grumman/gnc-engineers-secret-level-3-4-chandler?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $101,500–$152,500/yr | Dec 10 |
-| **L3Harris** | [Lead, Software Engineering](https://spacejobs.now/jobs/l3harris/lead-software-engineering?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL and 3 more |  | Dec 10 |
+| **L3Harris** | [Lead, Software Engineering](https://spacejobs.now/jobs/l3harris/lead-software-engineering?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL and 2 more |  | Dec 10 |
 | **L3Harris** | [Senior Specialist, Software Engineering](https://spacejobs.now/jobs/l3harris/senior-specialist-software-engineering?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL and 3 more |  | Dec 10 |
 | **Rocket Lab** | [Flight Software Engineer II](https://spacejobs.now/jobs/rocket-lab/flight-software-engineer-ii?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $93,000–$148,000/yr | Dec 9 |
 | **Rocket Lab** | [Senior Flight Software Engineer I](https://spacejobs.now/jobs/rocket-lab/senior-flight-software-engineer-i?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $114,000–$198,000/yr | Dec 9 |
 | **Rocket Lab** | [Spacecraft GNC Engineer II](https://spacejobs.now/jobs/rocket-lab/spacecraft-gnc-engineer-ii?utm_source=github&utm_medium=cleared-list) | Long Beach, CA and 1 more | $100,000–$155,000/yr | Dec 9 |
 | **Northrop Grumman** | [Embedded Software Engineer – Level 3 or 4](https://spacejobs.now/jobs/northrop-grumman/embedded-software-engineer-level-3-or-4?utm_source=github&utm_medium=cleared-list) | McLean, VA and 1 more | $114,000–$176,500/yr | Dec 9 |
 | **Millennium Space Systems** | [Astrodynamics Engineer (Lead/Senior)](https://spacejobs.now/jobs/millennium-space-systems/astrodynamics-engineer-lead-senior?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $123,000–$183,000/yr | Dec 9 |
-| **L3Harris** | [Specialist, Software Engineering](https://spacejobs.now/jobs/l3harris/specialist-software-engineering?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL and 3 more |  | Dec 9 |
+| **L3Harris** | [Specialist, Software Engineering](https://spacejobs.now/jobs/l3harris/specialist-software-engineering?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL and 2 more |  | Dec 9 |
 | **Rocket Lab** | [Flight Software Engineer I](https://spacejobs.now/jobs/rocket-lab/flight-software-engineer-i?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $81,000–$112,000/yr | Dec 8 |
 | **Lockheed Martin** | [Systems Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-asc-early-career?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $58,200–$108,200/yr | Dec 7 |
 | **Lockheed Martin** | [Software Engineer Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/software-engineer-sr-stf-e5?utm_source=github&utm_medium=cleared-list) | Louisville, CO and 6 more | $166,900–$344,400/yr | Dec 7 |
@@ -98,7 +99,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Space Dynamics Laboratory** | [GNC Controls Engineer](https://spacejobs.now/jobs/space-dynamics-laboratory/gnc-controls-engineer?utm_source=github&utm_medium=cleared-list) | North Logan, UT | $105,000–$180,000/yr | Oct 14 |
 | **L3Harris** | [Senior Software Engineer (SMES) - Drivers/BSPs and Firmware](https://spacejobs.now/jobs/l3harris/senior-software-engineer-smes-drivers-bsps-and-firmware?utm_source=github&utm_medium=cleared-list) | Camden, NJ |  | Oct 13 |
 | **Lockheed Martin** | [Software Engineer IV](https://spacejobs.now/jobs/lockheed-martin/software-engineer-iv?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $120,600–$224,000/yr | Oct 11 |
-| **NASA Jet Propulsion Laboratory (JPL)** | [Cleared Guidance and Control Engineer III - TS/SCI](https://spacejobs.now/jobs/jpl/cleared-guidance-and-control-engineer-iii-ts-sci?utm_source=github&utm_medium=cleared-list) | Pasadena, CA | $145,808–$182,728/yr | Oct 9 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Guidance and Control Engineer IV - TS/SCI](https://spacejobs.now/jobs/jpl/guidance-and-control-engineer-iv-ts-sci?utm_source=github&utm_medium=cleared-list) | Pasadena, CA | $178,048–$223,288/yr | Oct 9 |
 | **SpaceX** | [Embedded Software Engineer, Platform (Starshield)](https://spacejobs.now/jobs/spacex/embedded-software-engineer-platform-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $125,000–$160,000/yr | Oct 8 |
 | **Johns Hopkins APL** | [Spacecraft Rendezvous and Proximity Operations Analyst](https://spacejobs.now/jobs/johns-hopkins-apl/spacecraft-rendezvous-and-proximity-operations-analyst?utm_source=github&utm_medium=cleared-list) | Laurel, MD | $100,000/yr | Oct 8 |

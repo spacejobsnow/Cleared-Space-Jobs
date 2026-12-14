@@ -1,11 +1,11 @@
 ---
 title: "Cleared quality and mission assurance jobs in space"
-description: "91 open quality and mission assurance roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, NASA Jet Propulsion Laboratory (JPL), K2 Space), that name a security clearance, updated daily."
+description: "93 open quality and mission assurance roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, NASA Jet Propulsion Laboratory (JPL), K2 Space), that name a security clearance, updated daily."
 ---
 
 # Cleared quality and mission assurance jobs in space
 
-**91 open at 20 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, NASA Jet Propulsion Laboratory (JPL), K2 Space. Updated 13 Dec 2026.**
+**93 open at 20 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, NASA Jet Propulsion Laboratory (JPL), K2 Space. Updated 14 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/quality-safety?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -34,6 +34,8 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Inspector - Final Assembly Sr Spec - N4](https://spacejobs.now/jobs/lockheed-martin/inspector-final-assembly-sr-spec-n4?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $78,100–$145,000/yr | Dec 3 |
 | **Lockheed Martin** | [Inspector Sr Spec - N4](https://spacejobs.now/jobs/lockheed-martin/inspector-sr-spec-n4?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $67,900–$126,100/yr | Dec 3 |
 | **L3Harris** | [Quality Technician B](https://spacejobs.now/jobs/l3harris/quality-technician-b?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 3 |
+| **Northrop Grumman** | [Calibration Technician 2](https://spacejobs.now/jobs/northrop-grumman/calibration-technician-2?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $56,000–$93,400/yr | Dec 1 |
+| **Northrop Grumman** | [Sentinel Principal Software Quality Engineer - 17881 & 17883](https://spacejobs.now/jobs/northrop-grumman/sentinel-principal-software-quality-engineer-17881-17883?utm_source=github&utm_medium=cleared-list) | Roy, UT | $89,400–$134,200/yr | Dec 1 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Electronics Reliability Engineer IV](https://spacejobs.now/jobs/jpl/electronics-reliability-engineer-iv?utm_source=github&utm_medium=cleared-list) | Pasadena, CA | $169,520–$200,824/yr | Dec 1 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [System Safety Engineer IV](https://spacejobs.now/jobs/jpl/system-safety-engineer-iv?utm_source=github&utm_medium=cleared-list) | Pasadena, CA | $166,296–$197,704/yr | Dec 1 |
 | **Lockheed Martin** | [Program Quality Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/program-quality-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 2 more | $85,300–$198,000/yr | Nov 24 |

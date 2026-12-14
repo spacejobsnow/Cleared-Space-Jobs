@@ -5,7 +5,7 @@ description: "177 open mechanical, structures and thermal roles at US space comp
 
 # Cleared mechanical, structures and thermal jobs in space
 
-**177 open at 24 companies, most at Lockheed Martin, Northrop Grumman, Inversion Space, L3Harris, Anduril. Updated 13 Dec 2026.**
+**177 open at 24 companies, most at Lockheed Martin, Northrop Grumman, Inversion Space, L3Harris, Anduril. Updated 14 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/mechanical-structures?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -35,13 +35,14 @@ US roles whose posting names a security clearance, read each night from each com
 | **Johns Hopkins APL** | [Mechanical Design Engineer](https://spacejobs.now/jobs/johns-hopkins-apl/mechanical-design-engineer?utm_source=github&utm_medium=cleared-list) | Laurel, MD | $100,000/yr | Dec 4 |
 | **Bastion Technologies** | [PEMSS Mechanical Engineering Group Lead (BT-26236)](https://spacejobs.now/jobs/bastion-technologies/pemss-mechanical-engineering-group-lead-bt-26236?utm_source=github&utm_medium=cleared-list) | Mountain View, CA |  | Dec 4 |
 | **Lockheed Martin** | [Mechanical Engineer Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-sr-stf-e5?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 2 more | $161,300–$299,500/yr | Dec 3 |
+| **Northrop Grumman** | [Principal Adhesives and Coatings Research Scientist - 3](https://spacejobs.now/jobs/northrop-grumman/principal-adhesives-and-coatings-research-scientist-3?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $101,500–$152,500/yr | Dec 3 |
 | **L3Harris** | [Specialist, Mechanical Engineer (Space Structures) : Sign-on bonus ($15K max) 1 1](https://spacejobs.now/jobs/l3harris/specialist-mechanical-engineer-space-structures-sign-on-bonus-15k-max-1-1?utm_source=github&utm_medium=cleared-list) | Wilmington, MA |  | Dec 3 |
 | **Boeing** | [Mechanical Design and Analysis Engineer (Solar Array and Battery)– Satellites Systems](https://spacejobs.now/jobs/boeing/mechanical-design-and-analysis-engineer-solar-array-and-battery-satellites-systems?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $111,350–$150,650/yr | Dec 3 |
 | **Lockheed Martin** | [Mechanical Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-e2?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL and 6 more | $70,500–$163,700/yr | Dec 2 |
-| **Lockheed Martin** | [Stress Analyst/Engineer](https://spacejobs.now/jobs/lockheed-martin/stress-analyst-engineer?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 1 more | $88,100–$163,700/yr | Dec 2 |
 | **Lockheed Martin** | [Stress Analyst/Engineer Sr](https://spacejobs.now/jobs/lockheed-martin/stress-analyst-engineer-sr?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 1 more | $106,600–$198,000/yr | Dec 2 |
 | **Lockheed Martin** | [Engineering Design Checking Asc - E1](https://spacejobs.now/jobs/lockheed-martin/engineering-design-checking-asc-e1?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $55,700–$103,400/yr | Dec 2 |
 | **BAE Systems Space & Mission Systems** | [Engineer Senior – Thermal](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-thermal?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $97,008–$164,914/yr | Dec 2 |
+| **Northrop Grumman** | [Design Engineer - 2](https://spacejobs.now/jobs/northrop-grumman/design-engineer-2?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $74,000–$111,000/yr | Dec 2 |
 | **Millennium Space Systems** | [Structural Analysis Engineer (Mid-career)](https://spacejobs.now/jobs/millennium-space-systems/structural-analysis-engineer-mid-career?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $92,000–$164,000/yr | Dec 2 |
 | **L3Harris** | [Lead, Mechanical Engineer (Tool Design)](https://spacejobs.now/jobs/l3harris/lead-mechanical-engineer-tool-design?utm_source=github&utm_medium=cleared-list) | Huntsville, AL |  | Dec 1 |
 | **Amazon Leo** | [Senior Thermal Design Engineer, Hardware Development Engineer III](https://spacejobs.now/jobs/amazon-leo/senior-thermal-design-engineer-hardware-development-engineer-iii?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $137,300–$185,700/yr | Dec 1 |
@@ -123,7 +124,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [Electromechanical Engineer - Level 3/4](https://spacejobs.now/jobs/northrop-grumman/electromechanical-engineer-level-3-4?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $114,000–$171,000/yr | Oct 14 |
 | **Inversion Space** | [Senior Avionics Mechanical Engineer](https://spacejobs.now/jobs/inversion-space/senior-avionics-mechanical-engineer?utm_source=github&utm_medium=cleared-list) | Los Angeles, California |  | Oct 13 |
 | **Northrop Grumman** | [Principal/Sr. Principal Structural Design Engineer (Active Secret)](https://spacejobs.now/jobs/northrop-grumman/principal-sr-principal-structural-design-engineer-active-secret?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $114,000–$171,000/yr | Oct 13 |
-| **L3Harris** | [Director, Engineering Management (HW Engineering Discipline Lead)](https://spacejobs.now/jobs/l3harris/director-engineering-management-hw-engineering-discipline-lead?utm_source=github&utm_medium=cleared-list) | Fort Wayne, IN |  | Oct 8 |
 | **Lockheed Martin** | [Senior Thermal Analyst](https://spacejobs.now/jobs/lockheed-martin/senior-thermal-analyst?utm_source=github&utm_medium=cleared-list) | Severn, MD | $118,000–$219,100/yr | Oct 7 |
 | **Lockheed Martin** | [Loads and Dynamics Engineer - Level 2](https://spacejobs.now/jobs/lockheed-martin/loads-and-dynamics-engineer-level-2?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $79,300–$147,300/yr | Oct 7 |
 | **Lockheed Martin** | [Loads and Dynamics Engineer - Level 4](https://spacejobs.now/jobs/lockheed-martin/loads-and-dynamics-engineer-level-4?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $118,000–$219,100/yr | Oct 7 |

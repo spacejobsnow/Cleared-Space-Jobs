@@ -1,11 +1,11 @@
 ---
 title: "Cleared science, imaging and earth data jobs in space"
-description: "61 open science, imaging and earth data roles at US space companies (Lockheed Martin, L3Harris, Johns Hopkins APL, SciTec, CACI), that name a security clearance, updated daily."
+description: "61 open science, imaging and earth data roles at US space companies (Lockheed Martin, L3Harris, CACI, Johns Hopkins APL, Northrop Grumman), that name a security clearance, updated daily."
 ---
 
 # Cleared science, imaging and earth data jobs in space
 
-**61 open at 18 companies, most at Lockheed Martin, L3Harris, Johns Hopkins APL, SciTec, CACI. Updated 13 Dec 2026.**
+**61 open at 17 companies, most at Lockheed Martin, L3Harris, CACI, Johns Hopkins APL, Northrop Grumman. Updated 14 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/science-imaging?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,6 +13,9 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **L3Harris** | [Lead, Optical Engineering](https://spacejobs.now/jobs/l3harris/lead-optical-engineering?utm_source=github&utm_medium=cleared-list) | Fort Wayne, IN and 1 more |  | Dec 12 |
+| **L3Harris** | [Scientist, Systems Engineering (Detection Algorithm Development)](https://spacejobs.now/jobs/l3harris/scientist-systems-engineering-detection-algorithm-development?utm_source=github&utm_medium=cleared-list) | Fort Wayne, IN |  | Dec 12 |
+| **L3Harris** | [Senior Specialist, Optical Engineering: Sign-On Bonus ($25K Max)](https://spacejobs.now/jobs/l3harris/senior-specialist-optical-engineering-sign-on-bonus-25k-max?utm_source=github&utm_medium=cleared-list) | Fort Wayne, IN |  | Dec 12 |
 | **SciTec** | [Staff/Senior Staff Analyst](https://spacejobs.now/jobs/scitec/staff-senior-staff-analyst?utm_source=github&utm_medium=cleared-list) | Dayton, Ohio | $86,000–$140,000/yr | Dec 11 |
 | **BAE Systems Space & Mission Systems** | [Engineering Manager II - Optics Department](https://spacejobs.now/jobs/bae-systems-space/engineering-manager-ii-optics-department?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $149,603–$254,317/yr | Dec 10 |
 | **True Anomaly** | [Principal Investigator](https://spacejobs.now/jobs/true-anomaly/principal-investigator?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $220,000–$375,000/yr | Dec 9 |
@@ -33,10 +36,8 @@ US roles whose posting names a security clearance, read each night from each com
 | **CACI** | [Expert Signals Analyst](https://spacejobs.now/jobs/caci/expert-signals-analyst?utm_source=github&utm_medium=cleared-list) | Sterling, VA | $109,800–$241,600/yr | Nov 10 |
 | **Peraton** | [Collection Management - Intermediate](https://spacejobs.now/jobs/peraton/collection-management-intermediate?utm_source=github&utm_medium=cleared-list) | Schriever AFB, CO | $112,000–$179,000/yr | Nov 8 |
 | **Peraton** | [Collection Manager - Junior](https://spacejobs.now/jobs/peraton/collection-manager-junior?utm_source=github&utm_medium=cleared-list) | Schriever AFB, CO | $86,000–$138,000/yr | Nov 8 |
-| **L3Harris** | [Lead, Optical Engineering](https://spacejobs.now/jobs/l3harris/lead-optical-engineering?utm_source=github&utm_medium=cleared-list) | Wilmington, MA | $135,000–$250,500/yr | Nov 5 |
 | **Space Dynamics Laboratory** | [Electro-Optical Systems Engineer](https://spacejobs.now/jobs/space-dynamics-laboratory/electro-optical-systems-engineer?utm_source=github&utm_medium=cleared-list) | North Logan, UT | $126,000–$200,000/yr | Nov 2 |
 | **BAE Systems Space & Mission Systems** | [Engineer Senior Principal II - Mission Modeling and Simulation Software Architect - $30K Sign-On Bonus](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-ii-mission-modeling-and-simulation-software-architect-30k-sign?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado and 1 more | $149,603–$254,317/yr | Oct 30 |
-| **Virginia Space** | [Security Specialist - CI](https://spacejobs.now/jobs/virginia-space/security-specialist-ci?utm_source=github&utm_medium=cleared-list) | Norfolk, VA and 1 more | $80,721–$105,322/yr | Oct 30 |
 | **Northrop Grumman** | [Systems Engineer - Radar Data Analyst – Level 3 or Level 4 (AHT)](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-radar-data-analyst-level-3-or-level-4-aht?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $103,600–$155,400/yr | Oct 30 |
 | **BAE Systems Space & Mission Systems** | [Optical Engineer Senior – Optical Hardware](https://spacejobs.now/jobs/bae-systems-space/optical-engineer-senior-optical-hardware?utm_source=github&utm_medium=cleared-list) | Westminster, Colorado and 2 more | $97,008–$164,914/yr | Oct 30 |
 | **Lockheed Martin** | [Artificial Intelligence/Machine Learning (AI/ML) Research Scientist](https://spacejobs.now/jobs/lockheed-martin/artificial-intelligence-machine-learning-ai-ml-research-scientist?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 1 more | $83,700–$155,500/yr | Oct 29 |
@@ -58,7 +59,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [Space RADAR Data Processing - Staff Engineer Systems](https://spacejobs.now/jobs/northrop-grumman/space-radar-data-processing-staff-engineer-systems?utm_source=github&utm_medium=cleared-list) | Linthicum, MD | $163,200–$244,800/yr | Oct 5 |
 | **Northrop Grumman** | [Principal Engineer Optical](https://spacejobs.now/jobs/northrop-grumman/principal-engineer-optical?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $125,300–$187,900/yr | Oct 2 |
 | **Northrop Grumman** | [Space RADAR Data Processing - Principal/Sr Principal Engineer Systems (AHT)](https://spacejobs.now/jobs/northrop-grumman/space-radar-data-processing-principal-sr-principal-engineer-systems-aht?utm_source=github&utm_medium=cleared-list) | Linthicum, MD | $105,400–$158,000/yr | Oct 2 |
-| **L3Harris** | [Scientist, Systems Engineering (Detection Algorithm Development)](https://spacejobs.now/jobs/l3harris/scientist-systems-engineering-detection-algorithm-development?utm_source=github&utm_medium=cleared-list) | Fort Wayne, IN |  | Oct 2 |
 | **SpaceX** | [Intelligence Analyst](https://spacejobs.now/jobs/spacex/intelligence-analyst?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more |  | Sep 29 |
 | **SciTec** | [Associate / Staff Mission Data Analyst (Clearance Required)](https://spacejobs.now/jobs/scitec/associate-staff-mission-data-analyst-clearance-required?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $88,000–$127,000/yr | Sep 29 |
 | **Lockheed Martin** | [A/AI Research Engineer Sr Mgr - L6](https://spacejobs.now/jobs/lockheed-martin/a-ai-research-engineer-sr-mgr-l6?utm_source=github&utm_medium=cleared-list) | Palo Alto, CA and 2 more | $228,100–$423,700/yr | Sep 23 |

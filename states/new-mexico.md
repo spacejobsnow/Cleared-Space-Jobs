@@ -5,7 +5,7 @@ description: "34 open space roles in New Mexico (Lockheed Martin, Omitron, Boein
 
 # Security clearance space jobs in New Mexico
 
-**34 open at 10 companies, most at Lockheed Martin, Omitron, Boeing, Space Dynamics Laboratory, X-Bow Systems. Updated 13 Dec 2026.**
+**34 open at 10 companies, most at Lockheed Martin, Omitron, Boeing, Space Dynamics Laboratory, X-Bow Systems. Updated 14 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/new-mexico?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 

@@ -1,11 +1,11 @@
 ---
 title: "Cleared manufacturing jobs in space"
-description: "125 open manufacturing roles at US space companies (Lockheed Martin, L3Harris, Northrop Grumman, Millennium Space Systems, BAE Systems Space & Mission Systems), that name a security clearance, updated daily."
+description: "128 open manufacturing roles at US space companies (Lockheed Martin, Northrop Grumman, L3Harris, Millennium Space Systems, BAE Systems Space & Mission Systems), that name a security clearance, updated daily."
 ---
 
 # Cleared manufacturing jobs in space
 
-**125 open at 22 companies, most at Lockheed Martin, L3Harris, Northrop Grumman, Millennium Space Systems, BAE Systems Space & Mission Systems. Updated 13 Dec 2026.**
+**128 open at 22 companies, most at Lockheed Martin, Northrop Grumman, L3Harris, Millennium Space Systems, BAE Systems Space & Mission Systems. Updated 14 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/manufacturing?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -40,12 +40,14 @@ US roles whose posting names a security clearance, read each night from each com
 | **Inversion Space** | [Senior Wire Harness Technician](https://spacejobs.now/jobs/inversion-space/senior-wire-harness-technician?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $46–$59/hr | Dec 2 |
 | **BAE Systems Space & Mission Systems** | [Flight Hardware Development Technician](https://spacejobs.now/jobs/bae-systems-space/flight-hardware-development-technician?utm_source=github&utm_medium=cleared-list) | Westminster, CO | $47,614–$76,181/yr | Dec 2 |
 | **BAE Systems Space & Mission Systems** | [Technician III - Space Engineering Lab](https://spacejobs.now/jobs/bae-systems-space/technician-iii-space-engineering-lab?utm_source=github&utm_medium=cleared-list) | Westminster, CO | $57,319–$91,710/yr | Dec 2 |
+| **Northrop Grumman** | [Manager Production Operations 2](https://spacejobs.now/jobs/northrop-grumman/manager-production-operations-2?utm_source=github&utm_medium=cleared-list) | Corinne, UT and 2 more | $130,000–$195,000/yr | Dec 2 |
 | **Millennium Space Systems** | [Production Operations Specialist (ATLO) 2nd Shift](https://spacejobs.now/jobs/millennium-space-systems/production-operations-specialist-atlo-2nd-shift?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $80,000–$143,000/yr | Dec 2 |
 | **L3Harris** | [Engineering Technician C - 2nd Shift](https://spacejobs.now/jobs/l3harris/engineering-technician-c-2nd-shift?utm_source=github&utm_medium=cleared-list) | Huntsville, AL |  | Dec 2 |
-| **L3Harris** | [Lead, Manufacturing Engineering](https://spacejobs.now/jobs/l3harris/lead-manufacturing-engineering?utm_source=github&utm_medium=cleared-list) | Wilmington, MA |  | Dec 1 |
+| **Northrop Grumman** | [Journeyman Electrician](https://spacejobs.now/jobs/northrop-grumman/journeyman-electrician?utm_source=github&utm_medium=cleared-list) | Magna, UT |  | Dec 1 |
 | **Lockheed Martin** | [Mechanical Manufacturing Manager](https://spacejobs.now/jobs/lockheed-martin/mechanical-manufacturing-manager?utm_source=github&utm_medium=cleared-list) | Titusville, FL | $109,700–$203,700/yr | Nov 30 |
 | **BAE Systems Space & Mission Systems** | [SPY Radar Technician](https://spacejobs.now/jobs/bae-systems-space/spy-radar-technician?utm_source=github&utm_medium=cleared-list) | Wallops Island, VA |  | Nov 30 |
 | **Lockheed Martin** | [Technician Sr Spec - N4](https://spacejobs.now/jobs/lockheed-martin/technician-sr-spec-n4?utm_source=github&utm_medium=cleared-list) | Titusville, FL | $60,300–$112,100/yr | Nov 30 |
+| **Northrop Grumman** | [Sr. Principal/Principal Controls Engineer - Level 3 or 4](https://spacejobs.now/jobs/northrop-grumman/sr-principal-principal-controls-engineer-level-3-or-4?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $110,700–$135,000/yr | Nov 30 |
 | **Amazon Leo** | [Lead Research & Development Manufacturing Technician (L4), ALG](https://spacejobs.now/jobs/amazon-leo/lead-research-development-manufacturing-technician-l4-alg?utm_source=github&utm_medium=cleared-list) | Los Angeles, California and 1 more | $43.99–$58.75/hr | Nov 30 |
 | **Amazon Leo** | [Production Manufacturing Technician (L4), ALG, ALG](https://spacejobs.now/jobs/amazon-leo/production-manufacturing-technician-l4-alg-alg?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $43.99–$57.21/hr | Nov 30 |
 | **Lockheed Martin** | [Production Integration Project Engineer - Level 3](https://spacejobs.now/jobs/lockheed-martin/production-integration-project-engineer-level-3?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $95,900–$178,100/yr | Nov 25 |
@@ -62,6 +64,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Amazon Leo** | [MFG Functional Technician Lead](https://spacejobs.now/jobs/amazon-leo/mfg-functional-technician-lead?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $43.99–$58.75/hr | Nov 17 |
 | **Lockheed Martin** | [Manufacturing Engineering Associate Mgr - Level 4](https://spacejobs.now/jobs/lockheed-martin/manufacturing-engineering-associate-mgr-level-4?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $104,900–$194,700/yr | Nov 16 |
 | **Lockheed Martin** | [Technician Lead - N5](https://spacejobs.now/jobs/lockheed-martin/technician-lead-n5?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $81,400–$151,200/yr | Nov 16 |
+| **L3Harris** | [Lead, Manufacturing Engineering](https://spacejobs.now/jobs/l3harris/lead-manufacturing-engineering?utm_source=github&utm_medium=cleared-list) | Wilmington, MA | $96,000–$178,000/yr | Nov 16 |
 | **L3Harris** | [Senior Associate, Manufacturing Engineer (Assembly/Welding/Machining)](https://spacejobs.now/jobs/l3harris/senior-associate-manufacturing-engineer-assembly-welding-machining?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $73,000–$136,000/yr | Nov 16 |
 | **Lockheed Martin** | [Production Planner/Scheduler - Level 1](https://spacejobs.now/jobs/lockheed-martin/production-planner-scheduler-level-1?utm_source=github&utm_medium=cleared-list) | MS and 1 more | $49,500–$91,900/yr | Nov 14 |
 | **BAE Systems Space & Mission Systems** | [DoW SkillBridge Program – Technicians](https://spacejobs.now/jobs/bae-systems-space/dow-skillbridge-program-technicians?utm_source=github&utm_medium=cleared-list) | Westminster, CO |  | Nov 13 |

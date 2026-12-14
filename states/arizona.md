@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Arizona"
-description: "103 open space roles in Arizona (Northrop Grumman, General Dynamics Mission Systems, RTX, Viasat, Rocket Lab), that name a security clearance, updated daily."
+description: "111 open space roles in Arizona (Northrop Grumman, General Dynamics Mission Systems, RTX, Viasat, Rocket Lab), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Arizona
 
-**103 open at 6 companies, most at Northrop Grumman, General Dynamics Mission Systems, RTX, Viasat, Rocket Lab. Updated 13 Dec 2026.**
+**111 open at 6 companies, most at Northrop Grumman, General Dynamics Mission Systems, RTX, Viasat, Rocket Lab. Updated 14 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/arizona?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -26,6 +26,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [Mission Assurance Engineer – Level 3](https://spacejobs.now/jobs/northrop-grumman/mission-assurance-engineer-level-3?utm_source=github&utm_medium=cleared-list) | Gilbert, AZ | $101,500–$152,500/yr | Dec 10 |
 | **Northrop Grumman** | [Payload Interface Systems Engineer - Level 2/3](https://spacejobs.now/jobs/northrop-grumman/payload-interface-systems-engineer-level-2-3?utm_source=github&utm_medium=cleared-list) | Gilbert, AZ and 1 more | $81,500–$122,000/yr | Dec 9 |
 | **Northrop Grumman** | [Payload Interface Systems Engineer – Level 4.](https://spacejobs.now/jobs/northrop-grumman/payload-interface-systems-engineer-level-4?utm_source=github&utm_medium=cleared-list) | Gilbert, AZ and 1 more | $127,000–$191,000/yr | Dec 9 |
+| **Northrop Grumman** | [Sr Principal Engineer Systems](https://spacejobs.now/jobs/northrop-grumman/sr-principal-engineer-systems?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA and 2 more | $127,000–$213,400/yr | Dec 9 |
 | **Northrop Grumman** | [Calibration Technician Level 2](https://spacejobs.now/jobs/northrop-grumman/calibration-technician-level-2?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $49,900–$83,100/yr | Dec 9 |
 | **Northrop Grumman** | [Calibration Technician Level 2 or 3](https://spacejobs.now/jobs/northrop-grumman/calibration-technician-level-2-or-3?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $49,900–$83,100/yr | Dec 9 |
 | **Rocket Lab** | [Chief Engineer, Space Payloads](https://spacejobs.now/jobs/rocket-lab/chief-engineer-space-payloads?utm_source=github&utm_medium=cleared-list) | Tucson, AZ |  | Dec 8 |
@@ -41,14 +42,21 @@ US roles whose posting names a security clearance, read each night from each com
 | **RTX** | [Alternate Missions and Space Program Manager, Associate Director](https://spacejobs.now/jobs/rtx/alternate-missions-and-space-program-manager-associate-director?utm_source=github&utm_medium=cleared-list) | Tucson, AZ | $157,200–$298,800/yr | Dec 3 |
 | **RTX** | [Manager, Contracts – Alternate Missions and Space (Onsite)](https://spacejobs.now/jobs/rtx/manager-contracts-alternate-missions-and-space-onsite?utm_source=github&utm_medium=cleared-list) | Tucson, AZ | $107,500–$204,500/yr | Dec 3 |
 | **RTX** | [Principal Specialist, Contracts – Alternate Missions and Space (Onsite)](https://spacejobs.now/jobs/rtx/principal-specialist-contracts-alternate-missions-and-space-onsite?utm_source=github&utm_medium=cleared-list) | Tucson, AZ | $86,800–$165,200/yr | Dec 3 |
+| **Northrop Grumman** | [Configuration and Data Management Analyst](https://spacejobs.now/jobs/northrop-grumman/configuration-and-data-management-analyst?utm_source=github&utm_medium=cleared-list) | Gilbert, AZ | $81,400–$122,000/yr | Dec 2 |
+| **Northrop Grumman** | [Principal Communications Strategist Level 3 or 4 (LED)](https://spacejobs.now/jobs/northrop-grumman/principal-communications-strategist-level-3-or-4-led?utm_source=github&utm_medium=cleared-list) | McLean, VA and 2 more | $121,500–$182,500/yr | Dec 2 |
+| **Northrop Grumman** | [Industrial Security Manager - Level 2](https://spacejobs.now/jobs/northrop-grumman/industrial-security-manager-level-2?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO and 3 more | $118,100–$199,700/yr | Dec 2 |
+| **Northrop Grumman** | [Systems Engineer - Level 3 (AHT)](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-level-3-aht?utm_source=github&utm_medium=cleared-list) | Chandler, AZ and 1 more | $101,500–$171,000/yr | Dec 1 |
+| **Northrop Grumman** | [Industrial Security Manager - Level 3](https://spacejobs.now/jobs/northrop-grumman/industrial-security-manager-level-3?utm_source=github&utm_medium=cleared-list) | Chandler, AZ and 1 more | $142,500–$214,000/yr | Dec 1 |
+| **Northrop Grumman** | [Industrial Security Analyst - Level 2](https://spacejobs.now/jobs/northrop-grumman/industrial-security-analyst-level-2?utm_source=github&utm_medium=cleared-list) | Dulles, VA and 1 more | $65,500–$113,800/yr | Nov 30 |
+| **Northrop Grumman** | [Industrial Security Analyst - Level 3](https://spacejobs.now/jobs/northrop-grumman/industrial-security-analyst-level-3?utm_source=github&utm_medium=cleared-list) | Chandler, AZ and 2 more | $84,000–$141,200/yr | Nov 30 |
 | **Iridium** | [Lead Service Operations Specialist, Government Programs](https://spacejobs.now/jobs/iridium/lead-service-operations-specialist-government-programs?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $130,000–$166,000/yr | Nov 21 |
 | **Viasat** | [Senior Mechanical Design Engineer](https://spacejobs.now/jobs/viasat/senior-mechanical-design-engineer?utm_source=github&utm_medium=cleared-list) | Tempe, AZ | $141,500–$224,000/yr | Nov 19 |
 | **Viasat** | [EMI / TEMPEST Test Technician](https://spacejobs.now/jobs/viasat/emi-tempest-test-technician?utm_source=github&utm_medium=cleared-list) | Tempe, AZ | $27.88–$44.23/hr | Nov 18 |
 | **Viasat** | [Optical Systems Engineer](https://spacejobs.now/jobs/viasat/optical-systems-engineer?utm_source=github&utm_medium=cleared-list) | Tempe, AZ | $120,500–$190,000/yr | Nov 16 |
 | **General Dynamics Mission Systems** | [Space Force - Enterprise Services System Engineer](https://spacejobs.now/jobs/general-dynamics-mission-systems/space-force-enterprise-services-system-engineer?utm_source=github&utm_medium=cleared-list) | Scottsdale, AZ | $124,397–$166,298/yr | Nov 13 |
 | **Viasat** | [Systems AI&T - Satellite Payload STE Engineer](https://spacejobs.now/jobs/viasat/systems-ai-t-satellite-payload-ste-engineer?utm_source=github&utm_medium=cleared-list) | Tempe, AZ | $95,000–$149,500/yr | Nov 12 |
-| **General Dynamics Mission Systems** | [Space Force - Systems Network Engineer](https://spacejobs.now/jobs/general-dynamics-mission-systems/space-force-systems-network-engineer?utm_source=github&utm_medium=cleared-list) | Scottsdale, AZ | $139,662–$154,938/yr | Nov 11 |
 | **General Dynamics Mission Systems** | [Space Force - SDA Release Manager](https://spacejobs.now/jobs/general-dynamics-mission-systems/space-force-sda-release-manager?utm_source=github&utm_medium=cleared-list) | Scottsdale, AZ | $118,519–$131,482/yr | Nov 11 |
+| **General Dynamics Mission Systems** | [Space Force - Systems Network Engineer](https://spacejobs.now/jobs/general-dynamics-mission-systems/space-force-systems-network-engineer?utm_source=github&utm_medium=cleared-list) | Scottsdale, AZ | $139,662–$154,938/yr | Nov 11 |
 | **Iridium** | [Systems Engineer III](https://spacejobs.now/jobs/iridium/systems-engineer-iii?utm_source=github&utm_medium=cleared-list) | Reston, VA and 1 more | $95,000–$125,000/yr | Nov 6 |
 | **General Dynamics Mission Systems** | [Space Force Software Architect](https://spacejobs.now/jobs/general-dynamics-mission-systems/space-force-software-architect?utm_source=github&utm_medium=cleared-list) | Scottsdale, AZ | $222,678/yr | Nov 5 |
 | **Northrop Grumman** | [EMI/C Systems Engineer - Level 3 or 4 (AHT)](https://spacejobs.now/jobs/northrop-grumman/emi-c-systems-engineer-level-3-or-4-aht?utm_source=github&utm_medium=cleared-list) | Gilbert, AZ and 1 more | $98,400–$171,000/yr | Nov 5 |
