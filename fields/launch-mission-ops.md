@@ -1,11 +1,11 @@
 ---
 title: "Cleared launch and mission operations jobs in space"
-description: "113 open launch and mission operations roles at US space companies (Northrop Grumman, L3Harris, CACI, Peraton, Viasat), that name a security clearance, updated daily."
+description: "113 open launch and mission operations roles at US space companies (Northrop Grumman, L3Harris, Peraton, CACI, Rocket Lab), that name a security clearance, updated daily."
 ---
 
 # Cleared launch and mission operations jobs in space
 
-**113 open at 31 companies, most at Northrop Grumman, L3Harris, CACI, Peraton, Viasat. Updated 14 Dec 2026.**
+**113 open at 31 companies, most at Northrop Grumman, L3Harris, Peraton, CACI, Rocket Lab. Updated 14 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/launch-mission-ops?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
