@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in New York"
-description: "23 open space roles in New York (L3Harris, CACI, SpaceX), that name a security clearance, updated daily."
+description: "22 open space roles in New York (L3Harris, CACI, SpaceX), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in New York
 
-**23 open at 3 companies, most at L3Harris, CACI, SpaceX. Updated 16 Dec 2026.**
+**22 open at 3 companies, most at L3Harris, CACI, SpaceX. Updated 16 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/new-york?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,14 +13,13 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
-| **L3Harris** | [Lead, Software Engineering](https://spacejobs.now/jobs/l3harris/lead-software-engineering?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL and 2 more |  | Dec 10 |
+| **L3Harris** | [Lead, Software Engineering](https://spacejobs.now/jobs/l3harris/lead-software-engineering?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL and 2 more |  | Dec 15 |
 | **L3Harris** | [Lead, Integration and Test Engineering](https://spacejobs.now/jobs/l3harris/lead-integration-and-test-engineering?utm_source=github&utm_medium=cleared-list) | Rochester, NY | $106,000–$197,000/yr | Dec 9 |
 | **L3Harris** | [Lead, Mechanical Engineer - Structural Analyst (Space Systems)](https://spacejobs.now/jobs/l3harris/lead-mechanical-engineer-structural-analyst-space-systems?utm_source=github&utm_medium=cleared-list) | Rochester, NY |  | Dec 8 |
 | **L3Harris** | [Scientist, Mechanical Engineer (Dynamics Analyst)](https://spacejobs.now/jobs/l3harris/scientist-mechanical-engineer-dynamics-analyst?utm_source=github&utm_medium=cleared-list) | Rochester, NY | $126,500–$235,500/yr | Dec 5 |
 | **L3Harris** | [Specialist, Mechanical Engineer - Structural Analyst (Space Systems)](https://spacejobs.now/jobs/l3harris/specialist-mechanical-engineer-structural-analyst-space-systems?utm_source=github&utm_medium=cleared-list) | Rochester, NY |  | Dec 3 |
 | **L3Harris** | [Lead, System Engineering (Space Optical Systems) 1](https://spacejobs.now/jobs/l3harris/lead-system-engineering-space-optical-systems-1?utm_source=github&utm_medium=cleared-list) | Rochester, NY |  | Dec 2 |
 | **L3Harris** | [Sr Specialist, System Engineering (Space Systems)](https://spacejobs.now/jobs/l3harris/sr-specialist-system-engineering-space-systems?utm_source=github&utm_medium=cleared-list) | Rochester, NY | $110,500–$205,500/yr | Dec 1 |
-| **L3Harris** | [Senior Specialist, Mechanical Engineering](https://spacejobs.now/jobs/l3harris/senior-specialist-mechanical-engineering?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 1 more |  | Dec 1 |
 | **SpaceX** | [Security Engineer, GRC Federal Frameworks](https://spacejobs.now/jobs/spacex/security-engineer-grc-federal-frameworks?utm_source=github&utm_medium=cleared-list) | Washington, DC and 3 more |  | Nov 30 |
 | **L3Harris** | [Specialist, Software Engineer](https://spacejobs.now/jobs/l3harris/specialist-software-engineer?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA and 3 more |  | Nov 23 |
 | **L3Harris** | [Specialist, Cyber Intelligence (ISSO)](https://spacejobs.now/jobs/l3harris/specialist-cyber-intelligence-isso?utm_source=github&utm_medium=cleared-list) | Rochester, NY | $80,500–$149,500/yr | Nov 21 |

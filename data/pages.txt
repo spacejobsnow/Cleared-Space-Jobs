@@ -34,3 +34,5 @@ https://spacejobsnow.github.io/Cleared-Space-Jobs/levels/entry-level
 https://spacejobsnow.github.io/Cleared-Space-Jobs/levels/secret
 https://spacejobsnow.github.io/Cleared-Space-Jobs/levels/top-secret
 https://spacejobsnow.github.io/Cleared-Space-Jobs/levels/ts-sci
+https://spacejobsnow.github.io/Cleared-Space-Jobs/levels/apply-without-a-clearance
+https://spacejobsnow.github.io/Cleared-Space-Jobs/levels/polygraph

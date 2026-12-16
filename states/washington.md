@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Washington"
-description: "25 open space roles in Washington (SpaceX, Apex, Lockheed Martin, Kapta Space, Kymeta), that name a security clearance, updated daily."
+description: "26 open space roles in Washington (SpaceX, Apex, Lockheed Martin, Kapta Space, Kymeta), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Washington
 
-**25 open at 8 companies, most at SpaceX, Apex, Lockheed Martin, Kapta Space, Kymeta. Updated 16 Dec 2026.**
+**26 open at 8 companies, most at SpaceX, Apex, Lockheed Martin, Kapta Space, Kymeta. Updated 16 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/washington?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,6 +13,7 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Amazon Leo** | [Systems Development Engineer, Amazon Leo Government](https://spacejobs.now/jobs/amazon-leo/systems-development-engineer-amazon-leo-government?utm_source=github&utm_medium=cleared-list) | Bellevue, Washington | $99,100–$160,000/yr | Dec 14 |
 | **Boeing** | [Senior Systems Engineer/ Spacecraft Systems Architect](https://spacejobs.now/jobs/boeing/senior-systems-engineer-spacecraft-systems-architect?utm_source=github&utm_medium=cleared-list) | Kent, WA | $176,800–$239,200/yr | Dec 10 |
 | **Lockheed Martin** | [Missile Mechanic Apprentice](https://spacejobs.now/jobs/lockheed-martin/missile-mechanic-apprentice?utm_source=github&utm_medium=cleared-list) | Silverdale, WA | $27.07–$43/hr | Dec 7 |
 | **Lockheed Martin** | [Systems Engineer Asc - E1](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-asc-e1?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 3 more | $58,200–$135,200/yr | Dec 1 |
@@ -22,7 +23,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Amazon Leo** | [Environmental test engineer](https://spacejobs.now/jobs/amazon-leo/environmental-test-engineer?utm_source=github&utm_medium=cleared-list) | Los Angeles, California and 1 more |  | Nov 17 |
 | **Apex** | [Senior Software Engineer, Embedded (TS Cleared)](https://spacejobs.now/jobs/apex/senior-software-engineer-embedded-ts-cleared?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA and 1 more |  | Nov 8 |
 | **Apex** | [Senior Director, Capture](https://spacejobs.now/jobs/apex/senior-director-capture?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA and 4 more |  | Oct 30 |
-| **Apex** | [Senior Flight Software Engineer (TS Cleared)](https://spacejobs.now/jobs/apex/senior-flight-software-engineer-ts-cleared?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA and 1 more |  | Oct 29 |
+| **Apex** | [Site Reliability Engineer](https://spacejobs.now/jobs/apex/site-reliability-engineer?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA and 1 more |  | Oct 29 |
 | **Kymeta** | [Senior Software Engineer](https://spacejobs.now/jobs/kymeta/senior-software-engineer?utm_source=github&utm_medium=cleared-list) | Redmond, Washington | $140,000–$190,000/yr | Oct 29 |
 | **Kymeta** | [Staff RF Systems Engineer](https://spacejobs.now/jobs/kymeta/staff-rf-systems-engineer?utm_source=github&utm_medium=cleared-list) | Redmond, Washington | $150,000–$230,000/yr | Oct 28 |
 | **Quindar** | [Platform Engineer](https://spacejobs.now/jobs/quindar/platform-engineer?utm_source=github&utm_medium=cleared-list) | Denver, CO and 4 more |  | Oct 24 |

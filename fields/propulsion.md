@@ -1,11 +1,11 @@
 ---
 title: "Cleared propulsion jobs in space"
-description: "40 open propulsion roles at US space companies (True Anomaly, Ursa Major, L3Harris, Northrop Grumman, Voyager Technologies), that name a security clearance, updated daily."
+description: "41 open propulsion roles at US space companies (True Anomaly, Ursa Major, Northrop Grumman, L3Harris, Voyager Technologies), that name a security clearance, updated daily."
 ---
 
 # Cleared propulsion jobs in space
 
-**40 open at 16 companies, most at True Anomaly, Ursa Major, L3Harris, Northrop Grumman, Voyager Technologies. Updated 16 Dec 2026.**
+**41 open at 16 companies, most at True Anomaly, Ursa Major, Northrop Grumman, L3Harris, Voyager Technologies. Updated 16 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/propulsion?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,6 +13,7 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Northrop Grumman** | [Propulsion Mechanical Engineer - Level 2 - Northern Virginia](https://spacejobs.now/jobs/northrop-grumman/propulsion-mechanical-engineer-level-2-northern-virginia?utm_source=github&utm_medium=cleared-list) | Dulles, VA and 1 more | $94,000–$141,500/yr | Dec 14 |
 | **Northrop Grumman** | [Principal Engineer Propulsion](https://spacejobs.now/jobs/northrop-grumman/principal-engineer-propulsion?utm_source=github&utm_medium=cleared-list) | WV | $101,500–$152,500/yr | Dec 10 |
 | **Northrop Grumman** | [Sr Principal Engineer Propulsion](https://spacejobs.now/jobs/northrop-grumman/sr-principal-engineer-propulsion?utm_source=github&utm_medium=cleared-list) | WV | $127,000–$191,000/yr | Dec 10 |
 | **Airbus U.S. Space & Defense** | [Propulsion Engineer](https://spacejobs.now/jobs/airbus-us-space-and-defense/propulsion-engineer?utm_source=github&utm_medium=cleared-list) | Remote (United States) |  | Dec 8 |
@@ -21,7 +22,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **L3Harris** | [Sr. Associate, Mechanical Design Engineer](https://spacejobs.now/jobs/l3harris/sr-associate-mechanical-design-engineer?utm_source=github&utm_medium=cleared-list) | West Palm Beach, FL |  | Dec 4 |
 | **Voyager Technologies** | [Modeling & Simulation Systems Engineer IV](https://spacejobs.now/jobs/voyager/modeling-simulation-systems-engineer-iv?utm_source=github&utm_medium=cleared-list) | Long Beach, CA and 1 more | $119,415–$187,596/yr | Dec 1 |
 | **L3Harris** | [Senior Specialist, Mechanical Engineer Design](https://spacejobs.now/jobs/l3harris/senior-specialist-mechanical-engineer-design?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $102,000–$189,000/yr | Dec 1 |
-| **L3Harris** | [Senior Specialist, Mechanical Engineering](https://spacejobs.now/jobs/l3harris/senior-specialist-mechanical-engineering?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 1 more |  | Dec 1 |
+| **L3Harris** | [Senior Specialist, Mechanical Engineering](https://spacejobs.now/jobs/l3harris/senior-specialist-mechanical-engineering?utm_source=github&utm_medium=cleared-list) | Huntsville, AL |  | Dec 1 |
 | **L3Harris** | [Specialist, Mechanical Engineer Design](https://spacejobs.now/jobs/l3harris/specialist-mechanical-engineer-design?utm_source=github&utm_medium=cleared-list) | Huntsville, AL |  | Dec 1 |
 | **Boeing** | [Advanced Propulsion Systems Engineer – Satellite Liquid & Electric Propulsion](https://spacejobs.now/jobs/boeing/advanced-propulsion-systems-engineer-satellite-liquid-electric-propulsion?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $119,850–$162,150/yr | Nov 25 |
 | **SpaceWorks Enterprises** | [Senior Propulsion Engineer](https://spacejobs.now/jobs/spaceworks/senior-propulsion-engineer?utm_source=github&utm_medium=cleared-list) | Atlanta, GA | $120/hr | Nov 23 |
