@@ -5,7 +5,7 @@ description: "418 open software and it roles at US space companies (Lockheed Mar
 
 # Cleared software and it jobs in space
 
-**418 open at 48 companies, most at Lockheed Martin, SpaceX, Northrop Grumman, True Anomaly, Anduril. Updated 14 Dec 2026.**
+**418 open at 48 companies, most at Lockheed Martin, SpaceX, Northrop Grumman, True Anomaly, Anduril. Updated 16 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/ground-software?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 

@@ -1,11 +1,11 @@
 ---
 title: "Cleared supply chain and facilities jobs in space"
-description: "109 open supply chain and facilities roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, L3Harris, Rocket Lab), that name a security clearance, updated daily."
+description: "109 open supply chain and facilities roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, L3Harris, Millennium Space Systems), that name a security clearance, updated daily."
 ---
 
 # Cleared supply chain and facilities jobs in space
 
-**109 open at 30 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, L3Harris, Rocket Lab. Updated 14 Dec 2026.**
+**109 open at 30 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, L3Harris, Millennium Space Systems. Updated 16 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/supply-chain-facilities?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 

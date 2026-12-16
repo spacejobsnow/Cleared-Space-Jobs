@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Washington"
-description: "25 open space roles in Washington (SpaceX, Lockheed Martin, Apex, Kapta Space, Kymeta), that name a security clearance, updated daily."
+description: "25 open space roles in Washington (SpaceX, Apex, Lockheed Martin, Kapta Space, Kymeta), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Washington
 
-**25 open at 8 companies, most at SpaceX, Lockheed Martin, Apex, Kapta Space, Kymeta. Updated 14 Dec 2026.**
+**25 open at 8 companies, most at SpaceX, Apex, Lockheed Martin, Kapta Space, Kymeta. Updated 16 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/washington?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 

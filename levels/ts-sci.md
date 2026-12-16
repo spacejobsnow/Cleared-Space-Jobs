@@ -5,7 +5,7 @@ description: "874 open TS/SCI clearance roles at US space companies (Lockheed Ma
 
 # TS/SCI clearance space jobs
 
-**874 open at 64 companies, most at Lockheed Martin, True Anomaly, Rocket Lab, Northrop Grumman, L3Harris. Updated 14 Dec 2026.**
+**874 open at 64 companies, most at Lockheed Martin, True Anomaly, Rocket Lab, Northrop Grumman, L3Harris. Updated 16 Dec 2026.**
 
 Roles whose posting names TS/SCI access. The same list with pay and filters: [TS/SCI clearance space jobs on SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/ts-sci?utm_source=github&utm_medium=cleared-list).
 
