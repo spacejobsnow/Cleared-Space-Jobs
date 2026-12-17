@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Florida"
-description: "145 open space roles in Florida (L3Harris, Lockheed Martin, Airbus U.S. Space & Defense, United Launch Alliance, Northrop Grumman), that name a security clearance, updated daily."
+description: "141 open space roles in Florida (L3Harris, Lockheed Martin, Airbus U.S. Space & Defense, CACI, Northrop Grumman), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Florida
 
-**145 open at 13 companies, most at L3Harris, Lockheed Martin, Airbus U.S. Space & Defense, United Launch Alliance, Northrop Grumman. Updated 16 Dec 2026.**
+**141 open at 13 companies, most at L3Harris, Lockheed Martin, Airbus U.S. Space & Defense, CACI, Northrop Grumman. Updated 17 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/florida?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,6 +13,9 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Northrop Grumman** | [International Trade Compliance Analyst - Level 4](https://spacejobs.now/jobs/northrop-grumman/international-trade-compliance-analyst-level-4?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA and 5 more | $116,000–$182,500/yr | Dec 16 |
+| **L3Harris** | [Senior Associate, Software Engineering](https://spacejobs.now/jobs/l3harris/senior-associate-software-engineering?utm_source=github&utm_medium=cleared-list) | San Diego, CA and 2 more |  | Dec 16 |
+| **CACI** | [Sr. Manager, Business Development](https://spacejobs.now/jobs/caci/sr-manager-business-development?utm_source=github&utm_medium=cleared-list) | Florham Park, NJ and 3 more | $114,600–$252,100/yr | Dec 16 |
 | **L3Harris** | [Senior Specialist, Systems Engineer](https://spacejobs.now/jobs/l3harris/senior-specialist-systems-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO and 3 more |  | Dec 15 |
 | **L3Harris** | [Specialist, Integration and Test Engineer (2nd Shift - Palm Bay, FL - Secret Clearance)](https://spacejobs.now/jobs/l3harris/specialist-integration-and-test-engineer-2nd-shift-palm-bay-fl-secret-clearance?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 15 |
 | **L3Harris** | [Specialist, Integration and Test Engineer (2nd Shift - Palm Bay, FL - Top Secret Clearance)](https://spacejobs.now/jobs/l3harris/specialist-integration-and-test-engineer-2nd-shift-palm-bay-fl-top-secret-clearance?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 15 |
@@ -30,16 +33,14 @@ US roles whose posting names a security clearance, read each night from each com
 | **L3Harris** | [Lead, Ground System Integration and Test Engineering](https://spacejobs.now/jobs/l3harris/lead-ground-system-integration-and-test-engineering?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 12 |
 | **L3Harris** | [Lead, Project Engineering](https://spacejobs.now/jobs/l3harris/lead-project-engineering?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 12 |
 | **L3Harris** | [Senior Specialist, Systems Engineer - Mission Planner](https://spacejobs.now/jobs/l3harris/senior-specialist-systems-engineer-mission-planner?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 11 |
-| **Lockheed Martin** | [Circuit Design Engineer IV](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-iv?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 4 more | $135,700–$251,900/yr | Dec 10 |
 | **Lockheed Martin** | [Senior Mechanical Engineer (Stress Analysis Level 3)](https://spacejobs.now/jobs/lockheed-martin/senior-mechanical-engineer-stress-analysis-level-3?utm_source=github&utm_medium=cleared-list) | FL and 2 more | $85,300–$178,100/yr | Dec 10 |
 | **L3Harris** | [Program Financial Analyst](https://spacejobs.now/jobs/l3harris/program-financial-analyst?utm_source=github&utm_medium=cleared-list) | Melbourne, FL |  | Dec 10 |
 | **L3Harris** | [Senior Associate, Electrical Engineering- FPGA](https://spacejobs.now/jobs/l3harris/senior-associate-electrical-engineering-fpga?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 10 |
 | **L3Harris** | [Senior Specialist, Software Engineering](https://spacejobs.now/jobs/l3harris/senior-specialist-software-engineering?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL and 3 more |  | Dec 10 |
 | **L3Harris** | [Specialist, Technical Writer (Palm Bay, FL - Top Secret Clearance)](https://spacejobs.now/jobs/l3harris/specialist-technical-writer-palm-bay-fl-top-secret-clearance?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 10 |
-| **Lockheed Martin** | [Multifunctional Manufacturing Asc Mgr - L4](https://spacejobs.now/jobs/lockheed-martin/multifunctional-manufacturing-asc-mgr-l4?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 2 more | $89,100–$165,500/yr | Dec 9 |
+| **Lockheed Martin** | [Multifunctional Manufacturing Asc Mgr - L4](https://spacejobs.now/jobs/lockheed-martin/multifunctional-manufacturing-asc-mgr-l4?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 1 more | $89,100–$165,500/yr | Dec 9 |
 | **Lockheed Martin** | [Software Engineering Mgr - L5](https://spacejobs.now/jobs/lockheed-martin/software-engineering-mgr-l5?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL and 8 more | $148,300–$309,900/yr | Dec 9 |
 | **General Dynamics Mission Systems** | [Task Lead Guidance Fleet Support](https://spacejobs.now/jobs/general-dynamics-mission-systems/task-lead-guidance-fleet-support?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $101,357–$109,672/yr | Dec 9 |
-| **L3Harris** | [Senior Associate, Software Engineering](https://spacejobs.now/jobs/l3harris/senior-associate-software-engineering?utm_source=github&utm_medium=cleared-list) | Melbourne, FL and 1 more |  | Dec 9 |
 | **L3Harris** | [Specialist, Manufacturing Engineer](https://spacejobs.now/jobs/l3harris/specialist-manufacturing-engineer?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 2 more |  | Dec 9 |
 | **Lockheed Martin** | [Project Management & Planning Operations Rep Sr - E3](https://spacejobs.now/jobs/lockheed-martin/project-management-planning-operations-rep-sr-e3?utm_source=github&utm_medium=cleared-list) | Titusville, FL and 2 more | $85,300–$178,100/yr | Dec 8 |
 | **Lockheed Martin** | [Systems Engineering Associate Manager](https://spacejobs.now/jobs/lockheed-martin/systems-engineering-associate-manager?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $104,900–$194,700/yr | Dec 8 |
@@ -48,7 +49,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **CACI** | [Junior Systems Engineer](https://spacejobs.now/jobs/caci/junior-systems-engineer?utm_source=github&utm_medium=cleared-list) | Sarasota, FL and 1 more | $55,100–$141,500/yr | Dec 8 |
 | **CACI** | [Technical Program Manager](https://spacejobs.now/jobs/caci/technical-program-manager?utm_source=github&utm_medium=cleared-list) | MD and 2 more | $114,600–$252,100/yr | Dec 8 |
 | **Lockheed Martin** | [Technical Editor/Writer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/technical-editor-writer-sr-e3?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $72,500–$134,600/yr | Dec 7 |
-| **Lockheed Martin** | [Financial Management Stf - E4](https://spacejobs.now/jobs/lockheed-martin/financial-management-stf-e4?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 5 more | $89,100–$186,200/yr | Dec 7 |
 | **L3Harris** | [Senior Specialist, Integration and Test Engineer (Palm Bay, FL - Top Secret Clearance)](https://spacejobs.now/jobs/l3harris/senior-specialist-integration-and-test-engineer-palm-bay-fl-top-secret-clearance?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 7 |
 | **L3Harris** | [Senior Specialist, Systems Engineering](https://spacejobs.now/jobs/l3harris/senior-specialist-systems-engineering?utm_source=github&utm_medium=cleared-list) | Yorba Linda, CA and 1 more |  | Dec 7 |
 | **L3Harris** | [Specialist, Cyber Infrastructure Systems Engineer](https://spacejobs.now/jobs/l3harris/specialist-cyber-infrastructure-systems-engineer?utm_source=github&utm_medium=cleared-list) | Melbourne, FL |  | Dec 7 |
@@ -58,22 +58,18 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Electronics Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-e2?utm_source=github&utm_medium=cleared-list) | Orlando, FL and 2 more | $70,500–$147,300/yr | Dec 3 |
 | **Lockheed Martin** | [Electronics Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Orlando, FL and 3 more | $85,300–$178,100/yr | Dec 3 |
 | **Lockheed Martin** | [CAM/ IPT Lead](https://spacejobs.now/jobs/lockheed-martin/cam-ipt-lead?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $85,300–$158,300/yr | Dec 3 |
-| **L3Harris** | [Lead, Supply Chain Program Manager](https://spacejobs.now/jobs/l3harris/lead-supply-chain-program-manager?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 3 |
 | **L3Harris** | [Quality Technician B](https://spacejobs.now/jobs/l3harris/quality-technician-b?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 3 |
 | **Lockheed Martin** | [Electrical Engineer- Intern](https://spacejobs.now/jobs/lockheed-martin/electrical-engineer-intern?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $20.14–$28.15/hr | Dec 2 |
 | **L3Harris** | [Project Engineer/Operations Program Manager](https://spacejobs.now/jobs/l3harris/project-engineer-operations-program-manager?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 2 |
 | **L3Harris** | [Manager, Engineering Management (ECAD) : Sign-on bonus ($40K max)](https://spacejobs.now/jobs/l3harris/manager-engineering-management-ecad-sign-on-bonus-40k-max?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 2 |
 | **L3Harris** | [Production Planning Specialist](https://spacejobs.now/jobs/l3harris/production-planning-specialist?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 2 |
 | **L3Harris** | [Senior Manager, Supply Chain Management](https://spacejobs.now/jobs/l3harris/senior-manager-supply-chain-management?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 2 |
-| **Lockheed Martin** | [Software Engineer](https://spacejobs.now/jobs/lockheed-martin/software-engineer?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 2 more | $91,200–$251,900/yr | Dec 1 |
-| **Lockheed Martin** | [Systems Engineer Asc - E1](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-asc-e1?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 3 more | $58,200–$135,200/yr | Dec 1 |
 | **Lockheed Martin** | [Mechanical Manufacturing Manager](https://spacejobs.now/jobs/lockheed-martin/mechanical-manufacturing-manager?utm_source=github&utm_medium=cleared-list) | Titusville, FL | $109,700–$203,700/yr | Nov 30 |
 | **Lockheed Martin** | [Technician Sr Spec - N4](https://spacejobs.now/jobs/lockheed-martin/technician-sr-spec-n4?utm_source=github&utm_medium=cleared-list) | Titusville, FL | $60,300–$112,100/yr | Nov 30 |
 | **L3Harris** | [Business Development Operations Lead](https://spacejobs.now/jobs/l3harris/business-development-operations-lead?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL | $106,000–$197,000/yr | Nov 29 |
 | **Lockheed Martin** | [Multi Functional Info Systems Analyst Sr - E3](https://spacejobs.now/jobs/lockheed-martin/multi-functional-info-systems-analyst-sr-e3?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $85,300–$158,300/yr | Nov 25 |
-| **United Launch Alliance** | [Thermodynamics Engineer 3](https://spacejobs.now/jobs/united-launch-alliance/thermodynamics-engineer-3?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL |  | Nov 25 |
 | **United Launch Alliance** | [Aerospace Maintenance Technician (Electrician)](https://spacejobs.now/jobs/united-launch-alliance/aerospace-maintenance-technician-electrician?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL |  | Nov 25 |
-| **Lockheed Martin** | [Project Engineer Sr](https://spacejobs.now/jobs/lockheed-martin/project-engineer-sr?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 2 more | $85,300–$178,100/yr | Nov 24 |
+| **United Launch Alliance** | [Thermodynamics Engineer 3](https://spacejobs.now/jobs/united-launch-alliance/thermodynamics-engineer-3?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL |  | Nov 25 |
 | **Lockheed Martin** | [Mechanical/Stress Engineer](https://spacejobs.now/jobs/lockheed-martin/mechanical-stress-engineer?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $70,500–$130,900/yr | Nov 23 |
 | **L3Harris** | [Lead, Software Engineer - Backend /Integration - Top Secret Clearance 1](https://spacejobs.now/jobs/l3harris/lead-software-engineer-backend-integration-top-secret-clearance-1?utm_source=github&utm_medium=cleared-list) | Patrick AFB, FL |  | Nov 23 |
 | **L3Harris** | [Specialist, Software Engineer](https://spacejobs.now/jobs/l3harris/specialist-software-engineer?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA and 3 more |  | Nov 23 |
@@ -96,6 +92,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **L3Harris** | [Lead, Software Engineer - Backend /Integration - TS/SCI](https://spacejobs.now/jobs/l3harris/lead-software-engineer-backend-integration-ts-sci?utm_source=github&utm_medium=cleared-list) | Patrick AFB, FL |  | Nov 10 |
 | **L3Harris** | [Senior Associate, Integration and Test Engineer (Palm Bay, FL - Secret Clearance)](https://spacejobs.now/jobs/l3harris/senior-associate-integration-and-test-engineer-palm-bay-fl-secret-clearance?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Nov 10 |
 | **L3Harris** | [Senior Specialist, Program Management](https://spacejobs.now/jobs/l3harris/senior-specialist-program-management?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Nov 10 |
+| **Lockheed Martin** | [Project Engineer Sr](https://spacejobs.now/jobs/lockheed-martin/project-engineer-sr?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL and 1 more | $85,300–$178,100/yr | Nov 9 |
 | **Viasat** | [Embedded Rust Software Developer, Viasat Government](https://spacejobs.now/jobs/viasat/embedded-rust-software-developer-viasat-government?utm_source=github&utm_medium=cleared-list) | Tampa, FL | $117,000–$185,000/yr | Nov 6 |
 | **L3Harris** | [Senior Associate, Systems Engineer - Spacecraft Operator](https://spacejobs.now/jobs/l3harris/senior-associate-systems-engineer-spacecraft-operator?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Nov 4 |
 | **ASRC Federal** | [GPS Systems Administrator](https://spacejobs.now/jobs/asrc-federal/gps-systems-administrator?utm_source=github&utm_medium=cleared-list) | Cape Canaveral Space Force Station, FL |  | Nov 3 |
@@ -152,7 +149,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [Sr Principal Chief Engineer](https://spacejobs.now/jobs/northrop-grumman/sr-principal-chief-engineer?utm_source=github&utm_medium=cleared-list) | Apopka, FL | $122,800–$184,200/yr | Sep 4 |
 | **Lockheed Martin** | [Electrical Engineer III - Ground Support Equipment](https://spacejobs.now/jobs/lockheed-martin/electrical-engineer-iii-ground-support-equipment?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $85,300–$158,300/yr | Aug 31 |
 | **Northrop Grumman** | [Principal Project Management](https://spacejobs.now/jobs/northrop-grumman/principal-project-management?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $84,100–$122,000/yr | Aug 24 |
-| **Lockheed Martin** | [HVAC Technician](https://spacejobs.now/jobs/lockheed-martin/hvac-technician?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL |  | Aug 19 |
 | **Airbus U.S. Space & Defense** | [Manager (Environmental, Health and Safety)](https://spacejobs.now/jobs/airbus-us-space-and-defense/manager-environmental-health-and-safety?utm_source=github&utm_medium=cleared-list) | Merritt Island, FL |  | Aug 15 |
 | **Airbus U.S. Space & Defense** | [Electrical Ground Support Equipment (EGSE) Engineer II (Contract)](https://spacejobs.now/jobs/airbus-us-space-and-defense/electrical-ground-support-equipment-egse-engineer-ii-contract?utm_source=github&utm_medium=cleared-list) | Merritt Island, FL |  | Jul 14 |
 | **Airbus U.S. Space & Defense** | [Software Testing Engineer](https://spacejobs.now/jobs/airbus-us-space-and-defense/software-testing-engineer?utm_source=github&utm_medium=cleared-list) | Merritt Island, FL |  | Apr 20 |

@@ -1,11 +1,11 @@
 ---
 title: "Cleared propulsion jobs in space"
-description: "41 open propulsion roles at US space companies (True Anomaly, Ursa Major, Northrop Grumman, L3Harris, Voyager Technologies), that name a security clearance, updated daily."
+description: "40 open propulsion roles at US space companies (True Anomaly, Northrop Grumman, L3Harris, Ursa Major, Voyager Technologies), that name a security clearance, updated daily."
 ---
 
 # Cleared propulsion jobs in space
 
-**41 open at 16 companies, most at True Anomaly, Ursa Major, Northrop Grumman, L3Harris, Voyager Technologies. Updated 16 Dec 2026.**
+**40 open at 16 companies, most at True Anomaly, Northrop Grumman, L3Harris, Ursa Major, Voyager Technologies. Updated 17 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/propulsion?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,6 +13,7 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **SpaceX** | [Electric Propulsion Engineer, Mechanical (Starshield)](https://spacejobs.now/jobs/spacex/electric-propulsion-engineer-mechanical-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $115,000–$170,000/yr | Dec 16 |
 | **Northrop Grumman** | [Propulsion Mechanical Engineer - Level 2 - Northern Virginia](https://spacejobs.now/jobs/northrop-grumman/propulsion-mechanical-engineer-level-2-northern-virginia?utm_source=github&utm_medium=cleared-list) | Dulles, VA and 1 more | $94,000–$141,500/yr | Dec 14 |
 | **Northrop Grumman** | [Principal Engineer Propulsion](https://spacejobs.now/jobs/northrop-grumman/principal-engineer-propulsion?utm_source=github&utm_medium=cleared-list) | WV | $101,500–$152,500/yr | Dec 10 |
 | **Northrop Grumman** | [Sr Principal Engineer Propulsion](https://spacejobs.now/jobs/northrop-grumman/sr-principal-engineer-propulsion?utm_source=github&utm_medium=cleared-list) | WV | $127,000–$191,000/yr | Dec 10 |
@@ -49,8 +50,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Solid Propulsion Subject Matter Expert (sign-on bonus eligible)](https://spacejobs.now/jobs/lockheed-martin/solid-propulsion-subject-matter-expert-sign-on-bonus-eligible?utm_source=github&utm_medium=cleared-list) | Highlands Ranch, CO | $178,500–$331,500/yr | Sep 2 |
 | **True Anomaly** | [Engineering Manager, Propulsion Development and Test](https://spacejobs.now/jobs/true-anomaly/engineering-manager-propulsion-development-and-test?utm_source=github&utm_medium=cleared-list) | Denver, CO | $140,000/yr | Aug 20 |
 | **Ursa Major** | [Senior Ballistics Analyst](https://spacejobs.now/jobs/ursa-major/senior-ballistics-analyst?utm_source=github&utm_medium=cleared-list) | Berthoud, Colorado | $107,000–$134,000/yr | Aug 18 |
-| **SpaceX** | [Electric Propulsion Engineer, Mechanical (Starshield)](https://spacejobs.now/jobs/spacex/electric-propulsion-engineer-mechanical-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $120,000–$170,000/yr | Jul 28 |
 | **True Anomaly** | [Propulsion Development Engineer II](https://spacejobs.now/jobs/true-anomaly/propulsion-development-engineer-ii?utm_source=github&utm_medium=cleared-list) | Denver, CO | $100,000/yr | Jun 26 |
 | **True Anomaly** | [Senior Propulsion Development Engineer](https://spacejobs.now/jobs/true-anomaly/senior-propulsion-development-engineer?utm_source=github&utm_medium=cleared-list) | Denver, CO | $165,000/yr | Jun 26 |
-| **Ursa Major** | [Development Engineer II, SRM](https://spacejobs.now/jobs/ursa-major/development-engineer-ii-srm?utm_source=github&utm_medium=cleared-list) | Berthoud, Colorado | $90,000–$115,000/yr | Jun 26 |
 | **Anduril** | [Senior Propulsion Engineer, Space](https://spacejobs.now/jobs/anduril/senior-propulsion-engineer-space?utm_source=github&utm_medium=cleared-list) | Costa Mesa, California | $167,000–$222,000/yr | Mar 23 |

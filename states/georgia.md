@@ -5,7 +5,7 @@ description: "20 open space roles in Georgia (Viasat, Lockheed Martin, SpaceWork
 
 # Security clearance space jobs in Georgia
 
-**20 open at 4 companies, most at Viasat, Lockheed Martin, SpaceWorks Enterprises, L3Harris. Updated 16 Dec 2026.**
+**20 open at 4 companies, most at Viasat, Lockheed Martin, SpaceWorks Enterprises, L3Harris. Updated 17 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/georgia?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,10 +13,10 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **SpaceWorks Enterprises** | [Senior GNC Engineer](https://spacejobs.now/jobs/spaceworks/senior-gnc-engineer?utm_source=github&utm_medium=cleared-list) | Atlanta, GA | $125–$170/hr | Dec 16 |
 | **SpaceWorks Enterprises** | [Aerospace Engineering Intern - Summer 2027](https://spacejobs.now/jobs/spaceworks/aerospace-engineering-intern-summer-2027?utm_source=github&utm_medium=cleared-list) | Atlanta, GA |  | Dec 9 |
 | **Viasat** | [Systems Integration Engineer - Antenna Systems, Early Career](https://spacejobs.now/jobs/viasat/systems-integration-engineer-antenna-systems-early-career?utm_source=github&utm_medium=cleared-list) | Duluth, GA | $77,000–$122,000/yr | Dec 8 |
 | **Lockheed Martin** | [Radiographer](https://spacejobs.now/jobs/lockheed-martin/radiographer?utm_source=github&utm_medium=cleared-list) | Kings Bay Base, GA | $32.18–$44.51/hr | Dec 3 |
-| **Lockheed Martin** | [Facilities Project Engineer](https://spacejobs.now/jobs/lockheed-martin/facilities-project-engineer?utm_source=github&utm_medium=cleared-list) | Kings Bay Base, GA | $58,200–$108,200/yr | Dec 1 |
 | **SpaceWorks Enterprises** | [Senior Propulsion Engineer](https://spacejobs.now/jobs/spaceworks/senior-propulsion-engineer?utm_source=github&utm_medium=cleared-list) | Atlanta, GA | $120/hr | Nov 23 |
 | **Viasat** | [Antenna Systems Electrical Engineer](https://spacejobs.now/jobs/viasat/antenna-systems-electrical-engineer?utm_source=github&utm_medium=cleared-list) | Atlanta, GA | $120,500–$190,000/yr | Nov 19 |
 | **Lockheed Martin** | [Full Stack Adminstrator](https://spacejobs.now/jobs/lockheed-martin/full-stack-adminstrator?utm_source=github&utm_medium=cleared-list) | Kings Bay Base, GA | $85,300–$158,300/yr | Nov 16 |

@@ -1,11 +1,11 @@
 ---
 title: "Cleared mechanical, structures and thermal jobs in space"
-description: "169 open mechanical, structures and thermal roles at US space companies (Lockheed Martin, Northrop Grumman, Inversion Space, L3Harris, Anduril), that name a security clearance, updated daily."
+description: "168 open mechanical, structures and thermal roles at US space companies (Northrop Grumman, Lockheed Martin, Inversion Space, L3Harris, True Anomaly), that name a security clearance, updated daily."
 ---
 
 # Cleared mechanical, structures and thermal jobs in space
 
-**169 open at 24 companies, most at Lockheed Martin, Northrop Grumman, Inversion Space, L3Harris, Anduril. Updated 16 Dec 2026.**
+**168 open at 24 companies, most at Northrop Grumman, Lockheed Martin, Inversion Space, L3Harris, True Anomaly. Updated 17 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/mechanical-structures?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,6 +13,8 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **True Anomaly** | [Mechanical Engineer, Missile Defense (III-Senior)](https://spacejobs.now/jobs/true-anomaly/mechanical-engineer-missile-defense-iii-senior?utm_source=github&utm_medium=cleared-list) | Denver, CO | $110,000–$190,000/yr | Dec 16 |
+| **Northrop Grumman** | [Mechanical Structures Engineer - Level 3/4 - Northern Virginia](https://spacejobs.now/jobs/northrop-grumman/mechanical-structures-engineer-level-3-4-northern-virginia?utm_source=github&utm_medium=cleared-list) | Dulles, VA and 1 more | $118,000–$176,500/yr | Dec 16 |
 | **Northrop Grumman** | [Contamination Control Systems Engineer - Level 3 or 4 (AHT)](https://spacejobs.now/jobs/northrop-grumman/contamination-control-systems-engineer-level-3-or-4-aht?utm_source=github&utm_medium=cleared-list) | Gilbert, AZ | $101,500–$152,500/yr | Dec 15 |
 | **Northrop Grumman** | [Principal/Sr. Principal LSS Electrical Design Engineer - 20789](https://spacejobs.now/jobs/northrop-grumman/principal-sr-principal-lss-electrical-design-engineer-20789?utm_source=github&utm_medium=cleared-list) | Roy, UT | $101,500–$152,500/yr | Dec 15 |
 | **Northrop Grumman** | [Thermal Mechanical Engineer - Level 2 - Northern Virginia](https://spacejobs.now/jobs/northrop-grumman/thermal-mechanical-engineer-level-2-northern-virginia?utm_source=github&utm_medium=cleared-list) | Dulles, VA and 1 more | $94,000–$141,500/yr | Dec 15 |
@@ -28,7 +30,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **True Anomaly** | [Principal Materials Process Chemist & Laboratory Lead, Thermal Protection Systems](https://spacejobs.now/jobs/true-anomaly/principal-materials-process-chemist-laboratory-lead-thermal-protection-systems?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $170,000–$335,000/yr | Dec 9 |
 | **Lockheed Martin** | [Aeronautical Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/aeronautical-engineer-e2?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 1 more | $70,500–$147,300/yr | Dec 9 |
 | **SpaceWorks Enterprises** | [Aerospace Engineering Intern - Summer 2027](https://spacejobs.now/jobs/spaceworks/aerospace-engineering-intern-summer-2027?utm_source=github&utm_medium=cleared-list) | Atlanta, GA |  | Dec 9 |
-| **Lockheed Martin** | [Mechanical Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-asc-early-career?utm_source=github&utm_medium=cleared-list) | Englewood, CO | $65,500–$121,700/yr | Dec 8 |
 | **Northrop Grumman** | [Manager 3 - Design Engineering (Deployables)](https://spacejobs.now/jobs/northrop-grumman/manager-3-design-engineering-deployables?utm_source=github&utm_medium=cleared-list) | Oxnard, CA and 1 more | $181,500–$272,500/yr | Dec 8 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Optomechanical Engineer IV](https://spacejobs.now/jobs/jpl/optomechanical-engineer-iv?utm_source=github&utm_medium=cleared-list) | Pasadena, CA | $192,400–$231,712/yr | Dec 8 |
 | **Airbus U.S. Space & Defense** | [Sr. Mechanical Engineer (Thermal)](https://spacejobs.now/jobs/airbus-us-space-and-defense/sr-mechanical-engineer-thermal?utm_source=github&utm_medium=cleared-list) | Remote (United States) |  | Dec 8 |
@@ -51,7 +52,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Engineering Design Checking Asc - E1](https://spacejobs.now/jobs/lockheed-martin/engineering-design-checking-asc-e1?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $55,700–$103,400/yr | Dec 2 |
 | **BAE Systems Space & Mission Systems** | [Engineer Senior – Thermal](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-thermal?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $97,008–$164,914/yr | Dec 2 |
 | **Northrop Grumman** | [Design Engineer - 2](https://spacejobs.now/jobs/northrop-grumman/design-engineer-2?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $74,000–$111,000/yr | Dec 2 |
-| **Millennium Space Systems** | [Structural Analysis Engineer (Mid-career)](https://spacejobs.now/jobs/millennium-space-systems/structural-analysis-engineer-mid-career?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $92,000–$164,000/yr | Dec 2 |
 | **L3Harris** | [Lead, Mechanical Engineer (Tool Design)](https://spacejobs.now/jobs/l3harris/lead-mechanical-engineer-tool-design?utm_source=github&utm_medium=cleared-list) | Huntsville, AL |  | Dec 1 |
 | **Amazon Leo** | [Senior Thermal Design Engineer, Hardware Development Engineer III](https://spacejobs.now/jobs/amazon-leo/senior-thermal-design-engineer-hardware-development-engineer-iii?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $137,300–$185,700/yr | Dec 1 |
 | **Millennium Space Systems** | [Spacecraft Thermal Engineer (Early Career)](https://spacejobs.now/jobs/millennium-space-systems/spacecraft-thermal-engineer-early-career?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $63,000–$113,000/yr | Nov 30 |
@@ -150,7 +150,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Inversion Space** | [Avionics Mechanical Engineer II](https://spacejobs.now/jobs/inversion-space/avionics-mechanical-engineer-ii?utm_source=github&utm_medium=cleared-list) | Los Angeles, California |  | Sep 11 |
 | **SpaceX** | [New Graduate Engineer, Mechanical Design (Starshield)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-mechanical-design-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $100,000–$130,000/yr | Sep 10 |
 | **L3Harris** | [Sr Specialist, IPTL Mechanical Engineer (Space Systems) : Sign-on bonus ($20K max)](https://spacejobs.now/jobs/l3harris/sr-specialist-iptl-mechanical-engineer-space-systems-sign-on-bonus-20k-max?utm_source=github&utm_medium=cleared-list) | Wilmington, MA |  | Sep 9 |
-| **Lockheed Martin** | [Mechanical Design Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/mechanical-design-engineer-e2?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $79,300–$147,300/yr | Sep 4 |
 | **Ursa Major** | [Staff Design Engineer, Solid Rocket Motor Nozzles](https://spacejobs.now/jobs/ursa-major/staff-design-engineer-solid-rocket-motor-nozzles?utm_source=github&utm_medium=cleared-list) | Berthoud, Colorado | $143,360–$179,200/yr | Sep 3 |
 | **Northrop Grumman** | [Thermal Analysis Engineer - Level 2 - Baltimore](https://spacejobs.now/jobs/northrop-grumman/thermal-analysis-engineer-level-2-baltimore?utm_source=github&utm_medium=cleared-list) | Baltimore, MD | $87,600–$131,400/yr | Sep 2 |
 | **Northrop Grumman** | [Thermal Analysis Engineer - Level 3/4 - Baltimore](https://spacejobs.now/jobs/northrop-grumman/thermal-analysis-engineer-level-3-4-baltimore?utm_source=github&utm_medium=cleared-list) | Baltimore, MD | $108,800–$163,200/yr | Sep 2 |

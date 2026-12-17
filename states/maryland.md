@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Maryland"
-description: "96 open space roles in Maryland (Northrop Grumman, Johns Hopkins APL, Lockheed Martin, ASRC Federal, AST SpaceMobile), that name a security clearance, updated daily."
+description: "94 open space roles in Maryland (Northrop Grumman, Johns Hopkins APL, Lockheed Martin, ASRC Federal, AST SpaceMobile), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Maryland
 
-**96 open at 12 companies, most at Northrop Grumman, Johns Hopkins APL, Lockheed Martin, ASRC Federal, AST SpaceMobile. Updated 16 Dec 2026.**
+**94 open at 12 companies, most at Northrop Grumman, Johns Hopkins APL, Lockheed Martin, ASRC Federal, AST SpaceMobile. Updated 17 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/maryland?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,6 +13,7 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Northrop Grumman** | [International Trade Compliance Analyst - Level 4](https://spacejobs.now/jobs/northrop-grumman/international-trade-compliance-analyst-level-4?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA and 5 more | $116,000–$182,500/yr | Dec 16 |
 | **Johns Hopkins APL** | [Applications, Analysis, and Services Supervisor](https://spacejobs.now/jobs/johns-hopkins-apl/applications-analysis-and-services-supervisor?utm_source=github&utm_medium=cleared-list) | Laurel, MD | $140,000/yr | Dec 15 |
 | **ASRC Federal** | [Spacecraft Engineer Intern (supporting the Naval Research Lab)](https://spacejobs.now/jobs/asrc-federal/spacecraft-engineer-intern-supporting-the-naval-research-lab?utm_source=github&utm_medium=cleared-list) | Welcome, MD |  | Dec 15 |
 | **Northrop Grumman** | [Modeling Simulation and Analysis Systems Engineer](https://spacejobs.now/jobs/northrop-grumman/modeling-simulation-and-analysis-systems-engineer?utm_source=github&utm_medium=cleared-list) | Baltimore, MD | $90,000–$135,000/yr | Dec 15 |
@@ -37,7 +38,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Johns Hopkins APL** | [2027 Graduate - Space Systems Scientist/Engineer - Space Algorithms and Technologies](https://spacejobs.now/jobs/johns-hopkins-apl/2027-graduate-space-systems-scientist-engineer-space-algorithms-and-technologies?utm_source=github&utm_medium=cleared-list) | Laurel, MD | $85,000/yr | Dec 2 |
 | **Northrop Grumman** | [Industrial Security Manager - Level 2](https://spacejobs.now/jobs/northrop-grumman/industrial-security-manager-level-2?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO and 3 more | $118,100–$199,700/yr | Dec 2 |
 | **Omitron** | [HSF Communication Systems Engineer](https://spacejobs.now/jobs/omitron/hsf-communication-systems-engineer?utm_source=github&utm_medium=cleared-list) | Greenbelt, MD and 1 more | $130,000–$165,000/yr | Dec 1 |
-| **Northrop Grumman** | [International Trade Compliance Analyst - Level 4](https://spacejobs.now/jobs/northrop-grumman/international-trade-compliance-analyst-level-4?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA and 4 more | $116,000–$182,500/yr | Dec 1 |
 | **Viasat** | [Senior Embedded Software Engineer, Viasat Government](https://spacejobs.now/jobs/viasat/senior-embedded-software-engineer-viasat-government?utm_source=github&utm_medium=cleared-list) | Linthicum Heights, MD | $165,000–$260,500/yr | Nov 30 |
 | **Northrop Grumman** | [Manager Systems Engineering 2](https://spacejobs.now/jobs/northrop-grumman/manager-systems-engineering-2?utm_source=github&utm_medium=cleared-list) | Linthicum Heights, MD | $153,800–$230,800/yr | Nov 30 |
 | **Johns Hopkins APL** | [Power Electronics Design Engineer](https://spacejobs.now/jobs/johns-hopkins-apl/power-electronics-design-engineer?utm_source=github&utm_medium=cleared-list) | Laurel, MD | $85,000/yr | Nov 25 |
@@ -71,11 +71,9 @@ US roles whose posting names a security clearance, read each night from each com
 | **Johns Hopkins APL** | [Spacecraft Power System Engineer](https://spacejobs.now/jobs/johns-hopkins-apl/spacecraft-power-system-engineer?utm_source=github&utm_medium=cleared-list) | Laurel, MD | $105,000/yr | Oct 22 |
 | **Northrop Grumman** | [Manager Industrial Engineering 2](https://spacejobs.now/jobs/northrop-grumman/manager-industrial-engineering-2?utm_source=github&utm_medium=cleared-list) | Baltimore, MD | $127,100–$190,700/yr | Oct 22 |
 | **Lockheed Martin** | [Network Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/network-engineer-stf-e4?utm_source=github&utm_medium=cleared-list) | Bethesda, MD and 1 more | $118,000–$219,100/yr | Oct 21 |
-| **Lockheed Martin** | [Network Engineer Sr - Level 3](https://spacejobs.now/jobs/lockheed-martin/network-engineer-sr-level-3?utm_source=github&utm_medium=cleared-list) | Bethesda, MD and 1 more | $95,900–$178,100/yr | Oct 21 |
 | **Northrop Grumman** | [Principal Microelectronics Engineer](https://spacejobs.now/jobs/northrop-grumman/principal-microelectronics-engineer?utm_source=github&utm_medium=cleared-list) | Elkridge, MD | $108,800–$163,200/yr | Oct 16 |
 | **Lockheed Martin** | [Electronics Engineer Sr Stf](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-sr-stf?utm_source=github&utm_medium=cleared-list) | Severn, MD | $145,100–$269,500/yr | Oct 15 |
 | **ASRC Federal** | [Network Engineer (supporting the Naval Research Lab - Blossom Point)](https://spacejobs.now/jobs/asrc-federal/network-engineer-supporting-the-naval-research-lab-blossom-point?utm_source=github&utm_medium=cleared-list) | Welcome, MD |  | Oct 15 |
-| **Northrop Grumman** | [Space Principal/Sr. Principal Mission Validation Lead Systems Engineer](https://spacejobs.now/jobs/northrop-grumman/space-principal-sr-principal-mission-validation-lead-systems-engineer?utm_source=github&utm_medium=cleared-list) | Linthicum, MD | $108,800–$163,200/yr | Oct 15 |
 | **Northrop Grumman** | [Principal Electronics Engineer/Senior Principal Electronics Engineer](https://spacejobs.now/jobs/northrop-grumman/principal-electronics-engineer-senior-principal-electronics-engineer?utm_source=github&utm_medium=cleared-list) | Baltimore, MD | $108,800–$163,200/yr | Oct 12 |
 | **Johns Hopkins APL** | [System Safety Engineer](https://spacejobs.now/jobs/johns-hopkins-apl/system-safety-engineer?utm_source=github&utm_medium=cleared-list) | Laurel, MD | $105,000/yr | Oct 9 |
 | **Johns Hopkins APL** | [Spacecraft Rendezvous and Proximity Operations Analyst](https://spacejobs.now/jobs/johns-hopkins-apl/spacecraft-rendezvous-and-proximity-operations-analyst?utm_source=github&utm_medium=cleared-list) | Laurel, MD | $100,000/yr | Oct 8 |

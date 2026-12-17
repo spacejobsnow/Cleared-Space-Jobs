@@ -1,8 +1,205 @@
 {
  "source": "SpaceJobs.Now (https://spacejobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "jobs": [
+  {
+   "company": "Iridium",
+   "title": "Government Solutions Engineer",
+   "location": "McLean, VA",
+   "states": [
+    "VA"
+   ],
+   "pay": "$108,000\u2013$140,000/yr",
+   "field": "rf-communications",
+   "tags": [
+    "top-secret"
+   ],
+   "posted": "2026-12-17",
+   "url": "https://spacejobs.now/jobs/iridium/government-solutions-engineer?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Iridium",
+   "title": "Senior Government Solutions Engineer",
+   "location": "McLean, VA",
+   "states": [
+    "VA"
+   ],
+   "pay": "$136,000\u2013$176,000/yr",
+   "field": "rf-communications",
+   "tags": [
+    "top-secret"
+   ],
+   "posted": "2026-12-17",
+   "url": "https://spacejobs.now/jobs/iridium/senior-government-solutions-engineer?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "True Anomaly",
+   "title": "Mechanical Engineer, Missile Defense (III-Senior)",
+   "location": "Denver, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$110,000\u2013$190,000/yr",
+   "field": "mechanical-structures",
+   "tags": [
+    "ts-sci"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/true-anomaly/mechanical-engineer-missile-defense-iii-senior?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Relativity Space",
+   "title": "Senior Mission Manager - US Government",
+   "location": "Long Beach, California",
+   "states": [
+    "CA"
+   ],
+   "pay": "$143,000\u2013$215,000/yr",
+   "field": "business-programs",
+   "tags": [
+    "ts-sci"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/relativity-space/senior-mission-manager-us-government?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Rocket Lab",
+   "title": "Principal Engineer - Secret Clearance",
+   "location": "Long Beach, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$173,000\u2013$260,000/yr",
+   "field": "systems-test",
+   "tags": [
+    "ts-sci"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/rocket-lab/principal-engineer-secret-clearance?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "CesiumAstro",
+   "title": "Director of Business Development, National Security & Intelligence",
+   "location": "Washington, DC",
+   "states": [
+    "DC"
+   ],
+   "pay": "$225,000\u2013$290,000/yr",
+   "field": "business-programs",
+   "tags": [
+    "ts-sci"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/cesiumastro/director-of-business-development-national-security-intelligence?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Voyager Technologies",
+   "title": "Site Manager",
+   "location": "Reno, NV",
+   "states": [
+    "NV"
+   ],
+   "pay": "$147,000\u2013$209,000/yr",
+   "field": "manufacturing",
+   "tags": [
+    "secret"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/voyager/site-manager?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Viasat",
+   "title": "Senior Technical Director, Mission Connections & Cybersecurity",
+   "location": "Carlsbad, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$225,500\u2013$356,500/yr",
+   "field": "business-programs",
+   "tags": [
+    "polygraph",
+    "ts-sci"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/viasat/senior-technical-director-mission-connections-cybersecurity?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Viasat",
+   "title": "Senior Operations Program Manager",
+   "location": "Tempe, AZ",
+   "states": [
+    "AZ"
+   ],
+   "pay": "$141,500\u2013$224,000/yr",
+   "field": "business-programs",
+   "tags": [
+    "top-secret"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/viasat/senior-operations-program-manager?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "SpaceX",
+   "title": "Electric Propulsion Engineer, Mechanical (Starshield)",
+   "location": "Hawthorne, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$115,000\u2013$170,000/yr",
+   "field": "propulsion",
+   "tags": [
+    "ts-sci"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/spacex/electric-propulsion-engineer-mechanical-starshield?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Loft Federal",
+   "title": "Senior Program Manager",
+   "location": "Arvada, Colorado",
+   "states": [
+    "CO"
+   ],
+   "pay": "$195,000\u2013$235,000/yr",
+   "field": "business-programs",
+   "tags": [
+    "top-secret"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/loft-federal/senior-program-manager?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "BAE Systems Space & Mission Systems",
+   "title": "RF Payload Technical Lead-Senior Principal Engineer $25K Sign-on Bonus",
+   "location": "Broomfield, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$132,962\u2013$226,035/yr",
+   "field": "rf-communications",
+   "tags": [
+    "ts-sci"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/bae-systems-space/rf-payload-technical-lead-senior-principal-engineer-25k-sign-on-bonus?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "BlackSky",
+   "title": "Senior Geospatial Software Developer",
+   "location": "Washington, DC",
+   "states": [
+    "DC"
+   ],
+   "pay": "$125,000\u2013$165,000/yr",
+   "field": "ground-software",
+   "tags": [
+    "polygraph",
+    "ts-sci"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/blacksky/senior-geospatial-software-developer?utm_source=github&utm_medium=cleared-list"
+  },
   {
    "company": "United Launch Alliance",
    "title": "Systems Engineer 1",
@@ -19,21 +216,6 @@
    ],
    "posted": "2026-12-16",
    "url": "https://spacejobs.now/jobs/united-launch-alliance/systems-engineer-1?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "GITAI",
-   "title": "CNC Machine Shop Manager",
-   "location": "Los Angeles, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$140,000\u2013$180,000/yr",
-   "field": "manufacturing",
-   "tags": [
-    "secret"
-   ],
-   "posted": "2026-12-16",
-   "url": "https://spacejobs.now/jobs/gitai/cnc-machine-shop-manager?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "GITAI",
@@ -67,6 +249,270 @@
    "url": "https://spacejobs.now/jobs/us-space-force/program-analyst?utm_source=github&utm_medium=cleared-list"
   },
   {
+   "company": "SpaceWorks Enterprises",
+   "title": "Senior GNC Engineer",
+   "location": "Atlanta, GA",
+   "states": [
+    "GA"
+   ],
+   "pay": "$125\u2013$170/hr",
+   "field": "gnc-flight-software",
+   "tags": [
+    "apply-without-a-clearance",
+    "secret"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/spaceworks/senior-gnc-engineer?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "RTX",
+   "title": "Principal Systems Engineer \u2013 Systems Engineer",
+   "location": "Aurora, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$107,500\u2013$204,500/yr",
+   "field": "systems-test",
+   "tags": [
+    "polygraph",
+    "ts-sci"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/rtx/principal-systems-engineer-systems-engineer?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "RTX",
+   "title": "Sr Systems Engineer - SYS (Onsite)",
+   "location": "Aurora, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$86,800\u2013$165,200/yr",
+   "field": "systems-test",
+   "tags": [
+    "polygraph",
+    "ts-sci"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/rtx/sr-systems-engineer-sys-onsite?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Omitron",
+   "title": "Program Manager",
+   "location": "Colorado Springs, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$180,000\u2013$250,000/yr",
+   "field": "business-programs",
+   "tags": [
+    "top-secret"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/omitron/program-manager?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Northrop Grumman",
+   "title": "Principal Systems Engineer - Space AHT",
+   "location": "Huntsville, AL",
+   "states": [
+    "AL"
+   ],
+   "pay": "$90,000\u2013$135,000/yr",
+   "field": "systems-test",
+   "tags": [
+    "secret"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/northrop-grumman/principal-systems-engineer-space-aht?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Northrop Grumman",
+   "title": "Software System I&T Engineer - AHT (Level 3 or 4)",
+   "location": "Redondo Beach, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$118,000\u2013$176,500/yr",
+   "field": "systems-test",
+   "tags": [
+    "secret"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/northrop-grumman/software-system-i-t-engineer-aht-level-3-or-4?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Northrop Grumman",
+   "title": "Space Vehicle Test Systems Engineer Level 3 or 4",
+   "location": "Gilbert, AZ",
+   "states": [
+    "AZ"
+   ],
+   "pay": "$101,500\u2013$152,500/yr",
+   "field": "systems-test",
+   "tags": [
+    "top-secret"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/northrop-grumman/space-vehicle-test-systems-engineer-level-3-or-4?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Northrop Grumman",
+   "title": "Systems Engineer - Level 1 or 2",
+   "location": "Aurora, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$78,500\u2013$118,000/yr",
+   "field": "systems-test",
+   "tags": [
+    "entry-level",
+    "top-secret"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/northrop-grumman/systems-engineer-level-1-or-2?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Northrop Grumman",
+   "title": "Systems Engineer - Level 4",
+   "location": "Aurora, CO and 1 more",
+   "states": [
+    "CO",
+    "CA"
+   ],
+   "pay": "$142,200\u2013$221,000/yr",
+   "field": "systems-test",
+   "tags": [
+    "top-secret"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/northrop-grumman/systems-engineer-level-4?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Northrop Grumman",
+   "title": "Systems Engineer Level 4 - Enterprise I&T Lead",
+   "location": "Aurora, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$147,500\u2013$221,000/yr",
+   "field": "systems-test",
+   "tags": [
+    "top-secret"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/northrop-grumman/systems-engineer-level-4-enterprise-i-t-lead?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Northrop Grumman",
+   "title": "Systems Engineer Level 4 - Maritime I&T Lead",
+   "location": "Aurora, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$147,500\u2013$221,000/yr",
+   "field": "systems-test",
+   "tags": [
+    "top-secret"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/northrop-grumman/systems-engineer-level-4-maritime-i-t-lead?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Northrop Grumman",
+   "title": "Associate Software Engineer/Software Engineer - Manhattan Beach CA (AHT)",
+   "location": "Manhattan Beach, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$78,500\u2013$118,000/yr",
+   "field": "ground-software",
+   "tags": [
+    "secret"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/northrop-grumman/associate-software-engineer-software-engineer-manhattan-beach-ca-aht?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Northrop Grumman",
+   "title": "Staff Ground Software Architect \u2013 Space Ground Systems",
+   "location": "McLean, VA",
+   "states": [
+    "VA"
+   ],
+   "pay": "$177,000\u2013$265,600/yr",
+   "field": "ground-software",
+   "tags": [
+    "ts-sci"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/northrop-grumman/staff-ground-software-architect-space-ground-systems?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Northrop Grumman",
+   "title": "Staff Ground Software Development Lead",
+   "location": "Dulles, VA",
+   "states": [
+    "VA"
+   ],
+   "pay": "$183,500\u2013$275,000/yr",
+   "field": "ground-software",
+   "tags": [
+    "ts-sci"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/northrop-grumman/staff-ground-software-development-lead?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Northrop Grumman",
+   "title": "Staff Ground Software Engineer \u2013 Mission Planning & Astrodynamics",
+   "location": "McLean, VA",
+   "states": [
+    "VA"
+   ],
+   "pay": "$183,500\u2013$275,000/yr",
+   "field": "ground-software",
+   "tags": [
+    "ts-sci"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/northrop-grumman/staff-ground-software-engineer-mission-planning-astrodynamics?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Northrop Grumman",
+   "title": "Deputy Program Manager and Program Systems Engineering (PSE) Lead",
+   "location": "Redondo Beach, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$200,000\u2013$299,500/yr",
+   "field": "business-programs",
+   "tags": [
+    "top-secret"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/northrop-grumman/deputy-program-manager-and-program-systems-engineering-pse-lead?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Northrop Grumman",
+   "title": "International Trade Compliance Analyst - Level 4",
+   "location": "Redondo Beach, CA and 5 more",
+   "states": [
+    "CA",
+    "FL",
+    "VA",
+    "CO",
+    "MD"
+   ],
+   "pay": "$116,000\u2013$182,500/yr",
+   "field": "business-programs",
+   "tags": [
+    "secret"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/northrop-grumman/international-trade-compliance-analyst-level-4?utm_source=github&utm_medium=cleared-list"
+  },
+  {
    "company": "Northrop Grumman",
    "title": "Manager Contracts Administration 2",
    "location": "McLean, VA and 1 more",
@@ -81,6 +527,308 @@
    ],
    "posted": "2026-12-16",
    "url": "https://spacejobs.now/jobs/northrop-grumman/manager-contracts-administration-2?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Northrop Grumman",
+   "title": "Manager of Programs 3",
+   "location": "Rolling Meadows, IL and 1 more",
+   "states": [
+    "IL",
+    "CO"
+   ],
+   "pay": "$190,500\u2013$299,500/yr",
+   "field": "business-programs",
+   "tags": [
+    "polygraph",
+    "top-secret"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/northrop-grumman/manager-of-programs-3?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Northrop Grumman",
+   "title": "Program Cost Control Analyst - Level 2 or 3",
+   "location": "Redondo Beach, CA and 1 more",
+   "states": [
+    "CA",
+    "VA"
+   ],
+   "pay": "$75,800\u2013$117,000/yr",
+   "field": "business-programs",
+   "tags": [
+    "top-secret"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/northrop-grumman/program-cost-control-analyst-level-2-or-3?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Northrop Grumman",
+   "title": "Program Cost Control Analyst - Level 3",
+   "location": "Redondo Beach, CA and 1 more",
+   "states": [
+    "CA",
+    "CO"
+   ],
+   "pay": "$88,500\u2013$146,000/yr",
+   "field": "business-programs",
+   "tags": [
+    "apply-without-a-clearance",
+    "top-secret"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/northrop-grumman/program-cost-control-analyst-level-3?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Northrop Grumman",
+   "title": "Program Cost Control Analyst - Level 3 or 4",
+   "location": "Redondo Beach, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$97,500\u2013$146,000/yr",
+   "field": "business-programs",
+   "tags": [
+    "top-secret"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/northrop-grumman/program-cost-control-analyst-level-3-or-4?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Northrop Grumman",
+   "title": "Mechanical Structures Engineer - Level 3/4 - Northern Virginia",
+   "location": "Dulles, VA and 1 more",
+   "states": [
+    "VA"
+   ],
+   "pay": "$118,000\u2013$176,500/yr",
+   "field": "mechanical-structures",
+   "tags": [
+    "ts-sci"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/northrop-grumman/mechanical-structures-engineer-level-3-4-northern-virginia?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Northrop Grumman",
+   "title": "Manufacturing Expeditor 2",
+   "location": "Manhattan Beach, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$48,600\u2013$81,000/yr",
+   "field": "supply-chain-facilities",
+   "tags": [
+    "top-secret"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/northrop-grumman/manufacturing-expeditor-2?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Northrop Grumman",
+   "title": "Principal Material Requirements Analyst",
+   "location": "Corinne, UT",
+   "states": [
+    "UT"
+   ],
+   "pay": "$59,600\u2013$89,400/yr",
+   "field": "supply-chain-facilities",
+   "tags": [
+    "apply-without-a-clearance",
+    "secret"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/northrop-grumman/principal-material-requirements-analyst?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Northrop Grumman",
+   "title": "Supply Chain Subcontract Specialist - Level 3",
+   "location": "Corinne, UT",
+   "states": [
+    "UT"
+   ],
+   "pay": "$84,000\u2013$133,000/yr",
+   "field": "supply-chain-facilities",
+   "tags": [
+    "secret"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/northrop-grumman/supply-chain-subcontract-specialist-level-3?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Northrop Grumman",
+   "title": "Supply Chain Subcontracts Specialist \u2013 Level 3",
+   "location": "Aurora, CO and 1 more",
+   "states": [
+    "CO",
+    "CA"
+   ],
+   "pay": "$97,500\u2013$146,000/yr",
+   "field": "supply-chain-facilities",
+   "tags": [
+    "secret"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/northrop-grumman/supply-chain-subcontracts-specialist-level-3?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Northrop Grumman",
+   "title": "Supply Chain Subcontracts Specialist \u2013 Level 4",
+   "location": "Aurora, CO and 1 more",
+   "states": [
+    "CO",
+    "CA"
+   ],
+   "pay": "$121,500\u2013$182,500/yr",
+   "field": "supply-chain-facilities",
+   "tags": [
+    "secret"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/northrop-grumman/supply-chain-subcontracts-specialist-level-4?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Northrop Grumman",
+   "title": "Factory Operations Liaison - Level 3",
+   "location": "Dulles, VA",
+   "states": [
+    "VA"
+   ],
+   "pay": "$94,000\u2013$141,500/yr",
+   "field": "launch-mission-ops",
+   "tags": [
+    "top-secret"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/northrop-grumman/factory-operations-liaison-level-3?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Millennium Space Systems",
+   "title": "Mission Operations Engineer (Entry-Level or Associate)",
+   "location": "El Segundo, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$79,050\u2013$116,250/yr",
+   "field": "launch-mission-ops",
+   "tags": [
+    "entry-level",
+    "ts-sci"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/millennium-space-systems/mission-operations-engineer-entry-level-or-associate?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "L3Harris",
+   "title": "Senior Associate, Software Engineering",
+   "location": "San Diego, CA and 2 more",
+   "states": [
+    "CA",
+    "FL"
+   ],
+   "pay": null,
+   "field": "ground-software",
+   "tags": [
+    "apply-without-a-clearance",
+    "secret"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/l3harris/senior-associate-software-engineering?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "L3Harris",
+   "title": "Lead, Program Finance (Space Systems)",
+   "location": "Wilmington, MA",
+   "states": [
+    "MA"
+   ],
+   "pay": "$105,500\u2013$196,500/yr",
+   "field": "business-programs",
+   "tags": [
+    "apply-without-a-clearance",
+    "top-secret"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/l3harris/lead-program-finance-space-systems?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "L3Harris",
+   "title": "Tool Maker (Rochester, NY)",
+   "location": "Rochester, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": null,
+   "field": "manufacturing",
+   "tags": [
+    "apply-without-a-clearance",
+    "top-secret"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/l3harris/tool-maker-rochester-ny?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "L3Harris",
+   "title": "Senior Specialist, Systems Engineer - STO Planner",
+   "location": "Alexandria, VA",
+   "states": [
+    "VA"
+   ],
+   "pay": null,
+   "field": "launch-mission-ops",
+   "tags": [
+    "polygraph",
+    "top-secret"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/l3harris/senior-specialist-systems-engineer-sto-planner?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "L3Harris",
+   "title": "Lead, Quality Engineer - Mission Assurance",
+   "location": "Fort Wayne, IN",
+   "states": [
+    "IN"
+   ],
+   "pay": null,
+   "field": "quality-safety",
+   "tags": [
+    "top-secret"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/l3harris/lead-quality-engineer-mission-assurance?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Firefly Aerospace",
+   "title": "Senior Program Controls Specialist",
+   "location": "Cedar Park, TX",
+   "states": [
+    "TX"
+   ],
+   "pay": null,
+   "field": "business-programs",
+   "tags": [
+    "secret"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/firefly-aerospace/senior-program-controls-specialist?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "CACI",
+   "title": "Sr. Manager, Business Development",
+   "location": "Florham Park, NJ and 3 more",
+   "states": [
+    "NJ",
+    "FL",
+    "VA"
+   ],
+   "pay": "$114,600\u2013$252,100/yr",
+   "field": "business-programs",
+   "tags": [
+    "polygraph",
+    "ts-sci"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/caci/sr-manager-business-development?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Inversion Space",
@@ -175,21 +923,6 @@
    ],
    "posted": "2026-12-15",
    "url": "https://spacejobs.now/jobs/planet/software-architect-professional-services?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Rocket Lab",
-   "title": "Principal Engineer - TS/SCI Clearance",
-   "location": "Long Beach, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$173,000\u2013$260,000/yr",
-   "field": "systems-test",
-   "tags": [
-    "ts-sci"
-   ],
-   "posted": "2026-12-15",
-   "url": "https://spacejobs.now/jobs/rocket-lab/principal-engineer-ts-sci-clearance?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Johns Hopkins APL",
@@ -378,7 +1111,7 @@
   },
   {
    "company": "Northrop Grumman",
-   "title": "Software Automated Test Developer",
+   "title": "Software Automated Test Developer - Level 3/4",
    "location": "Redondo Beach, CA and 1 more",
    "states": [
     "CA"
@@ -389,7 +1122,7 @@
     "secret"
    ],
    "posted": "2026-12-15",
-   "url": "https://spacejobs.now/jobs/northrop-grumman/software-automated-test-developer?utm_source=github&utm_medium=cleared-list"
+   "url": "https://spacejobs.now/jobs/northrop-grumman/software-automated-test-developer-level-3-4?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Northrop Grumman",
@@ -742,12 +1475,11 @@
   {
    "company": "Northrop Grumman",
    "title": "Manager Mission Assurance 3",
-   "location": "Redondo Beach, CA and 1 more",
+   "location": "Redondo Beach, CA",
    "states": [
-    "CA",
-    "VA"
+    "CA"
    ],
-   "pay": "$175,400\u2013$272,500/yr",
+   "pay": "$181,500\u2013$272,500/yr",
    "field": "quality-safety",
    "tags": [
     "top-secret"
@@ -1358,6 +2090,21 @@
   },
   {
    "company": "Northrop Grumman",
+   "title": "RF Microwave Design Engineer - Level 4 - Linthicum",
+   "location": "Linthicum Heights, MD",
+   "states": [
+    "MD"
+   ],
+   "pay": "$140,500\u2013$211,000/yr",
+   "field": "rf-communications",
+   "tags": [
+    "ts-sci"
+   ],
+   "posted": "2026-12-14",
+   "url": "https://spacejobs.now/jobs/northrop-grumman/rf-microwave-design-engineer-level-4-linthicum?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Northrop Grumman",
    "title": "Industrial Security Analyst - Level 2",
    "location": "Dulles, VA and 1 more",
    "states": [
@@ -1401,21 +2148,6 @@
    ],
    "posted": "2026-12-14",
    "url": "https://spacejobs.now/jobs/northrop-grumman/supply-chain-technical-coordinator-3?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Northrop Grumman",
-   "title": "RF Microwave Design Engineer - Level 4 - Linthicum",
-   "location": "Linthicum Heights, MD",
-   "states": [
-    "MD"
-   ],
-   "pay": "$140,500\u2013$211,000/yr",
-   "field": "rf-communications",
-   "tags": [
-    "ts-sci"
-   ],
-   "posted": "2026-12-14",
-   "url": "https://spacejobs.now/jobs/northrop-grumman/rf-microwave-design-engineer-level-4-linthicum?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Northrop Grumman",
@@ -1927,20 +2659,6 @@
    "url": "https://spacejobs.now/jobs/rocket-lab/senior-integration-test-engineer?utm_source=github&utm_medium=cleared-list"
   },
   {
-   "company": "Viasat",
-   "title": "Senior Global Sourcing Manager, Government",
-   "location": "RI) and 1 more",
-   "states": [],
-   "pay": "$121,000\u2013$191,500/yr",
-   "field": "supply-chain-facilities",
-   "tags": [
-    "apply-without-a-clearance",
-    "secret"
-   ],
-   "posted": "2026-12-11",
-   "url": "https://spacejobs.now/jobs/viasat/senior-global-sourcing-manager-government?utm_source=github&utm_medium=cleared-list"
-  },
-  {
    "company": "US Space Force",
    "title": "Contract Specialist, SSC",
    "location": "Los Angeles, CA",
@@ -2031,21 +2749,6 @@
    ],
    "posted": "2026-12-11",
    "url": "https://spacejobs.now/jobs/scitec/staff-senior-staff-analyst?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Omitron",
-   "title": "Program Manager",
-   "location": "Colorado Springs, CO",
-   "states": [
-    "CO"
-   ],
-   "pay": "$180,000\u2013$210,000/yr",
-   "field": "business-programs",
-   "tags": [
-    "top-secret"
-   ],
-   "posted": "2026-12-11",
-   "url": "https://spacejobs.now/jobs/omitron/program-manager?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Northrop Grumman",
@@ -2247,43 +2950,6 @@
    ],
    "posted": "2026-12-10",
    "url": "https://spacejobs.now/jobs/viasat/network-systems-engineer?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Subcontract Administration - E2",
-   "location": "Huntsville, AL and 4 more",
-   "states": [
-    "AL",
-    "CO",
-    "CA",
-    "TX"
-   ],
-   "pay": "$59,900\u2013$125,200/yr",
-   "field": "business-programs",
-   "tags": [
-    "apply-without-a-clearance",
-    "secret"
-   ],
-   "posted": "2026-12-10",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/subcontract-administration-e2?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Circuit Design Engineer IV",
-   "location": "Littleton, CO and 4 more",
-   "states": [
-    "CO",
-    "PA",
-    "AL",
-    "FL"
-   ],
-   "pay": "$135,700\u2013$251,900/yr",
-   "field": "avionics-electrical",
-   "tags": [
-    "secret"
-   ],
-   "posted": "2026-12-10",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-iv?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Lockheed Martin",
@@ -3332,7 +3998,7 @@
   {
    "company": "Lockheed Martin",
    "title": "Multifunctional Manufacturing Asc Mgr - L4",
-   "location": "Huntsville, AL and 2 more",
+   "location": "Huntsville, AL and 1 more",
    "states": [
     "AL",
     "FL"
@@ -3360,22 +4026,6 @@
    ],
    "posted": "2026-12-09",
    "url": "https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-iii-interim-secret-clearance?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Electronics Engineering Associate Manager",
-   "location": "King of Prussia, PA",
-   "states": [
-    "PA"
-   ],
-   "pay": "$118,000\u2013$219,100/yr",
-   "field": "avionics-electrical",
-   "tags": [
-    "apply-without-a-clearance",
-    "secret"
-   ],
-   "posted": "2026-12-09",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/electronics-engineering-associate-manager?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Lockheed Martin",
@@ -3802,7 +4452,7 @@
     "CO",
     "CA"
    ],
-   "pay": "$75,800\u2013$117,000/yr",
+   "pay": "$78,000\u2013$117,000/yr",
    "field": "business-programs",
    "tags": [
     "top-secret"
@@ -4026,21 +4676,6 @@
    ],
    "posted": "2026-12-09",
    "url": "https://spacejobs.now/jobs/l3harris/lead-integration-and-test-engineering?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "L3Harris",
-   "title": "Senior Associate, Software Engineering",
-   "location": "Melbourne, FL and 1 more",
-   "states": [
-    "FL"
-   ],
-   "pay": null,
-   "field": "ground-software",
-   "tags": [
-    "top-secret"
-   ],
-   "posted": "2026-12-09",
-   "url": "https://spacejobs.now/jobs/l3harris/senior-associate-software-engineering?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "L3Harris",
@@ -4310,23 +4945,6 @@
    "url": "https://spacejobs.now/jobs/lockheed-martin/project-engineer-clearance-required?utm_source=github&utm_medium=cleared-list"
   },
   {
-   "company": "Lockheed Martin",
-   "title": "Mechanical Engineer Asc - Early Career",
-   "location": "Englewood, CO",
-   "states": [
-    "CO"
-   ],
-   "pay": "$65,500\u2013$121,700/yr",
-   "field": "mechanical-structures",
-   "tags": [
-    "apply-without-a-clearance",
-    "entry-level",
-    "secret"
-   ],
-   "posted": "2026-12-08",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-asc-early-career?utm_source=github&utm_medium=cleared-list"
-  },
-  {
    "company": "Quindar",
    "title": "Backend Engineer (clearance)",
    "location": "Denver, CO",
@@ -4344,12 +4962,11 @@
   {
    "company": "Lockheed Martin",
    "title": "Manufacturing Engineer Asc - Early Career",
-   "location": "Courtland, AL and 1 more",
+   "location": "Courtland, AL",
    "states": [
-    "AL",
-    "CO"
+    "AL"
    ],
-   "pay": "$58,200\u2013$121,700/yr",
+   "pay": "$58,200\u2013$108,200/yr",
    "field": "manufacturing",
    "tags": [
     "apply-without-a-clearance",
@@ -5131,22 +5748,6 @@
   },
   {
    "company": "Lockheed Martin",
-   "title": "Systems Engineer Asc - Early Career",
-   "location": "Colorado Springs, CO",
-   "states": [
-    "CO"
-   ],
-   "pay": "$58,200\u2013$108,200/yr",
-   "field": "gnc-flight-software",
-   "tags": [
-    "entry-level",
-    "secret"
-   ],
-   "posted": "2026-12-07",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/systems-engineer-asc-early-career?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Lockheed Martin",
    "title": "Integrated Program Planner Sr - E3",
    "location": "Huntsville, AL and 3 more",
    "states": [
@@ -5435,25 +6036,6 @@
    "url": "https://spacejobs.now/jobs/lockheed-martin/non-linear-structural-analyst-experienced?utm_source=github&utm_medium=cleared-list"
   },
   {
-   "company": "Lockheed Martin",
-   "title": "Financial Management Stf - E4",
-   "location": "Huntsville, AL and 5 more",
-   "states": [
-    "AL",
-    "CA",
-    "CO",
-    "FL",
-    "PA"
-   ],
-   "pay": "$89,100\u2013$186,200/yr",
-   "field": "business-programs",
-   "tags": [
-    "secret"
-   ],
-   "posted": "2026-12-07",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/financial-management-stf-e4?utm_source=github&utm_medium=cleared-list"
-  },
-  {
    "company": "X-Bow Systems",
    "title": "Business Development Specialist",
    "location": "Washington, DC",
@@ -5499,21 +6081,6 @@
    ],
    "posted": "2026-12-07",
    "url": "https://spacejobs.now/jobs/northrop-grumman/systems-engineer-level-4-space-aht?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Northrop Grumman",
-   "title": "Sr. Principal DevOps Engineer (AHT) - Position qualifies for sign-on bonus starting at $7k",
-   "location": "Aurora, CO",
-   "states": [
-    "CO"
-   ],
-   "pay": "$147,500\u2013$221,000/yr",
-   "field": "ground-software",
-   "tags": [
-    "top-secret"
-   ],
-   "posted": "2026-12-07",
-   "url": "https://spacejobs.now/jobs/northrop-grumman/sr-principal-devops-engineer-aht-position-qualifies-for-sign-on-bonus-starting-at-7k?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Northrop Grumman",
@@ -6518,38 +7085,6 @@
    "url": "https://spacejobs.now/jobs/trinzic/space-systems-integration-engineer?utm_source=github&utm_medium=cleared-list"
   },
   {
-   "company": "Northrop Grumman",
-   "title": "Software Developer (Command & Control) - Level 4 (AHT)",
-   "location": "Redondo Beach, CA and 1 more",
-   "states": [
-    "CA",
-    "VA"
-   ],
-   "pay": "$147,500\u2013$221,000/yr",
-   "field": "ground-software",
-   "tags": [
-    "top-secret"
-   ],
-   "posted": "2026-12-04",
-   "url": "https://spacejobs.now/jobs/northrop-grumman/software-developer-command-control-level-4-aht?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Northrop Grumman",
-   "title": "Software Developer (MP & MM) - Level 4 (AHT)",
-   "location": "Redondo Beach, CA and 1 more",
-   "states": [
-    "CA",
-    "VA"
-   ],
-   "pay": "$147,500\u2013$221,000/yr",
-   "field": "ground-software",
-   "tags": [
-    "top-secret"
-   ],
-   "posted": "2026-12-04",
-   "url": "https://spacejobs.now/jobs/northrop-grumman/software-developer-mp-mm-level-4-aht?utm_source=github&utm_medium=cleared-list"
-  },
-  {
    "company": "Millennium Space Systems",
    "title": "Functional Engineering Manager - Spacecraft Integration & Test",
    "location": "El Segundo, CA",
@@ -6579,22 +7114,6 @@
    ],
    "posted": "2026-12-04",
    "url": "https://spacejobs.now/jobs/millennium-space-systems/it-systems-engineer?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Millennium Space Systems",
-   "title": "Linux Systems Administrator",
-   "location": "El Segundo, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$102,850\u2013$151,250/yr",
-   "field": "ground-software",
-   "tags": [
-    "apply-without-a-clearance",
-    "secret"
-   ],
-   "posted": "2026-12-04",
-   "url": "https://spacejobs.now/jobs/millennium-space-systems/linux-systems-administrator?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Millennium Space Systems",
@@ -7261,21 +7780,6 @@
   },
   {
    "company": "Northrop Grumman",
-   "title": "Software Engineer - Level 3 or 4 - Morrisville",
-   "location": "Morrisville, NC",
-   "states": [
-    "NC"
-   ],
-   "pay": "$108,800\u2013$163,200/yr",
-   "field": "ground-software",
-   "tags": [
-    "ts-sci"
-   ],
-   "posted": "2026-12-03",
-   "url": "https://spacejobs.now/jobs/northrop-grumman/software-engineer-level-3-or-4-morrisville?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Northrop Grumman",
    "title": "Sr Principal DevOps Engineer - Morrisville (TS/CI)",
    "location": "Morrisville, NC",
    "states": [
@@ -7384,21 +7888,6 @@
    "url": "https://spacejobs.now/jobs/northrop-grumman/principal-engineer-digital-fpga-sr-principal-engineer-digital-fpga-level-3-4?utm_source=github&utm_medium=cleared-list"
   },
   {
-   "company": "Northrop Grumman",
-   "title": "Principal / Sr. Principal Logistics Engineer",
-   "location": "Manhattan Beach, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$88,500\u2013$133,000/yr",
-   "field": "supply-chain-facilities",
-   "tags": [
-    "top-secret"
-   ],
-   "posted": "2026-12-03",
-   "url": "https://spacejobs.now/jobs/northrop-grumman/principal-sr-principal-logistics-engineer?utm_source=github&utm_medium=cleared-list"
-  },
-  {
    "company": "Millennium Space Systems",
    "title": "Product REA - Electrical",
    "location": "El Segundo, CA",
@@ -7458,22 +7947,6 @@
    ],
    "posted": "2026-12-03",
    "url": "https://spacejobs.now/jobs/l3harris/specialist-mechanical-engineer-space-structures-sign-on-bonus-15k-max-1-1?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "L3Harris",
-   "title": "Lead, Supply Chain Program Manager",
-   "location": "Palm Bay, FL",
-   "states": [
-    "FL"
-   ],
-   "pay": null,
-   "field": "supply-chain-facilities",
-   "tags": [
-    "apply-without-a-clearance",
-    "secret"
-   ],
-   "posted": "2026-12-03",
-   "url": "https://spacejobs.now/jobs/l3harris/lead-supply-chain-program-manager?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "L3Harris",
@@ -7959,22 +8432,6 @@
   },
   {
    "company": "BAE Systems Space & Mission Systems",
-   "title": "Technician III - Space Engineering Lab",
-   "location": "Westminster, CO",
-   "states": [
-    "CO"
-   ],
-   "pay": "$57,319\u2013$91,710/yr",
-   "field": "manufacturing",
-   "tags": [
-    "polygraph",
-    "secret"
-   ],
-   "posted": "2026-12-02",
-   "url": "https://spacejobs.now/jobs/bae-systems-space/technician-iii-space-engineering-lab?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "BAE Systems Space & Mission Systems",
    "title": "Cleared Senior RF Communications Engineer - Space Subsystems - $30K Sign On Bonus",
    "location": "Boulder, CO",
    "states": [
@@ -8037,20 +8494,19 @@
    "url": "https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-rf-payload-10k-sign-on-bonus?utm_source=github&utm_medium=cleared-list"
   },
   {
-   "company": "BAE Systems Space & Mission Systems",
-   "title": "Engineering Manager IV \u2013 Payload Consultant - Part Time",
-   "location": "Broomfield, CO",
+   "company": "Millennium Space Systems",
+   "title": "Senior Network Engineer",
+   "location": "El Segundo, CA",
    "states": [
-    "CO"
+    "CA"
    ],
-   "pay": "$173,023\u2013$294,137/yr",
-   "field": "rf-communications",
+   "pay": "$128,350\u2013$188,750/yr",
+   "field": "ground-software",
    "tags": [
-    "apply-without-a-clearance",
-    "ts-sci"
+    "top-secret"
    ],
    "posted": "2026-12-02",
-   "url": "https://spacejobs.now/jobs/bae-systems-space/engineering-manager-iv-payload-consultant-part-time?utm_source=github&utm_medium=cleared-list"
+   "url": "https://spacejobs.now/jobs/millennium-space-systems/senior-network-engineer?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Viasat",
@@ -8159,38 +8615,6 @@
   },
   {
    "company": "Northrop Grumman",
-   "title": "Configuration and Data Management Analyst",
-   "location": "Gilbert, AZ",
-   "states": [
-    "AZ"
-   ],
-   "pay": "$81,400\u2013$122,000/yr",
-   "field": "business-programs",
-   "tags": [
-    "top-secret"
-   ],
-   "posted": "2026-12-02",
-   "url": "https://spacejobs.now/jobs/northrop-grumman/configuration-and-data-management-analyst?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Northrop Grumman",
-   "title": "Principal Communications Strategist Level 3 or 4 (LED)",
-   "location": "McLean, VA and 2 more",
-   "states": [
-    "VA",
-    "UT",
-    "AZ"
-   ],
-   "pay": "$121,500\u2013$182,500/yr",
-   "field": "business-programs",
-   "tags": [
-    "secret"
-   ],
-   "posted": "2026-12-02",
-   "url": "https://spacejobs.now/jobs/northrop-grumman/principal-communications-strategist-level-3-or-4-led?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Northrop Grumman",
    "title": "Design Engineer - 2",
    "location": "Corinne, UT",
    "states": [
@@ -8237,6 +8661,21 @@
   },
   {
    "company": "Northrop Grumman",
+   "title": "Sr Principal RF Integrator (AHT)",
+   "location": "Aurora, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$147,500\u2013$221,000/yr",
+   "field": "rf-communications",
+   "tags": [
+    "top-secret"
+   ],
+   "posted": "2026-12-02",
+   "url": "https://spacejobs.now/jobs/northrop-grumman/sr-principal-rf-integrator-aht?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Northrop Grumman",
    "title": "Industrial Security Manager - Level 2",
    "location": "Colorado Springs, CO and 3 more",
    "states": [
@@ -8252,67 +8691,6 @@
    ],
    "posted": "2026-12-02",
    "url": "https://spacejobs.now/jobs/northrop-grumman/industrial-security-manager-level-2?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Northrop Grumman",
-   "title": "Sr Principal RF Integrator (AHT)",
-   "location": "Aurora, CO",
-   "states": [
-    "CO"
-   ],
-   "pay": "$147,500\u2013$221,000/yr",
-   "field": "rf-communications",
-   "tags": [
-    "top-secret"
-   ],
-   "posted": "2026-12-02",
-   "url": "https://spacejobs.now/jobs/northrop-grumman/sr-principal-rf-integrator-aht?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Millennium Space Systems",
-   "title": "Data Platform & Analytics Manager",
-   "location": "El Segundo, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$173,400\u2013$255,000/yr",
-   "field": "ground-software",
-   "tags": [
-    "apply-without-a-clearance",
-    "secret"
-   ],
-   "posted": "2026-12-02",
-   "url": "https://spacejobs.now/jobs/millennium-space-systems/data-platform-analytics-manager?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Millennium Space Systems",
-   "title": "Structural Analysis Engineer (Mid-career)",
-   "location": "El Segundo, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$92,000\u2013$164,000/yr",
-   "field": "mechanical-structures",
-   "tags": [
-    "top-secret"
-   ],
-   "posted": "2026-12-02",
-   "url": "https://spacejobs.now/jobs/millennium-space-systems/structural-analysis-engineer-mid-career?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Millennium Space Systems",
-   "title": "Firmware/Flight Software Engineering, Second Shift",
-   "location": "El Segundo, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$135,150\u2013$198,750/yr",
-   "field": "gnc-flight-software",
-   "tags": [
-    "ts-sci"
-   ],
-   "posted": "2026-12-02",
-   "url": "https://spacejobs.now/jobs/millennium-space-systems/firmware-flight-software-engineering-second-shift?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Millennium Space Systems",
@@ -8455,37 +8833,6 @@
    "url": "https://spacejobs.now/jobs/l3harris/senior-manager-supply-chain-management?utm_source=github&utm_medium=cleared-list"
   },
   {
-   "company": "Boeing",
-   "title": "Satellite Systems Engineer (Lead or Senior)",
-   "location": "Schriever SFB, CO",
-   "states": [
-    "CO"
-   ],
-   "pay": "$136,850\u2013$185,150/yr",
-   "field": "systems-test",
-   "tags": [
-    "top-secret"
-   ],
-   "posted": "2026-12-02",
-   "url": "https://spacejobs.now/jobs/boeing/satellite-systems-engineer-lead-or-senior?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Boeing",
-   "title": "Associate Spacecraft Operations Systems Engineer",
-   "location": "Las Cruces, NM",
-   "states": [
-    "NM"
-   ],
-   "pay": "$85,000\u2013$115,000/yr",
-   "field": "launch-mission-ops",
-   "tags": [
-    "polygraph",
-    "top-secret"
-   ],
-   "posted": "2026-12-02",
-   "url": "https://spacejobs.now/jobs/boeing/associate-spacecraft-operations-systems-engineer?utm_source=github&utm_medium=cleared-list"
-  },
-  {
    "company": "Blue Canyon Technologies",
    "title": "Industrial Security Specialist II",
    "location": "Boulder, CO",
@@ -8499,24 +8846,6 @@
    ],
    "posted": "2026-12-02",
    "url": "https://spacejobs.now/jobs/blue-canyon-technologies/industrial-security-specialist-ii?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Software Engineer",
-   "location": "Littleton, CO and 2 more",
-   "states": [
-    "CO",
-    "VA",
-    "FL"
-   ],
-   "pay": "$91,200\u2013$251,900/yr",
-   "field": "ground-software",
-   "tags": [
-    "apply-without-a-clearance",
-    "secret"
-   ],
-   "posted": "2026-12-01",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/software-engineer?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Planet",
@@ -8536,14 +8865,13 @@
   {
    "company": "Lockheed Martin",
    "title": "Systems Engineer Asc - E1",
-   "location": "Littleton, CO and 3 more",
+   "location": "Littleton, CO and 2 more",
    "states": [
     "CO",
     "CA",
-    "FL",
     "WA"
    ],
-   "pay": "$58,200\u2013$135,200/yr",
+   "pay": "$65,500\u2013$135,200/yr",
    "field": "systems-test",
    "tags": [
     "apply-without-a-clearance",
@@ -8679,22 +9007,6 @@
    ],
    "posted": "2026-12-01",
    "url": "https://spacejobs.now/jobs/planet/global-head-of-customer-services-vp?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Facilities Project Engineer",
-   "location": "Kings Bay Base, GA",
-   "states": [
-    "GA"
-   ],
-   "pay": "$58,200\u2013$108,200/yr",
-   "field": "supply-chain-facilities",
-   "tags": [
-    "apply-without-a-clearance",
-    "top-secret"
-   ],
-   "posted": "2026-12-01",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/facilities-project-engineer?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Voyager Technologies",
@@ -8855,6 +9167,22 @@
   },
   {
    "company": "Northrop Grumman",
+   "title": "Sr. Principal DevOps Engineer (AHT) - Position qualifies for sign-on bonus starting at $7k",
+   "location": "Aurora, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$147,500\u2013$221,000/yr",
+   "field": "ground-software",
+   "tags": [
+    "polygraph",
+    "top-secret"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://spacejobs.now/jobs/northrop-grumman/sr-principal-devops-engineer-aht-position-qualifies-for-sign-on-bonus-starting-at-7k?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Northrop Grumman",
    "title": "Contracts Administrator - Level 2 or Level 3",
    "location": "Aurora, CO",
    "states": [
@@ -8867,6 +9195,21 @@
    ],
    "posted": "2026-12-01",
    "url": "https://spacejobs.now/jobs/northrop-grumman/contracts-administrator-level-2-or-level-3?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Northrop Grumman",
+   "title": "Engineering Field Services Manager level 2",
+   "location": "Fort Greely, AK",
+   "states": [
+    "AK"
+   ],
+   "pay": "$137,000\u2013$205,000/yr",
+   "field": "business-programs",
+   "tags": [
+    "secret"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://spacejobs.now/jobs/northrop-grumman/engineering-field-services-manager-level-2?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Northrop Grumman",
@@ -8884,39 +9227,6 @@
    ],
    "posted": "2026-12-01",
    "url": "https://spacejobs.now/jobs/northrop-grumman/industrial-security-manager-level-3?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Northrop Grumman",
-   "title": "International Trade Compliance Analyst - Level 4",
-   "location": "Redondo Beach, CA and 4 more",
-   "states": [
-    "CA",
-    "VA",
-    "CO",
-    "MD"
-   ],
-   "pay": "$116,000\u2013$182,500/yr",
-   "field": "business-programs",
-   "tags": [
-    "secret"
-   ],
-   "posted": "2026-12-01",
-   "url": "https://spacejobs.now/jobs/northrop-grumman/international-trade-compliance-analyst-level-4?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Northrop Grumman",
-   "title": "Manager Field Engineering Services 2",
-   "location": "Fort Greely, AK",
-   "states": [
-    "AK"
-   ],
-   "pay": "$137,000\u2013$205,000/yr",
-   "field": "business-programs",
-   "tags": [
-    "secret"
-   ],
-   "posted": "2026-12-01",
-   "url": "https://spacejobs.now/jobs/northrop-grumman/manager-field-engineering-services-2?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Northrop Grumman",
@@ -9024,6 +9334,21 @@
    ],
    "posted": "2026-12-01",
    "url": "https://spacejobs.now/jobs/jpl/system-safety-engineer-iv?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Millennium Space Systems",
+   "title": "Mission Analysis Engineer (Mid-career)",
+   "location": "El Segundo, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$108,800\u2013$160,000/yr",
+   "field": "gnc-flight-software",
+   "tags": [
+    "ts-sci"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://spacejobs.now/jobs/millennium-space-systems/mission-analysis-engineer-mid-career?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "L3Harris",
@@ -9427,37 +9752,6 @@
   },
   {
    "company": "Northrop Grumman",
-   "title": "Manager Systems Engineering 2",
-   "location": "Linthicum Heights, MD",
-   "states": [
-    "MD"
-   ],
-   "pay": "$153,800\u2013$230,800/yr",
-   "field": "systems-test",
-   "tags": [
-    "ts-sci"
-   ],
-   "posted": "2026-11-30",
-   "url": "https://spacejobs.now/jobs/northrop-grumman/manager-systems-engineering-2?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Northrop Grumman",
-   "title": "Systems Engineer - Level 3 or 4 (AHT)",
-   "location": "Boulder, CO and 1 more",
-   "states": [
-    "CO",
-    "CA"
-   ],
-   "pay": "$114,000\u2013$176,500/yr",
-   "field": "systems-test",
-   "tags": [
-    "secret"
-   ],
-   "posted": "2026-11-30",
-   "url": "https://spacejobs.now/jobs/northrop-grumman/systems-engineer-level-3-or-4-aht?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Northrop Grumman",
    "title": "Deputy Ground IPT Lead",
    "location": "Redondo Beach, CA",
    "states": [
@@ -9500,6 +9794,37 @@
    ],
    "posted": "2026-11-30",
    "url": "https://spacejobs.now/jobs/northrop-grumman/sr-principal-principal-controls-engineer-level-3-or-4?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Northrop Grumman",
+   "title": "Systems Engineer - Level 3 or 4 (AHT)",
+   "location": "Boulder, CO and 1 more",
+   "states": [
+    "CO",
+    "CA"
+   ],
+   "pay": "$114,000\u2013$176,500/yr",
+   "field": "systems-test",
+   "tags": [
+    "secret"
+   ],
+   "posted": "2026-11-30",
+   "url": "https://spacejobs.now/jobs/northrop-grumman/systems-engineer-level-3-or-4-aht?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Northrop Grumman",
+   "title": "Manager Systems Engineering 2",
+   "location": "Linthicum Heights, MD",
+   "states": [
+    "MD"
+   ],
+   "pay": "$153,800\u2013$230,800/yr",
+   "field": "systems-test",
+   "tags": [
+    "ts-sci"
+   ],
+   "posted": "2026-11-30",
+   "url": "https://spacejobs.now/jobs/northrop-grumman/manager-systems-engineering-2?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Millennium Space Systems",
@@ -10121,22 +10446,6 @@
   },
   {
    "company": "United Launch Alliance",
-   "title": "Thermodynamics Engineer 3",
-   "location": "Cape Canaveral, FL",
-   "states": [
-    "FL"
-   ],
-   "pay": null,
-   "field": "systems-test",
-   "tags": [
-    "apply-without-a-clearance",
-    "secret"
-   ],
-   "posted": "2026-11-25",
-   "url": "https://spacejobs.now/jobs/united-launch-alliance/thermodynamics-engineer-3?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "United Launch Alliance",
    "title": "Aerospace Maintenance",
    "location": "Vandenberg AFB, CA",
    "states": [
@@ -10165,6 +10474,22 @@
    ],
    "posted": "2026-11-25",
    "url": "https://spacejobs.now/jobs/united-launch-alliance/aerospace-maintenance-technician-electrician?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "United Launch Alliance",
+   "title": "Thermodynamics Engineer 3",
+   "location": "Cape Canaveral, FL",
+   "states": [
+    "FL"
+   ],
+   "pay": null,
+   "field": "systems-test",
+   "tags": [
+    "apply-without-a-clearance",
+    "secret"
+   ],
+   "posted": "2026-11-25",
+   "url": "https://spacejobs.now/jobs/united-launch-alliance/thermodynamics-engineer-3?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Peraton",
@@ -10289,38 +10614,6 @@
    ],
    "posted": "2026-11-25",
    "url": "https://spacejobs.now/jobs/omitron/lead-systems-engineer?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Northrop Grumman",
-   "title": "Staff Software Developer (Command & Control) - Level 5",
-   "location": "Redondo Beach, CA and 1 more",
-   "states": [
-    "CA",
-    "VA"
-   ],
-   "pay": "$183,500\u2013$275,000/yr",
-   "field": "ground-software",
-   "tags": [
-    "top-secret"
-   ],
-   "posted": "2026-11-25",
-   "url": "https://spacejobs.now/jobs/northrop-grumman/staff-software-developer-command-control-level-5?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Northrop Grumman",
-   "title": "Staff Software Developer (MP & MM) - Level 5",
-   "location": "Redondo Beach, CA and 1 more",
-   "states": [
-    "CA",
-    "VA"
-   ],
-   "pay": "$183,500\u2013$275,000/yr",
-   "field": "ground-software",
-   "tags": [
-    "top-secret"
-   ],
-   "posted": "2026-11-25",
-   "url": "https://spacejobs.now/jobs/northrop-grumman/staff-software-developer-mp-mm-level-5?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Northrop Grumman",
@@ -10643,6 +10936,22 @@
   },
   {
    "company": "Lockheed Martin",
+   "title": "Dev Sec Engineering Stf - E4",
+   "location": "Boulder, CO and 3 more",
+   "states": [
+    "CO",
+    "PA"
+   ],
+   "pay": "$120,600\u2013$251,900/yr",
+   "field": "ground-software",
+   "tags": [
+    "secret"
+   ],
+   "posted": "2026-11-24",
+   "url": "https://spacejobs.now/jobs/lockheed-martin/dev-sec-engineering-stf-e4?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Lockheed Martin",
    "title": "Dev Sec Engineering Sr - E3",
    "location": "Boulder, CO and 6 more",
    "states": [
@@ -10707,13 +11016,11 @@
   {
    "company": "Lockheed Martin",
    "title": "Program Quality Engineer Sr - E3",
-   "location": "Littleton, CO and 2 more",
+   "location": "Littleton, CO",
    "states": [
-    "CO",
-    "CA",
-    "AL"
+    "CO"
    ],
-   "pay": "$85,300\u2013$198,000/yr",
+   "pay": "$95,900\u2013$178,100/yr",
    "field": "quality-safety",
    "tags": [
     "polygraph",
@@ -10776,23 +11083,6 @@
    ],
    "posted": "2026-11-24",
    "url": "https://spacejobs.now/jobs/voyager/forward-deployed-engineer-space-electronics?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Project Engineer Sr",
-   "location": "Huntsville, AL and 2 more",
-   "states": [
-    "AL",
-    "FL",
-    "PA"
-   ],
-   "pay": "$85,300\u2013$178,100/yr",
-   "field": "business-programs",
-   "tags": [
-    "secret"
-   ],
-   "posted": "2026-11-24",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/project-engineer-sr?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Stellar Solutions",
@@ -11285,25 +11575,6 @@
    "url": "https://spacejobs.now/jobs/ursa-major/vice-president-navy-programs?utm_source=github&utm_medium=cleared-list"
   },
   {
-   "company": "Lockheed Martin",
-   "title": "Business Development Analyst - E2",
-   "location": "Highlands Ranch, CO and 3 more",
-   "states": [
-    "CO",
-    "AL",
-    "CA",
-    "PA"
-   ],
-   "pay": "$79,300\u2013$147,300/yr",
-   "field": "business-programs",
-   "tags": [
-    "apply-without-a-clearance",
-    "secret"
-   ],
-   "posted": "2026-11-23",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/business-development-analyst-e2?utm_source=github&utm_medium=cleared-list"
-  },
-  {
    "company": "Voyager Technologies",
    "title": "Software Engineer \u2013 Agentic Computational Engineering",
    "location": "Remote (United States)",
@@ -11453,23 +11724,6 @@
    ],
    "posted": "2026-11-23",
    "url": "https://spacejobs.now/jobs/spacex/supervisor-falcon-payloads-falcon-operations-west-3rd-shift?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Software Quality Engineer - E2",
-   "location": "Littleton, CO and 1 more",
-   "states": [
-    "CO",
-    "AL"
-   ],
-   "pay": "$70,500\u2013$147,300/yr",
-   "field": "quality-safety",
-   "tags": [
-    "apply-without-a-clearance",
-    "secret"
-   ],
-   "posted": "2026-11-23",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/software-quality-engineer-e2?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "HawkEye 360",
@@ -11863,21 +12117,6 @@
    "url": "https://spacejobs.now/jobs/iridium/lead-service-operations-specialist-government-programs?utm_source=github&utm_medium=cleared-list"
   },
   {
-   "company": "Iridium",
-   "title": "Government Solutions Engineer",
-   "location": "McLean, VA",
-   "states": [
-    "VA"
-   ],
-   "pay": "$108,000\u2013$140,000/yr",
-   "field": "rf-communications",
-   "tags": [
-    "ts-sci"
-   ],
-   "posted": "2026-11-21",
-   "url": "https://spacejobs.now/jobs/iridium/government-solutions-engineer?utm_source=github&utm_medium=cleared-list"
-  },
-  {
    "company": "Rocket Lab",
    "title": "Principal Software Security Engineer",
    "location": "Littleton, CO and 1 more",
@@ -12169,7 +12408,7 @@
     "CO",
     "CA"
    ],
-   "pay": "$114,000\u2013$220,000/yr",
+   "pay": "$114,000\u2013$198,000/yr",
    "field": "gnc-flight-software",
    "tags": [
     "ts-sci"
@@ -12185,7 +12424,7 @@
     "CO",
     "CA"
    ],
-   "pay": "$100,000\u2013$172,000/yr",
+   "pay": "$100,000\u2013$158,000/yr",
    "field": "gnc-flight-software",
    "tags": [
     "ts-sci"
@@ -12572,23 +12811,6 @@
    ],
    "posted": "2026-11-19",
    "url": "https://spacejobs.now/jobs/spacex/contracts-manager?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Systems Engineering Mgr - L5",
-   "location": "Louisville, CO and 4 more",
-   "states": [
-    "CO",
-    "CA",
-    "AL"
-   ],
-   "pay": "$145,100\u2013$299,500/yr",
-   "field": "systems-test",
-   "tags": [
-    "top-secret"
-   ],
-   "posted": "2026-11-19",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/systems-engineering-mgr-l5?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Viasat",
@@ -13235,22 +13457,6 @@
   },
   {
    "company": "Lockheed Martin",
-   "title": "Engineering Aide Sr Spec - N4",
-   "location": "Huntsville, AL",
-   "states": [
-    "AL"
-   ],
-   "pay": "$69,400\u2013$128,800/yr",
-   "field": "other",
-   "tags": [
-    "apply-without-a-clearance",
-    "secret"
-   ],
-   "posted": "2026-11-18",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/engineering-aide-sr-spec-n4?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Lockheed Martin",
    "title": "Systems Engineer Senior Staff, Electrical Integration",
    "location": "Sunnyvale, CA",
    "states": [
@@ -13392,22 +13598,6 @@
   },
   {
    "company": "Amazon Leo",
-   "title": "Sr. Manager, Professional Services, Amazon Leo for Government, Amazon Leo for Government",
-   "location": "Arlington, Virginia",
-   "states": [
-    "VA"
-   ],
-   "pay": "$201,000\u2013$272,000/yr",
-   "field": "business-programs",
-   "tags": [
-    "apply-without-a-clearance",
-    "ts-sci"
-   ],
-   "posted": "2026-11-18",
-   "url": "https://spacejobs.now/jobs/amazon-leo/sr-manager-professional-services-amazon-leo-for-government-amazon-leo-for-government?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Amazon Leo",
    "title": "FPGA Engineer, Amazon Leo for Government",
    "location": "Los Angeles, California",
    "states": [
@@ -13421,6 +13611,22 @@
    ],
    "posted": "2026-11-18",
    "url": "https://spacejobs.now/jobs/amazon-leo/fpga-engineer-amazon-leo-for-government?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Amazon Leo",
+   "title": "Sr. Manager, Professional Services, Amazon Leo for Government, Amazon Leo for Government",
+   "location": "Arlington, Virginia",
+   "states": [
+    "VA"
+   ],
+   "pay": "$201,000\u2013$272,000/yr",
+   "field": "business-programs",
+   "tags": [
+    "apply-without-a-clearance",
+    "ts-sci"
+   ],
+   "posted": "2026-11-18",
+   "url": "https://spacejobs.now/jobs/amazon-leo/sr-manager-professional-services-amazon-leo-for-government-amazon-leo-for-government?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Viasat",
@@ -13627,7 +13833,7 @@
    "states": [
     "CA"
    ],
-   "pay": "$164,000\u2013$180,000/yr",
+   "pay": "$184,000\u2013$215,000/yr",
    "field": "ground-software",
    "tags": [
     "ts-sci"
@@ -14222,6 +14428,20 @@
    "url": "https://spacejobs.now/jobs/lockheed-martin/guidance-navigation-and-control-gnc-manager?utm_source=github&utm_medium=cleared-list"
   },
   {
+   "company": "Viasat",
+   "title": "Embedded Software Engineer - Temporary",
+   "location": "RI) and 1 more",
+   "states": [],
+   "pay": "$117,000\u2013$185,000/yr",
+   "field": "ground-software",
+   "tags": [
+    "apply-without-a-clearance",
+    "secret"
+   ],
+   "posted": "2026-11-16",
+   "url": "https://spacejobs.now/jobs/viasat/embedded-software-engineer-temporary?utm_source=github&utm_medium=cleared-list"
+  },
+  {
    "company": "Rocket Lab",
    "title": "Senior Mechanical Engineer II",
    "location": "Long Beach, CA and 2 more",
@@ -14348,7 +14568,7 @@
   },
   {
    "company": "Viasat",
-   "title": "Optical Systems Engineer",
+   "title": "Optical Communications Systems Engineer",
    "location": "Tempe, AZ",
    "states": [
     "AZ"
@@ -14359,7 +14579,7 @@
     "ts-sci"
    ],
    "posted": "2026-11-16",
-   "url": "https://spacejobs.now/jobs/viasat/optical-systems-engineer?utm_source=github&utm_medium=cleared-list"
+   "url": "https://spacejobs.now/jobs/viasat/optical-communications-systems-engineer?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Lockheed Martin",
@@ -14440,21 +14660,6 @@
   },
   {
    "company": "L3Harris",
-   "title": "Facilities Technician",
-   "location": "Lompoc, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$32.93\u2013$61.05/hr",
-   "field": "supply-chain-facilities",
-   "tags": [
-    "ts-sci"
-   ],
-   "posted": "2026-11-16",
-   "url": "https://spacejobs.now/jobs/l3harris/facilities-technician?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "L3Harris",
    "title": "Scientist, Electrical Engineering (Phased Array RF Design Engineer)",
    "location": "Palm Bay, FL",
    "states": [
@@ -14468,6 +14673,21 @@
    ],
    "posted": "2026-11-16",
    "url": "https://spacejobs.now/jobs/l3harris/scientist-electrical-engineering-phased-array-rf-design-engineer?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "L3Harris",
+   "title": "Facilities Technician",
+   "location": "Lompoc, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$32.93\u2013$61.05/hr",
+   "field": "supply-chain-facilities",
+   "tags": [
+    "ts-sci"
+   ],
+   "posted": "2026-11-16",
+   "url": "https://spacejobs.now/jobs/l3harris/facilities-technician?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "L3Harris",
@@ -14998,22 +15218,6 @@
    "url": "https://spacejobs.now/jobs/ursa-major/senior-conceptual-design-engineer-solid-rocket-motors?utm_source=github&utm_medium=cleared-list"
   },
   {
-   "company": "Viasat",
-   "title": "System Test Engineer",
-   "location": "Carlsbad, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$120,500\u2013$190,000/yr",
-   "field": "systems-test",
-   "tags": [
-    "apply-without-a-clearance",
-    "secret"
-   ],
-   "posted": "2026-11-12",
-   "url": "https://spacejobs.now/jobs/viasat/system-test-engineer?utm_source=github&utm_medium=cleared-list"
-  },
-  {
    "company": "SpaceX",
    "title": "RF Software Engineer (Starshield)",
    "location": "Hawthorne, CA",
@@ -15074,22 +15278,6 @@
    ],
    "posted": "2026-11-12",
    "url": "https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-ii-systems-new-business-space-vehicle-architect?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Viasat",
-   "title": "Systems AI&T - Satellite Payload STE Engineer",
-   "location": "Tempe, AZ",
-   "states": [
-    "AZ"
-   ],
-   "pay": "$95,000\u2013$149,500/yr",
-   "field": "systems-test",
-   "tags": [
-    "apply-without-a-clearance",
-    "secret"
-   ],
-   "posted": "2026-11-12",
-   "url": "https://spacejobs.now/jobs/viasat/systems-ai-t-satellite-payload-ste-engineer?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Lockheed Martin",
@@ -15467,10 +15655,9 @@
   {
    "company": "Viasat",
    "title": "System Test Engineer (Temp)",
-   "location": "Carlsbad, CA and 1 more",
+   "location": "Carlsbad, CA",
    "states": [
-    "CA",
-    "VA"
+    "CA"
    ],
    "pay": "$141,500\u2013$224,000/yr",
    "field": "systems-test",
@@ -15587,22 +15774,6 @@
    ],
    "posted": "2026-11-11",
    "url": "https://spacejobs.now/jobs/united-launch-alliance/payload-accommodations-avionics-mission-integration-engineer-2?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "BAE Systems Space & Mission Systems",
-   "title": "Engineer I \u2013 Embedded Software",
-   "location": "Broomfield, CO",
-   "states": [
-    "CO"
-   ],
-   "pay": "$64,926\u2013$110,374/yr",
-   "field": "gnc-flight-software",
-   "tags": [
-    "entry-level",
-    "top-secret"
-   ],
-   "posted": "2026-11-11",
-   "url": "https://spacejobs.now/jobs/bae-systems-space/engineer-i-embedded-software?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "BAE Systems Space & Mission Systems",
@@ -16031,10 +16202,9 @@
   {
    "company": "Lockheed Martin",
    "title": "Cyber Software Eng - E2",
-   "location": "Louisville, CO and 1 more",
+   "location": "Louisville, CO",
    "states": [
-    "CO",
-    "VA"
+    "CO"
    ],
    "pay": "$91,200\u2013$169,400/yr",
    "field": "ground-software",
@@ -16476,6 +16646,22 @@
   },
   {
    "company": "Lockheed Martin",
+   "title": "Project Engineer Sr",
+   "location": "Cape Canaveral, FL and 1 more",
+   "states": [
+    "FL",
+    "PA"
+   ],
+   "pay": "$85,300\u2013$178,100/yr",
+   "field": "business-programs",
+   "tags": [
+    "top-secret"
+   ],
+   "posted": "2026-11-09",
+   "url": "https://spacejobs.now/jobs/lockheed-martin/project-engineer-sr?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Lockheed Martin",
    "title": "Subcontract Administration Stf - E4",
    "location": "Huntsville, AL and 3 more",
    "states": [
@@ -16538,21 +16724,6 @@
    ],
    "posted": "2026-11-09",
    "url": "https://spacejobs.now/jobs/stellar-solutions/lessons-learned-analyst-exercise-plans-branch?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Stellar Solutions",
-   "title": "Engineering & Technical Professionals - Huntsville, AL",
-   "location": "Huntsville, AL",
-   "states": [
-    "AL"
-   ],
-   "pay": null,
-   "field": "other",
-   "tags": [
-    "top-secret"
-   ],
-   "posted": "2026-11-09",
-   "url": "https://spacejobs.now/jobs/stellar-solutions/engineering-technical-professionals-huntsville-al?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Stellar Solutions",
@@ -16674,6 +16845,21 @@
    ],
    "posted": "2026-11-09",
    "url": "https://spacejobs.now/jobs/stellar-solutions/test-engineer-missile-warning?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Stellar Solutions",
+   "title": "Engineering & Technical Professionals - Huntsville, AL",
+   "location": "Huntsville, AL",
+   "states": [
+    "AL"
+   ],
+   "pay": null,
+   "field": "other",
+   "tags": [
+    "top-secret"
+   ],
+   "posted": "2026-11-09",
+   "url": "https://spacejobs.now/jobs/stellar-solutions/engineering-technical-professionals-huntsville-al?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Stellar Solutions",
@@ -17079,22 +17265,6 @@
    "url": "https://spacejobs.now/jobs/peraton/integration-test-systems-engineer-mid-sr-level-space-programs?utm_source=github&utm_medium=cleared-list"
   },
   {
-   "company": "Lockheed Martin",
-   "title": "Circuit Design Engineer II",
-   "location": "Littleton, CO",
-   "states": [
-    "CO"
-   ],
-   "pay": "$91,200\u2013$169,400/yr",
-   "field": "avionics-electrical",
-   "tags": [
-    "apply-without-a-clearance",
-    "secret"
-   ],
-   "posted": "2026-11-07",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-ii?utm_source=github&utm_medium=cleared-list"
-  },
-  {
    "company": "Vast",
    "title": "Associate General Counsel",
    "location": "Houston, Texas and 2 more",
@@ -17126,6 +17296,21 @@
    ],
    "posted": "2026-11-07",
    "url": "https://spacejobs.now/jobs/l3harris/scientist-systems-engineering-chief-systems-engineer-sign-on-bonus-50k-max-1?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Bluestaq",
+   "title": "Senior Database Engineer",
+   "location": "Colorado Springs, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$115,000\u2013$140,000/yr",
+   "field": "ground-software",
+   "tags": [
+    "ts-sci"
+   ],
+   "posted": "2026-11-06",
+   "url": "https://spacejobs.now/jobs/bluestaq/senior-database-engineer?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Lockheed Martin",
@@ -18398,21 +18583,6 @@
    "url": "https://spacejobs.now/jobs/spacex/avionics-systems-engineer-special-programs?utm_source=github&utm_medium=cleared-list"
   },
   {
-   "company": "Rocket Lab",
-   "title": "Software Technical Project Manager - Secret Clearance",
-   "location": "Long Beach, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$135,000\u2013$180,000/yr",
-   "field": "business-programs",
-   "tags": [
-    "ts-sci"
-   ],
-   "posted": "2026-11-03",
-   "url": "https://spacejobs.now/jobs/rocket-lab/software-technical-project-manager-secret-clearance?utm_source=github&utm_medium=cleared-list"
-  },
-  {
    "company": "Trinzic",
    "title": "Orbital Analyst, Operator, and Trainer",
    "location": "Colorado Springs, CO",
@@ -18724,23 +18894,6 @@
   },
   {
    "company": "L3Harris",
-   "title": "Senior Specialist, System Administrator (TS/SCI)",
-   "location": "Schriever AFB, CO",
-   "states": [
-    "CO"
-   ],
-   "pay": "$92,500\u2013$171,500/yr",
-   "field": "ground-software",
-   "tags": [
-    "apply-without-a-clearance",
-    "polygraph",
-    "top-secret"
-   ],
-   "posted": "2026-11-03",
-   "url": "https://spacejobs.now/jobs/l3harris/senior-specialist-system-administrator-ts-sci?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "L3Harris",
    "title": "Senior Scientist, Systems Engineer (Palm Bay, FL)",
    "location": "Palm Bay, FL",
    "states": [
@@ -19015,6 +19168,22 @@
    ],
    "posted": "2026-11-02",
    "url": "https://spacejobs.now/jobs/lockheed-martin/systems-engineer-it-sr-level-3-secret?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Software Quality Engineer - E2",
+   "location": "Littleton, CO and 1 more",
+   "states": [
+    "CO",
+    "AL"
+   ],
+   "pay": "$70,500\u2013$147,300/yr",
+   "field": "quality-safety",
+   "tags": [
+    "top-secret"
+   ],
+   "posted": "2026-11-02",
+   "url": "https://spacejobs.now/jobs/lockheed-martin/software-quality-engineer-e2?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Lockheed Martin",
@@ -19294,20 +19463,19 @@
    "url": "https://spacejobs.now/jobs/boeing/software-engineer-associate-or-experienced?utm_source=github&utm_medium=cleared-list"
   },
   {
-   "company": "MITRE",
-   "title": "Lead Space Systems Engineer",
-   "location": "Chantilly, Virginia",
+   "company": "Lockheed Martin",
+   "title": "Electronics Engineering Associate Manager",
+   "location": "King of Prussia, PA",
    "states": [
-    "VA"
+    "PA"
    ],
-   "pay": "$146,400\u2013$183,000/yr",
-   "field": "systems-test",
+   "pay": "$118,000\u2013$219,100/yr",
+   "field": "avionics-electrical",
    "tags": [
-    "polygraph",
-    "top-secret"
+    "secret"
    ],
    "posted": "2026-10-31",
-   "url": "https://spacejobs.now/jobs/mitre/lead-space-systems-engineer?utm_source=github&utm_medium=cleared-list"
+   "url": "https://spacejobs.now/jobs/lockheed-martin/electronics-engineering-associate-manager?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Northrop Grumman",
@@ -19387,21 +19555,6 @@
    ],
    "posted": "2026-10-31",
    "url": "https://spacejobs.now/jobs/northrop-grumman/industrial-security-analyst-project-manager-level-3-or-4?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Northrop Grumman",
-   "title": "Manager Software Engineering 2 - Fairfax (TS/SCI)",
-   "location": "Fairfax, VA",
-   "states": [
-    "VA"
-   ],
-   "pay": "$161,100\u2013$241,700/yr",
-   "field": "ground-software",
-   "tags": [
-    "top-secret"
-   ],
-   "posted": "2026-10-31",
-   "url": "https://spacejobs.now/jobs/northrop-grumman/manager-software-engineering-2-fairfax-ts-sci?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Northrop Grumman",
@@ -20086,21 +20239,6 @@
   },
   {
    "company": "BAE Systems Space & Mission Systems",
-   "title": "Production Planner IV- Operational Engineering and Planning",
-   "location": "Broomfield, CO",
-   "states": [
-    "CO"
-   ],
-   "pay": "$66,017\u2013$105,628/yr",
-   "field": "manufacturing",
-   "tags": [
-    "ts-sci"
-   ],
-   "posted": "2026-10-30",
-   "url": "https://spacejobs.now/jobs/bae-systems-space/production-planner-iv-operational-engineering-and-planning?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "BAE Systems Space & Mission Systems",
    "title": "Engineer Senior \u2013 Quality Program",
    "location": "Westminster, Colorado",
    "states": [
@@ -20132,22 +20270,6 @@
   },
   {
    "company": "BAE Systems Space & Mission Systems",
-   "title": "Principal Contract Administrator - National Space",
-   "location": "Boulder, Colorado",
-   "states": [
-    "CO"
-   ],
-   "pay": "$101,398\u2013$172,377/yr",
-   "field": "business-programs",
-   "tags": [
-    "polygraph",
-    "top-secret"
-   ],
-   "posted": "2026-10-30",
-   "url": "https://spacejobs.now/jobs/bae-systems-space/principal-contract-administrator-national-space?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "BAE Systems Space & Mission Systems",
    "title": "Senior Engineer - Advanced Test Software",
    "location": "Westminster, Colorado",
    "states": [
@@ -20161,22 +20283,6 @@
    ],
    "posted": "2026-10-30",
    "url": "https://spacejobs.now/jobs/bae-systems-space/senior-engineer-advanced-test-software?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "BAE Systems Space & Mission Systems",
-   "title": "Systems Engineer Principal \u2013 Lead Systems Engineer - Sign On Bonus",
-   "location": "Boulder, CO",
-   "states": [
-    "CO"
-   ],
-   "pay": "$118,095\u2013$200,762/yr",
-   "field": "systems-test",
-   "tags": [
-    "polygraph",
-    "ts-sci"
-   ],
-   "posted": "2026-10-30",
-   "url": "https://spacejobs.now/jobs/bae-systems-space/systems-engineer-principal-lead-systems-engineer-sign-on-bonus?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Northrop Grumman",
@@ -21285,22 +21391,6 @@
    "url": "https://spacejobs.now/jobs/northrop-grumman/power-distribution-cam-programs-manager-2-20109?utm_source=github&utm_medium=cleared-list"
   },
   {
-   "company": "Northrop Grumman",
-   "title": "IT Infrastructure Field Engineer Level 5 (Active TS/SCI)",
-   "location": "Honolulu, HI",
-   "states": [
-    "HI"
-   ],
-   "pay": "$139,700\u2013$209,500/yr",
-   "field": "ground-software",
-   "tags": [
-    "polygraph",
-    "ts-sci"
-   ],
-   "posted": "2026-10-30",
-   "url": "https://spacejobs.now/jobs/northrop-grumman/it-infrastructure-field-engineer-level-5-active-ts-sci?utm_source=github&utm_medium=cleared-list"
-  },
-  {
    "company": "BAE Systems Space & Mission Systems",
    "title": "Engineer Principal - RF Systems Analyst - $25K Sign-On Bonus",
    "location": "Broomfield, Colorado and 3 more",
@@ -21492,7 +21582,7 @@
   },
   {
    "company": "Turion Space",
-   "title": "Head of In-Sapce Mobility",
+   "title": "Head of In-Space Mobility",
    "location": "Irvine, CA",
    "states": [
     "CA"
@@ -21503,7 +21593,7 @@
     "top-secret"
    ],
    "posted": "2026-10-29",
-   "url": "https://spacejobs.now/jobs/turion-space/head-of-in-sapce-mobility?utm_source=github&utm_medium=cleared-list"
+   "url": "https://spacejobs.now/jobs/turion-space/head-of-in-space-mobility?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Lockheed Martin",
@@ -21553,21 +21643,6 @@
   },
   {
    "company": "Lockheed Martin",
-   "title": "Manufacturing Support Team Member/Planner Sr - Level 3",
-   "location": "Courtland, AL",
-   "states": [
-    "AL"
-   ],
-   "pay": "$72,500\u2013$134,600/yr",
-   "field": "manufacturing",
-   "tags": [
-    "secret"
-   ],
-   "posted": "2026-10-29",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/manufacturing-support-team-member-planner-sr-level-3?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Lockheed Martin",
    "title": "Artificial Intelligence/Machine Learning (AI/ML) Research Scientist",
    "location": "Sunnyvale, CA and 1 more",
    "states": [
@@ -21612,21 +21687,6 @@
    ],
    "posted": "2026-10-29",
    "url": "https://spacejobs.now/jobs/rocket-lab/senior-systems-safety-engineer-i?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Northrop Grumman",
-   "title": "Space Systems Reliability Engineer",
-   "location": "Dulles, VA",
-   "states": [
-    "VA"
-   ],
-   "pay": "$91,800\u2013$137,600/yr",
-   "field": "quality-safety",
-   "tags": [
-    "top-secret"
-   ],
-   "posted": "2026-10-29",
-   "url": "https://spacejobs.now/jobs/northrop-grumman/space-systems-reliability-engineer?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Northrop Grumman",
@@ -22726,22 +22786,6 @@
   },
   {
    "company": "Northrop Grumman",
-   "title": "Machinist - Level 3",
-   "location": "Devens, MA",
-   "states": [
-    "MA"
-   ],
-   "pay": "$61,100\u2013$101,800/yr",
-   "field": "manufacturing",
-   "tags": [
-    "apply-without-a-clearance",
-    "secret"
-   ],
-   "posted": "2026-10-28",
-   "url": "https://spacejobs.now/jobs/northrop-grumman/machinist-level-3?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Northrop Grumman",
    "title": "Sr. Principal Research Scientist - 4",
    "location": "Corinne, UT",
    "states": [
@@ -23024,22 +23068,6 @@
    ],
    "posted": "2026-10-27",
    "url": "https://spacejobs.now/jobs/lockheed-martin/structural-engineering-manager?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Financial Analyst Sr - E3",
-   "location": "Englewood, CO",
-   "states": [
-    "CO"
-   ],
-   "pay": "$81,500\u2013$151,300/yr",
-   "field": "business-programs",
-   "tags": [
-    "apply-without-a-clearance",
-    "secret"
-   ],
-   "posted": "2026-10-27",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/financial-analyst-sr-e3?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Rocket Lab",
@@ -23791,25 +23819,6 @@
    ],
    "posted": "2026-10-24",
    "url": "https://spacejobs.now/jobs/rocket-lab/senior-dsp-algorithms-engineer-i?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Quindar",
-   "title": "Platform Engineer",
-   "location": "Denver, CO and 4 more",
-   "states": [
-    "CO",
-    "WA",
-    "DC",
-    "CA"
-   ],
-   "pay": null,
-   "field": "ground-software",
-   "tags": [
-    "apply-without-a-clearance",
-    "top-secret"
-   ],
-   "posted": "2026-10-24",
-   "url": "https://spacejobs.now/jobs/quindar/platform-engineer?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "L3Harris",
@@ -24714,21 +24723,6 @@
   },
   {
    "company": "Lockheed Martin",
-   "title": "Network Engineer Sr - Level 3",
-   "location": "Bethesda, MD and 1 more",
-   "states": [
-    "MD"
-   ],
-   "pay": "$95,900\u2013$178,100/yr",
-   "field": "ground-software",
-   "tags": [
-    "secret"
-   ],
-   "posted": "2026-10-21",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/network-engineer-sr-level-3?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Lockheed Martin",
    "title": "Project Engineer IV (Staff) - Secret Clearance",
    "location": "Sunnyvale, CA and 1 more",
    "states": [
@@ -24971,21 +24965,6 @@
    ],
    "posted": "2026-10-21",
    "url": "https://spacejobs.now/jobs/northrop-grumman/proposal-analyst?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Northrop Grumman",
-   "title": "Staff Ground Software Development Lead",
-   "location": "Dulles, VA",
-   "states": [
-    "VA"
-   ],
-   "pay": "$177,000\u2013$265,600/yr",
-   "field": "ground-software",
-   "tags": [
-    "ts-sci"
-   ],
-   "posted": "2026-10-21",
-   "url": "https://spacejobs.now/jobs/northrop-grumman/staff-ground-software-development-lead?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Northrop Grumman",
@@ -25679,22 +25658,6 @@
   },
   {
    "company": "Northrop Grumman",
-   "title": "Hiring Cleared Systems Engineers Level 3 or 4 (AHT)",
-   "location": "Dulles, VA and 1 more",
-   "states": [
-    "VA",
-    "CA"
-   ],
-   "pay": "$98,400\u2013$213,400/yr",
-   "field": "systems-test",
-   "tags": [
-    "top-secret"
-   ],
-   "posted": "2026-10-16",
-   "url": "https://spacejobs.now/jobs/northrop-grumman/hiring-cleared-systems-engineers-level-3-or-4-aht?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Northrop Grumman",
    "title": "Deputy Program Manager 2- ESPASat Product Line (Active Top Secret required)",
    "location": "Dulles, VA",
    "states": [
@@ -25707,6 +25670,21 @@
    ],
    "posted": "2026-10-16",
    "url": "https://spacejobs.now/jobs/northrop-grumman/deputy-program-manager-2-espasat-product-line-active-top-secret-required?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Northrop Grumman",
+   "title": "Hiring Cleared Systems Engineers Level 3 or 4 (AHT)",
+   "location": "Dulles, VA",
+   "states": [
+    "VA"
+   ],
+   "pay": "$98,400\u2013$213,400/yr",
+   "field": "systems-test",
+   "tags": [
+    "top-secret"
+   ],
+   "posted": "2026-10-16",
+   "url": "https://spacejobs.now/jobs/northrop-grumman/hiring-cleared-systems-engineers-level-3-or-4-aht?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "L3Harris",
@@ -25813,23 +25791,6 @@
    ],
    "posted": "2026-10-15",
    "url": "https://spacejobs.now/jobs/turion-space/chief-engineer-space-domain-awareness?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Project Engineer Sr Stf - E5",
-   "location": "Littleton, CO and 1 more",
-   "states": [
-    "CO",
-    "AL"
-   ],
-   "pay": "$145,100\u2013$269,500/yr",
-   "field": "business-programs",
-   "tags": [
-    "apply-without-a-clearance",
-    "secret"
-   ],
-   "posted": "2026-10-15",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/project-engineer-sr-stf-e5?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Lockheed Martin",
@@ -26001,21 +25962,6 @@
    ],
    "posted": "2026-10-15",
    "url": "https://spacejobs.now/jobs/northrop-grumman/operations-analysis-simulations-engineer-lv-2-3-ca-or-fl?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Northrop Grumman",
-   "title": "Space Principal/Sr. Principal Mission Validation Lead Systems Engineer",
-   "location": "Linthicum, MD",
-   "states": [
-    "MD"
-   ],
-   "pay": "$108,800\u2013$163,200/yr",
-   "field": "systems-test",
-   "tags": [
-    "ts-sci"
-   ],
-   "posted": "2026-10-15",
-   "url": "https://spacejobs.now/jobs/northrop-grumman/space-principal-sr-principal-mission-validation-lead-systems-engineer?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "L3Harris",
@@ -27060,22 +27006,6 @@
    ],
    "posted": "2026-10-12",
    "url": "https://spacejobs.now/jobs/bae-systems-space/engineer-sr-principal-emi-emc-40-000-sign-on-bonus?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "BAE Systems Space & Mission Systems",
-   "title": "Electronics Technician III",
-   "location": "Westminster, Colorado",
-   "states": [
-    "CO"
-   ],
-   "pay": "$57,319\u2013$91,710/yr",
-   "field": "manufacturing",
-   "tags": [
-    "polygraph",
-    "secret"
-   ],
-   "posted": "2026-10-12",
-   "url": "https://spacejobs.now/jobs/bae-systems-space/electronics-technician-iii?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "BAE Systems Space & Mission Systems",
@@ -28268,7 +28198,7 @@
   {
    "company": "Bluestaq",
    "title": "Senior Staff Software Engineer",
-   "location": "Washington, DC",
+   "location": "Washington, DC and 1 more",
    "states": [
     "DC"
    ],
@@ -29211,24 +29141,6 @@
    "url": "https://spacejobs.now/jobs/lockheed-martin/information-systems-security-officer-e4?utm_source=github&utm_medium=cleared-list"
   },
   {
-   "company": "Lockheed Martin",
-   "title": "Quality Engineer Staff",
-   "location": "Denver, CO and 2 more",
-   "states": [
-    "CO",
-    "CA",
-    "AL"
-   ],
-   "pay": "$118,000\u2013$219,100/yr",
-   "field": "quality-safety",
-   "tags": [
-    "apply-without-a-clearance",
-    "secret"
-   ],
-   "posted": "2026-10-05",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/quality-engineer-staff?utm_source=github&utm_medium=cleared-list"
-  },
-  {
    "company": "SciTec",
    "title": "System Security Architect (Clearance Required)",
    "location": "Boulder, Colorado",
@@ -29334,36 +29246,6 @@
    ],
    "posted": "2026-10-05",
    "url": "https://spacejobs.now/jobs/northrop-grumman/space-radar-data-processing-staff-engineer-systems?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Northrop Grumman",
-   "title": "Software Engineer (3/4) \u2013 Mission Planning & Scheduling (MPS) AHT",
-   "location": "Dulles, VA",
-   "states": [
-    "VA"
-   ],
-   "pay": "$114,000\u2013$171,000/yr",
-   "field": "ground-software",
-   "tags": [
-    "top-secret"
-   ],
-   "posted": "2026-10-05",
-   "url": "https://spacejobs.now/jobs/northrop-grumman/software-engineer-3-4-mission-planning-scheduling-mps-aht?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Northrop Grumman",
-   "title": "Staff Ground Software Architect \u2013 Space Ground Systems AHT",
-   "location": "McLean, VA",
-   "states": [
-    "VA"
-   ],
-   "pay": "$177,000\u2013$265,600/yr",
-   "field": "ground-software",
-   "tags": [
-    "ts-sci"
-   ],
-   "posted": "2026-10-05",
-   "url": "https://spacejobs.now/jobs/northrop-grumman/staff-ground-software-architect-space-ground-systems-aht?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "NASA Jet Propulsion Laboratory (JPL)",
@@ -29822,7 +29704,7 @@
    "states": [
     "CA"
    ],
-   "pay": "$115,200\u2013$158,400/yr",
+   "pay": "$115,200\u2013$212,600/yr",
    "field": "launch-mission-ops",
    "tags": [
     "ts-sci"
@@ -30016,21 +29898,6 @@
    ],
    "posted": "2026-10-01",
    "url": "https://spacejobs.now/jobs/northrop-grumman/guidance-navigation-control-gnc-engineers-level-3-or-4-ts-cleared-aht?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Northrop Grumman",
-   "title": "Staff Ground Software Engineer \u2013 Mission Planning & Astrodynamics",
-   "location": "McLean, VA",
-   "states": [
-    "VA"
-   ],
-   "pay": "$177,000\u2013$265,600/yr",
-   "field": "ground-software",
-   "tags": [
-    "ts-sci"
-   ],
-   "posted": "2026-10-01",
-   "url": "https://spacejobs.now/jobs/northrop-grumman/staff-ground-software-engineer-mission-planning-astrodynamics?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Northrop Grumman",
@@ -30627,6 +30494,21 @@
   },
   {
    "company": "L3Harris",
+   "title": "Expert RF Hardware Engineer - Military GPS & PNT",
+   "location": "Yorba Linda, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$153,000\u2013$284,000/yr",
+   "field": "rf-communications",
+   "tags": [
+    "secret"
+   ],
+   "posted": "2026-09-29",
+   "url": "https://spacejobs.now/jobs/l3harris/expert-rf-hardware-engineer-military-gps-pnt?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "L3Harris",
    "title": "Specialist, Facilities Engineering",
    "location": "MS",
    "states": [
@@ -30640,21 +30522,6 @@
    ],
    "posted": "2026-09-29",
    "url": "https://spacejobs.now/jobs/l3harris/specialist-facilities-engineering?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "L3Harris",
-   "title": "Expert RF Hardware Engineer - Military GPS & PNT",
-   "location": "Yorba Linda, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$153,000\u2013$284,000/yr",
-   "field": "rf-communications",
-   "tags": [
-    "secret"
-   ],
-   "posted": "2026-09-29",
-   "url": "https://spacejobs.now/jobs/l3harris/expert-rf-hardware-engineer-military-gps-pnt?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Airbus U.S. Space & Defense",
@@ -31764,22 +31631,6 @@
   },
   {
    "company": "Lockheed Martin",
-   "title": "Supplier Quality Manager",
-   "location": "Huntsville, AL",
-   "states": [
-    "AL"
-   ],
-   "pay": "$129,000\u2013$239,600/yr",
-   "field": "quality-safety",
-   "tags": [
-    "apply-without-a-clearance",
-    "secret"
-   ],
-   "posted": "2026-09-21",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/supplier-quality-manager?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Lockheed Martin",
    "title": "Mechanical Engineer - Mass Properties",
    "location": "Littleton, CO",
    "states": [
@@ -32028,24 +31879,6 @@
    "url": "https://spacejobs.now/jobs/lockheed-martin/electro-mechanical-engineering-asc-manager-l4?utm_source=github&utm_medium=cleared-list"
   },
   {
-   "company": "Lockheed Martin",
-   "title": "Program Protection Lead",
-   "location": "Huntsville, AL and 3 more",
-   "states": [
-    "AL",
-    "CA",
-    "PA",
-    "CO"
-   ],
-   "pay": "$89,100\u2013$165,500/yr",
-   "field": "business-programs",
-   "tags": [
-    "top-secret"
-   ],
-   "posted": "2026-09-17",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/program-protection-lead?utm_source=github&utm_medium=cleared-list"
-  },
-  {
    "company": "Viasat",
    "title": "Business Development Solution Architect",
    "location": "Duluth, GA",
@@ -32138,21 +31971,6 @@
    ],
    "posted": "2026-09-17",
    "url": "https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-staff?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Viasat",
-   "title": "Senior Operations Program Manager",
-   "location": "Tempe, AZ",
-   "states": [
-    "AZ"
-   ],
-   "pay": "$141,500\u2013$224,000/yr",
-   "field": "business-programs",
-   "tags": [
-    "top-secret"
-   ],
-   "posted": "2026-09-17",
-   "url": "https://spacejobs.now/jobs/viasat/senior-operations-program-manager?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Lockheed Martin",
@@ -32308,23 +32126,6 @@
    "url": "https://spacejobs.now/jobs/spacex/integration-technician-payloads-multiple-shifts?utm_source=github&utm_medium=cleared-list"
   },
   {
-   "company": "Lockheed Martin",
-   "title": "Logistics/Property Manager",
-   "location": "Vandenberg AFB, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$100,200\u2013$186,200/yr",
-   "field": "supply-chain-facilities",
-   "tags": [
-    "apply-without-a-clearance",
-    "polygraph",
-    "ts-sci"
-   ],
-   "posted": "2026-09-16",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/logistics-property-manager?utm_source=github&utm_medium=cleared-list"
-  },
-  {
    "company": "Star Catcher",
    "title": "Facility Security Officer",
    "location": "Jacksonville, Florida",
@@ -32340,23 +32141,6 @@
    "url": "https://spacejobs.now/jobs/star-catcher/facility-security-officer?utm_source=github&utm_medium=cleared-list"
   },
   {
-   "company": "Lockheed Martin",
-   "title": "Subcontract Management Staff - Level 4",
-   "location": "Littleton, CO and 2 more",
-   "states": [
-    "CO",
-    "CA",
-    "AL"
-   ],
-   "pay": "$100,200\u2013$186,200/yr",
-   "field": "business-programs",
-   "tags": [
-    "secret"
-   ],
-   "posted": "2026-09-16",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/subcontract-management-staff-level-4?utm_source=github&utm_medium=cleared-list"
-  },
-  {
    "company": "RTX",
    "title": "Senior Manager, Program Management",
    "location": "Aurora, CO",
@@ -32370,21 +32154,6 @@
    ],
    "posted": "2026-09-16",
    "url": "https://spacejobs.now/jobs/rtx/senior-manager-program-management?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Northrop Grumman",
-   "title": "Ground Software System I&T Engineer - AHT",
-   "location": "Redondo Beach, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$114,000\u2013$171,000/yr",
-   "field": "ground-software",
-   "tags": [
-    "secret"
-   ],
-   "posted": "2026-09-16",
-   "url": "https://spacejobs.now/jobs/northrop-grumman/ground-software-system-i-t-engineer-aht?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Lockheed Martin",
@@ -32569,6 +32338,21 @@
    ],
    "posted": "2026-09-15",
    "url": "https://spacejobs.now/jobs/amazon-leo/system-i-t-engineer-amazon-leo-for-government-alg-seit-mfg?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Amazon Leo",
+   "title": "Systems Engineer, Amazon Leo for Government (ALG), SEIT | MFG",
+   "location": "Los Angeles, California",
+   "states": [
+    "CA"
+   ],
+   "pay": "$129,200\u2013$174,800/yr",
+   "field": "systems-test",
+   "tags": [
+    "ts-sci"
+   ],
+   "posted": "2026-09-15",
+   "url": "https://spacejobs.now/jobs/amazon-leo/systems-engineer-amazon-leo-for-government-alg-seit-mfg?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Ursa Major",
@@ -33296,21 +33080,6 @@
    "url": "https://spacejobs.now/jobs/spacex/it-security-engineer-top-secret-clearance?utm_source=github&utm_medium=cleared-list"
   },
   {
-   "company": "Rocket Lab",
-   "title": "Senior Spacecraft Operations Engineer II",
-   "location": "Long Beach, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$141,800\u2013$212,600/yr",
-   "field": "launch-mission-ops",
-   "tags": [
-    "ts-sci"
-   ],
-   "posted": "2026-09-04",
-   "url": "https://spacejobs.now/jobs/rocket-lab/senior-spacecraft-operations-engineer-ii?utm_source=github&utm_medium=cleared-list"
-  },
-  {
    "company": "SpaceX",
    "title": "Mechanical Integration & Test Engineer (Starshield)",
    "location": "Hawthorne, CA",
@@ -33339,22 +33108,6 @@
    ],
    "posted": "2026-09-04",
    "url": "https://spacejobs.now/jobs/spacex/integration-technician-mission-management?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Mechanical Design Engineer - E2",
-   "location": "Littleton, CO",
-   "states": [
-    "CO"
-   ],
-   "pay": "$79,300\u2013$147,300/yr",
-   "field": "mechanical-structures",
-   "tags": [
-    "apply-without-a-clearance",
-    "secret"
-   ],
-   "posted": "2026-09-04",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/mechanical-design-engineer-e2?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Northrop Grumman",
@@ -33483,21 +33236,6 @@
    ],
    "posted": "2026-09-03",
    "url": "https://spacejobs.now/jobs/rtx/alternate-missions-and-space-program-integrator?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Northrop Grumman",
-   "title": "Systems Engineer - Level 4",
-   "location": "Azusa, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$142,200\u2013$213,400/yr",
-   "field": "systems-test",
-   "tags": [
-    "top-secret"
-   ],
-   "posted": "2026-09-03",
-   "url": "https://spacejobs.now/jobs/northrop-grumman/systems-engineer-level-4?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Northrop Grumman",
@@ -33669,6 +33407,21 @@
    "url": "https://spacejobs.now/jobs/northrop-grumman/thermal-analysis-engineer-level-3-4-baltimore?utm_source=github&utm_medium=cleared-list"
   },
   {
+   "company": "Rocket Lab",
+   "title": "Senior Spacecraft Operations Engineer II",
+   "location": "Long Beach, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$141,800\u2013$212,600/yr",
+   "field": "launch-mission-ops",
+   "tags": [
+    "ts-sci"
+   ],
+   "posted": "2026-09-01",
+   "url": "https://spacejobs.now/jobs/rocket-lab/senior-spacecraft-operations-engineer-ii?utm_source=github&utm_medium=cleared-list"
+  },
+  {
    "company": "Lockheed Martin",
    "title": "Database Engineer Sr Stf - E5",
    "location": "Littleton, CO",
@@ -33682,23 +33435,6 @@
    ],
    "posted": "2026-09-01",
    "url": "https://spacejobs.now/jobs/lockheed-martin/database-engineer-sr-stf-e5?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "True Anomaly",
-   "title": "Chief Engineer, Ground Software",
-   "location": "Denver, CO and 2 more",
-   "states": [
-    "CO",
-    "CA",
-    "DC"
-   ],
-   "pay": "$190,000\u2013$305,000/yr",
-   "field": "ground-software",
-   "tags": [
-    "ts-sci"
-   ],
-   "posted": "2026-09-01",
-   "url": "https://spacejobs.now/jobs/true-anomaly/chief-engineer-ground-software?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Lockheed Martin",
@@ -33719,7 +33455,7 @@
   {
    "company": "Bluestaq",
    "title": "Senior Software Engineer",
-   "location": "Washington, DC and 1 more",
+   "location": "Washington, DC",
    "states": [
     "DC"
    ],
@@ -33730,6 +33466,21 @@
    ],
    "posted": "2026-09-01",
    "url": "https://spacejobs.now/jobs/bluestaq/senior-software-engineer?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Bluestaq",
+   "title": "Principal Software Engineer",
+   "location": "Washington, DC",
+   "states": [
+    "DC"
+   ],
+   "pay": "$180,000\u2013$310,000/yr",
+   "field": "ground-software",
+   "tags": [
+    "ts-sci"
+   ],
+   "posted": "2026-09-01",
+   "url": "https://spacejobs.now/jobs/bluestaq/principal-software-engineer?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Lockheed Martin",
@@ -34195,7 +33946,7 @@
    "pay": "$115,000\u2013$200,000/yr",
    "field": "launch-mission-ops",
    "tags": [
-    "secret"
+    "ts-sci"
    ],
    "posted": "2026-08-28",
    "url": "https://spacejobs.now/jobs/bluestaq/systems-course-designer?utm_source=github&utm_medium=cleared-list"
@@ -34894,21 +34645,6 @@
    "url": "https://spacejobs.now/jobs/rtx/senior-systems-engineer-onsite?utm_source=github&utm_medium=cleared-list"
   },
   {
-   "company": "Lockheed Martin",
-   "title": "HVAC Technician",
-   "location": "Cape Canaveral, FL",
-   "states": [
-    "FL"
-   ],
-   "pay": null,
-   "field": "supply-chain-facilities",
-   "tags": [
-    "ts-sci"
-   ],
-   "posted": "2026-08-19",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/hvac-technician?utm_source=github&utm_medium=cleared-list"
-  },
-  {
    "company": "Logos Space",
    "title": "Lead Security Engineering - Terminals",
    "location": "Mountain View and 1 more",
@@ -35079,22 +34815,6 @@
   },
   {
    "company": "Lockheed Martin",
-   "title": "Systems Engineer - Hypersonic Requirements",
-   "location": "Littleton, CO and 1 more",
-   "states": [
-    "CO",
-    "AL"
-   ],
-   "pay": "$79,300\u2013$147,300/yr",
-   "field": "systems-test",
-   "tags": [
-    "secret"
-   ],
-   "posted": "2026-08-18",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/systems-engineer-hypersonic-requirements?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Lockheed Martin",
    "title": "RF Engineering Associate Manager (Level IV)",
    "location": "King of Prussia, PA",
    "states": [
@@ -35171,37 +34891,6 @@
   },
   {
    "company": "Lockheed Martin",
-   "title": "Software Engineer Stf - Level 4 (Top Secret)",
-   "location": "Colorado Springs, CO",
-   "states": [
-    "CO"
-   ],
-   "pay": "$120,600\u2013$224,000/yr",
-   "field": "ground-software",
-   "tags": [
-    "ts-sci"
-   ],
-   "posted": "2026-08-14",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/software-engineer-stf-level-4-top-secret?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Electronics Engineer III, Electrical Ground Support Equipment",
-   "location": "Sunnyvale, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$106,600\u2013$198,000/yr",
-   "field": "avionics-electrical",
-   "tags": [
-    "apply-without-a-clearance",
-    "secret"
-   ],
-   "posted": "2026-08-14",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-iii-electrical-ground-support-equipment?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Lockheed Martin",
    "title": "Circuit Design Engineer III, Secret Clearance",
    "location": "Littleton, CO",
    "states": [
@@ -35229,6 +34918,22 @@
    ],
    "posted": "2026-08-14",
    "url": "https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-iv-avionics-secret-clearance?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Electronics Engineer III, Electrical Ground Support Equipment",
+   "location": "Sunnyvale, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$106,600\u2013$198,000/yr",
+   "field": "avionics-electrical",
+   "tags": [
+    "apply-without-a-clearance",
+    "secret"
+   ],
+   "posted": "2026-08-14",
+   "url": "https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-iii-electrical-ground-support-equipment?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Lockheed Martin",
@@ -35784,21 +35489,6 @@
    "url": "https://spacejobs.now/jobs/spacex/reliability-engineer-satellite-systems-starshield?utm_source=github&utm_medium=cleared-list"
   },
   {
-   "company": "SpaceX",
-   "title": "Electric Propulsion Engineer, Mechanical (Starshield)",
-   "location": "Hawthorne, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$120,000\u2013$170,000/yr",
-   "field": "propulsion",
-   "tags": [
-    "top-secret"
-   ],
-   "posted": "2026-07-28",
-   "url": "https://spacejobs.now/jobs/spacex/electric-propulsion-engineer-mechanical-starshield?utm_source=github&utm_medium=cleared-list"
-  },
-  {
    "company": "Voyager Technologies",
    "title": "Agentic GEOINT Mission Management Lead",
    "location": "El Segundo, CA",
@@ -36180,21 +35870,6 @@
    ],
    "posted": "2026-07-16",
    "url": "https://spacejobs.now/jobs/spacex/harness-engineering-specialist-starshield?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Northrop Grumman",
-   "title": "Program Cost Control Analyst - Level 2 or 3",
-   "location": "Dulles, VA",
-   "states": [
-    "VA"
-   ],
-   "pay": "$75,800\u2013$113,800/yr",
-   "field": "business-programs",
-   "tags": [
-    "top-secret"
-   ],
-   "posted": "2026-07-16",
-   "url": "https://spacejobs.now/jobs/northrop-grumman/program-cost-control-analyst-level-2-or-3?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "SpaceX",
@@ -36646,21 +36321,6 @@
    ],
    "posted": "2026-06-26",
    "url": "https://spacejobs.now/jobs/true-anomaly/senior-propulsion-development-engineer?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Ursa Major",
-   "title": "Development Engineer II, SRM",
-   "location": "Berthoud, Colorado",
-   "states": [
-    "CO"
-   ],
-   "pay": "$90,000\u2013$115,000/yr",
-   "field": "propulsion",
-   "tags": [
-    "secret"
-   ],
-   "posted": "2026-06-26",
-   "url": "https://spacejobs.now/jobs/ursa-major/development-engineer-ii-srm?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Inversion Space",
@@ -37422,6 +37082,21 @@
    "url": "https://spacejobs.now/jobs/k2-space/senior-launch-mission-manager?utm_source=github&utm_medium=cleared-list"
   },
   {
+   "company": "Bluestaq",
+   "title": "Delivery Engineer - Cloud & Automation",
+   "location": "Colorado Springs, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$110,000\u2013$200,000/yr",
+   "field": "ground-software",
+   "tags": [
+    "ts-sci"
+   ],
+   "posted": "2026-05-08",
+   "url": "https://spacejobs.now/jobs/bluestaq/delivery-engineer-cloud-automation?utm_source=github&utm_medium=cleared-list"
+  },
+  {
    "company": "Logos Space",
    "title": "Avionics Design Engineer",
    "location": "Mountain View and 1 more",
@@ -37827,40 +37502,6 @@
   },
   {
    "company": "True Anomaly",
-   "title": "Software Engineer I, Full Stack (New Grad)",
-   "location": "Denver, CO and 1 more",
-   "states": [
-    "CO",
-    "CA"
-   ],
-   "pay": null,
-   "field": "ground-software",
-   "tags": [
-    "entry-level",
-    "ts-sci"
-   ],
-   "posted": "2026-03-27",
-   "url": "https://spacejobs.now/jobs/true-anomaly/software-engineer-i-full-stack-new-grad?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "True Anomaly",
-   "title": "Senior Software Engineer, Full Stack",
-   "location": "Denver, CO and 2 more",
-   "states": [
-    "CO",
-    "CA",
-    "DC"
-   ],
-   "pay": "$180,000\u2013$265,000/yr",
-   "field": "ground-software",
-   "tags": [
-    "ts-sci"
-   ],
-   "posted": "2026-03-27",
-   "url": "https://spacejobs.now/jobs/true-anomaly/senior-software-engineer-full-stack?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "True Anomaly",
    "title": "Staff Software Engineer, Full Stack",
    "location": "Denver, CO and 2 more",
    "states": [
@@ -37892,23 +37533,6 @@
    ],
    "posted": "2026-03-27",
    "url": "https://spacejobs.now/jobs/true-anomaly/staff-software-engineer-elixir?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "True Anomaly",
-   "title": "Senior Software Engineer, Elixir",
-   "location": "Denver, CO and 2 more",
-   "states": [
-    "CO",
-    "CA",
-    "DC"
-   ],
-   "pay": "$180,000\u2013$265,000/yr",
-   "field": "ground-software",
-   "tags": [
-    "ts-sci"
-   ],
-   "posted": "2026-03-26",
-   "url": "https://spacejobs.now/jobs/true-anomaly/senior-software-engineer-elixir?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "True Anomaly",
@@ -38467,21 +38091,6 @@
    ],
    "posted": "2025-10-10",
    "url": "https://spacejobs.now/jobs/inversion-space/staff-special-projects-engineer?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "CesiumAstro",
-   "title": "Director of Business Development, National Security & Intelligence",
-   "location": "Washington, DC",
-   "states": [
-    "DC"
-   ],
-   "pay": "$225,000\u2013$290,000/yr",
-   "field": "business-programs",
-   "tags": [
-    "ts-sci"
-   ],
-   "posted": "2025-10-03",
-   "url": "https://spacejobs.now/jobs/cesiumastro/director-of-business-development-national-security-intelligence?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Anduril",

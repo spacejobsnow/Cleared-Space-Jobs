@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Massachusetts"
-description: "25 open space roles in Massachusetts (L3Harris, Northrop Grumman, Shield AI, Viasat, CACI), that name a security clearance, updated daily."
+description: "25 open space roles in Massachusetts (L3Harris, Shield AI, Northrop Grumman, CACI, RTX), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Massachusetts
 
-**25 open at 7 companies, most at L3Harris, Northrop Grumman, Shield AI, Viasat, CACI. Updated 16 Dec 2026.**
+**25 open at 7 companies, most at L3Harris, Shield AI, Northrop Grumman, CACI, RTX. Updated 17 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/massachusetts?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,6 +13,7 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **L3Harris** | [Lead, Program Finance (Space Systems)](https://spacejobs.now/jobs/l3harris/lead-program-finance-space-systems?utm_source=github&utm_medium=cleared-list) | Wilmington, MA | $105,500–$196,500/yr | Dec 16 |
 | **L3Harris** | [Lead, IPTL Software Engineer (Space Systems) : Sign-on bonus ($30K max)](https://spacejobs.now/jobs/l3harris/lead-iptl-software-engineer-space-systems-sign-on-bonus-30k-max?utm_source=github&utm_medium=cleared-list) | Wilmington, MA |  | Dec 15 |
 | **L3Harris** | [Development Manual Machining Engineering Technician (Space Hardware) 1](https://spacejobs.now/jobs/l3harris/development-manual-machining-engineering-technician-space-hardware-1?utm_source=github&utm_medium=cleared-list) | Wilmington, MA | $62,500–$116,500/yr | Dec 14 |
 | **L3Harris** | [Lead, Optical Engineering](https://spacejobs.now/jobs/l3harris/lead-optical-engineering?utm_source=github&utm_medium=cleared-list) | Fort Wayne, IN and 1 more |  | Dec 12 |
@@ -31,7 +32,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **L3Harris** | [Lead, Systems Engineer (Deputy CSE) - Space Optical Payloads : Sign-on bonus ($30K max)](https://spacejobs.now/jobs/l3harris/lead-systems-engineer-deputy-cse-space-optical-payloads-sign-on-bonus-30k-max?utm_source=github&utm_medium=cleared-list) | Wilmington, MA | $127,500–$236,500/yr | Nov 10 |
 | **CACI** | [Director, Business Development-Space](https://spacejobs.now/jobs/caci/director-business-development-space?utm_source=github&utm_medium=cleared-list) | Danbury, CT and 5 more | $137,400–$302,300/yr | Nov 6 |
 | **Northrop Grumman** | [Engineer Structural - Level 3 - Devens](https://spacejobs.now/jobs/northrop-grumman/engineer-structural-level-3-devens?utm_source=github&utm_medium=cleared-list) | Devens, MA | $114,000–$171,000/yr | Nov 5 |
-| **Northrop Grumman** | [Machinist - Level 3](https://spacejobs.now/jobs/northrop-grumman/machinist-level-3?utm_source=github&utm_medium=cleared-list) | Devens, MA | $61,100–$101,800/yr | Oct 28 |
 | **Viasat** | [Embedded Software Engineer, Early Career](https://spacejobs.now/jobs/viasat/embedded-software-engineer-early-career?utm_source=github&utm_medium=cleared-list) | Marlborough, MA | $95,000–$150,000/yr | Oct 27 |
 | **L3Harris** | [Sr Specialist, Thermal Analyst Mechanical Engineer (Space Systems) : Sign-on bonus ($20K max)](https://spacejobs.now/jobs/l3harris/sr-specialist-thermal-analyst-mechanical-engineer-space-systems-sign-on-bonus-20k-max?utm_source=github&utm_medium=cleared-list) | Wilmington, MA |  | Oct 20 |
 | **Shield AI** | [Chief Engineer, Autonomy — Space Domain (R5150)](https://spacejobs.now/jobs/shield-ai/chief-engineer-autonomy-space-domain-r5150?utm_source=github&utm_medium=cleared-list) | Arlington, VA and 3 more |  | Oct 2 |

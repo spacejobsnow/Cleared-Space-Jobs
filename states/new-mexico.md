@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in New Mexico"
-description: "35 open space roles in New Mexico (Lockheed Martin, Omitron, X-Bow Systems, Space Dynamics Laboratory, Stellar Solutions), that name a security clearance, updated daily."
+description: "34 open space roles in New Mexico (Lockheed Martin, Omitron, Space Dynamics Laboratory, X-Bow Systems, Stellar Solutions), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in New Mexico
 
-**35 open at 10 companies, most at Lockheed Martin, Omitron, X-Bow Systems, Space Dynamics Laboratory, Stellar Solutions. Updated 16 Dec 2026.**
+**34 open at 10 companies, most at Lockheed Martin, Omitron, Space Dynamics Laboratory, X-Bow Systems, Stellar Solutions. Updated 17 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/new-mexico?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -19,7 +19,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Multifunctional Engineering & Science Mgr - L5](https://spacejobs.now/jobs/lockheed-martin/multifunctional-engineering-science-mgr-l5?utm_source=github&utm_medium=cleared-list) | Boulder, CO and 1 more | $129,000–$269,500/yr | Dec 10 |
 | **Rocket Lab** | [Senior Contracts Manager](https://spacejobs.now/jobs/rocket-lab/senior-contracts-manager?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM |  | Dec 3 |
 | **Rocket Lab** | [Principal Contracts Manager](https://spacejobs.now/jobs/rocket-lab/principal-contracts-manager?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM |  | Dec 3 |
-| **Boeing** | [Associate Spacecraft Operations Systems Engineer](https://spacejobs.now/jobs/boeing/associate-spacecraft-operations-systems-engineer?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM | $85,000–$115,000/yr | Dec 2 |
 | **Space Dynamics Laboratory** | [Senior Systems Engineer](https://spacejobs.now/jobs/space-dynamics-laboratory/senior-systems-engineer?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM and 2 more | $157,000–$235,000/yr | Nov 25 |
 | **Omitron** | [Cybersecurity Engineer](https://spacejobs.now/jobs/omitron/cybersecurity-engineer?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM and 1 more |  | Nov 25 |
 | **Omitron** | [Cybersecurity Engineer/Information Assurance (IA) Specialist](https://spacejobs.now/jobs/omitron/cybersecurity-engineer-information-assurance-ia-specialist?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM |  | Nov 25 |
