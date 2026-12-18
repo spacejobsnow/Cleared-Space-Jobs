@@ -5,7 +5,7 @@ description: "23 open space roles in New York (L3Harris, CACI, SpaceX), that nam
 
 # Security clearance space jobs in New York
 
-**23 open at 3 companies, most at L3Harris, CACI, SpaceX. Updated 17 Dec 2026.**
+**23 open at 3 companies, most at L3Harris, CACI, SpaceX. Updated 18 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/new-york?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 

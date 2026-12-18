@@ -5,7 +5,7 @@ description: "761 open Secret clearance roles at US space companies (Lockheed Ma
 
 # Secret clearance space jobs
 
-**761 open at 48 companies, most at Lockheed Martin, Northrop Grumman, L3Harris, Viasat, Voyager Technologies. Updated 17 Dec 2026.**
+**761 open at 48 companies, most at Lockheed Martin, Northrop Grumman, L3Harris, Viasat, Voyager Technologies. Updated 18 Dec 2026.**
 
 Roles whose posting names a Secret clearance. The same list with pay and filters: [Secret clearance space jobs on SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/secret?utm_source=github&utm_medium=cleared-list).
 

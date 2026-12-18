@@ -1,11 +1,11 @@
 ---
 title: "Cleared manufacturing jobs in space"
-description: "126 open manufacturing roles at US space companies (Lockheed Martin, L3Harris, Northrop Grumman, Millennium Space Systems, Inversion Space), that name a security clearance, updated daily."
+description: "126 open manufacturing roles at US space companies (Lockheed Martin, L3Harris, Northrop Grumman, Inversion Space, Millennium Space Systems), that name a security clearance, updated daily."
 ---
 
 # Cleared manufacturing jobs in space
 
-**126 open at 19 companies, most at Lockheed Martin, L3Harris, Northrop Grumman, Millennium Space Systems, Inversion Space. Updated 17 Dec 2026.**
+**126 open at 19 companies, most at Lockheed Martin, L3Harris, Northrop Grumman, Inversion Space, Millennium Space Systems. Updated 18 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/manufacturing?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 

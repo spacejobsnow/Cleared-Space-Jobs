@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Pennsylvania"
-description: "121 open space roles in Pennsylvania (Lockheed Martin, Voyager Technologies, CACI, RTX, General Dynamics Mission Systems), that name a security clearance, updated daily."
+description: "121 open space roles in Pennsylvania (Lockheed Martin, Voyager Technologies, CACI, General Dynamics Mission Systems, RTX), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Pennsylvania
 
-**121 open at 5 companies, most at Lockheed Martin, Voyager Technologies, CACI, RTX, General Dynamics Mission Systems. Updated 17 Dec 2026.**
+**121 open at 5 companies, most at Lockheed Martin, Voyager Technologies, CACI, General Dynamics Mission Systems, RTX. Updated 18 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/pennsylvania?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 

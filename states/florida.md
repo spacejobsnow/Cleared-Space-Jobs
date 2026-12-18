@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Florida"
-description: "141 open space roles in Florida (L3Harris, Lockheed Martin, Airbus U.S. Space & Defense, CACI, Northrop Grumman), that name a security clearance, updated daily."
+description: "141 open space roles in Florida (L3Harris, Lockheed Martin, Airbus U.S. Space & Defense, CACI, United Launch Alliance), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Florida
 
-**141 open at 13 companies, most at L3Harris, Lockheed Martin, Airbus U.S. Space & Defense, CACI, Northrop Grumman. Updated 17 Dec 2026.**
+**141 open at 13 companies, most at L3Harris, Lockheed Martin, Airbus U.S. Space & Defense, CACI, United Launch Alliance. Updated 18 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/florida?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
