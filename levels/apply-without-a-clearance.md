@@ -5,7 +5,7 @@ description: "519 open apply-without-a-clearance roles at US space companies (Lo
 
 # Apply-without-a-clearance space jobs
 
-**519 open at 41 companies, most at Lockheed Martin, L3Harris, Inversion Space, Northrop Grumman, Amazon Leo. Updated 18 Dec 2026.**
+**519 open at 41 companies, most at Lockheed Martin, L3Harris, Inversion Space, Northrop Grumman, Amazon Leo. Updated 19 Dec 2026.**
 
 Cleared roles whose posting asks only that you can obtain the clearance and names no active one: the employer starts the investigation after it hires you (US citizenship still required). The same list with pay and filters: [apply-without-a-clearance space jobs on SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/apply-without-a-clearance?utm_source=github&utm_medium=cleared-list).
 
