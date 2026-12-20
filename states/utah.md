@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Utah"
-description: "73 open space roles in Utah (Northrop Grumman, L3Harris, Space Dynamics Laboratory, Lockheed Martin, ASRC Federal), that name a security clearance, updated daily."
+description: "74 open space roles in Utah (Northrop Grumman, L3Harris, Lockheed Martin, Space Dynamics Laboratory, ASRC Federal), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Utah
 
-**73 open at 5 companies, most at Northrop Grumman, L3Harris, Space Dynamics Laboratory, Lockheed Martin, ASRC Federal. Updated 19 Dec 2026.**
+**74 open at 5 companies, most at Northrop Grumman, L3Harris, Lockheed Martin, Space Dynamics Laboratory, ASRC Federal. Updated 20 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/utah?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,8 +13,11 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Lockheed Martin** | [Systems Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 9 more | $85,300–$198,000/yr | Dec 17 |
+| **Northrop Grumman** | [Principal Adhesives and Coatings Research Scientist - 3](https://spacejobs.now/jobs/northrop-grumman/principal-adhesives-and-coatings-research-scientist-3?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $101,500–$152,500/yr | Dec 17 |
 | **Northrop Grumman** | [Principal Material Requirements Analyst](https://spacejobs.now/jobs/northrop-grumman/principal-material-requirements-analyst?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $59,600–$89,400/yr | Dec 16 |
-| **Northrop Grumman** | [Supply Chain Subcontract Specialist - Level 3](https://spacejobs.now/jobs/northrop-grumman/supply-chain-subcontract-specialist-level-3?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $84,000–$133,000/yr | Dec 16 |
+| **Lockheed Martin** | [Systems Engineer, Staff](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-staff?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 3 more | $104,900–$219,100/yr | Dec 15 |
+| **Northrop Grumman** | [Contracts Administrator - Level 2 or 3](https://spacejobs.now/jobs/northrop-grumman/contracts-administrator-level-2-or-3?utm_source=github&utm_medium=cleared-list) | Chandler, AZ and 3 more | $67,500–$117,000/yr | Dec 15 |
 | **Northrop Grumman** | [Principal/Sr. Principal LSS Electrical Design Engineer - 20789](https://spacejobs.now/jobs/northrop-grumman/principal-sr-principal-lss-electrical-design-engineer-20789?utm_source=github&utm_medium=cleared-list) | Roy, UT | $101,500–$152,500/yr | Dec 15 |
 | **Northrop Grumman** | [Engineer Propulsion Manufacturing](https://spacejobs.now/jobs/northrop-grumman/engineer-propulsion-manufacturing?utm_source=github&utm_medium=cleared-list) | Magna, UT | $81,500–$122,000/yr | Dec 15 |
 | **Northrop Grumman** | [Supply Chain Technical Coordinator 3 (Night Shift - Rotating Shift)](https://spacejobs.now/jobs/northrop-grumman/supply-chain-technical-coordinator-3-night-shift-rotating-shift?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $49,900–$83,100/yr | Dec 15 |
@@ -41,13 +44,12 @@ US roles whose posting names a security clearance, read each night from each com
 | **L3Harris** | [Lead, Systems Engineer](https://spacejobs.now/jobs/l3harris/lead-systems-engineer?utm_source=github&utm_medium=cleared-list) | Salt Lake City, UT |  | Dec 7 |
 | **L3Harris** | [Specialist, Systems Engineer](https://spacejobs.now/jobs/l3harris/specialist-systems-engineer?utm_source=github&utm_medium=cleared-list) | Salt Lake City, UT and 1 more |  | Dec 7 |
 | **Northrop Grumman** | [Program Manager 3 - Strategic Programs](https://spacejobs.now/jobs/northrop-grumman/program-manager-3-strategic-programs?utm_source=github&utm_medium=cleared-list) | Magna, UT and 1 more | $172,500–$259,000/yr | Dec 3 |
-| **Northrop Grumman** | [Principal Adhesives and Coatings Research Scientist - 3](https://spacejobs.now/jobs/northrop-grumman/principal-adhesives-and-coatings-research-scientist-3?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $101,500–$152,500/yr | Dec 3 |
 | **Northrop Grumman** | [Design Engineer - 2](https://spacejobs.now/jobs/northrop-grumman/design-engineer-2?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $74,000–$111,000/yr | Dec 2 |
 | **L3Harris** | [Lead, Program Management](https://spacejobs.now/jobs/l3harris/lead-program-management?utm_source=github&utm_medium=cleared-list) | Salt Lake City, UT |  | Dec 2 |
-| **Northrop Grumman** | [Staff Systems Engineer - 5](https://spacejobs.now/jobs/northrop-grumman/staff-systems-engineer-5?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $158,500–$237,500/yr | Dec 1 |
 | **Northrop Grumman** | [Industrial Security Manager - Level 3](https://spacejobs.now/jobs/northrop-grumman/industrial-security-manager-level-3?utm_source=github&utm_medium=cleared-list) | Chandler, AZ and 1 more | $142,500–$214,000/yr | Dec 1 |
 | **Northrop Grumman** | [Journeyman Electrician](https://spacejobs.now/jobs/northrop-grumman/journeyman-electrician?utm_source=github&utm_medium=cleared-list) | Magna, UT |  | Dec 1 |
 | **Northrop Grumman** | [Sentinel Principal Software Quality Engineer - 17881 & 17883](https://spacejobs.now/jobs/northrop-grumman/sentinel-principal-software-quality-engineer-17881-17883?utm_source=github&utm_medium=cleared-list) | Roy, UT | $89,400–$134,200/yr | Dec 1 |
+| **Northrop Grumman** | [Staff Systems Engineer - 5](https://spacejobs.now/jobs/northrop-grumman/staff-systems-engineer-5?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $158,500–$237,500/yr | Dec 1 |
 | **L3Harris** | [Specialist, Network Systems Engineering 1](https://spacejobs.now/jobs/l3harris/specialist-network-systems-engineering-1?utm_source=github&utm_medium=cleared-list) | Salt Lake City, UT |  | Dec 1 |
 | **Northrop Grumman** | [Sr. Principal/Principal Controls Engineer - Level 3 or 4](https://spacejobs.now/jobs/northrop-grumman/sr-principal-principal-controls-engineer-level-3-or-4?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $110,700–$135,000/yr | Nov 30 |
 | **Space Dynamics Laboratory** | [Senior Systems Engineer](https://spacejobs.now/jobs/space-dynamics-laboratory/senior-systems-engineer?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM and 2 more | $157,000–$235,000/yr | Nov 25 |
@@ -69,7 +71,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [Staff Electrical Engineer -18522](https://spacejobs.now/jobs/northrop-grumman/staff-electrical-engineer-18522?utm_source=github&utm_medium=cleared-list) | Roy, UT | $152,900–$229,300/yr | Oct 22 |
 | **Northrop Grumman** | [(Skillbridge) Dimensional Calibration Technician 2](https://spacejobs.now/jobs/northrop-grumman/skillbridge-dimensional-calibration-technician-2?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $48,400–$80,600/yr | Oct 22 |
 | **Northrop Grumman** | [Staff PLM Systems Architect - 19785*](https://spacejobs.now/jobs/northrop-grumman/staff-plm-systems-architect-19785?utm_source=github&utm_medium=cleared-list) | Roy, UT | $139,000–$208,600/yr | Oct 22 |
-| **Space Dynamics Laboratory** | [Mechanical Engineer](https://spacejobs.now/jobs/space-dynamics-laboratory/mechanical-engineer?utm_source=github&utm_medium=cleared-list) | North Logan, UT | $88,000–$180,000/yr | Oct 21 |
 | **Northrop Grumman** | [Structural Engineers / Design Engineers – 2 / 3](https://spacejobs.now/jobs/northrop-grumman/structural-engineers-design-engineers-2-3?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $79,300–$118,900/yr | Oct 21 |
 | **Northrop Grumman** | [Structural Engineers / Design Engineers - 4](https://spacejobs.now/jobs/northrop-grumman/structural-engineers-design-engineers-4?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $122,800–$184,200/yr | Oct 21 |
 | **Northrop Grumman** | [Propulsion Engineers / Design Engineer – 2 / 3](https://spacejobs.now/jobs/northrop-grumman/propulsion-engineers-design-engineer-2-3?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $79,300–$118,900/yr | Oct 21 |

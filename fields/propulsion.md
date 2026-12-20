@@ -1,11 +1,11 @@
 ---
 title: "Cleared propulsion jobs in space"
-description: "40 open propulsion roles at US space companies (True Anomaly, Northrop Grumman, Ursa Major, L3Harris, Voyager Technologies), that name a security clearance, updated daily."
+description: "39 open propulsion roles at US space companies (True Anomaly, L3Harris, Northrop Grumman, Ursa Major, Voyager Technologies), that name a security clearance, updated daily."
 ---
 
 # Cleared propulsion jobs in space
 
-**40 open at 16 companies, most at True Anomaly, Northrop Grumman, Ursa Major, L3Harris, Voyager Technologies. Updated 19 Dec 2026.**
+**39 open at 15 companies, most at True Anomaly, L3Harris, Northrop Grumman, Ursa Major, Voyager Technologies. Updated 20 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/propulsion?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,6 +13,7 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **L3Harris** | [Specialist , Project Engineering](https://spacejobs.now/jobs/l3harris/specialist-project-engineering?utm_source=github&utm_medium=cleared-list) | Huntsville, AL |  | Dec 19 |
 | **SpaceX** | [Electric Propulsion Engineer, Mechanical (Starshield)](https://spacejobs.now/jobs/spacex/electric-propulsion-engineer-mechanical-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $115,000–$170,000/yr | Dec 16 |
 | **Northrop Grumman** | [Propulsion Mechanical Engineer - Level 2 - Northern Virginia](https://spacejobs.now/jobs/northrop-grumman/propulsion-mechanical-engineer-level-2-northern-virginia?utm_source=github&utm_medium=cleared-list) | Dulles, VA and 1 more | $94,000–$141,500/yr | Dec 14 |
 | **Northrop Grumman** | [Principal Engineer Propulsion](https://spacejobs.now/jobs/northrop-grumman/principal-engineer-propulsion?utm_source=github&utm_medium=cleared-list) | WV | $101,500–$152,500/yr | Dec 10 |
@@ -29,13 +30,11 @@ US roles whose posting names a security clearance, read each night from each com
 | **SpaceWorks Enterprises** | [Senior Propulsion Engineer](https://spacejobs.now/jobs/spaceworks/senior-propulsion-engineer?utm_source=github&utm_medium=cleared-list) | Atlanta, GA | $120/hr | Nov 23 |
 | **L3Harris** | [Specialist, Mechanical Engineer](https://spacejobs.now/jobs/l3harris/specialist-mechanical-engineer?utm_source=github&utm_medium=cleared-list) | Huntsville, AL |  | Nov 16 |
 | **Ursa Major** | [Senior Conceptual Design Engineer, Solid Rocket Motors](https://spacejobs.now/jobs/ursa-major/senior-conceptual-design-engineer-solid-rocket-motors?utm_source=github&utm_medium=cleared-list) | Berthoud, Colorado | $105,840–$132,300/yr | Nov 12 |
-| **Ursa Major** | [Senior Development Engineer, SRM](https://spacejobs.now/jobs/ursa-major/senior-development-engineer-srm?utm_source=github&utm_medium=cleared-list) | Berthoud, Colorado | $115,000–$145,000/yr | Nov 6 |
 | **Voyager Technologies** | [Senior Propulsion Test Engineer](https://spacejobs.now/jobs/voyager/senior-propulsion-test-engineer?utm_source=github&utm_medium=cleared-list) | Pueblo, CO | $102,000–$128,000/yr | Oct 30 |
 | **Voyager Technologies** | [Principal Propulsion Test Engineer](https://spacejobs.now/jobs/voyager/principal-propulsion-test-engineer?utm_source=github&utm_medium=cleared-list) | Pueblo, CO | $128,000–$160,000/yr | Oct 30 |
 | **United Launch Alliance** | [Propulsions Design Engineer 4](https://spacejobs.now/jobs/united-launch-alliance/propulsions-design-engineer-4?utm_source=github&utm_medium=cleared-list) | Centennial, CO | $126,765–$211,275/yr | Oct 30 |
 | **Northrop Grumman** | [Staff Propulsion Engineer - Spacecraft Propulsion Subsystem](https://spacejobs.now/jobs/northrop-grumman/staff-propulsion-engineer-spacecraft-propulsion-subsystem?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $177,000–$265,600/yr | Oct 30 |
 | **Turion Space** | [Senior Propulsion Engineer, Cryogenic & Chemical Systems](https://spacejobs.now/jobs/turion-space/senior-propulsion-engineer-cryogenic-chemical-systems?utm_source=github&utm_medium=cleared-list) | Irvine, CA |  | Oct 29 |
-| **Lockheed Martin** | [Propulsion Engineering Mgr - L5](https://spacejobs.now/jobs/lockheed-martin/propulsion-engineering-mgr-l5?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $145,100–$269,500/yr | Oct 29 |
 | **Rocket Lab** | [Senior Spacecraft Propulsion Systems Engineer II - Secret Clearance](https://spacejobs.now/jobs/rocket-lab/senior-spacecraft-propulsion-systems-engineer-ii-secret-clearance?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $132,000–$220,000/yr | Oct 29 |
 | **Rocket Lab** | [Senior Spacecraft Propulsion Systems Engineer I - Secret Clearance](https://spacejobs.now/jobs/rocket-lab/senior-spacecraft-propulsion-systems-engineer-i-secret-clearance?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $115,200–$172,800/yr | Oct 28 |
 | **Northrop Grumman** | [Propulsion Engineers / Design Engineer – 2 / 3](https://spacejobs.now/jobs/northrop-grumman/propulsion-engineers-design-engineer-2-3?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $79,300–$118,900/yr | Oct 21 |
@@ -47,9 +46,9 @@ US roles whose posting names a security clearance, read each night from each com
 | **True Anomaly** | [Senior Propulsion Engineer, Design (Combustion Devices)](https://spacejobs.now/jobs/true-anomaly/senior-propulsion-engineer-design-combustion-devices?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $165,000/yr | Oct 5 |
 | **True Anomaly** | [Engineering Manager, Propulsion Vehicle Subsystem](https://spacejobs.now/jobs/true-anomaly/engineering-manager-propulsion-vehicle-subsystem?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $165,000/yr | Sep 30 |
 | **Vaya Space** | [Laboratory Lead: Propellant Chemistry](https://spacejobs.now/jobs/vaya-space/laboratory-lead-propellant-chemistry?utm_source=github&utm_medium=cleared-list) | Cocoa, Florida |  | Sep 11 |
-| **Lockheed Martin** | [Solid Propulsion Subject Matter Expert (sign-on bonus eligible)](https://spacejobs.now/jobs/lockheed-martin/solid-propulsion-subject-matter-expert-sign-on-bonus-eligible?utm_source=github&utm_medium=cleared-list) | Highlands Ranch, CO | $178,500–$331,500/yr | Sep 2 |
 | **True Anomaly** | [Engineering Manager, Propulsion Development and Test](https://spacejobs.now/jobs/true-anomaly/engineering-manager-propulsion-development-and-test?utm_source=github&utm_medium=cleared-list) | Denver, CO | $140,000/yr | Aug 20 |
 | **Ursa Major** | [Senior Ballistics Analyst](https://spacejobs.now/jobs/ursa-major/senior-ballistics-analyst?utm_source=github&utm_medium=cleared-list) | Berthoud, Colorado | $107,000–$134,000/yr | Aug 18 |
 | **True Anomaly** | [Propulsion Development Engineer II](https://spacejobs.now/jobs/true-anomaly/propulsion-development-engineer-ii?utm_source=github&utm_medium=cleared-list) | Denver, CO | $100,000/yr | Jun 26 |
 | **True Anomaly** | [Senior Propulsion Development Engineer](https://spacejobs.now/jobs/true-anomaly/senior-propulsion-development-engineer?utm_source=github&utm_medium=cleared-list) | Denver, CO | $165,000/yr | Jun 26 |
+| **Ursa Major** | [Development Engineer II, Solid Rocket Motors](https://spacejobs.now/jobs/ursa-major/development-engineer-ii-solid-rocket-motors?utm_source=github&utm_medium=cleared-list) | Berthoud, Colorado | $90,000–$115,000/yr | Jun 26 |
 | **Anduril** | [Senior Propulsion Engineer, Space](https://spacejobs.now/jobs/anduril/senior-propulsion-engineer-space?utm_source=github&utm_medium=cleared-list) | Costa Mesa, California | $167,000–$222,000/yr | Mar 23 |

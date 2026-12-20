@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Washington"
-description: "25 open space roles in Washington (SpaceX, Lockheed Martin, Apex, Kymeta, Amazon Leo), that name a security clearance, updated daily."
+description: "29 open space roles in Washington (SpaceX, Lockheed Martin, Apex, Kapta Space, Kymeta), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Washington
 
-**25 open at 7 companies, most at SpaceX, Lockheed Martin, Apex, Kymeta, Amazon Leo. Updated 19 Dec 2026.**
+**29 open at 7 companies, most at SpaceX, Lockheed Martin, Apex, Kapta Space, Kymeta. Updated 20 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/washington?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,6 +13,10 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Lockheed Martin** | [Project Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/project-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL and 16 more |  | Dec 16 |
+| **Lockheed Martin** | [Missile Electronic Tech Asc](https://spacejobs.now/jobs/lockheed-martin/missile-electronic-tech-asc?utm_source=github&utm_medium=cleared-list) | Silverdale, WA | $35.92–$49.35/hr | Dec 16 |
+| **Lockheed Martin** | [Project Management & Planning Operations Rep - E2](https://spacejobs.now/jobs/lockheed-martin/project-management-planning-operations-rep-e2?utm_source=github&utm_medium=cleared-list) | Silverdale, WA | $79,300–$147,300/yr | Dec 15 |
+| **Lockheed Martin** | [Warehouse and Equipment Maintenance Sr Manager](https://spacejobs.now/jobs/lockheed-martin/warehouse-and-equipment-maintenance-sr-manager?utm_source=github&utm_medium=cleared-list) | Silverdale, WA | $151,800–$281,800/yr | Dec 15 |
 | **Amazon Leo** | [Systems Development Engineer, Amazon Leo Government](https://spacejobs.now/jobs/amazon-leo/systems-development-engineer-amazon-leo-government?utm_source=github&utm_medium=cleared-list) | Bellevue, Washington | $99,100–$160,000/yr | Dec 14 |
 | **Boeing** | [Senior Systems Engineer/ Spacecraft Systems Architect](https://spacejobs.now/jobs/boeing/senior-systems-engineer-spacecraft-systems-architect?utm_source=github&utm_medium=cleared-list) | Kent, WA | $176,800–$239,200/yr | Dec 10 |
 | **Lockheed Martin** | [Missile Mechanic Apprentice](https://spacejobs.now/jobs/lockheed-martin/missile-mechanic-apprentice?utm_source=github&utm_medium=cleared-list) | Silverdale, WA | $27.07–$43/hr | Dec 7 |
