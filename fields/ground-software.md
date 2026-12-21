@@ -1,11 +1,11 @@
 ---
 title: "Cleared software and it jobs in space"
-description: "438 open software and it roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, True Anomaly, L3Harris), that name a security clearance, updated daily."
+description: "440 open software and it roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, True Anomaly, L3Harris), that name a security clearance, updated daily."
 ---
 
 # Cleared software and it jobs in space
 
-**438 open at 52 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, True Anomaly, L3Harris. Updated 20 Dec 2026.**
+**440 open at 51 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, True Anomaly, L3Harris. Updated 21 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/ground-software?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -77,7 +77,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **SpaceX** | [Sr. Software Engineer (Starshield SI)](https://spacejobs.now/jobs/spacex/sr-software-engineer-starshield-si?utm_source=github&utm_medium=cleared-list) | Washington, DC | $165,000–$265,000/yr | Dec 10 |
 | **SpaceX** | [Software Engineer, C++ - Top Secret Clearance](https://spacejobs.now/jobs/spacex/software-engineer-c-top-secret-clearance?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $125,000–$160,000/yr | Dec 10 |
 | **Viasat** | [Network & Systems Engineer](https://spacejobs.now/jobs/viasat/network-systems-engineer?utm_source=github&utm_medium=cleared-list) | RI) and 1 more | $121,000–$191,000/yr | Dec 10 |
-| **Aerodyne Industries** | [System Administrator (MDX000121) (A)](https://spacejobs.now/jobs/aerodyne-industries/system-administrator-mdx000121-a?utm_source=github&utm_medium=cleared-list) | Lompoc, CA | $120,000–$130,000/yr | Dec 10 |
 | **ASRC Federal** | [Senior GUI Software Engineer – X Windows/Motif, SL-GMS, Fortran](https://spacejobs.now/jobs/asrc-federal/senior-gui-software-engineer-x-windows-motif-sl-gms-fortran?utm_source=github&utm_medium=cleared-list) | Aberdeen Proving Ground, MD |  | Dec 10 |
 | **True Anomaly** | [VP, Information Security](https://spacejobs.now/jobs/true-anomaly/vp-information-security?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $290,000–$440,000/yr | Dec 10 |
 | **Omitron** | [SOLACE - Junior Software Test Engineer](https://spacejobs.now/jobs/omitron/solace-junior-software-test-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $90,000–$120,000/yr | Dec 10 |
@@ -106,6 +105,8 @@ US roles whose posting names a security clearance, read each night from each com
 | **L3Harris** | [Senior Specialist, Software Engineering (Colorado Springs, CO - TS/SCI Clearance)](https://spacejobs.now/jobs/l3harris/senior-specialist-software-engineering-colorado-springs-co-ts-sci-clearance?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $97,000–$180,000/yr | Dec 7 |
 | **L3Harris** | [Specialist, Cyber Infrastructure Systems Engineer](https://spacejobs.now/jobs/l3harris/specialist-cyber-infrastructure-systems-engineer?utm_source=github&utm_medium=cleared-list) | Melbourne, FL |  | Dec 7 |
 | **Loft Federal** | [Cloud Infrastructure Engineer](https://spacejobs.now/jobs/loft-federal/cloud-infrastructure-engineer?utm_source=github&utm_medium=cleared-list) | Arvada, Colorado | $120,000–$185,000/yr | Dec 6 |
+| **Millennium Space Systems** | [IT Systems Engineer](https://spacejobs.now/jobs/millennium-space-systems/it-systems-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $146,200–$215,000/yr | Dec 6 |
+| **Millennium Space Systems** | [Teamcenter Administrator](https://spacejobs.now/jobs/millennium-space-systems/teamcenter-administrator?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $165,750–$243,750/yr | Dec 6 |
 | **K2 Space** | [Senior Site Reliability Engineer, Classified Systems](https://spacejobs.now/jobs/k2-space/senior-site-reliability-engineer-classified-systems?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $170,000–$290,000/yr | Dec 4 |
 | **K2 Space** | [Senior Systems Administrator, Classified Systems](https://spacejobs.now/jobs/k2-space/senior-systems-administrator-classified-systems?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $150,000–$225,000/yr | Dec 4 |
 | **Loft Federal** | [IT Systems Administrator](https://spacejobs.now/jobs/loft-federal/it-systems-administrator?utm_source=github&utm_medium=cleared-list) | Arvada, Colorado | $115,000–$145,000/yr | Dec 4 |
@@ -136,6 +137,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Systems Administration - E2](https://spacejobs.now/jobs/lockheed-martin/systems-administration-e2?utm_source=github&utm_medium=cleared-list) | Springfield, VA | $79,300–$147,300/yr | Nov 30 |
 | **SpaceX** | [Forward Deployed Engineer - Public Sector](https://spacejobs.now/jobs/spacex/forward-deployed-engineer-public-sector?utm_source=github&utm_medium=cleared-list) | Washington, DC | $235,000–$320,000/yr | Nov 30 |
 | **Space Dynamics Laboratory** | [Information Systems Engineer](https://spacejobs.now/jobs/space-dynamics-laboratory/information-systems-engineer?utm_source=github&utm_medium=cleared-list) | Stafford, VA | $102,000–$180,000/yr | Nov 30 |
+| **Millennium Space Systems** | [Ground Systems Engineer](https://spacejobs.now/jobs/millennium-space-systems/ground-systems-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $118,500–$177,000/yr | Nov 30 |
 | **Boeing** | [Mid-Level, Lead or Senior Satellite Systems Ground Systems Engineer](https://spacejobs.now/jobs/boeing/mid-level-lead-or-senior-satellite-systems-ground-systems-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $119,850–$162,150/yr | Nov 30 |
 | **Viasat** | [DevSecOps Lead](https://spacejobs.now/jobs/viasat/devsecops-lead?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $168,000–$265,000/yr | Nov 26 |
 | **Lockheed Martin** | [Multi Functional Info Systems Analyst Sr - E3](https://spacejobs.now/jobs/lockheed-martin/multi-functional-info-systems-analyst-sr-e3?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $85,300–$158,300/yr | Nov 25 |

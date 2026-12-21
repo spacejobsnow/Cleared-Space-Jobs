@@ -1,11 +1,11 @@
 ---
 title: "Apply-without-a-clearance space jobs"
-description: "546 open apply-without-a-clearance roles at US space companies (Lockheed Martin, L3Harris, Inversion Space, Northrop Grumman, Amazon Leo), updated daily."
+description: "553 open apply-without-a-clearance roles at US space companies (Lockheed Martin, L3Harris, Inversion Space, Northrop Grumman, Amazon Leo), updated daily."
 ---
 
 # Apply-without-a-clearance space jobs
 
-**546 open at 42 companies, most at Lockheed Martin, L3Harris, Inversion Space, Northrop Grumman, Amazon Leo. Updated 20 Dec 2026.**
+**553 open at 43 companies, most at Lockheed Martin, L3Harris, Inversion Space, Northrop Grumman, Amazon Leo. Updated 21 Dec 2026.**
 
 Cleared roles whose posting asks only that you can obtain the clearance and names no active one: the employer starts the investigation after it hires you (US citizenship still required). The same list with pay and filters: [apply-without-a-clearance space jobs on SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/apply-without-a-clearance?utm_source=github&utm_medium=cleared-list).
 
@@ -36,6 +36,8 @@ Cleared roles whose posting asks only that you can obtain the clearance and name
 | **US Space Force** | [Firefighter (Hazardous Materials Technician/Basic Life SUPT)](https://spacejobs.now/jobs/us-space-force/firefighter-hazardous-materials-technician-basic-life-supt?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $56,262–$73,142/yr | Dec 17 |
 | **Lockheed Martin** | [Mechanical Engineer Lead](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-lead?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $104,900–$194,700/yr | Dec 17 |
 | **Lockheed Martin** | [Inspector - Final Assembly - N1](https://spacejobs.now/jobs/lockheed-martin/inspector-final-assembly-n1?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $41,900–$77,700/yr | Dec 17 |
+| **Lockheed Martin** | [Technician Spec - N3](https://spacejobs.now/jobs/lockheed-martin/technician-spec-n3?utm_source=github&utm_medium=cleared-list) | Courtland, AL and 4 more |  | Dec 17 |
+| **Lockheed Martin** | [Technician Sr - N2](https://spacejobs.now/jobs/lockheed-martin/technician-sr-n2?utm_source=github&utm_medium=cleared-list) | Courtland, AL and 1 more | $41,900–$87,500/yr | Dec 17 |
 | **Omitron** | [Senior Network Engineer](https://spacejobs.now/jobs/omitron/senior-network-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $165,000–$195,000/yr | Dec 17 |
 | **Northrop Grumman** | [Flight Software Engineer - Level 3/4 (AHT)](https://spacejobs.now/jobs/northrop-grumman/flight-software-engineer-level-3-4-aht?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $118,000–$176,500/yr | Dec 17 |
 | **Millennium Space Systems** | [Autonomy Engineering Manager](https://spacejobs.now/jobs/millennium-space-systems/autonomy-engineering-manager?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $151,300–$222,500/yr | Dec 17 |
@@ -99,7 +101,6 @@ Cleared roles whose posting asks only that you can obtain the clearance and name
 | **Space Dynamics Laboratory** | [Mission Engineer - Spectrum Management & RF Coordination](https://spacejobs.now/jobs/space-dynamics-laboratory/mission-engineer-spectrum-management-rf-coordination?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM and 3 more | $123,000–$200,000/yr | Dec 12 |
 | **L3Harris** | [Lead, Ground System Integration and Test Engineering](https://spacejobs.now/jobs/l3harris/lead-ground-system-integration-and-test-engineering?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 12 |
 | **L3Harris** | [Scientist, Systems Engineering (Detection Algorithm Development)](https://spacejobs.now/jobs/l3harris/scientist-systems-engineering-detection-algorithm-development?utm_source=github&utm_medium=cleared-list) | Fort Wayne, IN |  | Dec 12 |
-| **Lockheed Martin** | [Solar Array Integrated Product Team Lead](https://spacejobs.now/jobs/lockheed-martin/solar-array-integrated-product-team-lead?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA | $185,400–$344,400/yr | Dec 11 |
 | **Lockheed Martin** | [Inspector - Final Assembly Sr - N2](https://spacejobs.now/jobs/lockheed-martin/inspector-final-assembly-sr-n2?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $48,200–$89,400/yr | Dec 11 |
 | **Lockheed Martin** | [Facility Design Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/facility-design-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $85,300–$158,300/yr | Dec 11 |
 | **Lockheed Martin** | [Electronics Engineer Sr](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-sr?utm_source=github&utm_medium=cleared-list) | Severn, MD and 1 more | $85,300–$178,100/yr | Dec 11 |
@@ -161,8 +162,12 @@ Cleared roles whose posting asks only that you can obtain the clearance and name
 | **L3Harris** | [Composite Technician B - Weekend Day Shift](https://spacejobs.now/jobs/l3harris/composite-technician-b-weekend-day-shift?utm_source=github&utm_medium=cleared-list) | Huntsville, AL |  | Dec 7 |
 | **L3Harris** | [Senior Automation Engineer](https://spacejobs.now/jobs/l3harris/senior-automation-engineer?utm_source=github&utm_medium=cleared-list) | Orange, VA |  | Dec 7 |
 | **Amazon Leo** | [Senior Structural Engineer, ALG](https://spacejobs.now/jobs/amazon-leo/senior-structural-engineer-alg?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $137,300–$185,700/yr | Dec 7 |
+| **Millennium Space Systems** | [IT Systems Engineer](https://spacejobs.now/jobs/millennium-space-systems/it-systems-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $146,200–$215,000/yr | Dec 6 |
+| **Millennium Space Systems** | [Teamcenter Administrator](https://spacejobs.now/jobs/millennium-space-systems/teamcenter-administrator?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $165,750–$243,750/yr | Dec 6 |
+| **Millennium Space Systems** | [Global Trade Controls Specialist](https://spacejobs.now/jobs/millennium-space-systems/global-trade-controls-specialist?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $79,900–$117,500/yr | Dec 6 |
 | **Millennium Space Systems** | [Integrated Product Team (IPT) Lead - Avionics](https://spacejobs.now/jobs/millennium-space-systems/integrated-product-team-ipt-lead-avionics?utm_source=github&utm_medium=cleared-list) | El Segundo, CA |  | Dec 6 |
 | **Millennium Space Systems** | [Manufacturing Engineering Manager - Harness](https://spacejobs.now/jobs/millennium-space-systems/manufacturing-engineering-manager-harness?utm_source=github&utm_medium=cleared-list) | El Segundo, CA |  | Dec 6 |
+| **Millennium Space Systems** | [Material Planner](https://spacejobs.now/jobs/millennium-space-systems/material-planner?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $75,650–$111,250/yr | Dec 6 |
 | **Millennium Space Systems** | [Procurement Agent](https://spacejobs.now/jobs/millennium-space-systems/procurement-agent?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $94,350–$138,750/yr | Dec 6 |
 | **L3Harris** | [Sr. Associate, Integration & Test Engineer](https://spacejobs.now/jobs/l3harris/sr-associate-integration-test-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $67,000–$124,000/yr | Dec 5 |
 | **L3Harris** | [Sr. Specialist, Integration & Test Engineer](https://spacejobs.now/jobs/l3harris/sr-specialist-integration-test-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $88,500–$164,500/yr | Dec 5 |
@@ -172,8 +177,8 @@ Cleared roles whose posting asks only that you can obtain the clearance and name
 | **Loft Federal** | [IT Systems Administrator](https://spacejobs.now/jobs/loft-federal/it-systems-administrator?utm_source=github&utm_medium=cleared-list) | Arvada, Colorado | $115,000–$145,000/yr | Dec 4 |
 | **ASRC Federal** | [Senior Propulsion Test Engineer (supporting the Air Force Research Lab)](https://spacejobs.now/jobs/asrc-federal/senior-propulsion-test-engineer-supporting-the-air-force-research-lab?utm_source=github&utm_medium=cleared-list) | Edwards Air Force Base, CA |  | Dec 4 |
 | **Viasat** | [Machine Learning Engineer](https://spacejobs.now/jobs/viasat/machine-learning-engineer?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $117,000–$185,000/yr | Dec 4 |
-| **L3Harris** | [Specialist, Integration and Test Engineer](https://spacejobs.now/jobs/l3harris/specialist-integration-and-test-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $76,500–$142,500/yr | Dec 4 |
 | **L3Harris** | [Sr. Associate, Mechanical Design Engineer](https://spacejobs.now/jobs/l3harris/sr-associate-mechanical-design-engineer?utm_source=github&utm_medium=cleared-list) | West Palm Beach, FL |  | Dec 4 |
+| **L3Harris** | [Specialist, Integration and Test Engineer](https://spacejobs.now/jobs/l3harris/specialist-integration-and-test-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $76,500–$142,500/yr | Dec 4 |
 | **Lockheed Martin** | [Guidance, Navigation & Control Engineering Manager](https://spacejobs.now/jobs/lockheed-martin/guidance-navigation-control-engineering-manager?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $166,900–$309,900/yr | Dec 3 |
 | **Lockheed Martin** | [Radiographer](https://spacejobs.now/jobs/lockheed-martin/radiographer?utm_source=github&utm_medium=cleared-list) | Kings Bay Base, GA | $32.18–$44.51/hr | Dec 3 |
 | **Rocket Lab** | [Senior Contracts Manager](https://spacejobs.now/jobs/rocket-lab/senior-contracts-manager?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM |  | Dec 3 |
@@ -302,7 +307,6 @@ Cleared roles whose posting asks only that you can obtain the clearance and name
 | **Peraton** | [Direct-to-Earth (DTE) Project Manager / Space Programs](https://spacejobs.now/jobs/peraton/direct-to-earth-dte-project-manager-space-programs?utm_source=github&utm_medium=cleared-list) | Wallops Island, VA | $104,000–$166,000/yr | Nov 8 |
 | **L3Harris** | [Scientist, Systems Engineering (Chief Systems Engineer): Sign-on bonus ($50k max) 1](https://spacejobs.now/jobs/l3harris/scientist-systems-engineering-chief-systems-engineer-sign-on-bonus-50k-max-1?utm_source=github&utm_medium=cleared-list) | Fort Wayne, IN |  | Nov 7 |
 | **Lockheed Martin** | [Systems Engineer Senior (Level 3)](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-senior-level-3?utm_source=github&utm_medium=cleared-list) | Highlands Ranch, CO and 2 more | $95,900–$178,100/yr | Nov 6 |
-| **Lockheed Martin** | [Program Quality Engineering Asc Mgr - L4](https://spacejobs.now/jobs/lockheed-martin/program-quality-engineering-asc-mgr-l4?utm_source=github&utm_medium=cleared-list) | Englewood, CO | $118,000–$219,100/yr | Nov 6 |
 | **Lockheed Martin** | [Configuration Analyst Senior - E3](https://spacejobs.now/jobs/lockheed-martin/configuration-analyst-senior-e3?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 2 more | $81,500–$151,300/yr | Nov 6 |
 | **Lockheed Martin** | [Ordinance Engineer Sr](https://spacejobs.now/jobs/lockheed-martin/ordinance-engineer-sr?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $85,300–$158,300/yr | Nov 6 |
 | **Northrop Grumman** | [IR Plume Mod/Sim Systems Engineer - Level 2 or 3 (AHT)](https://spacejobs.now/jobs/northrop-grumman/ir-plume-mod-sim-systems-engineer-level-2-or-3-aht?utm_source=github&utm_medium=cleared-list) | Schriever AFB, CO | $83,400–$125,200/yr | Nov 6 |
@@ -417,6 +421,8 @@ Cleared roles whose posting asks only that you can obtain the clearance and name
 | **Lockheed Martin** | [RF Engineer (Level II)](https://spacejobs.now/jobs/lockheed-martin/rf-engineer-level-ii?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $91,200–$169,400/yr | Oct 13 |
 | **Viasat** | [Cloud Specialist](https://spacejobs.now/jobs/viasat/cloud-specialist?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $120,500–$190,000/yr | Oct 13 |
 | **Lockheed Martin** | [Electrician A - Maint, Asc](https://spacejobs.now/jobs/lockheed-martin/electrician-a-maint-asc?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $32.24–$46.01/hr | Oct 13 |
+| **Millennium Space Systems** | [Environmental Test Technician B Second Shift](https://spacejobs.now/jobs/millennium-space-systems/environmental-test-technician-b-second-shift?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $22.58–$33.33/hr | Oct 13 |
+| **Millennium Space Systems** | [Environmental Test Technician Senior First Shift](https://spacejobs.now/jobs/millennium-space-systems/environmental-test-technician-senior-first-shift?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $29.42–$47.09/hr | Oct 13 |
 | **L3Harris** | [Senior Software Engineer (SMES) - Drivers/BSPs and Firmware](https://spacejobs.now/jobs/l3harris/senior-software-engineer-smes-drivers-bsps-and-firmware?utm_source=github&utm_medium=cleared-list) | Camden, NJ |  | Oct 13 |
 | **Lockheed Martin** | [Software Engineer IV](https://spacejobs.now/jobs/lockheed-martin/software-engineer-iv?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $120,600–$224,000/yr | Oct 11 |
 | **L3Harris** | [Sr. Specialist, Production Planning](https://spacejobs.now/jobs/l3harris/sr-specialist-production-planning?utm_source=github&utm_medium=cleared-list) | MS |  | Oct 9 |
@@ -429,6 +435,7 @@ Cleared roles whose posting asks only that you can obtain the clearance and name
 | **Northrop Grumman** | [Systems Engineer - Level 3 (Agile Release Train Engineer) - AHT](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-level-3-agile-release-train-engineer-aht?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $114,000–$171,000/yr | Oct 8 |
 | **K2 Space** | [Spacecraft Fluids & Pumps Engineering Technician](https://spacejobs.now/jobs/k2-space/spacecraft-fluids-pumps-engineering-technician?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $35–$45/hr | Oct 7 |
 | **Ursa Major** | [Systems Engineer](https://spacejobs.now/jobs/ursa-major/systems-engineer?utm_source=github&utm_medium=cleared-list) | Berthoud, Colorado | $81,000–$101,000/yr | Oct 7 |
+| **Frontgrade Technologies** | [Test Engineer III](https://spacejobs.now/jobs/frontgrade/test-engineer-iii?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $84,000–$125,000/yr | Oct 7 |
 | **Lockheed Martin** | [Loads and Dynamics Engineer - Level 2](https://spacejobs.now/jobs/lockheed-martin/loads-and-dynamics-engineer-level-2?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $79,300–$147,300/yr | Oct 7 |
 | **Northrop Grumman** | [Sr/Principal Energetics Civil/Structural Engineer (Level 3 OR 4)](https://spacejobs.now/jobs/northrop-grumman/sr-principal-energetics-civil-structural-engineer-level-3-or-4?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $98,400–$147,600/yr | Oct 7 |
 | **Northrop Grumman** | [Sr Principal Control Account Project Management (AHT)](https://spacejobs.now/jobs/northrop-grumman/sr-principal-control-account-project-management-aht?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $106,800–$160,200/yr | Oct 7 |

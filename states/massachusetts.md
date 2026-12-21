@@ -5,7 +5,7 @@ description: "25 open space roles in Massachusetts (L3Harris, Shield AI, Northro
 
 # Security clearance space jobs in Massachusetts
 
-**25 open at 7 companies, most at L3Harris, Shield AI, Northrop Grumman, Lockheed Martin, CACI. Updated 20 Dec 2026.**
+**25 open at 7 companies, most at L3Harris, Shield AI, Northrop Grumman, Lockheed Martin, CACI. Updated 21 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/massachusetts?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 

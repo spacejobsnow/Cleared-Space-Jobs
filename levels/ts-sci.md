@@ -1,11 +1,11 @@
 ---
 title: "TS/SCI clearance space jobs"
-description: "874 open TS/SCI clearance roles at US space companies (Lockheed Martin, Northrop Grumman, L3Harris, Rocket Lab, True Anomaly), updated daily."
+description: "876 open TS/SCI clearance roles at US space companies (Lockheed Martin, Northrop Grumman, L3Harris, Rocket Lab, True Anomaly), updated daily."
 ---
 
 # TS/SCI clearance space jobs
 
-**874 open at 65 companies, most at Lockheed Martin, Northrop Grumman, L3Harris, Rocket Lab, True Anomaly. Updated 20 Dec 2026.**
+**876 open at 65 companies, most at Lockheed Martin, Northrop Grumman, L3Harris, Rocket Lab, True Anomaly. Updated 21 Dec 2026.**
 
 Roles whose posting names TS/SCI access. The same list with pay and filters: [TS/SCI clearance space jobs on SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/ts-sci?utm_source=github&utm_medium=cleared-list).
 
@@ -174,6 +174,7 @@ Roles whose posting names TS/SCI access. The same list with pay and filters: [TS
 | **Boeing** | [Space Vehicle Design Engineer (Experienced, Senior or Lead)](https://spacejobs.now/jobs/boeing/space-vehicle-design-engineer-experienced-senior-or-lead?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $111,350–$150,650/yr | Dec 7 |
 | **Amazon Leo** | [Senior Structural Engineer, ALG](https://spacejobs.now/jobs/amazon-leo/senior-structural-engineer-alg?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $137,300–$185,700/yr | Dec 7 |
 | **Loft Federal** | [Cloud Infrastructure Engineer](https://spacejobs.now/jobs/loft-federal/cloud-infrastructure-engineer?utm_source=github&utm_medium=cleared-list) | Arvada, Colorado | $120,000–$185,000/yr | Dec 6 |
+| **Millennium Space Systems** | [Functional Engineering Manager - Spacecraft Integration & Test](https://spacejobs.now/jobs/millennium-space-systems/functional-engineering-manager-spacecraft-integration-test?utm_source=github&utm_medium=cleared-list) | El Segundo, CA |  | Dec 6 |
 | **Millennium Space Systems** | [IPT Lead - Manufacturing Harness](https://spacejobs.now/jobs/millennium-space-systems/ipt-lead-manufacturing-harness?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $146,200–$215,000/yr | Dec 6 |
 | **Stellar Solutions** | [Senior Systems Engineer](https://spacejobs.now/jobs/stellar-solutions/senior-systems-engineer?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $145,000–$175,000/yr | Dec 5 |
 | **Stellar Solutions** | [Senior Space Vehicle Systems Engineer - Strategic SATCOM](https://spacejobs.now/jobs/stellar-solutions/senior-space-vehicle-systems-engineer-strategic-satcom?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $160,000–$175,000/yr | Dec 5 |
@@ -186,11 +187,12 @@ Roles whose posting names TS/SCI access. The same list with pay and filters: [TS
 | **Iridium** | [Principal System Engineering Lead](https://spacejobs.now/jobs/iridium/principal-system-engineering-lead?utm_source=github&utm_medium=cleared-list) | Reston, VA | $147,000–$192,000/yr | Dec 4 |
 | **Iridium** | [Principal Systems Engineer, Cyber](https://spacejobs.now/jobs/iridium/principal-systems-engineer-cyber?utm_source=github&utm_medium=cleared-list) | Reston, VA | $147,000–$192,000/yr | Dec 4 |
 | **Iridium** | [Senior Systems Engineer](https://spacejobs.now/jobs/iridium/senior-systems-engineer?utm_source=github&utm_medium=cleared-list) | Reston, VA | $120,000–$156,000/yr | Dec 4 |
-| **Iridium** | [Senior Systems Engineer, MBSE](https://spacejobs.now/jobs/iridium/senior-systems-engineer-mbse?utm_source=github&utm_medium=cleared-list) | Reston, VA | $120,000–$156,000/yr | Dec 4 |
 | **Iridium** | [Principal Systems Engineer, Network](https://spacejobs.now/jobs/iridium/principal-systems-engineer-network?utm_source=github&utm_medium=cleared-list) | Reston, VA | $147,000–$192,000/yr | Dec 4 |
+| **Iridium** | [Senior Systems Engineer, MBSE](https://spacejobs.now/jobs/iridium/senior-systems-engineer-mbse?utm_source=github&utm_medium=cleared-list) | Reston, VA | $120,000–$156,000/yr | Dec 4 |
 | **BAE Systems Space & Mission Systems** | [Program Control Analyst - Senior Principal](https://spacejobs.now/jobs/bae-systems-space/program-control-analyst-senior-principal?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $118,747–$201,870/yr | Dec 4 |
 | **Trinzic** | [Space Systems Engineer (MBSE, requirements, SE process)](https://spacejobs.now/jobs/trinzic/space-systems-engineer-mbse-requirements-se-process?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $150,000–$190,000/yr | Dec 4 |
 | **Trinzic** | [Space Systems Integration Engineer](https://spacejobs.now/jobs/trinzic/space-systems-integration-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $150,000–$190,000/yr | Dec 4 |
+| **Millennium Space Systems** | [Guidance, Navigation & Controls Engineer (mid-level or lead)](https://spacejobs.now/jobs/millennium-space-systems/guidance-navigation-controls-engineer-mid-level-or-lead?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $123,000–$183,000/yr | Dec 4 |
 | **L3Harris** | [Specialist, Integration and Test Engineer](https://spacejobs.now/jobs/l3harris/specialist-integration-and-test-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $76,500–$142,500/yr | Dec 4 |
 | **Lockheed Martin** | [Guidance, Navigation & Control Engineering Manager](https://spacejobs.now/jobs/lockheed-martin/guidance-navigation-control-engineering-manager?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $166,900–$309,900/yr | Dec 3 |
 | **BAE Systems Space & Mission Systems** | [Program Control Analyst Principal](https://spacejobs.now/jobs/bae-systems-space/program-control-analyst-principal?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $101,398–$172,377/yr | Dec 3 |

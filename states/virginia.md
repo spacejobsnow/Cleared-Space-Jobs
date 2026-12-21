@@ -5,7 +5,7 @@ description: "260 open space roles in Virginia (Northrop Grumman, Lockheed Marti
 
 # Security clearance space jobs in Virginia
 
-**260 open at 31 companies, most at Northrop Grumman, Lockheed Martin, CACI, Iridium, L3Harris. Updated 20 Dec 2026.**
+**260 open at 31 companies, most at Northrop Grumman, Lockheed Martin, CACI, Iridium, L3Harris. Updated 21 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/virginia?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -87,7 +87,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [Director of Engineering 1 - MCO BU Engineering](https://spacejobs.now/jobs/northrop-grumman/director-of-engineering-1-mco-bu-engineering?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $211,000–$316,000/yr | Dec 9 |
 | **Northrop Grumman** | [Payload Interface Systems Engineer - Level 2/3](https://spacejobs.now/jobs/northrop-grumman/payload-interface-systems-engineer-level-2-3?utm_source=github&utm_medium=cleared-list) | Gilbert, AZ and 1 more | $81,500–$122,000/yr | Dec 9 |
 | **Northrop Grumman** | [Payload Interface Systems Engineer – Level 4.](https://spacejobs.now/jobs/northrop-grumman/payload-interface-systems-engineer-level-4?utm_source=github&utm_medium=cleared-list) | Gilbert, AZ and 1 more | $127,000–$191,000/yr | Dec 9 |
-| **Northrop Grumman** | [Program Cost Control Analyst - Level 4](https://spacejobs.now/jobs/northrop-grumman/program-cost-control-analyst-level-4?utm_source=github&utm_medium=cleared-list) | Aurora, CO and 3 more | $117,500–$182,500/yr | Dec 9 |
+| **Northrop Grumman** | [Program Cost Control Analyst - Level 4](https://spacejobs.now/jobs/northrop-grumman/program-cost-control-analyst-level-4?utm_source=github&utm_medium=cleared-list) | Aurora, CO and 4 more | $105,000–$182,500/yr | Dec 9 |
 | **Northrop Grumman** | [Digital Hardware Design Engineer – Level 3/4 - Northern Virginia](https://spacejobs.now/jobs/northrop-grumman/digital-hardware-design-engineer-level-3-4-northern-virginia?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $114,000–$171,000/yr | Dec 9 |
 | **Northrop Grumman** | [Engineer Electrical Level 2 - Command & Data Handling - Dulles](https://spacejobs.now/jobs/northrop-grumman/engineer-electrical-level-2-command-data-handling-dulles?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $94,000–$141,500/yr | Dec 9 |
 | **Northrop Grumman** | [Embedded Software Engineer – Level 3 or 4](https://spacejobs.now/jobs/northrop-grumman/embedded-software-engineer-level-3-or-4?utm_source=github&utm_medium=cleared-list) | McLean, VA and 1 more | $114,000–$176,500/yr | Dec 9 |
@@ -105,8 +105,8 @@ US roles whose posting names a security clearance, read each night from each com
 | **Iridium** | [Principal System Engineering Lead](https://spacejobs.now/jobs/iridium/principal-system-engineering-lead?utm_source=github&utm_medium=cleared-list) | Reston, VA | $147,000–$192,000/yr | Dec 4 |
 | **Iridium** | [Principal Systems Engineer, Cyber](https://spacejobs.now/jobs/iridium/principal-systems-engineer-cyber?utm_source=github&utm_medium=cleared-list) | Reston, VA | $147,000–$192,000/yr | Dec 4 |
 | **Iridium** | [Senior Systems Engineer](https://spacejobs.now/jobs/iridium/senior-systems-engineer?utm_source=github&utm_medium=cleared-list) | Reston, VA | $120,000–$156,000/yr | Dec 4 |
-| **Iridium** | [Senior Systems Engineer, MBSE](https://spacejobs.now/jobs/iridium/senior-systems-engineer-mbse?utm_source=github&utm_medium=cleared-list) | Reston, VA | $120,000–$156,000/yr | Dec 4 |
 | **Iridium** | [Principal Systems Engineer, Network](https://spacejobs.now/jobs/iridium/principal-systems-engineer-network?utm_source=github&utm_medium=cleared-list) | Reston, VA | $147,000–$192,000/yr | Dec 4 |
+| **Iridium** | [Senior Systems Engineer, MBSE](https://spacejobs.now/jobs/iridium/senior-systems-engineer-mbse?utm_source=github&utm_medium=cleared-list) | Reston, VA | $120,000–$156,000/yr | Dec 4 |
 | **LeoLabs** | [Senior Software Engineer](https://spacejobs.now/jobs/leolabs/senior-software-engineer?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $156,000–$177,000/yr | Dec 3 |
 | **Lockheed Martin** | [Dev Sec Engineering Sr - Level 3 (TS/SCI)](https://spacejobs.now/jobs/lockheed-martin/dev-sec-engineering-sr-level-3-ts-sci?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 1 more | $110,300–$204,900/yr | Dec 3 |
 | **Northrop Grumman** | [Contracts Administrator - Level 3 or Level 4](https://spacejobs.now/jobs/northrop-grumman/contracts-administrator-level-3-or-level-4?utm_source=github&utm_medium=cleared-list) | Aurora, CO and 1 more | $97,500–$146,000/yr | Dec 3 |

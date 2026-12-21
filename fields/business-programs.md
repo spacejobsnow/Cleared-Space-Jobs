@@ -5,7 +5,7 @@ description: "418 open business and programs roles at US space companies (Lockhe
 
 # Cleared business and programs jobs in space
 
-**418 open at 61 companies, most at Lockheed Martin, Northrop Grumman, L3Harris, Viasat, CACI. Updated 20 Dec 2026.**
+**418 open at 61 companies, most at Lockheed Martin, Northrop Grumman, L3Harris, Viasat, CACI. Updated 21 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/business-programs?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -85,7 +85,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [Sr Principal I&T Project Manager - Level 4](https://spacejobs.now/jobs/northrop-grumman/sr-principal-i-t-project-manager-level-4?utm_source=github&utm_medium=cleared-list) | Gilbert, AZ | $127,000–$191,000/yr | Dec 14 |
 | **Northrop Grumman** | [Staff Technical Services Project Management](https://spacejobs.now/jobs/northrop-grumman/staff-technical-services-project-management?utm_source=github&utm_medium=cleared-list) | Gilbert, AZ | $158,500–$237,500/yr | Dec 14 |
 | **Amazon Leo** | [Systems Development Engineer, Amazon Leo Government](https://spacejobs.now/jobs/amazon-leo/systems-development-engineer-amazon-leo-government?utm_source=github&utm_medium=cleared-list) | Bellevue, Washington | $99,100–$160,000/yr | Dec 14 |
-| **Lockheed Martin** | [Solar Array Integrated Product Team Lead](https://spacejobs.now/jobs/lockheed-martin/solar-array-integrated-product-team-lead?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA | $185,400–$344,400/yr | Dec 11 |
 | **True Anomaly** | [Project Engineer - Data Management](https://spacejobs.now/jobs/true-anomaly/project-engineer-data-management?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more |  | Dec 11 |
 | **Lockheed Martin** | [FBM D5LE Avionics Senior Program Manager](https://spacejobs.now/jobs/lockheed-martin/fbm-d5le-avionics-senior-program-manager?utm_source=github&utm_medium=cleared-list) | Titusville, FL | $182,500–$338,900/yr | Dec 11 |
 | **Lockheed Martin** | [Director, Exploration, Product, and Technology Development](https://spacejobs.now/jobs/lockheed-martin/director-exploration-product-and-technology-development?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $180,000–$325,000/yr | Dec 11 |
@@ -107,7 +106,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **RTX** | [Sr Principal Systems Engineer – Technical Subcontracts Manager](https://spacejobs.now/jobs/rtx/sr-principal-systems-engineer-technical-subcontracts-manager?utm_source=github&utm_medium=cleared-list) | dulles, VA | $145,600–$276,800/yr | Dec 9 |
 | **Northrop Grumman** | [Pricing/Competitive Assessment and Price to Win Manager 2 (TS/SCI)](https://spacejobs.now/jobs/northrop-grumman/pricing-competitive-assessment-and-price-to-win-manager-2-ts-sci?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $137,000–$205,000/yr | Dec 9 |
 | **Northrop Grumman** | [Program Cost Control Analyst](https://spacejobs.now/jobs/northrop-grumman/program-cost-control-analyst?utm_source=github&utm_medium=cleared-list) | Aurora, CO and 1 more | $78,000–$117,000/yr | Dec 9 |
-| **Northrop Grumman** | [Program Cost Control Analyst - Level 4](https://spacejobs.now/jobs/northrop-grumman/program-cost-control-analyst-level-4?utm_source=github&utm_medium=cleared-list) | Aurora, CO and 3 more | $117,500–$182,500/yr | Dec 9 |
+| **Northrop Grumman** | [Program Cost Control Analyst - Level 4](https://spacejobs.now/jobs/northrop-grumman/program-cost-control-analyst-level-4?utm_source=github&utm_medium=cleared-list) | Aurora, CO and 4 more | $105,000–$182,500/yr | Dec 9 |
 | **Millennium Space Systems** | [Integrated Product Team (IPT) Lead - Battery Design](https://spacejobs.now/jobs/millennium-space-systems/integrated-product-team-ipt-lead-battery-design?utm_source=github&utm_medium=cleared-list) | El Segundo, CA |  | Dec 9 |
 | **Millennium Space Systems** | [Integrated Product Team (IPT) Lead - Structures](https://spacejobs.now/jobs/millennium-space-systems/integrated-product-team-ipt-lead-structures?utm_source=github&utm_medium=cleared-list) | El Segundo, CA |  | Dec 9 |
 | **L3Harris** | [Principal, Business Development - TS/SCI](https://spacejobs.now/jobs/l3harris/principal-business-development-ts-sci?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $146,000–$271,000/yr | Dec 9 |
@@ -128,6 +127,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Slingshot Aerospace** | [Senior Business Development Manager, Space Force](https://spacejobs.now/jobs/slingshot-aerospace/senior-business-development-manager-space-force?utm_source=github&utm_medium=cleared-list) | United States and 2 more |  | Dec 7 |
 | **X-Bow Systems** | [Business Development Specialist](https://spacejobs.now/jobs/x-bow-systems/business-development-specialist?utm_source=github&utm_medium=cleared-list) | Washington, DC |  | Dec 7 |
 | **L3Harris** | [Sr Manager, Program Finance (Agile Electro-Optical Business)](https://spacejobs.now/jobs/l3harris/sr-manager-program-finance-agile-electro-optical-business?utm_source=github&utm_medium=cleared-list) | Wilmington, MA |  | Dec 7 |
+| **Millennium Space Systems** | [Global Trade Controls Specialist](https://spacejobs.now/jobs/millennium-space-systems/global-trade-controls-specialist?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $79,900–$117,500/yr | Dec 6 |
 | **Millennium Space Systems** | [Integrated Product Team (IPT) Lead - Avionics](https://spacejobs.now/jobs/millennium-space-systems/integrated-product-team-ipt-lead-avionics?utm_source=github&utm_medium=cleared-list) | El Segundo, CA |  | Dec 6 |
 | **Millennium Space Systems** | [IPT Lead - Manufacturing Harness](https://spacejobs.now/jobs/millennium-space-systems/ipt-lead-manufacturing-harness?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $146,200–$215,000/yr | Dec 6 |
 | **Viasat** | [Program Director](https://spacejobs.now/jobs/viasat/program-director?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $197,500–$312,000/yr | Dec 4 |
@@ -303,8 +303,8 @@ US roles whose posting names a security clearance, read each night from each com
 | **Capella Space** | [Staff Technical Program Manager](https://spacejobs.now/jobs/capella-space/staff-technical-program-manager?utm_source=github&utm_medium=cleared-list) | Louisville, Colorado | $152,000–$190,000/yr | Oct 26 |
 | **Firefly Aerospace** | [Trade Compliance Manager](https://spacejobs.now/jobs/firefly-aerospace/trade-compliance-manager?utm_source=github&utm_medium=cleared-list) | Cedar Park, TX |  | Oct 26 |
 | **True Anomaly** | [VP, FP&A and Program Finance](https://spacejobs.now/jobs/true-anomaly/vp-fp-a-and-program-finance?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $300,000–$345,000/yr | Oct 23 |
-| **Lockheed Martin** | [Administrative Assistant Senior - N3](https://spacejobs.now/jobs/lockheed-martin/administrative-assistant-senior-n3?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA | $62,900–$116,700/yr | Oct 22 |
 | **Lockheed Martin** | [Program Management Manager - TS/SCI Required](https://spacejobs.now/jobs/lockheed-martin/program-management-manager-ts-sci-required?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $166,900–$309,900/yr | Oct 22 |
+| **Millennium Space Systems** | [Senior Production Scheduler](https://spacejobs.now/jobs/millennium-space-systems/senior-production-scheduler?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $106,250–$143,750/yr | Oct 22 |
 | **Amazon Leo** | [Technical Product Manager III, Amazon Leo Government](https://spacejobs.now/jobs/amazon-leo/technical-product-manager-iii-amazon-leo-government?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $151,200–$204,600/yr | Oct 22 |
 | **Lockheed Martin** | [Project Engineer IV (Staff) - Secret Clearance](https://spacejobs.now/jobs/lockheed-martin/project-engineer-iv-staff-secret-clearance?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 1 more | $131,100–$243,500/yr | Oct 21 |
 | **Northrop Grumman** | [Proposal Analyst - Level 3](https://spacejobs.now/jobs/northrop-grumman/proposal-analyst-level-3?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $94,200–$141,200/yr | Oct 21 |

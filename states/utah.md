@@ -5,7 +5,7 @@ description: "74 open space roles in Utah (Northrop Grumman, L3Harris, Lockheed 
 
 # Security clearance space jobs in Utah
 
-**74 open at 5 companies, most at Northrop Grumman, L3Harris, Lockheed Martin, Space Dynamics Laboratory, ASRC Federal. Updated 20 Dec 2026.**
+**74 open at 5 companies, most at Northrop Grumman, L3Harris, Lockheed Martin, Space Dynamics Laboratory, ASRC Federal. Updated 21 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/utah?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -25,7 +25,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [Program Cost Control Finance Analyst - Level 2 or 3](https://spacejobs.now/jobs/northrop-grumman/program-cost-control-finance-analyst-level-2-or-3?utm_source=github&utm_medium=cleared-list) | Dulles, VA and 1 more | $67,500–$117,000/yr | Dec 14 |
 | **Northrop Grumman** | [Program Planning and Scheduling Analyst - 3](https://spacejobs.now/jobs/northrop-grumman/program-planning-and-scheduling-analyst-3?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $92,500–$138,500/yr | Dec 14 |
 | **Northrop Grumman** | [Program Planning and Scheduling Analyst - Level 2](https://spacejobs.now/jobs/northrop-grumman/program-planning-and-scheduling-analyst-level-2?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $74,000–$111,000/yr | Dec 14 |
-| **Northrop Grumman** | [Supply Chain Planning Specialist - Level 3 or Level 4](https://spacejobs.now/jobs/northrop-grumman/supply-chain-planning-specialist-level-3-or-level-4?utm_source=github&utm_medium=cleared-list) | Magna, UT and 1 more | $81,400–$122,000/yr | Dec 14 |
 | **Northrop Grumman** | [Energetics Safety Officer Level 3 or 4](https://spacejobs.now/jobs/northrop-grumman/energetics-safety-officer-level-3-or-4?utm_source=github&utm_medium=cleared-list) | Magna, UT | $92,500–$138,500/yr | Dec 14 |
 | **Northrop Grumman** | [Hazards Analysis Engineer Level 3](https://spacejobs.now/jobs/northrop-grumman/hazards-analysis-engineer-level-3?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $92,500–$138,500/yr | Dec 14 |
 | **Northrop Grumman** | [Mission Assurance Engineer - Level 7](https://spacejobs.now/jobs/northrop-grumman/mission-assurance-engineer-level-7?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $188,000–$282,000/yr | Dec 14 |
@@ -38,6 +37,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [Sentinel - Mechanical Engineer 2 or 3 Launch Equip HW (17108*)](https://spacejobs.now/jobs/northrop-grumman/sentinel-mechanical-engineer-2-or-3-launch-equip-hw-17108?utm_source=github&utm_medium=cleared-list) | Roy, UT | $72,100–$108,100/yr | Dec 10 |
 | **Lockheed Martin** | [Electronics Engineer III, Interim Secret Clearance](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-iii-interim-secret-clearance?utm_source=github&utm_medium=cleared-list) | Hill AFB, UT | $85,300–$158,300/yr | Dec 9 |
 | **Northrop Grumman** | [Sr. Principal Systems Engineer](https://spacejobs.now/jobs/northrop-grumman/sr-principal-systems-engineer?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $127,000–$191,000/yr | Dec 9 |
+| **Northrop Grumman** | [Program Cost Control Analyst - Level 4](https://spacejobs.now/jobs/northrop-grumman/program-cost-control-analyst-level-4?utm_source=github&utm_medium=cleared-list) | Aurora, CO and 4 more | $105,000–$182,500/yr | Dec 9 |
 | **Northrop Grumman** | [Engineering Project Manager (EPM) Dept Manager 2](https://spacejobs.now/jobs/northrop-grumman/engineering-project-manager-epm-dept-manager-2?utm_source=github&utm_medium=cleared-list) | Magna, UT and 1 more | $143,000–$214,500/yr | Dec 8 |
 | **Northrop Grumman** | [2027 Non-Destructive Testing Engineer – Level 1 or Level 2 - Magna UT](https://spacejobs.now/jobs/northrop-grumman/2027-non-destructive-testing-engineer-level-1-or-level-2-magna-ut?utm_source=github&utm_medium=cleared-list) | Magna, UT |  | Dec 8 |
 | **Northrop Grumman** | [2026 Supplier Quality Engineer - Level 1 or Level 2 - Promontory UT](https://spacejobs.now/jobs/northrop-grumman/2026-supplier-quality-engineer-level-1-or-level-2-promontory-ut?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $59,900–$89,900/yr | Dec 7 |

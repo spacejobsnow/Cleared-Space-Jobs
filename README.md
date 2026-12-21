@@ -4,7 +4,7 @@ Open US space and aerospace jobs whose posting names a security clearance (Secre
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance?utm_source=github&utm_medium=cleared-list), a free job board for the space industry. A clearance requires US citizenship; each role's page shows what its posting states about the level and when it is needed.
 
-**2,565 open in the United States at 84 companies, most at Lockheed Martin, Northrop Grumman, L3Harris, SpaceX, BAE Systems Space & Mission Systems. Updated 20 Dec 2026.**
+**2,581 open in the United States at 84 companies, most at Lockheed Martin, Northrop Grumman, L3Harris, SpaceX, BAE Systems Space & Mission Systems. Updated 21 Dec 2026.**
 
 A role is added when the company posts it and taken off when the company takes it down. Pay is shown only where the posting states it. Each role opens its page on SpaceJobs.Now with the full posting and how to apply.
 
@@ -16,32 +16,32 @@ A role is added when the company posts it and taken off when the company takes i
 
 ## By field
 
-- [Software and IT](fields/ground-software.md) (438)
-- [Flight software and GNC](fields/gnc-flight-software.md) (154)
+- [Software and IT](fields/ground-software.md) (440)
+- [Flight software and GNC](fields/gnc-flight-software.md) (155)
 - [Mechanical, structures and thermal](fields/mechanical-structures.md) (181)
-- [Avionics and electrical](fields/avionics-electrical.md) (171)
+- [Avionics and electrical](fields/avionics-electrical.md) (172)
 - [RF, communications and payloads](fields/rf-communications.md) (112)
 - [Propulsion](fields/propulsion.md) (39)
-- [Systems, integration and test](fields/systems-test.md) (533)
-- [Launch and mission operations](fields/launch-mission-ops.md) (103)
-- [Manufacturing](fields/manufacturing.md) (125)
+- [Systems, integration and test](fields/systems-test.md) (537)
+- [Launch and mission operations](fields/launch-mission-ops.md) (102)
+- [Manufacturing](fields/manufacturing.md) (133)
 - [Quality and mission assurance](fields/quality-safety.md) (97)
 - [Science, imaging and Earth data](fields/science-imaging.md) (63)
 - [Business and programs](fields/business-programs.md) (418)
-- [Supply chain and facilities](fields/supply-chain-facilities.md) (117)
+- [Supply chain and facilities](fields/supply-chain-facilities.md) (118)
 
 ## By clearance level
 
 - [entry-level cleared](levels/entry-level.md) (63)
-- [Secret clearance](levels/secret.md) (812)
-- [Top Secret clearance](levels/top-secret.md) (879)
-- [TS/SCI clearance](levels/ts-sci.md) (874)
-- [apply-without-a-clearance](levels/apply-without-a-clearance.md) (546)
+- [Secret clearance](levels/secret.md) (817)
+- [Top Secret clearance](levels/top-secret.md) (888)
+- [TS/SCI clearance](levels/ts-sci.md) (876)
+- [apply-without-a-clearance](levels/apply-without-a-clearance.md) (553)
 - [polygraph](levels/polygraph.md) (224)
 
 ## By state
 
-[California](states/california.md) (976), [Colorado](states/colorado.md) (798), [Virginia](states/virginia.md) (260), [Florida](states/florida.md) (163), [Pennsylvania](states/pennsylvania.md) (156), [Alabama](states/alabama.md) (152), [Arizona](states/arizona.md) (110), [Washington, DC](states/district-of-columbia.md) (108), [Maryland](states/maryland.md) (99), [Utah](states/utah.md) (74), [New Mexico](states/new-mexico.md) (35), [Washington](states/washington.md) (29), [Texas](states/texas.md) (27), [Massachusetts](states/massachusetts.md) (25), [Georgia](states/georgia.md) (24), [New York](states/new-york.md) (22), [Ohio](states/ohio.md) (18), [Mississippi](states/mississippi.md) (11)
+[California](states/california.md) (990), [Colorado](states/colorado.md) (801), [Virginia](states/virginia.md) (260), [Florida](states/florida.md) (164), [Pennsylvania](states/pennsylvania.md) (156), [Alabama](states/alabama.md) (154), [Arizona](states/arizona.md) (110), [Washington, DC](states/district-of-columbia.md) (108), [Maryland](states/maryland.md) (99), [Utah](states/utah.md) (74), [New Mexico](states/new-mexico.md) (35), [Washington](states/washington.md) (29), [Texas](states/texas.md) (27), [Massachusetts](states/massachusetts.md) (25), [Georgia](states/georgia.md) (24), [New York](states/new-york.md) (22), [Ohio](states/ohio.md) (18), [Mississippi](states/mississippi.md) (11)
 
 ## Entry-level cleared roles (63)
 
@@ -111,7 +111,7 @@ A role is added when the company posts it and taken off when the company takes i
 | **True Anomaly** | [Flight Software Engineer I (Temp-to-hire)](https://spacejobs.now/jobs/true-anomaly/flight-software-engineer-i-temp-to-hire?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more |  | Aug 25 |
 | **SciTec** | [DoD Skillbridge Internship for Transitioning Military Service Members](https://spacejobs.now/jobs/scitec/dod-skillbridge-internship-for-transitioning-military-service-members?utm_source=github&utm_medium=cleared-list) | Princeton, California |  | Jan 8 |
 
-## Cleared roles you can apply to without a clearance (523)
+## Cleared roles you can apply to without a clearance (530)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
@@ -138,6 +138,8 @@ A role is added when the company posts it and taken off when the company takes i
 | **US Space Force** | [Firefighter (Hazardous Materials Technician/Basic Life SUPT)](https://spacejobs.now/jobs/us-space-force/firefighter-hazardous-materials-technician-basic-life-supt?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $56,262–$73,142/yr | Dec 17 |
 | **Lockheed Martin** | [Mechanical Engineer Lead](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-lead?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $104,900–$194,700/yr | Dec 17 |
 | **Lockheed Martin** | [Inspector - Final Assembly - N1](https://spacejobs.now/jobs/lockheed-martin/inspector-final-assembly-n1?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $41,900–$77,700/yr | Dec 17 |
+| **Lockheed Martin** | [Technician Spec - N3](https://spacejobs.now/jobs/lockheed-martin/technician-spec-n3?utm_source=github&utm_medium=cleared-list) | Courtland, AL and 4 more |  | Dec 17 |
+| **Lockheed Martin** | [Technician Sr - N2](https://spacejobs.now/jobs/lockheed-martin/technician-sr-n2?utm_source=github&utm_medium=cleared-list) | Courtland, AL and 1 more | $41,900–$87,500/yr | Dec 17 |
 | **Omitron** | [Senior Network Engineer](https://spacejobs.now/jobs/omitron/senior-network-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $165,000–$195,000/yr | Dec 17 |
 | **Northrop Grumman** | [Flight Software Engineer - Level 3/4 (AHT)](https://spacejobs.now/jobs/northrop-grumman/flight-software-engineer-level-3-4-aht?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $118,000–$176,500/yr | Dec 17 |
 | **Millennium Space Systems** | [Autonomy Engineering Manager](https://spacejobs.now/jobs/millennium-space-systems/autonomy-engineering-manager?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $151,300–$222,500/yr | Dec 17 |
@@ -197,7 +199,6 @@ A role is added when the company posts it and taken off when the company takes i
 | **Space Dynamics Laboratory** | [Mission Engineer - Spectrum Management & RF Coordination](https://spacejobs.now/jobs/space-dynamics-laboratory/mission-engineer-spectrum-management-rf-coordination?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM and 3 more | $123,000–$200,000/yr | Dec 12 |
 | **L3Harris** | [Lead, Ground System Integration and Test Engineering](https://spacejobs.now/jobs/l3harris/lead-ground-system-integration-and-test-engineering?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 12 |
 | **L3Harris** | [Scientist, Systems Engineering (Detection Algorithm Development)](https://spacejobs.now/jobs/l3harris/scientist-systems-engineering-detection-algorithm-development?utm_source=github&utm_medium=cleared-list) | Fort Wayne, IN |  | Dec 12 |
-| **Lockheed Martin** | [Solar Array Integrated Product Team Lead](https://spacejobs.now/jobs/lockheed-martin/solar-array-integrated-product-team-lead?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA | $185,400–$344,400/yr | Dec 11 |
 | **Lockheed Martin** | [Inspector - Final Assembly Sr - N2](https://spacejobs.now/jobs/lockheed-martin/inspector-final-assembly-sr-n2?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $48,200–$89,400/yr | Dec 11 |
 | **Lockheed Martin** | [Facility Design Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/facility-design-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $85,300–$158,300/yr | Dec 11 |
 | **Lockheed Martin** | [Electronics Engineer Sr](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-sr?utm_source=github&utm_medium=cleared-list) | Severn, MD and 1 more | $85,300–$178,100/yr | Dec 11 |
@@ -214,12 +215,13 @@ A role is added when the company posts it and taken off when the company takes i
 | **L3Harris** | [Senior Associate, Electrical Engineering- FPGA](https://spacejobs.now/jobs/l3harris/senior-associate-electrical-engineering-fpga?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 10 |
 | **L3Harris** | [Senior Specialist, Software Engineering](https://spacejobs.now/jobs/l3harris/senior-specialist-software-engineering?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL and 3 more |  | Dec 10 |
 | **Bastion Technologies** | [System Security Assurance Engineer (BT-26238)](https://spacejobs.now/jobs/bastion-technologies/system-security-assurance-engineer-bt-26238?utm_source=github&utm_medium=cleared-list) | Pasadena, CA | $100,000–$125,000/yr | Dec 10 |
-| **Lockheed Martin** | [Multifunctional Manufacturing Asc Mgr - L4](https://spacejobs.now/jobs/lockheed-martin/multifunctional-manufacturing-asc-mgr-l4?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 1 more | $89,100–$165,500/yr | Dec 9 |
 
-## Newest cleared roles (latest 200 of 2502)
+## Newest cleared roles (latest 200 of 2518)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **ASRC Federal** | [Software Quality Assurance Engineer III (Supporting JPL)](https://spacejobs.now/jobs/asrc-federal/software-quality-assurance-engineer-iii-supporting-jpl?utm_source=github&utm_medium=cleared-list) | Pasadena, CA |  | Dec 20 |
+| **Boeing** | [GPS IIF Comm & Network Systems Engineer](https://spacejobs.now/jobs/boeing/gps-iif-comm-network-systems-engineer?utm_source=github&utm_medium=cleared-list) | Schriever SFB, CO | $112,200–$151,800/yr | Dec 20 |
 | **Northrop Grumman** | [Supply Chain Planning Specialist - Level 2](https://spacejobs.now/jobs/northrop-grumman/supply-chain-planning-specialist-level-2?utm_source=github&utm_medium=cleared-list) | Goleta, CA and 1 more | $78,000–$117,000/yr | Dec 19 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Senior Recruiter - Preferred TS/SCI Clearance - TMS](https://spacejobs.now/jobs/jpl/senior-recruiter-preferred-ts-sci-clearance-tms?utm_source=github&utm_medium=cleared-list) | Pasadena, CA | $142,792–$172,224/yr | Dec 19 |
 | **L3Harris** | [Specialist, Cyber Intelligence (ISSO)](https://spacejobs.now/jobs/l3harris/specialist-cyber-intelligence-isso?utm_source=github&utm_medium=cleared-list) | Rochester, NY | $80,500–$149,500/yr | Dec 19 |
@@ -285,6 +287,8 @@ A role is added when the company posts it and taken off when the company takes i
 | **Lockheed Martin** | [Mechanical Engineer Lead](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-lead?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $104,900–$194,700/yr | Dec 17 |
 | **Lockheed Martin** | [Inspector - Final Assembly - N1](https://spacejobs.now/jobs/lockheed-martin/inspector-final-assembly-n1?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $41,900–$77,700/yr | Dec 17 |
 | **Lockheed Martin** | [Systems Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 9 more | $85,300–$198,000/yr | Dec 17 |
+| **Lockheed Martin** | [Technician Spec - N3](https://spacejobs.now/jobs/lockheed-martin/technician-spec-n3?utm_source=github&utm_medium=cleared-list) | Courtland, AL and 4 more |  | Dec 17 |
+| **Lockheed Martin** | [Technician Sr - N2](https://spacejobs.now/jobs/lockheed-martin/technician-sr-n2?utm_source=github&utm_medium=cleared-list) | Courtland, AL and 1 more | $41,900–$87,500/yr | Dec 17 |
 | **Lockheed Martin** | [EGSE Lead - Electro Mechanical Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/egse-lead-electro-mechanical-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $95,900–$178,100/yr | Dec 17 |
 | **Iridium** | [Government Solutions Engineer](https://spacejobs.now/jobs/iridium/government-solutions-engineer?utm_source=github&utm_medium=cleared-list) | McLean, VA | $108,000–$140,000/yr | Dec 17 |
 | **Iridium** | [Senior Government Solutions Engineer](https://spacejobs.now/jobs/iridium/senior-government-solutions-engineer?utm_source=github&utm_medium=cleared-list) | McLean, VA | $136,000–$176,000/yr | Dec 17 |
@@ -416,10 +420,6 @@ A role is added when the company posts it and taken off when the company takes i
 | **Lockheed Martin** | [Circuit Design Engineer V](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-v?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $166,900–$309,900/yr | Dec 15 |
 | **Planet** | [Software Architect, Professional Services](https://spacejobs.now/jobs/planet/software-architect-professional-services?utm_source=github&utm_medium=cleared-list) | Arlington, VA | $93,420–$116,730/yr | Dec 15 |
 | **Lockheed Martin** | [Opto-Mechanical Engineer Staff](https://spacejobs.now/jobs/lockheed-martin/opto-mechanical-engineer-staff?utm_source=github&utm_medium=cleared-list) | Louisville, CO | $135,700–$251,900/yr | Dec 15 |
-| **Lockheed Martin** | [Contracts Management Professional](https://spacejobs.now/jobs/lockheed-martin/contracts-management-professional?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $89,100–$165,500/yr | Dec 15 |
-| **Lockheed Martin** | [Mechanical Engineering Mgr - L5](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineering-mgr-l5?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $145,100–$299,500/yr | Dec 15 |
-| **Johns Hopkins APL** | [Applications, Analysis, and Services Supervisor](https://spacejobs.now/jobs/johns-hopkins-apl/applications-analysis-and-services-supervisor?utm_source=github&utm_medium=cleared-list) | Laurel, MD | $140,000/yr | Dec 15 |
-| **Lockheed Martin** | [Satellite Mission Engr Stf - E4](https://spacejobs.now/jobs/lockheed-martin/satellite-mission-engr-stf-e4?utm_source=github&utm_medium=cleared-list) | Fort Belvoir, VA and 2 more | $104,900–$219,100/yr | Dec 15 |
 
 ## Missing a company?
 

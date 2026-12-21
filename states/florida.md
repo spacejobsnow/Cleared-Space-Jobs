@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Florida"
-description: "163 open space roles in Florida (Lockheed Martin, L3Harris, Airbus U.S. Space & Defense, United Launch Alliance, CACI), that name a security clearance, updated daily."
+description: "164 open space roles in Florida (Lockheed Martin, L3Harris, Airbus U.S. Space & Defense, CACI, United Launch Alliance), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Florida
 
-**163 open at 13 companies, most at Lockheed Martin, L3Harris, Airbus U.S. Space & Defense, United Launch Alliance, CACI. Updated 20 Dec 2026.**
+**164 open at 13 companies, most at Lockheed Martin, L3Harris, Airbus U.S. Space & Defense, CACI, United Launch Alliance. Updated 21 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/florida?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -19,6 +19,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Electronics Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-e2?utm_source=github&utm_medium=cleared-list) | Courtland, AL and 3 more | $70,500–$147,300/yr | Dec 17 |
 | **Lockheed Martin** | [Mechanical Engineer Lead](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-lead?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $104,900–$194,700/yr | Dec 17 |
 | **Lockheed Martin** | [Systems Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 9 more | $85,300–$198,000/yr | Dec 17 |
+| **Lockheed Martin** | [Technician Spec - N3](https://spacejobs.now/jobs/lockheed-martin/technician-spec-n3?utm_source=github&utm_medium=cleared-list) | Courtland, AL and 4 more |  | Dec 17 |
 | **ASRC Federal** | [Health & Safety Engineer](https://spacejobs.now/jobs/asrc-federal/health-safety-engineer?utm_source=github&utm_medium=cleared-list) | Cape Canaveral Space Force Station, FL |  | Dec 17 |
 | **L3Harris** | [Senior Specialist, Software Engineering (DevOps/IAC)](https://spacejobs.now/jobs/l3harris/senior-specialist-software-engineering-devops-iac?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 17 |
 | **L3Harris** | [Specialist, Logistics Engineer](https://spacejobs.now/jobs/l3harris/specialist-logistics-engineer?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL |  | Dec 17 |

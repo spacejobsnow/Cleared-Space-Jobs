@@ -1,11 +1,11 @@
 ---
 title: "Cleared launch and mission operations jobs in space"
-description: "103 open launch and mission operations roles at US space companies (Northrop Grumman, L3Harris, Peraton, ASRC Federal, SpaceX), that name a security clearance, updated daily."
+description: "102 open launch and mission operations roles at US space companies (Northrop Grumman, L3Harris, Peraton, SpaceX, Omitron), that name a security clearance, updated daily."
 ---
 
 # Cleared launch and mission operations jobs in space
 
-**103 open at 31 companies, most at Northrop Grumman, L3Harris, Peraton, ASRC Federal, SpaceX. Updated 20 Dec 2026.**
+**102 open at 31 companies, most at Northrop Grumman, L3Harris, Peraton, SpaceX, Omitron. Updated 21 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/launch-mission-ops?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -46,7 +46,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **ASRC Federal** | [Maintenance Operations Center Operator (supporting U.S. Space Force)](https://spacejobs.now/jobs/asrc-federal/maintenance-operations-center-operator-supporting-u-s-space-force?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO |  | Nov 23 |
 | **Millennium Space Systems** | [Mission Operations Engineer (Mid Level)](https://spacejobs.now/jobs/millennium-space-systems/mission-operations-engineer-mid-level?utm_source=github&utm_medium=cleared-list) | El Segundo, CA |  | Nov 23 |
 | **Boeing** | [Space Vehicle Engineer (Associate or Mid-Level)](https://spacejobs.now/jobs/boeing/space-vehicle-engineer-associate-or-mid-level?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM | $85,000–$115,000/yr | Nov 22 |
-| **Millennium Space Systems** | [Ground Systems Engineer (Lead/Senior)](https://spacejobs.now/jobs/millennium-space-systems/ground-systems-engineer-lead-senior?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $111,000–$165,000/yr | Nov 20 |
 | **Northwood Space** | [Forward Deployed Engineer](https://spacejobs.now/jobs/northwood-space/forward-deployed-engineer?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more |  | Nov 19 |
 | **ASRC Federal** | [SOCC Operator (supporting the Air Force Research Lab)](https://spacejobs.now/jobs/asrc-federal/socc-operator-supporting-the-air-force-research-lab?utm_source=github&utm_medium=cleared-list) | Edwards Air Force Base, CA |  | Nov 19 |
 | **L3Harris** | [Specialist, Technical Support Engineering / Transmission Control (TC)](https://spacejobs.now/jobs/l3harris/specialist-technical-support-engineering-transmission-control-tc?utm_source=github&utm_medium=cleared-list) | Fort George G Meade, MD | $73,000–$135,000/yr | Nov 18 |

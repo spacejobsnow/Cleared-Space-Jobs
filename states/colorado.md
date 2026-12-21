@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Colorado"
-description: "798 open space roles in Colorado (Lockheed Martin, BAE Systems Space & Mission Systems, Northrop Grumman, True Anomaly, L3Harris), that name a security clearance, updated daily."
+description: "801 open space roles in Colorado (Lockheed Martin, BAE Systems Space & Mission Systems, Northrop Grumman, True Anomaly, L3Harris), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Colorado
 
-**798 open at 36 companies, most at Lockheed Martin, BAE Systems Space & Mission Systems, Northrop Grumman, True Anomaly, L3Harris. Updated 20 Dec 2026.**
+**801 open at 36 companies, most at Lockheed Martin, BAE Systems Space & Mission Systems, Northrop Grumman, True Anomaly, L3Harris. Updated 21 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/colorado?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,6 +13,7 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Boeing** | [GPS IIF Comm & Network Systems Engineer](https://spacejobs.now/jobs/boeing/gps-iif-comm-network-systems-engineer?utm_source=github&utm_medium=cleared-list) | Schriever SFB, CO | $112,200–$151,800/yr | Dec 20 |
 | **SEAKR Engineering** | [Senior Director, Business Development](https://spacejobs.now/jobs/seakr/senior-director-business-development?utm_source=github&utm_medium=cleared-list) | Centennial, Colorado | $225,000–$275,000/yr | Dec 18 |
 | **Lockheed Martin** | [Manufacturing Engineering Asc Mgr - Level 4](https://spacejobs.now/jobs/lockheed-martin/manufacturing-engineering-asc-mgr-level-4?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $118,000–$219,100/yr | Dec 18 |
 | **BAE Systems Space & Mission Systems** | [Manager III – Strategic Development (Principal Investigator)](https://spacejobs.now/jobs/bae-systems-space/manager-iii-strategic-development-principal-investigator?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $153,377–$260,743/yr | Dec 18 |
@@ -37,6 +38,8 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Project Engineer Stf](https://spacejobs.now/jobs/lockheed-martin/project-engineer-stf?utm_source=github&utm_medium=cleared-list) | Highlands Ranch, CO and 1 more | $118,000–$219,100/yr | Dec 17 |
 | **US Space Force** | [Firefighter (Hazardous Materials Technician/Basic Life SUPT)](https://spacejobs.now/jobs/us-space-force/firefighter-hazardous-materials-technician-basic-life-supt?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $56,262–$73,142/yr | Dec 17 |
 | **Lockheed Martin** | [Systems Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 9 more | $85,300–$198,000/yr | Dec 17 |
+| **Lockheed Martin** | [Technician Spec - N3](https://spacejobs.now/jobs/lockheed-martin/technician-spec-n3?utm_source=github&utm_medium=cleared-list) | Courtland, AL and 4 more |  | Dec 17 |
+| **Lockheed Martin** | [Technician Sr - N2](https://spacejobs.now/jobs/lockheed-martin/technician-sr-n2?utm_source=github&utm_medium=cleared-list) | Courtland, AL and 1 more | $41,900–$87,500/yr | Dec 17 |
 | **Lockheed Martin** | [EGSE Lead - Electro Mechanical Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/egse-lead-electro-mechanical-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $95,900–$178,100/yr | Dec 17 |
 | **RTX** | [Satellite Communications (SATCOM) Technician (onsite)](https://spacejobs.now/jobs/rtx/satellite-communications-satcom-technician-onsite?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $86,800–$165,200/yr | Dec 17 |
 | **Omitron** | [Senior Network Engineer](https://spacejobs.now/jobs/omitron/senior-network-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $165,000–$195,000/yr | Dec 17 |
@@ -182,7 +185,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Rocket Lab** | [Spacecraft GNC Engineer II](https://spacejobs.now/jobs/rocket-lab/spacecraft-gnc-engineer-ii?utm_source=github&utm_medium=cleared-list) | Long Beach, CA and 1 more | $100,000–$155,000/yr | Dec 9 |
 | **RTX** | [Sr Systems Test Engineer - Enterprise Test (Onsite)](https://spacejobs.now/jobs/rtx/sr-systems-test-engineer-enterprise-test-onsite?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $86,800–$165,200/yr | Dec 9 |
 | **Northrop Grumman** | [Program Cost Control Analyst](https://spacejobs.now/jobs/northrop-grumman/program-cost-control-analyst?utm_source=github&utm_medium=cleared-list) | Aurora, CO and 1 more | $78,000–$117,000/yr | Dec 9 |
-| **Northrop Grumman** | [Program Cost Control Analyst - Level 4](https://spacejobs.now/jobs/northrop-grumman/program-cost-control-analyst-level-4?utm_source=github&utm_medium=cleared-list) | Aurora, CO and 3 more | $117,500–$182,500/yr | Dec 9 |
+| **Northrop Grumman** | [Program Cost Control Analyst - Level 4](https://spacejobs.now/jobs/northrop-grumman/program-cost-control-analyst-level-4?utm_source=github&utm_medium=cleared-list) | Aurora, CO and 4 more | $105,000–$182,500/yr | Dec 9 |
 | **Northrop Grumman** | [Orbital Analyst Level 3/4 - Systems Engineer - Colorado Springs](https://spacejobs.now/jobs/northrop-grumman/orbital-analyst-level-3-4-systems-engineer-colorado-springs?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $103,600–$155,400/yr | Dec 9 |
 | **Lockheed Martin** | [Circuit Design Engineer Level V](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-level-v?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $166,900–$309,900/yr | Dec 8 |
 | **Lockheed Martin** | [Systems Engineer Sr Stf (Level V)](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-sr-stf-level-v?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $145,100–$269,500/yr | Dec 8 |
@@ -321,7 +324,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Rocket Lab** | [Flight Dynamics Engineer II](https://spacejobs.now/jobs/rocket-lab/flight-dynamics-engineer-ii?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $100,000–$158,000/yr | Nov 20 |
 | **United Launch Alliance** | [Systems Test Engineer 2](https://spacejobs.now/jobs/united-launch-alliance/systems-test-engineer-2?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA and 2 more | $77,899–$136,159/yr | Nov 20 |
 | **SciTec** | [Principal Software Engineer - Deployment Environments Lead](https://spacejobs.now/jobs/scitec/principal-software-engineer-deployment-environments-lead?utm_source=github&utm_medium=cleared-list) | Huntsville, Ohio and 1 more | $151,000–$218,000/yr | Nov 20 |
-| **Millennium Space Systems** | [Ground Systems Engineer (Lead/Senior)](https://spacejobs.now/jobs/millennium-space-systems/ground-systems-engineer-lead-senior?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $111,000–$165,000/yr | Nov 20 |
 | **Lockheed Martin** | [FBM SI&C Project Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/fbm-si-c-project-engineer-stf-e4?utm_source=github&utm_medium=cleared-list) | Englewood, CO and 1 more | $118,000–$219,100/yr | Nov 19 |
 | **Lockheed Martin** | [Instrumentation and Data Acquisition Engineer](https://spacejobs.now/jobs/lockheed-martin/instrumentation-and-data-acquisition-engineer?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $65,500–$121,700/yr | Nov 19 |
 | **Lockheed Martin** | [Systems Integration/Test Engineer Associate - Entry Level](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-associate-entry-level?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $65,500–$121,700/yr | Nov 19 |
@@ -332,6 +334,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Software Systems, Integration, and Test (SEIT) Engineer Sr - Space Protection Programs - E3](https://spacejobs.now/jobs/lockheed-martin/software-systems-integration-and-test-seit-engineer-sr-space-protection-programs-e3?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $110,300–$204,900/yr | Nov 19 |
 | **Lockheed Martin** | [Software Engineer Sr - Space Protection Programs - E3 - Top Secret](https://spacejobs.now/jobs/lockheed-martin/software-engineer-sr-space-protection-programs-e3-top-secret?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $110,300–$204,900/yr | Nov 19 |
 | **RTX** | [DSP Software Developer II (Onsite)](https://spacejobs.now/jobs/rtx/dsp-software-developer-ii-onsite?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $68,900–$131,100/yr | Nov 19 |
+| **Northrop Grumman** | [Sr Principal Engineer Systems (Global Interface) (26-505)](https://spacejobs.now/jobs/northrop-grumman/sr-principal-engineer-systems-global-interface-26-505?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $134,000–$201,000/yr | Nov 19 |
 | **Northrop Grumman** | [Systems Engineer - Global SE Interface Lead - (26-504)](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-global-se-interface-lead-26-504?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $134,000–$201,000/yr | Nov 19 |
 | **L3Harris** | [Associate, Systems Engineering (Colorado Springs, CO)](https://spacejobs.now/jobs/l3harris/associate-systems-engineering-colorado-springs-co?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO |  | Nov 19 |
 | **L3Harris** | [Senior Specialist, Systems Engineer (Colorado Springs, CO)](https://spacejobs.now/jobs/l3harris/senior-specialist-systems-engineer-colorado-springs-co?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $93,500–$171,500/yr | Nov 19 |
@@ -414,7 +417,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Bluestaq** | [Senior Database Engineer](https://spacejobs.now/jobs/bluestaq/senior-database-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $115,000–$140,000/yr | Nov 6 |
 | **Lockheed Martin** | [Circuit Design Engineering Associate Manager, Avionics, Secret Clearance](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineering-associate-manager-avionics-secret-clearance?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $135,700–$251,900/yr | Nov 6 |
 | **Lockheed Martin** | [Systems Engineer Senior (Level 3)](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-senior-level-3?utm_source=github&utm_medium=cleared-list) | Highlands Ranch, CO and 2 more | $95,900–$178,100/yr | Nov 6 |
-| **Lockheed Martin** | [Program Quality Engineering Asc Mgr - L4](https://spacejobs.now/jobs/lockheed-martin/program-quality-engineering-asc-mgr-l4?utm_source=github&utm_medium=cleared-list) | Englewood, CO | $118,000–$219,100/yr | Nov 6 |
 | **Lockheed Martin** | [Configuration Analyst Senior - E3](https://spacejobs.now/jobs/lockheed-martin/configuration-analyst-senior-e3?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 2 more | $81,500–$151,300/yr | Nov 6 |
 | **True Anomaly** | [Platform Engineer, IT](https://spacejobs.now/jobs/true-anomaly/platform-engineer-it?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $125,000–$175,000/yr | Nov 6 |
 | **True Anomaly** | [Application Security Engineer III](https://spacejobs.now/jobs/true-anomaly/application-security-engineer-iii?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $145,000–$205,000/yr | Nov 6 |
@@ -622,6 +624,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Network Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/network-engineer-e2?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $79,300–$147,300/yr | Oct 7 |
 | **Ursa Major** | [Senior Design Engineer, Solid Rocket Motor Ignition Systems](https://spacejobs.now/jobs/ursa-major/senior-design-engineer-solid-rocket-motor-ignition-systems?utm_source=github&utm_medium=cleared-list) | Berthoud, Colorado | $120,720–$150,900/yr | Oct 7 |
 | **True Anomaly** | [Software Engineer, Missile Defense Simulation (II - Principal)](https://spacejobs.now/jobs/true-anomaly/software-engineer-missile-defense-simulation-ii-principal?utm_source=github&utm_medium=cleared-list) | Denver, CO and 2 more |  | Oct 7 |
+| **Frontgrade Technologies** | [Test Engineer III](https://spacejobs.now/jobs/frontgrade/test-engineer-iii?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $84,000–$125,000/yr | Oct 7 |
 | **Lockheed Martin** | [Systems Architect Prin - E6](https://spacejobs.now/jobs/lockheed-martin/systems-architect-prin-e6?utm_source=github&utm_medium=cleared-list) | Highlands Ranch, CO and 3 more | $205,300–$381,300/yr | Oct 7 |
 | **Lockheed Martin** | [Loads and Dynamics Engineer - Level 2](https://spacejobs.now/jobs/lockheed-martin/loads-and-dynamics-engineer-level-2?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $79,300–$147,300/yr | Oct 7 |
 | **Lockheed Martin** | [Loads and Dynamics Engineer - Level 4](https://spacejobs.now/jobs/lockheed-martin/loads-and-dynamics-engineer-level-4?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $118,000–$219,100/yr | Oct 7 |

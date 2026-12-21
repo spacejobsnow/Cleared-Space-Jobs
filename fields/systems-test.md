@@ -1,11 +1,11 @@
 ---
 title: "Cleared systems, integration and test jobs in space"
-description: "533 open systems, integration and test roles at US space companies (Lockheed Martin, Northrop Grumman, L3Harris, BAE Systems Space & Mission Systems, Viasat), that name a security clearance, updated daily."
+description: "537 open systems, integration and test roles at US space companies (Lockheed Martin, Northrop Grumman, L3Harris, BAE Systems Space & Mission Systems, Viasat), that name a security clearance, updated daily."
 ---
 
 # Cleared systems, integration and test jobs in space
 
-**533 open at 51 companies, most at Lockheed Martin, Northrop Grumman, L3Harris, BAE Systems Space & Mission Systems, Viasat. Updated 20 Dec 2026.**
+**537 open at 52 companies, most at Lockheed Martin, Northrop Grumman, L3Harris, BAE Systems Space & Mission Systems, Viasat. Updated 21 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/systems-test?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,6 +13,7 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Boeing** | [GPS IIF Comm & Network Systems Engineer](https://spacejobs.now/jobs/boeing/gps-iif-comm-network-systems-engineer?utm_source=github&utm_medium=cleared-list) | Schriever SFB, CO | $112,200–$151,800/yr | Dec 20 |
 | **Muon Space** | [Mission Architect](https://spacejobs.now/jobs/muon-space/mission-architect?utm_source=github&utm_medium=cleared-list) | Remote (United States) | $159,000–$223,000/yr | Dec 18 |
 | **Northrop Grumman** | [Chief Systems Engineer - Level 6](https://spacejobs.now/jobs/northrop-grumman/chief-systems-engineer-level-6?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $198,000–$297,000/yr | Dec 18 |
 | **Northrop Grumman** | [Systems Engineer Lead - Level 4](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-lead-level-4?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $147,500–$221,000/yr | Dec 18 |
@@ -145,6 +146,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **L3Harris** | [Senior Specialist, Integration and Test Engineer (Palm Bay, FL - Top Secret Clearance)](https://spacejobs.now/jobs/l3harris/senior-specialist-integration-and-test-engineer-palm-bay-fl-top-secret-clearance?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 7 |
 | **L3Harris** | [Senior Specialist, Systems Engineering](https://spacejobs.now/jobs/l3harris/senior-specialist-systems-engineering?utm_source=github&utm_medium=cleared-list) | Yorba Linda, CA and 1 more |  | Dec 7 |
 | **L3Harris** | [Specialist, Systems Engineer](https://spacejobs.now/jobs/l3harris/specialist-systems-engineer?utm_source=github&utm_medium=cleared-list) | Salt Lake City, UT and 1 more |  | Dec 7 |
+| **Millennium Space Systems** | [Functional Engineering Manager - Spacecraft Integration & Test](https://spacejobs.now/jobs/millennium-space-systems/functional-engineering-manager-spacecraft-integration-test?utm_source=github&utm_medium=cleared-list) | El Segundo, CA |  | Dec 6 |
 | **Stellar Solutions** | [Senior Systems Engineer](https://spacejobs.now/jobs/stellar-solutions/senior-systems-engineer?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $145,000–$175,000/yr | Dec 5 |
 | **Stellar Solutions** | [Senior Hardware/Software Integration Systems Engineer - Strategic SATCOM](https://spacejobs.now/jobs/stellar-solutions/senior-hardware-software-integration-systems-engineer-strategic-satcom?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $160,000–$175,000/yr | Dec 5 |
 | **Stellar Solutions** | [Senior Space Vehicle Systems Engineer - Strategic SATCOM](https://spacejobs.now/jobs/stellar-solutions/senior-space-vehicle-systems-engineer-strategic-satcom?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $160,000–$175,000/yr | Dec 5 |
@@ -224,6 +226,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Systems Engineer Sr - Level 3 (Top Secret)](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-sr-level-3-top-secret?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $95,900–$178,100/yr | Nov 19 |
 | **Lockheed Martin** | [Software Test Engineer Sr - Space Protection Programs - E3](https://spacejobs.now/jobs/lockheed-martin/software-test-engineer-sr-space-protection-programs-e3?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $110,300–$204,900/yr | Nov 19 |
 | **Lockheed Martin** | [Software Systems, Integration, and Test (SEIT) Engineer Sr - Space Protection Programs - E3](https://spacejobs.now/jobs/lockheed-martin/software-systems-integration-and-test-seit-engineer-sr-space-protection-programs-e3?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $110,300–$204,900/yr | Nov 19 |
+| **Northrop Grumman** | [Sr Principal Engineer Systems (Global Interface) (26-505)](https://spacejobs.now/jobs/northrop-grumman/sr-principal-engineer-systems-global-interface-26-505?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $134,000–$201,000/yr | Nov 19 |
 | **Northrop Grumman** | [Systems Engineer - Global SE Interface Lead - (26-504)](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-global-se-interface-lead-26-504?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $134,000–$201,000/yr | Nov 19 |
 | **L3Harris** | [Associate, Systems Engineering (Colorado Springs, CO)](https://spacejobs.now/jobs/l3harris/associate-systems-engineering-colorado-springs-co?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO |  | Nov 19 |
 | **L3Harris** | [Senior Specialist, Systems Engineer (Colorado Springs, CO)](https://spacejobs.now/jobs/l3harris/senior-specialist-systems-engineer-colorado-springs-co?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $93,500–$171,500/yr | Nov 19 |
@@ -448,6 +451,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Systems Architect Prin - Level 6 (Secret)](https://spacejobs.now/jobs/lockheed-martin/systems-architect-prin-level-6-secret?utm_source=github&utm_medium=cleared-list) | Bethesda, MD and 2 more | $205,300–$381,300/yr | Oct 7 |
 | **Ursa Major** | [Systems Engineer](https://spacejobs.now/jobs/ursa-major/systems-engineer?utm_source=github&utm_medium=cleared-list) | Berthoud, Colorado | $81,000–$101,000/yr | Oct 7 |
 | **Lockheed Martin** | [Mission Architect](https://spacejobs.now/jobs/lockheed-martin/mission-architect?utm_source=github&utm_medium=cleared-list) | Severn, MD | $178,500–$331,500/yr | Oct 7 |
+| **Frontgrade Technologies** | [Test Engineer III](https://spacejobs.now/jobs/frontgrade/test-engineer-iii?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $84,000–$125,000/yr | Oct 7 |
 | **Lockheed Martin** | [Systems Architect Prin - E6](https://spacejobs.now/jobs/lockheed-martin/systems-architect-prin-e6?utm_source=github&utm_medium=cleared-list) | Highlands Ranch, CO and 3 more | $205,300–$381,300/yr | Oct 7 |
 | **Northrop Grumman** | [Space Vehicle Systems Engineer](https://spacejobs.now/jobs/northrop-grumman/space-vehicle-systems-engineer?utm_source=github&utm_medium=cleared-list) | Gilbert, AZ | $79,300–$118,900/yr | Oct 7 |
 | **Northrop Grumman** | [Space Vehicle Systems Engineer - Level 3](https://spacejobs.now/jobs/northrop-grumman/space-vehicle-systems-engineer-level-3?utm_source=github&utm_medium=cleared-list) | Gilbert, AZ | $98,400–$147,600/yr | Oct 7 |

@@ -1,11 +1,11 @@
 ---
 title: "Cleared supply chain and facilities jobs in space"
-description: "117 open supply chain and facilities roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, L3Harris, Voyager Technologies), that name a security clearance, updated daily."
+description: "118 open supply chain and facilities roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, L3Harris, Millennium Space Systems), that name a security clearance, updated daily."
 ---
 
 # Cleared supply chain and facilities jobs in space
 
-**117 open at 31 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, L3Harris, Voyager Technologies. Updated 20 Dec 2026.**
+**118 open at 31 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, L3Harris, Millennium Space Systems. Updated 21 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/supply-chain-facilities?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -34,7 +34,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [Supply Chain Technical Coordinator 2 or 3](https://spacejobs.now/jobs/northrop-grumman/supply-chain-technical-coordinator-2-or-3?utm_source=github&utm_medium=cleared-list) | Palmdale, CA | $23.37–$38.94/hr | Dec 15 |
 | **Northrop Grumman** | [Supply Chain Technical Coordinator 3 (Night Shift - Rotating Shift)](https://spacejobs.now/jobs/northrop-grumman/supply-chain-technical-coordinator-3-night-shift-rotating-shift?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $49,900–$83,100/yr | Dec 15 |
 | **Northrop Grumman** | [Industrial Security Analyst - Level 2](https://spacejobs.now/jobs/northrop-grumman/industrial-security-analyst-level-2?utm_source=github&utm_medium=cleared-list) | Dulles, VA and 1 more | $65,500–$117,000/yr | Dec 14 |
-| **Northrop Grumman** | [Supply Chain Planning Specialist - Level 3 or Level 4](https://spacejobs.now/jobs/northrop-grumman/supply-chain-planning-specialist-level-3-or-level-4?utm_source=github&utm_medium=cleared-list) | Magna, UT and 1 more | $81,400–$122,000/yr | Dec 14 |
 | **Northrop Grumman** | [Supply Chain Technical Coordinator 3](https://spacejobs.now/jobs/northrop-grumman/supply-chain-technical-coordinator-3?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $49,900–$83,100/yr | Dec 14 |
 | **Northrop Grumman** | [Facilities Representative 3 / 4](https://spacejobs.now/jobs/northrop-grumman/facilities-representative-3-4?utm_source=github&utm_medium=cleared-list) | Englewood, CO | $97,500–$146,000/yr | Dec 13 |
 | **Lockheed Martin** | [Facility Design Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/facility-design-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $85,300–$158,300/yr | Dec 11 |
@@ -44,6 +43,8 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [Supply Chain Operations Coordinator – Level 2 or Level 3](https://spacejobs.now/jobs/northrop-grumman/supply-chain-operations-coordinator-level-2-or-level-3?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $44,600–$74,300/yr | Dec 9 |
 | **Northrop Grumman** | [Manager Supply Chain Planning 3](https://spacejobs.now/jobs/northrop-grumman/manager-supply-chain-planning-3?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $142,500–$247,500/yr | Dec 8 |
 | **Rocket Lab** | [Senior Global Supply Manager II](https://spacejobs.now/jobs/rocket-lab/senior-global-supply-manager-ii?utm_source=github&utm_medium=cleared-list) | Long Beach, CA and 1 more | $124,500–$186,750/yr | Dec 7 |
+| **Millennium Space Systems** | [Industrial Security Manager](https://spacejobs.now/jobs/millennium-space-systems/industrial-security-manager?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $119,000–$175,000/yr | Dec 6 |
+| **Millennium Space Systems** | [Material Planner](https://spacejobs.now/jobs/millennium-space-systems/material-planner?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $75,650–$111,250/yr | Dec 6 |
 | **Millennium Space Systems** | [Procurement Agent](https://spacejobs.now/jobs/millennium-space-systems/procurement-agent?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $94,350–$138,750/yr | Dec 6 |
 | **Northrop Grumman** | [Principal Supply Chain Planning Specialist](https://spacejobs.now/jobs/northrop-grumman/principal-supply-chain-planning-specialist?utm_source=github&utm_medium=cleared-list) | Oxnard, CA and 1 more | $94,200–$146,000/yr | Dec 6 |
 | **Northrop Grumman** | [Industrial Security Manager - Level 2](https://spacejobs.now/jobs/northrop-grumman/industrial-security-manager-level-2?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO and 3 more | $118,100–$199,700/yr | Dec 2 |

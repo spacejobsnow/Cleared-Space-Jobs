@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Alabama"
-description: "152 open space roles in Alabama (Lockheed Martin, L3Harris, Northrop Grumman, Voyager Technologies, Iridium), that name a security clearance, updated daily."
+description: "154 open space roles in Alabama (Lockheed Martin, L3Harris, Northrop Grumman, Voyager Technologies, Anduril), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Alabama
 
-**152 open at 14 companies, most at Lockheed Martin, L3Harris, Northrop Grumman, Voyager Technologies, Iridium. Updated 20 Dec 2026.**
+**154 open at 14 companies, most at Lockheed Martin, L3Harris, Northrop Grumman, Voyager Technologies, Anduril. Updated 21 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/alabama?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -23,6 +23,8 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Material Planning & Controlling Supv - L3](https://spacejobs.now/jobs/lockheed-martin/material-planning-controlling-supv-l3?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $72,500–$151,300/yr | Dec 17 |
 | **Lockheed Martin** | [Inspector - Final Assembly - N1](https://spacejobs.now/jobs/lockheed-martin/inspector-final-assembly-n1?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $41,900–$77,700/yr | Dec 17 |
 | **Lockheed Martin** | [Systems Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 9 more | $85,300–$198,000/yr | Dec 17 |
+| **Lockheed Martin** | [Technician Spec - N3](https://spacejobs.now/jobs/lockheed-martin/technician-spec-n3?utm_source=github&utm_medium=cleared-list) | Courtland, AL and 4 more |  | Dec 17 |
+| **Lockheed Martin** | [Technician Sr - N2](https://spacejobs.now/jobs/lockheed-martin/technician-sr-n2?utm_source=github&utm_medium=cleared-list) | Courtland, AL and 1 more | $41,900–$87,500/yr | Dec 17 |
 | **Lockheed Martin** | [Systems Engineering Mgr - L5](https://spacejobs.now/jobs/lockheed-martin/systems-engineering-mgr-l5?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 2 more | $129,000–$269,500/yr | Dec 16 |
 | **Lockheed Martin** | [Software Engineer Staff](https://spacejobs.now/jobs/lockheed-martin/software-engineer-staff?utm_source=github&utm_medium=cleared-list) | Herndon, VA and 4 more | $135,700–$251,900/yr | Dec 16 |
 | **Lockheed Martin** | [Project Engineer Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/project-engineer-sr-stf-e5?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 1 more | $129,000–$269,500/yr | Dec 16 |

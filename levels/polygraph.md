@@ -5,7 +5,7 @@ description: "224 open polygraph roles at US space companies (BAE Systems Space 
 
 # Polygraph space jobs
 
-**224 open at 34 companies, most at BAE Systems Space & Mission Systems, Lockheed Martin, Northrop Grumman, CACI, RTX. Updated 20 Dec 2026.**
+**224 open at 34 companies, most at BAE Systems Space & Mission Systems, Lockheed Martin, Northrop Grumman, CACI, RTX. Updated 21 Dec 2026.**
 
 Roles whose posting names a polygraph (CI or full-scope) beside the clearance. The same list with pay and filters: [polygraph space jobs on SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/polygraph?utm_source=github&utm_medium=cleared-list).
 
@@ -60,8 +60,8 @@ Roles whose posting names a polygraph (CI or full-scope) beside the clearance. T
 | **Iridium** | [Principal System Engineering Lead](https://spacejobs.now/jobs/iridium/principal-system-engineering-lead?utm_source=github&utm_medium=cleared-list) | Reston, VA | $147,000–$192,000/yr | Dec 4 |
 | **Iridium** | [Principal Systems Engineer, Cyber](https://spacejobs.now/jobs/iridium/principal-systems-engineer-cyber?utm_source=github&utm_medium=cleared-list) | Reston, VA | $147,000–$192,000/yr | Dec 4 |
 | **Iridium** | [Senior Systems Engineer](https://spacejobs.now/jobs/iridium/senior-systems-engineer?utm_source=github&utm_medium=cleared-list) | Reston, VA | $120,000–$156,000/yr | Dec 4 |
-| **Iridium** | [Senior Systems Engineer, MBSE](https://spacejobs.now/jobs/iridium/senior-systems-engineer-mbse?utm_source=github&utm_medium=cleared-list) | Reston, VA | $120,000–$156,000/yr | Dec 4 |
 | **Iridium** | [Principal Systems Engineer, Network](https://spacejobs.now/jobs/iridium/principal-systems-engineer-network?utm_source=github&utm_medium=cleared-list) | Reston, VA | $147,000–$192,000/yr | Dec 4 |
+| **Iridium** | [Senior Systems Engineer, MBSE](https://spacejobs.now/jobs/iridium/senior-systems-engineer-mbse?utm_source=github&utm_medium=cleared-list) | Reston, VA | $120,000–$156,000/yr | Dec 4 |
 | **BAE Systems Space & Mission Systems** | [Program Control Analyst - Senior Principal](https://spacejobs.now/jobs/bae-systems-space/program-control-analyst-senior-principal?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $118,747–$201,870/yr | Dec 4 |
 | **Lockheed Martin** | [Guidance, Navigation & Control Engineering Manager](https://spacejobs.now/jobs/lockheed-martin/guidance-navigation-control-engineering-manager?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $166,900–$309,900/yr | Dec 3 |
 | **BAE Systems Space & Mission Systems** | [Program Control Analyst Principal](https://spacejobs.now/jobs/bae-systems-space/program-control-analyst-principal?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $101,398–$172,377/yr | Dec 3 |

@@ -1,8 +1,38 @@
 {
  "source": "SpaceJobs.Now (https://spacejobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "jobs": [
+  {
+   "company": "ASRC Federal",
+   "title": "Software Quality Assurance Engineer III (Supporting JPL)",
+   "location": "Pasadena, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": null,
+   "field": "quality-safety",
+   "tags": [
+    "top-secret"
+   ],
+   "posted": "2026-12-20",
+   "url": "https://spacejobs.now/jobs/asrc-federal/software-quality-assurance-engineer-iii-supporting-jpl?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Boeing",
+   "title": "GPS IIF Comm & Network Systems Engineer",
+   "location": "Schriever SFB, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$112,200\u2013$151,800/yr",
+   "field": "systems-test",
+   "tags": [
+    "secret"
+   ],
+   "posted": "2026-12-20",
+   "url": "https://spacejobs.now/jobs/boeing/gps-iif-comm-network-systems-engineer?utm_source=github&utm_medium=cleared-list"
+  },
   {
    "company": "Northrop Grumman",
    "title": "Supply Chain Planning Specialist - Level 2",
@@ -1023,6 +1053,41 @@
    ],
    "posted": "2026-12-17",
    "url": "https://spacejobs.now/jobs/lockheed-martin/systems-engineer-sr-e3?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Technician Spec - N3",
+   "location": "Courtland, AL and 4 more",
+   "states": [
+    "AL",
+    "CO",
+    "FL"
+   ],
+   "pay": null,
+   "field": "manufacturing",
+   "tags": [
+    "apply-without-a-clearance",
+    "secret"
+   ],
+   "posted": "2026-12-17",
+   "url": "https://spacejobs.now/jobs/lockheed-martin/technician-spec-n3?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Technician Sr - N2",
+   "location": "Courtland, AL and 1 more",
+   "states": [
+    "AL",
+    "CO"
+   ],
+   "pay": "$41,900\u2013$87,500/yr",
+   "field": "manufacturing",
+   "tags": [
+    "apply-without-a-clearance",
+    "secret"
+   ],
+   "posted": "2026-12-17",
+   "url": "https://spacejobs.now/jobs/lockheed-martin/technician-sr-n2?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Lockheed Martin",
@@ -4977,21 +5042,6 @@
   },
   {
    "company": "Northrop Grumman",
-   "title": "Supply Chain Planning Specialist - Level 3 or Level 4",
-   "location": "Magna, UT and 1 more",
-   "states": [
-    "UT"
-   ],
-   "pay": "$81,400\u2013$122,000/yr",
-   "field": "supply-chain-facilities",
-   "tags": [
-    "secret"
-   ],
-   "posted": "2026-12-14",
-   "url": "https://spacejobs.now/jobs/northrop-grumman/supply-chain-planning-specialist-level-3-or-level-4?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Northrop Grumman",
    "title": "Supply Chain Technical Coordinator 3",
    "location": "Chandler, AZ",
    "states": [
@@ -5622,22 +5672,6 @@
   },
   {
    "company": "Lockheed Martin",
-   "title": "Solar Array Integrated Product Team Lead",
-   "location": "Sunnyvale, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$185,400\u2013$344,400/yr",
-   "field": "business-programs",
-   "tags": [
-    "apply-without-a-clearance",
-    "secret"
-   ],
-   "posted": "2026-12-11",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/solar-array-integrated-product-team-lead?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Lockheed Martin",
    "title": "Inspector - Final Assembly Sr - N2",
    "location": "Courtland, AL",
    "states": [
@@ -6264,21 +6298,6 @@
    ],
    "posted": "2026-12-10",
    "url": "https://spacejobs.now/jobs/bae-systems-space/engineering-manager-ii-optics-department?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Aerodyne Industries",
-   "title": "System Administrator (MDX000121) (A)",
-   "location": "Lompoc, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$120,000\u2013$130,000/yr",
-   "field": "ground-software",
-   "tags": [
-    "secret"
-   ],
-   "posted": "2026-12-10",
-   "url": "https://spacejobs.now/jobs/aerodyne-industries/system-administrator-mdx000121-a?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Lockheed Martin",
@@ -7712,14 +7731,15 @@
   {
    "company": "Northrop Grumman",
    "title": "Program Cost Control Analyst - Level 4",
-   "location": "Aurora, CO and 3 more",
+   "location": "Aurora, CO and 4 more",
    "states": [
     "CO",
     "CA",
     "CT",
+    "UT",
     "VA"
    ],
-   "pay": "$117,500\u2013$182,500/yr",
+   "pay": "$105,000\u2013$182,500/yr",
    "field": "business-programs",
    "tags": [
     "top-secret"
@@ -9568,6 +9588,69 @@
   },
   {
    "company": "Millennium Space Systems",
+   "title": "Functional Engineering Manager - Spacecraft Integration & Test",
+   "location": "El Segundo, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": null,
+   "field": "systems-test",
+   "tags": [
+    "ts-sci"
+   ],
+   "posted": "2026-12-06",
+   "url": "https://spacejobs.now/jobs/millennium-space-systems/functional-engineering-manager-spacecraft-integration-test?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Millennium Space Systems",
+   "title": "IT Systems Engineer",
+   "location": "El Segundo, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$146,200\u2013$215,000/yr",
+   "field": "ground-software",
+   "tags": [
+    "apply-without-a-clearance",
+    "top-secret"
+   ],
+   "posted": "2026-12-06",
+   "url": "https://spacejobs.now/jobs/millennium-space-systems/it-systems-engineer?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Millennium Space Systems",
+   "title": "Teamcenter Administrator",
+   "location": "El Segundo, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$165,750\u2013$243,750/yr",
+   "field": "ground-software",
+   "tags": [
+    "apply-without-a-clearance",
+    "secret"
+   ],
+   "posted": "2026-12-06",
+   "url": "https://spacejobs.now/jobs/millennium-space-systems/teamcenter-administrator?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Millennium Space Systems",
+   "title": "Global Trade Controls Specialist",
+   "location": "El Segundo, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$79,900\u2013$117,500/yr",
+   "field": "business-programs",
+   "tags": [
+    "apply-without-a-clearance",
+    "secret"
+   ],
+   "posted": "2026-12-06",
+   "url": "https://spacejobs.now/jobs/millennium-space-systems/global-trade-controls-specialist?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Millennium Space Systems",
    "title": "Integrated Product Team (IPT) Lead - Avionics",
    "location": "El Segundo, CA",
    "states": [
@@ -9599,6 +9682,21 @@
   },
   {
    "company": "Millennium Space Systems",
+   "title": "Manufacturing Engineer - Structures & Propulsion - 2nd Shift",
+   "location": "El Segundo, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$90,950\u2013$133,750/yr",
+   "field": "manufacturing",
+   "tags": [
+    "top-secret"
+   ],
+   "posted": "2026-12-06",
+   "url": "https://spacejobs.now/jobs/millennium-space-systems/manufacturing-engineer-structures-propulsion-2nd-shift?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Millennium Space Systems",
    "title": "Manufacturing Engineering Manager - Harness",
    "location": "El Segundo, CA",
    "states": [
@@ -9627,6 +9725,37 @@
    ],
    "posted": "2026-12-06",
    "url": "https://spacejobs.now/jobs/millennium-space-systems/senior-industrial-engineer?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Millennium Space Systems",
+   "title": "Industrial Security Manager",
+   "location": "El Segundo, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$119,000\u2013$175,000/yr",
+   "field": "supply-chain-facilities",
+   "tags": [
+    "top-secret"
+   ],
+   "posted": "2026-12-06",
+   "url": "https://spacejobs.now/jobs/millennium-space-systems/industrial-security-manager?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Millennium Space Systems",
+   "title": "Material Planner",
+   "location": "El Segundo, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$75,650\u2013$111,250/yr",
+   "field": "supply-chain-facilities",
+   "tags": [
+    "apply-without-a-clearance",
+    "secret"
+   ],
+   "posted": "2026-12-06",
+   "url": "https://spacejobs.now/jobs/millennium-space-systems/material-planner?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Millennium Space Systems",
@@ -10160,22 +10289,6 @@
   },
   {
    "company": "Iridium",
-   "title": "Senior Systems Engineer, MBSE",
-   "location": "Reston, VA",
-   "states": [
-    "VA"
-   ],
-   "pay": "$120,000\u2013$156,000/yr",
-   "field": "systems-test",
-   "tags": [
-    "polygraph",
-    "ts-sci"
-   ],
-   "posted": "2026-12-04",
-   "url": "https://spacejobs.now/jobs/iridium/senior-systems-engineer-mbse?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Iridium",
    "title": "Principal Systems Engineer, Network",
    "location": "Reston, VA",
    "states": [
@@ -10189,6 +10302,22 @@
    ],
    "posted": "2026-12-04",
    "url": "https://spacejobs.now/jobs/iridium/principal-systems-engineer-network?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Iridium",
+   "title": "Senior Systems Engineer, MBSE",
+   "location": "Reston, VA",
+   "states": [
+    "VA"
+   ],
+   "pay": "$120,000\u2013$156,000/yr",
+   "field": "systems-test",
+   "tags": [
+    "polygraph",
+    "ts-sci"
+   ],
+   "posted": "2026-12-04",
+   "url": "https://spacejobs.now/jobs/iridium/senior-systems-engineer-mbse?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "ASRC Federal",
@@ -10269,20 +10398,19 @@
    "url": "https://spacejobs.now/jobs/trinzic/space-systems-integration-engineer?utm_source=github&utm_medium=cleared-list"
   },
   {
-   "company": "L3Harris",
-   "title": "Specialist, Integration and Test Engineer",
-   "location": "Colorado Springs, CO",
+   "company": "Millennium Space Systems",
+   "title": "Guidance, Navigation & Controls Engineer (mid-level or lead)",
+   "location": "El Segundo, CA",
    "states": [
-    "CO"
+    "CA"
    ],
-   "pay": "$76,500\u2013$142,500/yr",
-   "field": "systems-test",
+   "pay": "$123,000\u2013$183,000/yr",
+   "field": "gnc-flight-software",
    "tags": [
-    "apply-without-a-clearance",
     "ts-sci"
    ],
    "posted": "2026-12-04",
-   "url": "https://spacejobs.now/jobs/l3harris/specialist-integration-and-test-engineer?utm_source=github&utm_medium=cleared-list"
+   "url": "https://spacejobs.now/jobs/millennium-space-systems/guidance-navigation-controls-engineer-mid-level-or-lead?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "L3Harris",
@@ -10299,6 +10427,22 @@
    ],
    "posted": "2026-12-04",
    "url": "https://spacejobs.now/jobs/l3harris/sr-associate-mechanical-design-engineer?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "L3Harris",
+   "title": "Specialist, Integration and Test Engineer",
+   "location": "Colorado Springs, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$76,500\u2013$142,500/yr",
+   "field": "systems-test",
+   "tags": [
+    "apply-without-a-clearance",
+    "ts-sci"
+   ],
+   "posted": "2026-12-04",
+   "url": "https://spacejobs.now/jobs/l3harris/specialist-integration-and-test-engineer?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Bastion Technologies",
@@ -12662,6 +12806,21 @@
    ],
    "posted": "2026-11-30",
    "url": "https://spacejobs.now/jobs/northrop-grumman/manager-systems-engineering-2?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Millennium Space Systems",
+   "title": "Ground Systems Engineer",
+   "location": "El Segundo, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$118,500\u2013$177,000/yr",
+   "field": "ground-software",
+   "tags": [
+    "top-secret"
+   ],
+   "posted": "2026-11-30",
+   "url": "https://spacejobs.now/jobs/millennium-space-systems/ground-systems-engineer?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Millennium Space Systems",
@@ -15331,21 +15490,6 @@
    "url": "https://spacejobs.now/jobs/jpl/thermal-engineer-iii-tms?utm_source=github&utm_medium=cleared-list"
   },
   {
-   "company": "Millennium Space Systems",
-   "title": "Ground Systems Engineer (Lead/Senior)",
-   "location": "Boulder, CO",
-   "states": [
-    "CO"
-   ],
-   "pay": "$111,000\u2013$165,000/yr",
-   "field": "launch-mission-ops",
-   "tags": [
-    "top-secret"
-   ],
-   "posted": "2026-11-20",
-   "url": "https://spacejobs.now/jobs/millennium-space-systems/ground-systems-engineer-lead-senior?utm_source=github&utm_medium=cleared-list"
-  },
-  {
    "company": "L3Harris",
    "title": "Senior Manager, Program Management 1",
    "location": "Herndon, VA",
@@ -15868,6 +16012,21 @@
    ],
    "posted": "2026-11-19",
    "url": "https://spacejobs.now/jobs/northrop-grumman/ground-software-integration-engineer-level-3-or-4-aht?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Northrop Grumman",
+   "title": "Sr Principal Engineer Systems (Global Interface) (26-505)",
+   "location": "Colorado Springs, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$134,000\u2013$201,000/yr",
+   "field": "systems-test",
+   "tags": [
+    "top-secret"
+   ],
+   "posted": "2026-11-19",
+   "url": "https://spacejobs.now/jobs/northrop-grumman/sr-principal-engineer-systems-global-interface-26-505?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Northrop Grumman",
@@ -16935,6 +17094,21 @@
    ],
    "posted": "2026-11-17",
    "url": "https://spacejobs.now/jobs/northrop-grumman/lead-mars-systems-engineer?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Millennium Space Systems",
+   "title": "Head of Avionics Engineering",
+   "location": "El Segundo, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$179,000\u2013$268,000/yr",
+   "field": "avionics-electrical",
+   "tags": [
+    "top-secret"
+   ],
+   "posted": "2026-11-17",
+   "url": "https://spacejobs.now/jobs/millennium-space-systems/head-of-avionics-engineering?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "L3Harris",
@@ -20054,22 +20228,6 @@
    ],
    "posted": "2026-11-06",
    "url": "https://spacejobs.now/jobs/lockheed-martin/systems-engineer-senior-level-3?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Program Quality Engineering Asc Mgr - L4",
-   "location": "Englewood, CO",
-   "states": [
-    "CO"
-   ],
-   "pay": "$118,000\u2013$219,100/yr",
-   "field": "quality-safety",
-   "tags": [
-    "apply-without-a-clearance",
-    "secret"
-   ],
-   "posted": "2026-11-06",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/program-quality-engineering-asc-mgr-l4?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Lockheed Martin",
@@ -26563,21 +26721,6 @@
   },
   {
    "company": "Lockheed Martin",
-   "title": "Administrative Assistant Senior - N3",
-   "location": "Sunnyvale, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$62,900\u2013$116,700/yr",
-   "field": "business-programs",
-   "tags": [
-    "secret"
-   ],
-   "posted": "2026-10-22",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/administrative-assistant-senior-n3?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "Lockheed Martin",
    "title": "Electrical Engineer III, Automated Test Equipment Design",
    "location": "Huntsville, AL",
    "states": [
@@ -26913,6 +27056,21 @@
    ],
    "posted": "2026-10-22",
    "url": "https://spacejobs.now/jobs/northrop-grumman/staff-plm-systems-architect-19785?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Millennium Space Systems",
+   "title": "Senior Production Scheduler",
+   "location": "El Segundo, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$106,250\u2013$143,750/yr",
+   "field": "business-programs",
+   "tags": [
+    "top-secret"
+   ],
+   "posted": "2026-10-22",
+   "url": "https://spacejobs.now/jobs/millennium-space-systems/senior-production-scheduler?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "MITRE",
@@ -29080,6 +29238,83 @@
    "url": "https://spacejobs.now/jobs/northrop-grumman/infrastructure-systems-eng-launch-equipment-manager-2-17128?utm_source=github&utm_medium=cleared-list"
   },
   {
+   "company": "Millennium Space Systems",
+   "title": "Aerospace Vehicle Technician Senior 1st Shift",
+   "location": "El Segundo, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$29.42\u2013$47.09/hr",
+   "field": "manufacturing",
+   "tags": [
+    "secret"
+   ],
+   "posted": "2026-10-13",
+   "url": "https://spacejobs.now/jobs/millennium-space-systems/aerospace-vehicle-technician-senior-1st-shift?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Millennium Space Systems",
+   "title": "Aerospace Vehicle Technician Senior 2nd Shift",
+   "location": "El Segundo, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$29.42\u2013$47.09/hr",
+   "field": "manufacturing",
+   "tags": [
+    "secret"
+   ],
+   "posted": "2026-10-13",
+   "url": "https://spacejobs.now/jobs/millennium-space-systems/aerospace-vehicle-technician-senior-2nd-shift?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Millennium Space Systems",
+   "title": "Environmental Test Technician B Second Shift",
+   "location": "El Segundo, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$22.58\u2013$33.33/hr",
+   "field": "manufacturing",
+   "tags": [
+    "apply-without-a-clearance",
+    "top-secret"
+   ],
+   "posted": "2026-10-13",
+   "url": "https://spacejobs.now/jobs/millennium-space-systems/environmental-test-technician-b-second-shift?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Millennium Space Systems",
+   "title": "Environmental Test Technician Senior First Shift",
+   "location": "El Segundo, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$29.42\u2013$47.09/hr",
+   "field": "manufacturing",
+   "tags": [
+    "apply-without-a-clearance",
+    "secret"
+   ],
+   "posted": "2026-10-13",
+   "url": "https://spacejobs.now/jobs/millennium-space-systems/environmental-test-technician-senior-first-shift?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Millennium Space Systems",
+   "title": "Environmental Test Technician Senior (Second Shift)",
+   "location": "El Segundo, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$29.42\u2013$47.09/hr",
+   "field": "manufacturing",
+   "tags": [
+    "top-secret"
+   ],
+   "posted": "2026-10-13",
+   "url": "https://spacejobs.now/jobs/millennium-space-systems/environmental-test-technician-senior-second-shift?utm_source=github&utm_medium=cleared-list"
+  },
+  {
    "company": "L3Harris",
    "title": "Senior Software Engineer (SMES) - Drivers/BSPs and Firmware",
    "location": "Camden, NJ",
@@ -30436,6 +30671,22 @@
    ],
    "posted": "2026-10-07",
    "url": "https://spacejobs.now/jobs/true-anomaly/software-engineer-missile-defense-simulation-ii-principal?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Frontgrade Technologies",
+   "title": "Test Engineer III",
+   "location": "Colorado Springs, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$84,000\u2013$125,000/yr",
+   "field": "systems-test",
+   "tags": [
+    "apply-without-a-clearance",
+    "secret"
+   ],
+   "posted": "2026-10-07",
+   "url": "https://spacejobs.now/jobs/frontgrade/test-engineer-iii?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Lockheed Martin",

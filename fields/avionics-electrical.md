@@ -1,11 +1,11 @@
 ---
 title: "Cleared avionics and electrical jobs in space"
-description: "171 open avionics and electrical roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, L3Harris, Amazon Leo), that name a security clearance, updated daily."
+description: "172 open avionics and electrical roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, L3Harris, Amazon Leo), that name a security clearance, updated daily."
 ---
 
 # Cleared avionics and electrical jobs in space
 
-**171 open at 25 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, L3Harris, Amazon Leo. Updated 20 Dec 2026.**
+**172 open at 25 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, L3Harris, Amazon Leo. Updated 21 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/avionics-electrical?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -81,6 +81,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Viasat** | [Programmable Logic Engineer](https://spacejobs.now/jobs/viasat/programmable-logic-engineer?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $140,500–$221,500/yr | Nov 17 |
 | **Ursa Major** | [Senior Systems Engineer - Avionics](https://spacejobs.now/jobs/ursa-major/senior-systems-engineer-avionics?utm_source=github&utm_medium=cleared-list) | Berthoud, Colorado | $130,000–$163,000/yr | Nov 17 |
 | **Lockheed Martin** | [Electronics Engineer Senior](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-senior?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $95,900–$178,100/yr | Nov 17 |
+| **Millennium Space Systems** | [Head of Avionics Engineering](https://spacejobs.now/jobs/millennium-space-systems/head-of-avionics-engineering?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $179,000–$268,000/yr | Nov 17 |
 | **L3Harris** | [Senior Specialist, Harness Design](https://spacejobs.now/jobs/l3harris/senior-specialist-harness-design?utm_source=github&utm_medium=cleared-list) | Fort Wayne, IN |  | Nov 17 |
 | **Lockheed Martin** | [Circuit Design Engineer V, Avionics, Secret Clearance](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-v-avionics-secret-clearance?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $166,900–$309,900/yr | Nov 16 |
 | **Lockheed Martin** | [Electro Mechanical Engineer Sr - Cables Design](https://spacejobs.now/jobs/lockheed-martin/electro-mechanical-engineer-sr-cables-design?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $95,900–$178,100/yr | Nov 16 |
