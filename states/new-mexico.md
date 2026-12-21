@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in New Mexico"
-description: "35 open space roles in New Mexico (Lockheed Martin, Omitron, X-Bow Systems, Space Dynamics Laboratory, Stellar Solutions), that name a security clearance, updated daily."
+description: "35 open space roles in New Mexico (Lockheed Martin, Omitron, Space Dynamics Laboratory, X-Bow Systems, Stellar Solutions), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in New Mexico
 
-**35 open at 10 companies, most at Lockheed Martin, Omitron, X-Bow Systems, Space Dynamics Laboratory, Stellar Solutions. Updated 21 Dec 2026.**
+**35 open at 10 companies, most at Lockheed Martin, Omitron, Space Dynamics Laboratory, X-Bow Systems, Stellar Solutions. Updated 21 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/new-mexico?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
