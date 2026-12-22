@@ -4,7 +4,7 @@ Open US space and aerospace jobs whose posting names a security clearance (Secre
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance?utm_source=github&utm_medium=cleared-list), a free job board for the space industry. A clearance requires US citizenship; each role's page shows what its posting states about the level and when it is needed.
 
-**2,581 open in the United States at 84 companies, most at Lockheed Martin, Northrop Grumman, L3Harris, SpaceX, BAE Systems Space & Mission Systems. Updated 21 Dec 2026.**
+**2,581 open in the United States at 84 companies, most at Lockheed Martin, Northrop Grumman, L3Harris, SpaceX, BAE Systems Space & Mission Systems. Updated 22 Dec 2026.**
 
 A role is added when the company posts it and taken off when the company takes it down. Pay is shown only where the posting states it. Each role opens its page on SpaceJobs.Now with the full posting and how to apply.
 

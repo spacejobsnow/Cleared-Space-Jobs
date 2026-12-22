@@ -5,7 +5,7 @@ description: "172 open avionics and electrical roles at US space companies (Lock
 
 # Cleared avionics and electrical jobs in space
 
-**172 open at 25 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, L3Harris, Amazon Leo. Updated 21 Dec 2026.**
+**172 open at 25 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, L3Harris, Amazon Leo. Updated 22 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/avionics-electrical?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 

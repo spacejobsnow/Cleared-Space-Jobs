@@ -5,7 +5,7 @@ description: "24 open space roles in Georgia (Lockheed Martin, Viasat, SpaceWork
 
 # Security clearance space jobs in Georgia
 
-**24 open at 3 companies, most at Lockheed Martin, Viasat, SpaceWorks Enterprises. Updated 21 Dec 2026.**
+**24 open at 3 companies, most at Lockheed Martin, Viasat, SpaceWorks Enterprises. Updated 22 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/georgia?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 

@@ -5,7 +5,7 @@ description: "11 open space roles in Mississippi (L3Harris, Lockheed Martin, Per
 
 # Security clearance space jobs in Mississippi
 
-**11 open at 5 companies, most at L3Harris, Lockheed Martin, Peraton, CACI, X-Bow Systems. Updated 21 Dec 2026.**
+**11 open at 5 companies, most at L3Harris, Lockheed Martin, Peraton, CACI, X-Bow Systems. Updated 22 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/mississippi?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
