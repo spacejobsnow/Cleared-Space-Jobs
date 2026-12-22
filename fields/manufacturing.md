@@ -1,11 +1,11 @@
 ---
 title: "Cleared manufacturing jobs in space"
-description: "133 open manufacturing roles at US space companies (Lockheed Martin, L3Harris, Northrop Grumman, Millennium Space Systems, Inversion Space), that name a security clearance, updated daily."
+description: "134 open manufacturing roles at US space companies (Lockheed Martin, L3Harris, Northrop Grumman, Millennium Space Systems, Inversion Space), that name a security clearance, updated daily."
 ---
 
 # Cleared manufacturing jobs in space
 
-**133 open at 19 companies, most at Lockheed Martin, L3Harris, Northrop Grumman, Millennium Space Systems, Inversion Space. Updated 22 Dec 2026.**
+**134 open at 19 companies, most at Lockheed Martin, L3Harris, Northrop Grumman, Millennium Space Systems, Inversion Space. Updated 22 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/manufacturing?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,6 +13,7 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **SpaceX** | [Launch Pad Technician - Multiple Shifts](https://spacejobs.now/jobs/spacex/launch-pad-technician-multiple-shifts?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $25.00–$31.00/hr | Dec 21 |
 | **L3Harris** | [Lead, Manufacturing Engineering](https://spacejobs.now/jobs/l3harris/lead-manufacturing-engineering?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 19 |
 | **Lockheed Martin** | [Manufacturing Engineering Asc Mgr - Level 4](https://spacejobs.now/jobs/lockheed-martin/manufacturing-engineering-asc-mgr-level-4?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $118,000–$219,100/yr | Dec 18 |
 | **Lockheed Martin** | [Technician - Production Sr - N2](https://spacejobs.now/jobs/lockheed-martin/technician-production-sr-n2?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $41,900–$77,700/yr | Dec 17 |
@@ -36,12 +37,11 @@ US roles whose posting names a security clearance, read each night from each com
 | **L3Harris** | [Engineering Technician C (2nd Shift)](https://spacejobs.now/jobs/l3harris/engineering-technician-c-2nd-shift?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL and 1 more |  | Dec 14 |
 | **L3Harris** | [Engineering Technician C (Weekend 2nd Shift)](https://spacejobs.now/jobs/l3harris/engineering-technician-c-weekend-2nd-shift?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 14 |
 | **L3Harris** | [Engineering Technician C (Weekend Shift)](https://spacejobs.now/jobs/l3harris/engineering-technician-c-weekend-shift?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 14 |
-| **Lockheed Martin** | [Electro-Mechanical Test Technician - Level 2](https://spacejobs.now/jobs/lockheed-martin/electro-mechanical-test-technician-level-2?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $47,100–$87,500/yr | Dec 11 |
+| **Lockheed Martin** | [Electro-Mechanical Test Technician - Level 2 (3rd Shift)](https://spacejobs.now/jobs/lockheed-martin/electro-mechanical-test-technician-level-2-3rd-shift?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $47,100–$87,500/yr | Dec 11 |
 | **Lockheed Martin** | [Manufacturing Project Engineer - Level 2](https://spacejobs.now/jobs/lockheed-martin/manufacturing-project-engineer-level-2?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $79,300–$147,300/yr | Dec 11 |
 | **Lockheed Martin** | [Technician Spec - TOP SECRET CLEARANCE REQUIRED](https://spacejobs.now/jobs/lockheed-martin/technician-spec-top-secret-clearance-required?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $56,600–$105,000/yr | Dec 10 |
 | **Northrop Grumman** | [Engineering Technician Level 2 or Level 3 (2nd shift only)](https://spacejobs.now/jobs/northrop-grumman/engineering-technician-level-2-or-level-3-2nd-shift-only?utm_source=github&utm_medium=cleared-list) | Gilbert, AZ | $49,900–$83,100/yr | Dec 10 |
 | **Northrop Grumman** | [Manager Mechanical Engineering - Level 2](https://spacejobs.now/jobs/northrop-grumman/manager-mechanical-engineering-level-2?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA and 1 more | $146,600–$226,000/yr | Dec 10 |
-| **Northrop Grumman** | [Manufacturing Technician (Level 3 or 4)](https://spacejobs.now/jobs/northrop-grumman/manufacturing-technician-level-3-or-4?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $26.11–$43.56/hr | Dec 10 |
 | **Lockheed Martin** | [Multifunctional Manufacturing Asc Mgr - L4](https://spacejobs.now/jobs/lockheed-martin/multifunctional-manufacturing-asc-mgr-l4?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 1 more | $89,100–$165,500/yr | Dec 9 |
 | **Northrop Grumman** | [Calibration Technician Level 2](https://spacejobs.now/jobs/northrop-grumman/calibration-technician-level-2?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $49,900–$83,100/yr | Dec 9 |
 | **Northrop Grumman** | [Calibration Technician Level 2 or 3](https://spacejobs.now/jobs/northrop-grumman/calibration-technician-level-2-or-3?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $49,900–$83,100/yr | Dec 9 |
@@ -72,6 +72,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Amazon Leo** | [Lead Research & Development Manufacturing Technician (L4), ALG](https://spacejobs.now/jobs/amazon-leo/lead-research-development-manufacturing-technician-l4-alg?utm_source=github&utm_medium=cleared-list) | Los Angeles, California and 1 more | $43.99–$58.75/hr | Nov 30 |
 | **Amazon Leo** | [Production Manufacturing Technician (L4), ALG, ALG](https://spacejobs.now/jobs/amazon-leo/production-manufacturing-technician-l4-alg-alg?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $43.99–$57.21/hr | Nov 30 |
 | **Lockheed Martin** | [Production Integration Project Engineer - Level 3](https://spacejobs.now/jobs/lockheed-martin/production-integration-project-engineer-level-3?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $95,900–$178,100/yr | Nov 25 |
+| **Lockheed Martin** | [Electro-Mechanical Test Technician - Level 2](https://spacejobs.now/jobs/lockheed-martin/electro-mechanical-test-technician-level-2?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $47,100–$87,500/yr | Nov 25 |
 | **United Launch Alliance** | [Aerospace Maintenance](https://spacejobs.now/jobs/united-launch-alliance/aerospace-maintenance?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $29.75–$61.25/hr | Nov 25 |
 | **United Launch Alliance** | [Aerospace Maintenance Technician (Electrician)](https://spacejobs.now/jobs/united-launch-alliance/aerospace-maintenance-technician-electrician?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL |  | Nov 25 |
 | **Northrop Grumman** | [Principal/ Controls Engineer](https://spacejobs.now/jobs/northrop-grumman/principal-controls-engineer?utm_source=github&utm_medium=cleared-list) | Magna, UT | $89,000–$109,000/yr | Nov 25 |

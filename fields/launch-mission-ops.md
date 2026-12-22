@@ -1,11 +1,11 @@
 ---
 title: "Cleared launch and mission operations jobs in space"
-description: "102 open launch and mission operations roles at US space companies (Northrop Grumman, L3Harris, Peraton, BAE Systems Space & Mission Systems, SpaceX), that name a security clearance, updated daily."
+description: "100 open launch and mission operations roles at US space companies (Northrop Grumman, L3Harris, Peraton, BAE Systems Space & Mission Systems, SpaceX), that name a security clearance, updated daily."
 ---
 
 # Cleared launch and mission operations jobs in space
 
-**102 open at 31 companies, most at Northrop Grumman, L3Harris, Peraton, BAE Systems Space & Mission Systems, SpaceX. Updated 22 Dec 2026.**
+**100 open at 31 companies, most at Northrop Grumman, L3Harris, Peraton, BAE Systems Space & Mission Systems, SpaceX. Updated 22 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/launch-mission-ops?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,13 +13,12 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Rocket Lab** | [Mission Manager- TS/SCI Clearance](https://spacejobs.now/jobs/rocket-lab/mission-manager-ts-sci-clearance?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $107,200–$196,275/yr | Dec 21 |
 | **US Space Force** | [Space Operations Specialist](https://spacejobs.now/jobs/us-space-force/space-operations-specialist?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $104,349–$161,313/yr | Dec 18 |
 | **Millennium Space Systems** | [Mission Operations Systems Engineer](https://spacejobs.now/jobs/millennium-space-systems/mission-operations-systems-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA |  | Dec 18 |
 | **L3Harris** | [Senior Specialist, Systems Engineer - Tactical Planner - Current Plans](https://spacejobs.now/jobs/l3harris/senior-specialist-systems-engineer-tactical-planner-current-plans?utm_source=github&utm_medium=cleared-list) | Springfield, VA | $106,500–$197,500/yr | Dec 18 |
-| **Rocket Lab** | [Spacecraft Operations Engineer II](https://spacejobs.now/jobs/rocket-lab/spacecraft-operations-engineer-ii?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $94,400–$129,800/yr | Dec 17 |
 | **Rocket Lab** | [Senior Spacecraft Operations Engineer I](https://spacejobs.now/jobs/rocket-lab/senior-spacecraft-operations-engineer-i?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $115,200–$212,600/yr | Dec 17 |
 | **Northrop Grumman** | [Factory Operations Liaison - Level 3](https://spacejobs.now/jobs/northrop-grumman/factory-operations-liaison-level-3?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $94,000–$141,500/yr | Dec 16 |
-| **Millennium Space Systems** | [Mission Operations Engineer (Entry-Level or Associate)](https://spacejobs.now/jobs/millennium-space-systems/mission-operations-engineer-entry-level-or-associate?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $79,050–$116,250/yr | Dec 16 |
 | **L3Harris** | [Senior Specialist, Systems Engineer - STO Planner](https://spacejobs.now/jobs/l3harris/senior-specialist-systems-engineer-sto-planner?utm_source=github&utm_medium=cleared-list) | Alexandria, VA |  | Dec 16 |
 | **BAE Systems Space & Mission Systems** | [Principal Engineer – Space Vehicle](https://spacejobs.now/jobs/bae-systems-space/principal-engineer-space-vehicle?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM | $96,623–$164,259/yr | Dec 15 |
 | **ASRC Federal** | [Spacecraft Engineer Intern (supporting the Naval Research Lab)](https://spacejobs.now/jobs/asrc-federal/spacecraft-engineer-intern-supporting-the-naval-research-lab?utm_source=github&utm_medium=cleared-list) | Welcome, MD |  | Dec 15 |
@@ -44,8 +43,8 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Software Engineer - Mission Planning - Level 2 (Top Secret)](https://spacejobs.now/jobs/lockheed-martin/software-engineer-mission-planning-level-2-top-secret?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $91,200–$169,400/yr | Nov 23 |
 | **SpaceX** | [Supervisor, Falcon Payloads (Falcon Operations West) - 3rd Shift](https://spacejobs.now/jobs/spacex/supervisor-falcon-payloads-falcon-operations-west-3rd-shift?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $115,000–$155,000/yr | Nov 23 |
 | **ASRC Federal** | [Maintenance Operations Center Operator (supporting U.S. Space Force)](https://spacejobs.now/jobs/asrc-federal/maintenance-operations-center-operator-supporting-u-s-space-force?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO |  | Nov 23 |
-| **Millennium Space Systems** | [Mission Operations Engineer (Mid Level)](https://spacejobs.now/jobs/millennium-space-systems/mission-operations-engineer-mid-level?utm_source=github&utm_medium=cleared-list) | El Segundo, CA |  | Nov 23 |
 | **Boeing** | [Space Vehicle Engineer (Associate or Mid-Level)](https://spacejobs.now/jobs/boeing/space-vehicle-engineer-associate-or-mid-level?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM | $85,000–$115,000/yr | Nov 22 |
+| **Millennium Space Systems** | [Ground Systems Engineer (Lead/Senior)](https://spacejobs.now/jobs/millennium-space-systems/ground-systems-engineer-lead-senior?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $111,000–$165,000/yr | Nov 22 |
 | **Northwood Space** | [Forward Deployed Engineer](https://spacejobs.now/jobs/northwood-space/forward-deployed-engineer?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more |  | Nov 19 |
 | **ASRC Federal** | [SOCC Operator (supporting the Air Force Research Lab)](https://spacejobs.now/jobs/asrc-federal/socc-operator-supporting-the-air-force-research-lab?utm_source=github&utm_medium=cleared-list) | Edwards Air Force Base, CA |  | Nov 19 |
 | **L3Harris** | [Specialist, Technical Support Engineering / Transmission Control (TC)](https://spacejobs.now/jobs/l3harris/specialist-technical-support-engineering-transmission-control-tc?utm_source=github&utm_medium=cleared-list) | Fort George G Meade, MD | $73,000–$135,000/yr | Nov 18 |
@@ -92,7 +91,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [System Engineer Level 2 - Mission Operations Engineer](https://spacejobs.now/jobs/northrop-grumman/system-engineer-level-2-mission-operations-engineer?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $91,800–$137,600/yr | Oct 7 |
 | **Northrop Grumman** | [System Engineer Level 3/4 - Mission Operations Engineer](https://spacejobs.now/jobs/northrop-grumman/system-engineer-level-3-4-mission-operations-engineer?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $114,000–$171,000/yr | Oct 7 |
 | **Northrop Grumman** | [System Engineer Level 5 - Mission Operations SME](https://spacejobs.now/jobs/northrop-grumman/system-engineer-level-5-mission-operations-sme?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $177,000–$265,600/yr | Oct 7 |
-| **Rocket Lab** | [Mission Manager- TS/SCI Clearance](https://spacejobs.now/jobs/rocket-lab/mission-manager-ts-sci-clearance?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $107,200–$196,275/yr | Oct 6 |
 | **Northrop Grumman** | [Mission Operations Development Engineer - Level 2 - Chantilly](https://spacejobs.now/jobs/northrop-grumman/mission-operations-development-engineer-level-2-chantilly?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $91,800–$137,600/yr | Oct 2 |
 | **Northrop Grumman** | [Systems Engineer Level 2 - Mission Operations Factory Support](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-level-2-mission-operations-factory-support?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $91,800–$137,600/yr | Oct 2 |
 | **Rocket Lab** | [Flight Analysis Engineer I/II](https://spacejobs.now/jobs/rocket-lab/flight-analysis-engineer-i-ii?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $100,000–$125,000/yr | Sep 30 |

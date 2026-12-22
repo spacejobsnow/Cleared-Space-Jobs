@@ -1,11 +1,11 @@
 ---
 title: "Cleared avionics and electrical jobs in space"
-description: "172 open avionics and electrical roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, L3Harris, Amazon Leo), that name a security clearance, updated daily."
+description: "171 open avionics and electrical roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, L3Harris, Amazon Leo), that name a security clearance, updated daily."
 ---
 
 # Cleared avionics and electrical jobs in space
 
-**172 open at 25 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, L3Harris, Amazon Leo. Updated 22 Dec 2026.**
+**171 open at 25 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, L3Harris, Amazon Leo. Updated 22 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/avionics-electrical?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,6 +13,8 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Rocket Lab** | [Senior Avionics Engineer I](https://spacejobs.now/jobs/rocket-lab/senior-avionics-engineer-i?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $115,000–$246,275/yr | Dec 21 |
+| **Rocket Lab** | [Senior Avionics Engineer II](https://spacejobs.now/jobs/rocket-lab/senior-avionics-engineer-ii?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $123,000–$246,275/yr | Dec 21 |
 | **K2 Space** | [Senior Crypto Engineer (TS/SCI)](https://spacejobs.now/jobs/k2-space/senior-crypto-engineer-ts-sci?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $160,000–$200,000/yr | Dec 18 |
 | **Lockheed Martin** | [Electronics Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-e2?utm_source=github&utm_medium=cleared-list) | Courtland, AL and 3 more | $70,500–$147,300/yr | Dec 17 |
 | **Lockheed Martin** | [Component Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/component-engineer-asc-early-career?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $65,500–$121,700/yr | Dec 16 |
@@ -36,7 +38,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Electronics Engineer (Level II)](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-level-ii?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $79,300–$147,300/yr | Dec 10 |
 | **Lockheed Martin** | [Hardware Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/hardware-engineer-stf-e4?utm_source=github&utm_medium=cleared-list) | Bethesda, MD | $118,000–$219,100/yr | Dec 10 |
 | **Lockheed Martin** | [Hardware Engineering Asc Mgr - L4](https://spacejobs.now/jobs/lockheed-martin/hardware-engineering-asc-mgr-l4?utm_source=github&utm_medium=cleared-list) | Aurora, CO and 1 more | $118,000–$219,100/yr | Dec 10 |
-| **Northrop Grumman** | [Principal or Senior Principal Engineer Electronics - Rolling Meadows](https://spacejobs.now/jobs/northrop-grumman/principal-or-senior-principal-engineer-electronics-rolling-meadows?utm_source=github&utm_medium=cleared-list) | Rolling Meadows, IL | $112,500–$168,500/yr | Dec 10 |
 | **L3Harris** | [Senior Associate, Electrical Engineering- FPGA](https://spacejobs.now/jobs/l3harris/senior-associate-electrical-engineering-fpga?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 10 |
 | **True Anomaly** | [Power Electronics Designer](https://spacejobs.now/jobs/true-anomaly/power-electronics-designer?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $170,000–$350,000/yr | Dec 9 |
 | **BAE Systems Space & Mission Systems** | [Principal Engineer – Spacecraft Power Systems- $15K Sign On Bonus](https://spacejobs.now/jobs/bae-systems-space/principal-engineer-spacecraft-power-systems-15k-sign-on-bonus?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $115,779–$196,825/yr | Dec 9 |
@@ -55,14 +56,12 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [Principal Engineer Digital FPGA/Sr. Principal Engineer Digital FPGA (Level 3/4)](https://spacejobs.now/jobs/northrop-grumman/principal-engineer-digital-fpga-sr-principal-engineer-digital-fpga-level-3-4?utm_source=github&utm_medium=cleared-list) | Manhattan Beach, CA | $129,500–$194,500/yr | Dec 3 |
 | **Millennium Space Systems** | [Product REA - Electrical](https://spacejobs.now/jobs/millennium-space-systems/product-rea-electrical?utm_source=github&utm_medium=cleared-list) | El Segundo, CA |  | Dec 3 |
 | **Millennium Space Systems** | [Spacecraft Harness Engineer](https://spacejobs.now/jobs/millennium-space-systems/spacecraft-harness-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $98,600–$133,400/yr | Dec 3 |
-| **Northrop Grumman** | [2027 Associate Electrical Engineer / Electrical Engineer - Vandenberg AFB CA](https://spacejobs.now/jobs/northrop-grumman/2027-associate-electrical-engineer-electrical-engineer-vandenberg-afb-ca?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $76,200–$114,400/yr | Dec 2 |
 | **Northrop Grumman** | [Electrical Engineer FPGA - Level 3/4 - Dulles](https://spacejobs.now/jobs/northrop-grumman/electrical-engineer-fpga-level-3-4-dulles?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $118,000–$176,500/yr | Dec 2 |
 | **L3Harris** | [Manager, Engineering Management (ECAD) : Sign-on bonus ($40K max)](https://spacejobs.now/jobs/l3harris/manager-engineering-management-ecad-sign-on-bonus-40k-max?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 2 |
 | **Bastion Technologies** | [Electrical Engineering Group Lead (BT-26233)](https://spacejobs.now/jobs/bastion-technologies/electrical-engineering-group-lead-bt-26233?utm_source=github&utm_medium=cleared-list) | Mountain View, CA |  | Dec 1 |
 | **Logos Space** | [Power Electronics Engineer](https://spacejobs.now/jobs/logos-space/power-electronics-engineer?utm_source=github&utm_medium=cleared-list) | Mountain View, CA and 1 more |  | Nov 25 |
 | **Johns Hopkins APL** | [Power Electronics Design Engineer](https://spacejobs.now/jobs/johns-hopkins-apl/power-electronics-design-engineer?utm_source=github&utm_medium=cleared-list) | Laurel, MD | $85,000/yr | Nov 25 |
 | **Johns Hopkins APL** | [Electrical and Electronics Engineer](https://spacejobs.now/jobs/johns-hopkins-apl/electrical-and-electronics-engineer?utm_source=github&utm_medium=cleared-list) | Laurel, MD | $85,000/yr | Nov 25 |
-| **Rocket Lab** | [Senior Avionics Engineer II](https://spacejobs.now/jobs/rocket-lab/senior-avionics-engineer-ii?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $123,000–$246,275/yr | Nov 25 |
 | **Northrop Grumman** | [Manager Electronics Engineering (Hardware)](https://spacejobs.now/jobs/northrop-grumman/manager-electronics-engineering-hardware?utm_source=github&utm_medium=cleared-list) | Azusa, CA | $200,000–$299,500/yr | Nov 25 |
 | **Voyager Technologies** | [Senior Forward Deployed Engineer – Space Electronics (Lead)](https://spacejobs.now/jobs/voyager/senior-forward-deployed-engineer-space-electronics-lead?utm_source=github&utm_medium=cleared-list) | Remote (United States) | $180,000–$230,000/yr | Nov 24 |
 | **Voyager Technologies** | [Forward Deployed Engineer – Space Electronics](https://spacejobs.now/jobs/voyager/forward-deployed-engineer-space-electronics?utm_source=github&utm_medium=cleared-list) | Remote (United States) | $150,000–$190,000/yr | Nov 24 |

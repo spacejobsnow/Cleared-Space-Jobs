@@ -1,11 +1,11 @@
 ---
 title: "Entry-level cleared space jobs"
-description: "63 open entry-level cleared roles at US space companies (Lockheed Martin, Rocket Lab, SpaceX, Omitron, Northrop Grumman), updated daily."
+description: "62 open entry-level cleared roles at US space companies (Lockheed Martin, Rocket Lab, SpaceX, BAE Systems Space & Mission Systems, Omitron), updated daily."
 ---
 
 # Entry-level cleared space jobs
 
-**63 open at 18 companies, most at Lockheed Martin, Rocket Lab, SpaceX, Omitron, Northrop Grumman. Updated 22 Dec 2026.**
+**62 open at 18 companies, most at Lockheed Martin, Rocket Lab, SpaceX, BAE Systems Space & Mission Systems, Omitron. Updated 22 Dec 2026.**
 
 Cleared roles whose posting takes people with no or little experience. The same list with pay and filters: [entry-level cleared space jobs on SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/entry-level?utm_source=github&utm_medium=cleared-list).
 
@@ -18,7 +18,6 @@ Cleared roles whose posting takes people with no or little experience. The same 
 | **Lockheed Martin** | [Component Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/component-engineer-asc-early-career?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $65,500–$121,700/yr | Dec 16 |
 | **United Launch Alliance** | [Systems Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/systems-engineer-1?utm_source=github&utm_medium=cleared-list) | Centennial, CO | $67,895–$113,159/yr | Dec 16 |
 | **Northrop Grumman** | [Systems Engineer - Level 1 or 2](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-level-1-or-2?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $78,500–$118,000/yr | Dec 16 |
-| **Millennium Space Systems** | [Mission Operations Engineer (Entry-Level or Associate)](https://spacejobs.now/jobs/millennium-space-systems/mission-operations-engineer-entry-level-or-associate?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $79,050–$116,250/yr | Dec 16 |
 | **Lockheed Martin** | [Financial Management Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/financial-management-asc-early-career?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 2 more | $55,700–$114,900/yr | Dec 15 |
 | **Inversion Space** | [RF Engineer I (Entry-Level)](https://spacejobs.now/jobs/inversion-space/rf-engineer-i-entry-level?utm_source=github&utm_medium=cleared-list) | Los Angeles, California |  | Dec 15 |
 | **Lockheed Martin** | [Integrated Program Planner Associate - Early Career](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-associate-early-career?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $49,500–$91,900/yr | Dec 15 |
@@ -39,10 +38,8 @@ Cleared roles whose posting takes people with no or little experience. The same 
 | **Rocket Lab** | [Flight Software Engineer I](https://spacejobs.now/jobs/rocket-lab/flight-software-engineer-i?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $81,000–$112,000/yr | Dec 8 |
 | **Lockheed Martin** | [Manufacturing Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/manufacturing-engineer-asc-early-career?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $58,200–$108,200/yr | Dec 8 |
 | **Lockheed Martin** | [Project Management Intern](https://spacejobs.now/jobs/lockheed-martin/project-management-intern?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA | $25.18–$35.19/hr | Dec 8 |
-| **Northrop Grumman** | [2027 Non-Destructive Testing Engineer – Level 1 or Level 2 - Magna UT](https://spacejobs.now/jobs/northrop-grumman/2027-non-destructive-testing-engineer-level-1-or-level-2-magna-ut?utm_source=github&utm_medium=cleared-list) | Magna, UT |  | Dec 8 |
 | **CACI** | [Junior Systems Engineer](https://spacejobs.now/jobs/caci/junior-systems-engineer?utm_source=github&utm_medium=cleared-list) | Sarasota, FL | $55,100–$110,100/yr | Dec 8 |
 | **Lockheed Martin** | [Missile Mechanic Apprentice](https://spacejobs.now/jobs/lockheed-martin/missile-mechanic-apprentice?utm_source=github&utm_medium=cleared-list) | Silverdale, WA | $27.07–$43/hr | Dec 7 |
-| **Northrop Grumman** | [2026 Supplier Quality Engineer - Level 1 or Level 2 - Promontory UT](https://spacejobs.now/jobs/northrop-grumman/2026-supplier-quality-engineer-level-1-or-level-2-promontory-ut?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $59,900–$89,900/yr | Dec 7 |
 | **Lockheed Martin** | [Early Career Model Based Test Engineer](https://spacejobs.now/jobs/lockheed-martin/early-career-model-based-test-engineer?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $79,300–$147,300/yr | Dec 3 |
 | **Lockheed Martin** | [Integrated Program Planner Associate - Entry Level](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-associate-entry-level?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $55,700–$103,400/yr | Dec 3 |
 | **L3Harris** | [Associate, Integration / Test Engineer 1](https://spacejobs.now/jobs/l3harris/associate-integration-test-engineer-1?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO |  | Dec 2 |
@@ -54,6 +51,7 @@ Cleared roles whose posting takes people with no or little experience. The same 
 | **Rocket Lab** | [RF Radar Design Engineer I](https://spacejobs.now/jobs/rocket-lab/rf-radar-design-engineer-i?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $88,000–$132,000/yr | Nov 20 |
 | **Lockheed Martin** | [Systems Integration/Test Engineer Associate - Entry Level](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-associate-entry-level?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $65,500–$121,700/yr | Nov 19 |
 | **Lockheed Martin** | [Production Planner/Scheduler - Level 1](https://spacejobs.now/jobs/lockheed-martin/production-planner-scheduler-level-1?utm_source=github&utm_medium=cleared-list) | MS and 1 more | $49,500–$91,900/yr | Nov 14 |
+| **BAE Systems Space & Mission Systems** | [Engineer I – Embedded Software](https://spacejobs.now/jobs/bae-systems-space/engineer-i-embedded-software?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $64,926–$110,374/yr | Nov 11 |
 | **Omitron** | [Junior Orbital Analyst](https://spacejobs.now/jobs/omitron/junior-orbital-analyst?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $90,000–$130,000/yr | Nov 9 |
 | **BAE Systems Space & Mission Systems** | [Space Operations Specialist I – Space Systems Ops & Sustainment](https://spacejobs.now/jobs/bae-systems-space/space-operations-specialist-i-space-systems-ops-sustainment?utm_source=github&utm_medium=cleared-list) | Las Cruces, New Mexico | $53,122–$90,306/yr | Nov 6 |
 | **Lockheed Martin** | [Integrated Program Planner Asc - Level 1](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-asc-level-1?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $55,700–$103,400/yr | Oct 30 |
@@ -75,4 +73,5 @@ Cleared roles whose posting takes people with no or little experience. The same 
 | **SpaceX** | [New Graduate Engineer, Manufacturing (Starshield)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-manufacturing-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $100,000–$130,000/yr | Aug 28 |
 | **True Anomaly** | [Software Engineer I, Spacecraft Simulation (New Grad)](https://spacejobs.now/jobs/true-anomaly/software-engineer-i-spacecraft-simulation-new-grad?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more |  | Aug 25 |
 | **True Anomaly** | [Flight Software Engineer I (Temp-to-hire)](https://spacejobs.now/jobs/true-anomaly/flight-software-engineer-i-temp-to-hire?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more |  | Aug 25 |
+| **Rocket Lab** | [Mechanical Engineer I](https://spacejobs.now/jobs/rocket-lab/mechanical-engineer-i?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $82,400–$123,600/yr | Aug 10 |
 | **SciTec** | [DoD Skillbridge Internship for Transitioning Military Service Members](https://spacejobs.now/jobs/scitec/dod-skillbridge-internship-for-transitioning-military-service-members?utm_source=github&utm_medium=cleared-list) | Princeton, California |  | Jan 8 |

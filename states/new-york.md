@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in New York"
-description: "22 open space roles in New York (L3Harris, CACI, SpaceX), that name a security clearance, updated daily."
+description: "22 open space roles in New York (L3Harris, SpaceX, CACI), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in New York
 
-**22 open at 3 companies, most at L3Harris, CACI, SpaceX. Updated 22 Dec 2026.**
+**22 open at 3 companies, most at L3Harris, SpaceX, CACI. Updated 22 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/new-york?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,6 +13,7 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **L3Harris** | [Scientist, Systems Engineer (Innovation Chief Engineer) - Optical Payloads](https://spacejobs.now/jobs/l3harris/scientist-systems-engineer-innovation-chief-engineer-optical-payloads?utm_source=github&utm_medium=cleared-list) | Rochester, NY |  | Dec 21 |
 | **L3Harris** | [Specialist, Cyber Intelligence (ISSO)](https://spacejobs.now/jobs/l3harris/specialist-cyber-intelligence-isso?utm_source=github&utm_medium=cleared-list) | Rochester, NY | $80,500–$149,500/yr | Dec 19 |
 | **L3Harris** | [Tool Maker (Rochester, NY)](https://spacejobs.now/jobs/l3harris/tool-maker-rochester-ny?utm_source=github&utm_medium=cleared-list) | Rochester, NY |  | Dec 16 |
 | **L3Harris** | [Lead, Software Engineering](https://spacejobs.now/jobs/l3harris/lead-software-engineering?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL and 2 more |  | Dec 15 |
@@ -27,11 +28,10 @@ US roles whose posting names a security clearance, read each night from each com
 | **L3Harris** | [Sr Specialist, Mechanical Engineering](https://spacejobs.now/jobs/l3harris/sr-specialist-mechanical-engineering?utm_source=github&utm_medium=cleared-list) | Rochester, NY | $88,500–$164,500/yr | Nov 17 |
 | **L3Harris** | [Scientist, Optical Engineering (Technical Manager)](https://spacejobs.now/jobs/l3harris/scientist-optical-engineering-technical-manager?utm_source=github&utm_medium=cleared-list) | Rochester, NY | $140,500–$261,500/yr | Nov 10 |
 | **L3Harris** | [Director, Business Development - Exquisite Imaging Systems - TS/SCI Clearance](https://spacejobs.now/jobs/l3harris/director-business-development-exquisite-imaging-systems-ts-sci-clearance?utm_source=github&utm_medium=cleared-list) | Rochester, NY | $152,500–$283,000/yr | Nov 10 |
-| **CACI** | [Director, Business Development-Space](https://spacejobs.now/jobs/caci/director-business-development-space?utm_source=github&utm_medium=cleared-list) | Danbury, CT and 5 more | $137,400–$302,300/yr | Nov 6 |
+| **CACI** | [Technical Director, Business Development-Space](https://spacejobs.now/jobs/caci/technical-director-business-development-space?utm_source=github&utm_medium=cleared-list) | Danbury, CT and 4 more | $137,400–$302,300/yr | Nov 6 |
 | **L3Harris** | [Lead, Manufacturing Engineer](https://spacejobs.now/jobs/l3harris/lead-manufacturing-engineer?utm_source=github&utm_medium=cleared-list) | Rochester, NY | $101,500–$188,500/yr | Nov 4 |
 | **L3Harris** | [Lead Program Financial Analyst](https://spacejobs.now/jobs/l3harris/lead-program-financial-analyst?utm_source=github&utm_medium=cleared-list) | Rochester, NY | $91,500–$170,500/yr | Oct 29 |
 | **L3Harris** | [Electrical Engineer](https://spacejobs.now/jobs/l3harris/electrical-engineer?utm_source=github&utm_medium=cleared-list) | Rochester, NY | $80,500–$149,500/yr | Oct 28 |
 | **L3Harris** | [Lead, Software Engineer](https://spacejobs.now/jobs/l3harris/lead-software-engineer?utm_source=github&utm_medium=cleared-list) | Chantilly, VA and 4 more |  | Oct 19 |
-| **L3Harris** | [Scientist, Systems Engineer (Innovation CE)](https://spacejobs.now/jobs/l3harris/scientist-systems-engineer-innovation-ce?utm_source=github&utm_medium=cleared-list) | Rochester, NY | $133,000–$247,000/yr | Oct 8 |
 | **L3Harris** | [Sr Specialist, Product Analyst](https://spacejobs.now/jobs/l3harris/sr-specialist-product-analyst?utm_source=github&utm_medium=cleared-list) | Rochester, NY | $76,500–$141,500/yr | Sep 1 |
 | **L3Harris** | [Senior Specialist, Integration and Test Engineering](https://spacejobs.now/jobs/l3harris/senior-specialist-integration-and-test-engineering?utm_source=github&utm_medium=cleared-list) | Rochester, NY | $88,500–$164,500/yr | Aug 10 |

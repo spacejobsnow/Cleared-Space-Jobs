@@ -1,11 +1,11 @@
 ---
 title: "Polygraph space jobs"
-description: "224 open polygraph roles at US space companies (BAE Systems Space & Mission Systems, Lockheed Martin, Northrop Grumman, CACI, RTX), updated daily."
+description: "226 open polygraph roles at US space companies (BAE Systems Space & Mission Systems, Lockheed Martin, Northrop Grumman, CACI, RTX), updated daily."
 ---
 
 # Polygraph space jobs
 
-**224 open at 34 companies, most at BAE Systems Space & Mission Systems, Lockheed Martin, Northrop Grumman, CACI, RTX. Updated 22 Dec 2026.**
+**226 open at 35 companies, most at BAE Systems Space & Mission Systems, Lockheed Martin, Northrop Grumman, CACI, RTX. Updated 22 Dec 2026.**
 
 Roles whose posting names a polygraph (CI or full-scope) beside the clearance. The same list with pay and filters: [polygraph space jobs on SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/polygraph?utm_source=github&utm_medium=cleared-list).
 
@@ -13,6 +13,8 @@ Roles whose posting names a polygraph (CI or full-scope) beside the clearance. T
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Leidos** | [Satellite Communications Engineer](https://spacejobs.now/jobs/leidos/satellite-communications-engineer?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $135,250–$244,400/yr | Dec 22 |
+| **L3Harris** | [Senior Specialist, Systems Engineering (Model and Simulation Systems Engineer)](https://spacejobs.now/jobs/l3harris/senior-specialist-systems-engineering-model-and-simulation-systems-engineer?utm_source=github&utm_medium=cleared-list) | Schriever AFB, CO | $92,500–$171,500/yr | Dec 21 |
 | **SEAKR Engineering** | [Senior Director, Business Development](https://spacejobs.now/jobs/seakr/senior-director-business-development?utm_source=github&utm_medium=cleared-list) | Centennial, Colorado | $225,000–$275,000/yr | Dec 18 |
 | **BAE Systems Space & Mission Systems** | [Manager III – Strategic Development (Principal Investigator)](https://spacejobs.now/jobs/bae-systems-space/manager-iii-strategic-development-principal-investigator?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $153,377–$260,743/yr | Dec 18 |
 | **Vantor** | [DevOps Engineer (TS/SCI)](https://spacejobs.now/jobs/vantor/devops-engineer-ts-sci?utm_source=github&utm_medium=cleared-list) | Herndon, VA |  | Dec 18 |
@@ -47,9 +49,9 @@ Roles whose posting names a polygraph (CI or full-scope) beside the clearance. T
 | **Iridium** | [National Security Missions - Program Manager](https://spacejobs.now/jobs/iridium/national-security-missions-program-manager?utm_source=github&utm_medium=cleared-list) | Reston, VA | $175,000–$228,000/yr | Dec 9 |
 | **RTX** | [Sr Systems Test Engineer - Enterprise Test (Onsite)](https://spacejobs.now/jobs/rtx/sr-systems-test-engineer-enterprise-test-onsite?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $86,800–$165,200/yr | Dec 9 |
 | **RTX** | [Sr Principal Systems Engineer – Technical Subcontracts Manager](https://spacejobs.now/jobs/rtx/sr-principal-systems-engineer-technical-subcontracts-manager?utm_source=github&utm_medium=cleared-list) | dulles, VA | $145,600–$276,800/yr | Dec 9 |
-| **US Space Force** | [Cost Analysis Branch Chief, SSDP](https://spacejobs.now/jobs/us-space-force/cost-analysis-branch-chief-ssdp?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $91,870–$142,022/yr | Dec 8 |
 | **Lockheed Martin** | [Information Systems Security Officer Sr - E3 (Clearance Required)](https://spacejobs.now/jobs/lockheed-martin/information-systems-security-officer-sr-e3-clearance-required?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $85,300–$158,300/yr | Dec 8 |
 | **BAE Systems Space & Mission Systems** | [Systems Engineer Principal – Payload CONOPS](https://spacejobs.now/jobs/bae-systems-space/systems-engineer-principal-payload-conops?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $115,779–$196,825/yr | Dec 8 |
+| **US Space Force** | [Cost Analysis Branch Chief, SSDP](https://spacejobs.now/jobs/us-space-force/cost-analysis-branch-chief-ssdp?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $91,870–$142,022/yr | Dec 8 |
 | **CACI** | [Junior Systems Engineer](https://spacejobs.now/jobs/caci/junior-systems-engineer?utm_source=github&utm_medium=cleared-list) | Sarasota, FL | $55,100–$110,100/yr | Dec 8 |
 | **CACI** | [Technical Program Manager](https://spacejobs.now/jobs/caci/technical-program-manager?utm_source=github&utm_medium=cleared-list) | MD and 2 more | $114,600–$252,100/yr | Dec 8 |
 | **BAE Systems Space & Mission Systems** | [Program Control Analyst Senior](https://spacejobs.now/jobs/bae-systems-space/program-control-analyst-senior?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $82,779–$140,723/yr | Dec 7 |
@@ -57,10 +59,10 @@ Roles whose posting names a polygraph (CI or full-scope) beside the clearance. T
 | **Stellar Solutions** | [Senior Systems Engineer](https://spacejobs.now/jobs/stellar-solutions/senior-systems-engineer?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $145,000–$175,000/yr | Dec 5 |
 | **K2 Space** | [Senior Site Reliability Engineer, Classified Systems](https://spacejobs.now/jobs/k2-space/senior-site-reliability-engineer-classified-systems?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $170,000–$290,000/yr | Dec 4 |
 | **K2 Space** | [Senior Systems Administrator, Classified Systems](https://spacejobs.now/jobs/k2-space/senior-systems-administrator-classified-systems?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $150,000–$225,000/yr | Dec 4 |
+| **Iridium** | [Principal Systems Engineer, Network](https://spacejobs.now/jobs/iridium/principal-systems-engineer-network?utm_source=github&utm_medium=cleared-list) | Reston, VA | $147,000–$192,000/yr | Dec 4 |
 | **Iridium** | [Principal System Engineering Lead](https://spacejobs.now/jobs/iridium/principal-system-engineering-lead?utm_source=github&utm_medium=cleared-list) | Reston, VA | $147,000–$192,000/yr | Dec 4 |
 | **Iridium** | [Principal Systems Engineer, Cyber](https://spacejobs.now/jobs/iridium/principal-systems-engineer-cyber?utm_source=github&utm_medium=cleared-list) | Reston, VA | $147,000–$192,000/yr | Dec 4 |
 | **Iridium** | [Senior Systems Engineer](https://spacejobs.now/jobs/iridium/senior-systems-engineer?utm_source=github&utm_medium=cleared-list) | Reston, VA | $120,000–$156,000/yr | Dec 4 |
-| **Iridium** | [Principal Systems Engineer, Network](https://spacejobs.now/jobs/iridium/principal-systems-engineer-network?utm_source=github&utm_medium=cleared-list) | Reston, VA | $147,000–$192,000/yr | Dec 4 |
 | **Iridium** | [Senior Systems Engineer, MBSE](https://spacejobs.now/jobs/iridium/senior-systems-engineer-mbse?utm_source=github&utm_medium=cleared-list) | Reston, VA | $120,000–$156,000/yr | Dec 4 |
 | **BAE Systems Space & Mission Systems** | [Program Control Analyst - Senior Principal](https://spacejobs.now/jobs/bae-systems-space/program-control-analyst-senior-principal?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $118,747–$201,870/yr | Dec 4 |
 | **Lockheed Martin** | [Guidance, Navigation & Control Engineering Manager](https://spacejobs.now/jobs/lockheed-martin/guidance-navigation-control-engineering-manager?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $166,900–$309,900/yr | Dec 3 |
@@ -87,9 +89,9 @@ Roles whose posting names a polygraph (CI or full-scope) beside the clearance. T
 | **Northrop Grumman** | [Manager 2 - RF Microwave Design Engineer - Baltimore](https://spacejobs.now/jobs/northrop-grumman/manager-2-rf-microwave-design-engineer-baltimore?utm_source=github&utm_medium=cleared-list) | Linthicum Heights, MD | $158,000–$237,000/yr | Nov 25 |
 | **CACI** | [Hardware Engineer](https://spacejobs.now/jobs/caci/hardware-engineer?utm_source=github&utm_medium=cleared-list) | GB | $82,700–$173,900/yr | Nov 25 |
 | **Lockheed Martin** | [Program Quality Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/program-quality-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $95,900–$178,100/yr | Nov 24 |
+| **Northrop Grumman** | [Electromechanical Engineer Level 5 - Linthicum](https://spacejobs.now/jobs/northrop-grumman/electromechanical-engineer-level-5-linthicum?utm_source=github&utm_medium=cleared-list) | Linthicum Heights, MD | $175,000–$262,500/yr | Nov 24 |
 | **Northrop Grumman** | [Principal / Sr Principal Systems Administrator (AHT)](https://spacejobs.now/jobs/northrop-grumman/principal-sr-principal-systems-administrator-aht?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $114,000–$171,000/yr | Nov 24 |
 | **Northrop Grumman** | [Staff Systems Administrator (AHT)](https://spacejobs.now/jobs/northrop-grumman/staff-systems-administrator-aht?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $183,500–$275,000/yr | Nov 24 |
-| **Northrop Grumman** | [Electromechanical Engineer Level 5 - Linthicum](https://spacejobs.now/jobs/northrop-grumman/electromechanical-engineer-level-5-linthicum?utm_source=github&utm_medium=cleared-list) | Linthicum Heights, MD | $175,000–$262,500/yr | Nov 24 |
 | **Northrop Grumman** | [Systems Engineer / Principal Systems Engineer - Modeling & Simulation](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-principal-systems-engineer-modeling-simulation?utm_source=github&utm_medium=cleared-list) | Rolling Meadows, IL | $87,600–$131,400/yr | Nov 24 |
 | **ASRC Federal** | [IBS-X Senior Systems Integrator](https://spacejobs.now/jobs/asrc-federal/ibs-x-senior-systems-integrator?utm_source=github&utm_medium=cleared-list) | Fort Belvoir, VA |  | Nov 23 |
 | **Boeing** | [Space Vehicle Engineer (Associate or Mid-Level)](https://spacejobs.now/jobs/boeing/space-vehicle-engineer-associate-or-mid-level?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM | $85,000–$115,000/yr | Nov 22 |
@@ -122,7 +124,7 @@ Roles whose posting names a polygraph (CI or full-scope) beside the clearance. T
 | **Peraton** | [Configuration/Document Management Specialist](https://spacejobs.now/jobs/peraton/configuration-document-management-specialist?utm_source=github&utm_medium=cleared-list) | Schriever AFB, CO | $66,000–$106,000/yr | Nov 8 |
 | **Peraton** | [Senior Systems Integration Engineer (Active TS/SCI/Poly)](https://spacejobs.now/jobs/peraton/senior-systems-integration-engineer-active-ts-sci-poly?utm_source=github&utm_medium=cleared-list) | Schriever AFB, CO | $104,000–$166,000/yr | Nov 8 |
 | **SpaceX** | [IT Systems Administrator (Top Secret Clearance)](https://spacejobs.now/jobs/spacex/it-systems-administrator-top-secret-clearance?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $95,000–$120,000/yr | Nov 6 |
-| **CACI** | [Director, Business Development-Space](https://spacejobs.now/jobs/caci/director-business-development-space?utm_source=github&utm_medium=cleared-list) | Danbury, CT and 5 more | $137,400–$302,300/yr | Nov 6 |
+| **CACI** | [Technical Director, Business Development-Space](https://spacejobs.now/jobs/caci/technical-director-business-development-space?utm_source=github&utm_medium=cleared-list) | Danbury, CT and 4 more | $137,400–$302,300/yr | Nov 6 |
 | **BAE Systems Space & Mission Systems** | [Space Operations Specialist I – Space Systems Ops & Sustainment](https://spacejobs.now/jobs/bae-systems-space/space-operations-specialist-i-space-systems-ops-sustainment?utm_source=github&utm_medium=cleared-list) | Las Cruces, New Mexico | $53,122–$90,306/yr | Nov 6 |
 | **Northrop Grumman** | [Principal/Sr. Principal Structural Analysis Engineer (Active TS or SCI)](https://spacejobs.now/jobs/northrop-grumman/principal-sr-principal-structural-analysis-engineer-active-ts-or-sci?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $114,000–$171,000/yr | Nov 5 |
 | **Northrop Grumman** | [Sr. Principal Systems Engineer I&T Lead](https://spacejobs.now/jobs/northrop-grumman/sr-principal-systems-engineer-i-t-lead?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $142,200–$213,400/yr | Nov 5 |
