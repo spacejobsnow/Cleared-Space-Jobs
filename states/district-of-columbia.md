@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Washington, DC"
-description: "106 open space roles in Washington, DC (SpaceX, True Anomaly, Anduril, Bluestaq, ASRC Federal), that name a security clearance, updated daily."
+description: "108 open space roles in Washington, DC (SpaceX, True Anomaly, Anduril, ASRC Federal, Bluestaq), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Washington, DC
 
-**106 open at 21 companies, most at SpaceX, True Anomaly, Anduril, Bluestaq, ASRC Federal. Updated 22 Dec 2026.**
+**108 open at 21 companies, most at SpaceX, True Anomaly, Anduril, ASRC Federal, Bluestaq. Updated 23 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/district-of-columbia?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,6 +13,8 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Quindar** | [Proposal Manager](https://spacejobs.now/jobs/quindar/proposal-manager?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more |  | Dec 22 |
+| **ASRC Federal** | [Senior Program Resources Analyst](https://spacejobs.now/jobs/asrc-federal/senior-program-resources-analyst?utm_source=github&utm_medium=cleared-list) | Washington, DC and 2 more |  | Dec 22 |
 | **ASRC Federal** | [Senior Risk Management Analyst](https://spacejobs.now/jobs/asrc-federal/senior-risk-management-analyst?utm_source=github&utm_medium=cleared-list) | Washington, DC |  | Dec 18 |
 | **SpaceX** | [Software Engineer (Starshield SI)](https://spacejobs.now/jobs/spacex/software-engineer-starshield-si?utm_source=github&utm_medium=cleared-list) | Washington, DC | $125,000–$160,000/yr | Dec 17 |
 | **CesiumAstro** | [Director of Business Development, National Security & Intelligence](https://spacejobs.now/jobs/cesiumastro/director-of-business-development-national-security-intelligence?utm_source=github&utm_medium=cleared-list) | Washington, DC | $225,000–$290,000/yr | Dec 16 |

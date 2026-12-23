@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in New Mexico"
-description: "34 open space roles in New Mexico (Lockheed Martin, Omitron, X-Bow Systems, Space Dynamics Laboratory, Stellar Solutions), that name a security clearance, updated daily."
+description: "33 open space roles in New Mexico (Lockheed Martin, Omitron, Space Dynamics Laboratory, X-Bow Systems, Stellar Solutions), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in New Mexico
 
-**34 open at 9 companies, most at Lockheed Martin, Omitron, X-Bow Systems, Space Dynamics Laboratory, Stellar Solutions. Updated 22 Dec 2026.**
+**33 open at 9 companies, most at Lockheed Martin, Omitron, Space Dynamics Laboratory, X-Bow Systems, Stellar Solutions. Updated 23 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/new-mexico?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -22,7 +22,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Rocket Lab** | [Principal Contracts Manager](https://spacejobs.now/jobs/rocket-lab/principal-contracts-manager?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM |  | Dec 3 |
 | **Boeing** | [Senior Software Engineer – Ground Segment Software Lead](https://spacejobs.now/jobs/boeing/senior-software-engineer-ground-segment-software-lead?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM | $198,050–$286,350/yr | Nov 25 |
 | **Space Dynamics Laboratory** | [Senior Systems Engineer](https://spacejobs.now/jobs/space-dynamics-laboratory/senior-systems-engineer?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM and 2 more | $157,000–$235,000/yr | Nov 25 |
-| **Omitron** | [Cybersecurity Engineer](https://spacejobs.now/jobs/omitron/cybersecurity-engineer?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM and 1 more |  | Nov 25 |
+| **Omitron** | [Cybersecurity Engineer](https://spacejobs.now/jobs/omitron/cybersecurity-engineer?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM |  | Nov 25 |
 | **Omitron** | [Cybersecurity Engineer/Information Assurance (IA) Specialist](https://spacejobs.now/jobs/omitron/cybersecurity-engineer-information-assurance-ia-specialist?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM |  | Nov 25 |
 | **Omitron** | [Junior Software Engineer (C++/Python)](https://spacejobs.now/jobs/omitron/junior-software-engineer-c-python?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM |  | Nov 25 |
 | **Omitron** | [Lead Systems Engineer](https://spacejobs.now/jobs/omitron/lead-systems-engineer?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM |  | Nov 25 |
@@ -40,7 +40,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **X-Bow Systems** | [Mechanical Engineer (5+ years): Mechanical-Fluidic Systems](https://spacejobs.now/jobs/x-bow-systems/mechanical-engineer-5-years-mechanical-fluidic-systems?utm_source=github&utm_medium=cleared-list) | Socorro, NM |  | Nov 3 |
 | **X-Bow Systems** | [Mech/Elec Technician (Solidworks CAD Experience Required)](https://spacejobs.now/jobs/x-bow-systems/mech-elec-technician-solidworks-cad-experience-required?utm_source=github&utm_medium=cleared-list) | Socorro, NM |  | Nov 3 |
 | **X-Bow Systems** | [Mechanical/Electrical Technician](https://spacejobs.now/jobs/x-bow-systems/mechanical-electrical-technician?utm_source=github&utm_medium=cleared-list) | Socorro, NM |  | Nov 3 |
-| **Boeing** | [GNC Engineer (Experienced, Senior)](https://spacejobs.now/jobs/boeing/gnc-engineer-experienced-senior?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM | $115,600–$156,400/yr | Nov 2 |
 | **Peraton** | [Aerospace Spacecraft Operations Controller (LCRD) / Active TS / Space Programs](https://spacejobs.now/jobs/peraton/aerospace-spacecraft-operations-controller-lcrd-active-ts-space-programs?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM | $51,000–$82,000/yr | Oct 30 |
 | **Peraton** | [Spacecraft Operations Controller (LMOC) / Active TS / Space Programs](https://spacejobs.now/jobs/peraton/spacecraft-operations-controller-lmoc-active-ts-space-programs?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM | $80,000–$128,000/yr | Oct 30 |
 | **X-Bow Systems** | [Safety Specialist](https://spacejobs.now/jobs/x-bow-systems/safety-specialist?utm_source=github&utm_medium=cleared-list) | MS and 2 more |  | Oct 28 |

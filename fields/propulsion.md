@@ -1,11 +1,11 @@
 ---
 title: "Cleared propulsion jobs in space"
-description: "40 open propulsion roles at US space companies (True Anomaly, Northrop Grumman, L3Harris, Ursa Major, Voyager Technologies), that name a security clearance, updated daily."
+description: "41 open propulsion roles at US space companies (True Anomaly, Northrop Grumman, L3Harris, Ursa Major, Voyager Technologies), that name a security clearance, updated daily."
 ---
 
 # Cleared propulsion jobs in space
 
-**40 open at 15 companies, most at True Anomaly, Northrop Grumman, L3Harris, Ursa Major, Voyager Technologies. Updated 22 Dec 2026.**
+**41 open at 16 companies, most at True Anomaly, Northrop Grumman, L3Harris, Ursa Major, Voyager Technologies. Updated 23 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/propulsion?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -53,3 +53,4 @@ US roles whose posting names a security clearance, read each night from each com
 | **True Anomaly** | [Senior Propulsion Development Engineer](https://spacejobs.now/jobs/true-anomaly/senior-propulsion-development-engineer?utm_source=github&utm_medium=cleared-list) | Denver, CO | $165,000/yr | Jun 26 |
 | **Ursa Major** | [Development Engineer II, Solid Rocket Motors](https://spacejobs.now/jobs/ursa-major/development-engineer-ii-solid-rocket-motors?utm_source=github&utm_medium=cleared-list) | Berthoud, Colorado | $90,000–$115,000/yr | Jun 26 |
 | **Anduril** | [Senior Propulsion Engineer, Space](https://spacejobs.now/jobs/anduril/senior-propulsion-engineer-space?utm_source=github&utm_medium=cleared-list) | Costa Mesa, California | $167,000–$222,000/yr | Mar 23 |
+| **Deimos-One** | [Principal Investigator - Near Space Systems](https://spacejobs.now/jobs/deimos-one/principal-investigator-near-space-systems?utm_source=github&utm_medium=cleared-list) | Remote (United States) | $160,000–$175,000/yr | Jan 16 |

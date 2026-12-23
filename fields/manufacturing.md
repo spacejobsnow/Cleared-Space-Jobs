@@ -1,11 +1,11 @@
 ---
 title: "Cleared manufacturing jobs in space"
-description: "134 open manufacturing roles at US space companies (Lockheed Martin, L3Harris, Northrop Grumman, Millennium Space Systems, Inversion Space), that name a security clearance, updated daily."
+description: "135 open manufacturing roles at US space companies (Lockheed Martin, L3Harris, Northrop Grumman, Millennium Space Systems, Inversion Space), that name a security clearance, updated daily."
 ---
 
 # Cleared manufacturing jobs in space
 
-**134 open at 19 companies, most at Lockheed Martin, L3Harris, Northrop Grumman, Millennium Space Systems, Inversion Space. Updated 22 Dec 2026.**
+**135 open at 19 companies, most at Lockheed Martin, L3Harris, Northrop Grumman, Millennium Space Systems, Inversion Space. Updated 23 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/manufacturing?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,6 +13,7 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **L3Harris** | [Senior Specialist, Manufacturing Engineer (Assembly/Welding/Machining) 1](https://spacejobs.now/jobs/l3harris/senior-specialist-manufacturing-engineer-assembly-welding-machining-1?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $96,000–$178,000/yr | Dec 22 |
 | **SpaceX** | [Launch Pad Technician - Multiple Shifts](https://spacejobs.now/jobs/spacex/launch-pad-technician-multiple-shifts?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $25.00–$31.00/hr | Dec 21 |
 | **L3Harris** | [Lead, Manufacturing Engineering](https://spacejobs.now/jobs/l3harris/lead-manufacturing-engineering?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 19 |
 | **Lockheed Martin** | [Manufacturing Engineering Asc Mgr - Level 4](https://spacejobs.now/jobs/lockheed-martin/manufacturing-engineering-asc-mgr-level-4?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $118,000–$219,100/yr | Dec 18 |
@@ -45,7 +46,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Multifunctional Manufacturing Asc Mgr - L4](https://spacejobs.now/jobs/lockheed-martin/multifunctional-manufacturing-asc-mgr-l4?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 1 more | $89,100–$165,500/yr | Dec 9 |
 | **Northrop Grumman** | [Calibration Technician Level 2](https://spacejobs.now/jobs/northrop-grumman/calibration-technician-level-2?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $49,900–$83,100/yr | Dec 9 |
 | **Northrop Grumman** | [Calibration Technician Level 2 or 3](https://spacejobs.now/jobs/northrop-grumman/calibration-technician-level-2-or-3?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $49,900–$83,100/yr | Dec 9 |
-| **L3Harris** | [Senior Specialist, Manufacturing Engineer (Assembly/Welding/Machining)](https://spacejobs.now/jobs/l3harris/senior-specialist-manufacturing-engineer-assembly-welding-machining?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $96,000–$178,000/yr | Dec 9 |
 | **L3Harris** | [Specialist, Manufacturing Engineer](https://spacejobs.now/jobs/l3harris/specialist-manufacturing-engineer?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 2 more |  | Dec 9 |
 | **Lockheed Martin** | [Manufacturing Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/manufacturing-engineer-asc-early-career?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $58,200–$108,200/yr | Dec 8 |
 | **Lockheed Martin** | [SMT Technician](https://spacejobs.now/jobs/lockheed-martin/smt-technician?utm_source=github&utm_medium=cleared-list) | Severn, MD | $41,000–$76,100/yr | Dec 8 |
@@ -57,7 +57,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **L3Harris** | [Composite Technician B - Weekend Day Shift](https://spacejobs.now/jobs/l3harris/composite-technician-b-weekend-day-shift?utm_source=github&utm_medium=cleared-list) | Huntsville, AL |  | Dec 7 |
 | **L3Harris** | [Senior Automation Engineer](https://spacejobs.now/jobs/l3harris/senior-automation-engineer?utm_source=github&utm_medium=cleared-list) | Orange, VA |  | Dec 7 |
 | **Millennium Space Systems** | [Manufacturing Engineer - Structures & Propulsion - 2nd Shift](https://spacejobs.now/jobs/millennium-space-systems/manufacturing-engineer-structures-propulsion-2nd-shift?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $90,950–$133,750/yr | Dec 6 |
-| **Millennium Space Systems** | [Manufacturing Engineering Manager - Harness](https://spacejobs.now/jobs/millennium-space-systems/manufacturing-engineering-manager-harness?utm_source=github&utm_medium=cleared-list) | El Segundo, CA |  | Dec 6 |
+| **Millennium Space Systems** | [Manufacturing Engineering Manager - Harness](https://spacejobs.now/jobs/millennium-space-systems/manufacturing-engineering-manager-harness?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $151,300–$222,500/yr | Dec 6 |
 | **Millennium Space Systems** | [Senior Industrial Engineer](https://spacejobs.now/jobs/millennium-space-systems/senior-industrial-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $107,000–$157,500/yr | Dec 6 |
 | **Lockheed Martin** | [Manufacturing Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/manufacturing-engineer-e2?utm_source=github&utm_medium=cleared-list) | Courtland, AL and 2 more | $70,500–$163,700/yr | Dec 4 |
 | **Lockheed Martin** | [Maintenance Trainer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/maintenance-trainer-sr-e3?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $72,500–$134,600/yr | Dec 3 |
@@ -109,10 +109,11 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Manufacturing/Material Engineer Sr - Level 3](https://spacejobs.now/jobs/lockheed-martin/manufacturing-material-engineer-sr-level-3?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA | $106,600–$198,000/yr | Nov 2 |
 | **Northrop Grumman** | [Principal/Controls Engineer - Level 2 or 3](https://spacejobs.now/jobs/northrop-grumman/principal-controls-engineer-level-2-or-3?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $79,300–$118,900/yr | Nov 2 |
 | **Turion Space** | [Spacecraft Integration Engineer](https://spacejobs.now/jobs/turion-space/spacecraft-integration-engineer?utm_source=github&utm_medium=cleared-list) | Irvine, CA |  | Oct 30 |
-| **Lockheed Martin** | [Electronics Techician II](https://spacejobs.now/jobs/lockheed-martin/electronics-techician-ii?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL |  | Oct 28 |
-| **Lockheed Martin** | [Electronics Technician](https://spacejobs.now/jobs/lockheed-martin/electronics-technician?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL |  | Oct 28 |
-| **Lockheed Martin** | [Electrician, Maintenance (W23160)](https://spacejobs.now/jobs/lockheed-martin/electrician-maintenance-w23160?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL |  | Oct 28 |
-| **Lockheed Martin** | [Environmental Technician (W30090)](https://spacejobs.now/jobs/lockheed-martin/environmental-technician-w30090?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL |  | Oct 28 |
+| **Northrop Grumman** | [Engineering Technician 2/3 (All Shifts)](https://spacejobs.now/jobs/northrop-grumman/engineering-technician-2-3-all-shifts?utm_source=github&utm_medium=cleared-list) | WV | $48,400–$80,600/yr | Oct 30 |
+| **Lockheed Martin** | [Electronics Techician II](https://spacejobs.now/jobs/lockheed-martin/electronics-techician-ii?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $32.92/hr | Oct 28 |
+| **Lockheed Martin** | [Electronics Technician](https://spacejobs.now/jobs/lockheed-martin/electronics-technician?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $31.92/hr | Oct 28 |
+| **Lockheed Martin** | [Electrician, Maintenance (W23160)](https://spacejobs.now/jobs/lockheed-martin/electrician-maintenance-w23160?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $28.10/hr | Oct 28 |
+| **Lockheed Martin** | [Environmental Technician (W30090)](https://spacejobs.now/jobs/lockheed-martin/environmental-technician-w30090?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $24.00/hr | Oct 28 |
 | **L3Harris** | [Senior Supervisor, Operations Management](https://spacejobs.now/jobs/l3harris/senior-supervisor-operations-management?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $76,500–$141,500/yr | Oct 23 |
 | **L3Harris** | [Specialist, Manufacturing Engineering](https://spacejobs.now/jobs/l3harris/specialist-manufacturing-engineering?utm_source=github&utm_medium=cleared-list) | Fort Wayne, IN |  | Oct 23 |
 | **Northrop Grumman** | [(Skillbridge) Dimensional Calibration Technician 2](https://spacejobs.now/jobs/northrop-grumman/skillbridge-dimensional-calibration-technician-2?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $48,400–$80,600/yr | Oct 22 |
@@ -144,6 +145,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **K2 Space** | [Senior Development Test Technician](https://spacejobs.now/jobs/k2-space/senior-development-test-technician?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $40–$52/hr | Jul 22 |
 | **AST SpaceMobile** | [Field Engineer](https://spacejobs.now/jobs/ast-spacemobile/field-engineer?utm_source=github&utm_medium=cleared-list) | Lanham, Maryland and 1 more |  | Jul 21 |
 | **Inversion Space** | [Senior Build and Integration Technician](https://spacejobs.now/jobs/inversion-space/senior-build-and-integration-technician?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $47–$61/hr | Jun 12 |
-| **Inversion Space** | [Manufacturing Engineer II](https://spacejobs.now/jobs/inversion-space/manufacturing-engineer-ii?utm_source=github&utm_medium=cleared-list) | Los Angeles, California |  | Jun 11 |
-| **Inversion Space** | [Senior TPS Technician](https://spacejobs.now/jobs/inversion-space/senior-tps-technician?utm_source=github&utm_medium=cleared-list) | Los Angeles, California |  | Apr 7 |
+| **Inversion Space** | [Manufacturing Engineer II](https://spacejobs.now/jobs/inversion-space/manufacturing-engineer-ii?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $106,000–$150,000/yr | Jun 11 |
+| **Inversion Space** | [Senior TPS Technician](https://spacejobs.now/jobs/inversion-space/senior-tps-technician?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $46–$61/hr | Apr 7 |
 | **K2 Space** | [Spacecraft Integration Engineering Technician](https://spacejobs.now/jobs/k2-space/spacecraft-integration-engineering-technician?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $35–$45/hr | Mar 5 |

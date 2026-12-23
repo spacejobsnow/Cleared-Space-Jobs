@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Ohio"
-description: "18 open space roles in Ohio (SciTec, Northrop Grumman, BAE Systems Space & Mission Systems), that name a security clearance, updated daily."
+description: "20 open space roles in Ohio (SciTec, Northrop Grumman, BAE Systems Space & Mission Systems, ASRC Federal), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Ohio
 
-**18 open at 3 companies, most at SciTec, Northrop Grumman, BAE Systems Space & Mission Systems. Updated 22 Dec 2026.**
+**20 open at 4 companies, most at SciTec, Northrop Grumman, BAE Systems Space & Mission Systems, ASRC Federal. Updated 23 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/ohio?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,6 +13,8 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **ASRC Federal** | [Senior Program Resources Analyst](https://spacejobs.now/jobs/asrc-federal/senior-program-resources-analyst?utm_source=github&utm_medium=cleared-list) | Washington, DC and 2 more |  | Dec 22 |
+| **Northrop Grumman** | [Systems Engineer/Principal Systems Engineer (AHT)](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-principal-systems-engineer-aht?utm_source=github&utm_medium=cleared-list) | Wright-Patterson AFB, OH and 1 more | $85,500–$128,500/yr | Dec 22 |
 | **Northrop Grumman** | [Staff Computer Systems Architect](https://spacejobs.now/jobs/northrop-grumman/staff-computer-systems-architect?utm_source=github&utm_medium=cleared-list) | Wright-Patterson AFB, OH | $166,500–$250,000/yr | Dec 17 |
 | **SciTec** | [Staff/Senior Staff Analyst](https://spacejobs.now/jobs/scitec/staff-senior-staff-analyst?utm_source=github&utm_medium=cleared-list) | Dayton, Ohio | $86,000–$140,000/yr | Dec 11 |
 | **Northrop Grumman** | [Principal / Sr. Principal Cloud & DevSecOps Engineer – Azure/AWS (TS/SCI)](https://spacejobs.now/jobs/northrop-grumman/principal-sr-principal-cloud-devsecops-engineer-azure-aws-ts-sci?utm_source=github&utm_medium=cleared-list) | Wright-Patterson AFB, OH | $107,000–$160,500/yr | Dec 8 |

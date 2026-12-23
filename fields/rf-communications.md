@@ -1,11 +1,11 @@
 ---
 title: "Cleared rf, communications and payloads jobs in space"
-description: "110 open rf, communications and payloads roles at US space companies (Lockheed Martin, Rocket Lab, BAE Systems Space & Mission Systems, Northrop Grumman, SpaceX), that name a security clearance, updated daily."
+description: "110 open rf, communications and payloads roles at US space companies (Lockheed Martin, BAE Systems Space & Mission Systems, Rocket Lab, Northrop Grumman, Viasat), that name a security clearance, updated daily."
 ---
 
 # Cleared rf, communications and payloads jobs in space
 
-**110 open at 25 companies, most at Lockheed Martin, Rocket Lab, BAE Systems Space & Mission Systems, Northrop Grumman, SpaceX. Updated 22 Dec 2026.**
+**110 open at 25 companies, most at Lockheed Martin, BAE Systems Space & Mission Systems, Rocket Lab, Northrop Grumman, Viasat. Updated 23 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/rf-communications?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,11 +13,12 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **BAE Systems Space & Mission Systems** | [Principal Engineer - RF Payload Calibration](https://spacejobs.now/jobs/bae-systems-space/principal-engineer-rf-payload-calibration?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $118,095–$200,762/yr | Dec 22 |
 | **Leidos** | [Satellite Communications Engineer](https://spacejobs.now/jobs/leidos/satellite-communications-engineer?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $135,250–$244,400/yr | Dec 22 |
 | **Iridium** | [Government Solutions Engineer](https://spacejobs.now/jobs/iridium/government-solutions-engineer?utm_source=github&utm_medium=cleared-list) | McLean, VA | $108,000–$140,000/yr | Dec 17 |
 | **Iridium** | [Senior Government Solutions Engineer](https://spacejobs.now/jobs/iridium/senior-government-solutions-engineer?utm_source=github&utm_medium=cleared-list) | McLean, VA | $136,000–$176,000/yr | Dec 17 |
 | **BAE Systems Space & Mission Systems** | [RF Payload Technical Lead-Senior Principal Engineer $25K Sign-on Bonus](https://spacejobs.now/jobs/bae-systems-space/rf-payload-technical-lead-senior-principal-engineer-25k-sign-on-bonus?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $132,962–$226,035/yr | Dec 16 |
-| **Inversion Space** | [RF Engineer I (Entry-Level)](https://spacejobs.now/jobs/inversion-space/rf-engineer-i-entry-level?utm_source=github&utm_medium=cleared-list) | Los Angeles, California |  | Dec 15 |
+| **Inversion Space** | [RF Engineer I (Entry-Level)](https://spacejobs.now/jobs/inversion-space/rf-engineer-i-entry-level?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $77,000–$116,000/yr | Dec 15 |
 | **Lockheed Martin** | [Radio Frequency Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/radio-frequency-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $110,300–$204,900/yr | Dec 14 |
 | **Lockheed Martin** | [Radio Frequency Engineering Mgr - L5](https://spacejobs.now/jobs/lockheed-martin/radio-frequency-engineering-mgr-l5?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $166,900–$309,900/yr | Dec 14 |
 | **Northrop Grumman** | [RF Microwave Design Engineer - Level 4 - Linthicum](https://spacejobs.now/jobs/northrop-grumman/rf-microwave-design-engineer-level-4-linthicum?utm_source=github&utm_medium=cleared-list) | Linthicum Heights, MD | $140,500–$211,000/yr | Dec 14 |
@@ -38,7 +39,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Omitron** | [HSF Communication Systems Engineer](https://spacejobs.now/jobs/omitron/hsf-communication-systems-engineer?utm_source=github&utm_medium=cleared-list) | Greenbelt, MD and 1 more | $130,000–$165,000/yr | Dec 1 |
 | **L3Harris** | [Specialist, Network Systems Engineering 1](https://spacejobs.now/jobs/l3harris/specialist-network-systems-engineering-1?utm_source=github&utm_medium=cleared-list) | Salt Lake City, UT |  | Dec 1 |
 | **Rocket Lab** | [Radar Phased Array Engineer I](https://spacejobs.now/jobs/rocket-lab/radar-phased-array-engineer-i?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $88,000–$121,000/yr | Nov 27 |
-| **Rocket Lab** | [Senior RF Radar Design Engineer I](https://spacejobs.now/jobs/rocket-lab/senior-rf-radar-design-engineer-i?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $132,000–$198,000/yr | Nov 27 |
 | **Northrop Grumman** | [Manager 2 - RF Microwave Design Engineer - Baltimore](https://spacejobs.now/jobs/northrop-grumman/manager-2-rf-microwave-design-engineer-baltimore?utm_source=github&utm_medium=cleared-list) | Linthicum Heights, MD | $158,000–$237,000/yr | Nov 25 |
 | **Northrop Grumman** | [RF Microwave Design Engineer Level 4 - Baltimore](https://spacejobs.now/jobs/northrop-grumman/rf-microwave-design-engineer-level-4-baltimore?utm_source=github&utm_medium=cleared-list) | Baltimore, MD | $140,500–$211,000/yr | Nov 25 |
 | **CACI** | [Hardware Engineer](https://spacejobs.now/jobs/caci/hardware-engineer?utm_source=github&utm_medium=cleared-list) | GB | $82,700–$173,900/yr | Nov 25 |

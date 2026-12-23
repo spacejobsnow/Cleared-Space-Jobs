@@ -5,7 +5,7 @@ description: "148 open space roles in Alabama (Lockheed Martin, L3Harris, Northr
 
 # Security clearance space jobs in Alabama
 
-**148 open at 15 companies, most at Lockheed Martin, L3Harris, Northrop Grumman, Voyager Technologies, Iridium. Updated 22 Dec 2026.**
+**148 open at 15 companies, most at Lockheed Martin, L3Harris, Northrop Grumman, Voyager Technologies, Iridium. Updated 23 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/alabama?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -15,7 +15,7 @@ US roles whose posting names a security clearance, read each night from each com
 |---|---|---|---|---|
 | **Leidos** | [Space Systems Engineer - MBSE & Specialty Engineering](https://spacejobs.now/jobs/leidos/space-systems-engineer-mbse-specialty-engineering?utm_source=github&utm_medium=cleared-list) | San Diego, CA and 1 more | $89,700–$162,150/yr | Dec 22 |
 | **L3Harris** | [Specialist , Project Engineering](https://spacejobs.now/jobs/l3harris/specialist-project-engineering?utm_source=github&utm_medium=cleared-list) | Huntsville, AL |  | Dec 19 |
-| **US Space Force** | [Program Analyst](https://spacejobs.now/jobs/us-space-force/program-analyst?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $42,423–$144,102/yr | Dec 18 |
+| **US Space Force** | [Program Analyst](https://spacejobs.now/jobs/us-space-force/program-analyst?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $93,216–$144,102/yr | Dec 18 |
 | **L3Harris** | [Senior Specialist, Quality Engineer](https://spacejobs.now/jobs/l3harris/senior-specialist-quality-engineer?utm_source=github&utm_medium=cleared-list) | Huntsville, AL |  | Dec 18 |
 | **Lockheed Martin** | [Program Management Stf - E4](https://spacejobs.now/jobs/lockheed-martin/program-management-stf-e4?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 4 more | $135,700–$280,000/yr | Dec 17 |
 | **Lockheed Martin** | [Technician - Production Sr - N2](https://spacejobs.now/jobs/lockheed-martin/technician-production-sr-n2?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $41,900–$77,700/yr | Dec 17 |

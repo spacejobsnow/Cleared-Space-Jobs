@@ -1,11 +1,11 @@
 ---
 title: "Cleared science, imaging and earth data jobs in space"
-description: "63 open science, imaging and earth data roles at US space companies (Lockheed Martin, L3Harris, Johns Hopkins APL, Northrop Grumman, Anduril), that name a security clearance, updated daily."
+description: "66 open science, imaging and earth data roles at US space companies (Lockheed Martin, L3Harris, Johns Hopkins APL, SciTec, Northrop Grumman), that name a security clearance, updated daily."
 ---
 
 # Cleared science, imaging and earth data jobs in space
 
-**63 open at 20 companies, most at Lockheed Martin, L3Harris, Johns Hopkins APL, Northrop Grumman, Anduril. Updated 22 Dec 2026.**
+**66 open at 22 companies, most at Lockheed Martin, L3Harris, Johns Hopkins APL, SciTec, Northrop Grumman. Updated 23 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/science-imaging?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,9 +13,11 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **US Space Force** | [Intelligence Specialist](https://spacejobs.now/jobs/us-space-force/intelligence-specialist?utm_source=github&utm_medium=cleared-list) | Arlington, VA | $143,913–$187,093/yr | Dec 23 |
 | **Leidos** | [Satellite Analyst](https://spacejobs.now/jobs/leidos/satellite-analyst?utm_source=github&utm_medium=cleared-list) | Macon, GA | $60,900–$110,450/yr | Dec 22 |
-| **L3Harris** | [Scientist, Systems Engineer (Innovation Chief Engineer) - Optical Payloads](https://spacejobs.now/jobs/l3harris/scientist-systems-engineer-innovation-chief-engineer-optical-payloads?utm_source=github&utm_medium=cleared-list) | Rochester, NY |  | Dec 21 |
-| **Vantor** | [Machine Learning Engineer (TS/SCI)](https://spacejobs.now/jobs/vantor/machine-learning-engineer-ts-sci?utm_source=github&utm_medium=cleared-list) | Herndon, VA |  | Dec 18 |
+| **SciTec** | [Associate / Staff Analyst for Mission Data Processing (Clearance Required)](https://spacejobs.now/jobs/scitec/associate-staff-analyst-for-mission-data-processing-clearance-required?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $88,000–$127,000/yr | Dec 22 |
+| **L3Harris** | [Scientist, Systems Engineer (Innovation Chief Engineer) - Optical Payloads](https://spacejobs.now/jobs/l3harris/scientist-systems-engineer-innovation-chief-engineer-optical-payloads?utm_source=github&utm_medium=cleared-list) | Rochester, NY | $133,000–$247,000/yr | Dec 21 |
+| **Vantor** | [Machine Learning Engineer (TS/SCI)](https://spacejobs.now/jobs/vantor/machine-learning-engineer-ts-sci?utm_source=github&utm_medium=cleared-list) | Herndon, VA | $165,000–$205,700/yr | Dec 18 |
 | **Lockheed Martin** | [Signal Image Process Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/signal-image-process-engineer-stf-e4?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $135,700–$251,900/yr | Dec 15 |
 | **Lockheed Martin** | [Satellite Mission Analysis - Data Scientist- E2](https://spacejobs.now/jobs/lockheed-martin/satellite-mission-analysis-data-scientist-e2?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $91,200–$169,400/yr | Dec 15 |
 | **Northrop Grumman** | [Principal Data Scientist/Sr. Principal Data Scientist](https://spacejobs.now/jobs/northrop-grumman/principal-data-scientist-sr-principal-data-scientist?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $129,500–$194,500/yr | Dec 15 |
@@ -29,13 +31,14 @@ US roles whose posting names a security clearance, read each night from each com
 | **SciTec** | [Staff/Senior Staff Analyst](https://spacejobs.now/jobs/scitec/staff-senior-staff-analyst?utm_source=github&utm_medium=cleared-list) | Dayton, Ohio | $86,000–$140,000/yr | Dec 11 |
 | **BAE Systems Space & Mission Systems** | [Engineering Manager II - Optics Department](https://spacejobs.now/jobs/bae-systems-space/engineering-manager-ii-optics-department?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $149,603–$254,317/yr | Dec 10 |
 | **Lockheed Martin** | [Satellite Mission Analysis SR - Data Scientist - E3](https://spacejobs.now/jobs/lockheed-martin/satellite-mission-analysis-sr-data-scientist-e3?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $110,300–$204,900/yr | Dec 10 |
+| **SciTec** | [Senior Staff / Senior Machine Learning Engineer - Time-Series Analytics](https://spacejobs.now/jobs/scitec/senior-staff-senior-machine-learning-engineer-time-series-analytics?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $127,000–$193,000/yr | Dec 10 |
 | **True Anomaly** | [Principal Investigator](https://spacejobs.now/jobs/true-anomaly/principal-investigator?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $220,000–$375,000/yr | Dec 9 |
 | **Viasat** | [Machine Learning Engineer](https://spacejobs.now/jobs/viasat/machine-learning-engineer?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $117,000–$185,000/yr | Dec 4 |
 | **Johns Hopkins APL** | [2027 Graduate - Space Systems Scientist/Engineer - Space Algorithms and Technologies](https://spacejobs.now/jobs/johns-hopkins-apl/2027-graduate-space-systems-scientist-engineer-space-algorithms-and-technologies?utm_source=github&utm_medium=cleared-list) | Laurel, MD | $85,000/yr | Dec 2 |
 | **True Anomaly** | [Principal Radiation Engineer](https://spacejobs.now/jobs/true-anomaly/principal-radiation-engineer?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $210,000–$325,000/yr | Dec 2 |
 | **Planet** | [Geospatial Data Scientist](https://spacejobs.now/jobs/planet/geospatial-data-scientist?utm_source=github&utm_medium=cleared-list) | Arlington, VA | $142,800–$178,500/yr | Dec 1 |
 | **Rocket Lab** | [DSP Algorithms Engineer II](https://spacejobs.now/jobs/rocket-lab/dsp-algorithms-engineer-ii?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $108,000–$162,000/yr | Dec 1 |
-| **L3Harris** | [Scientist, Thermal Analyst Mechanical Engineer (Space Systems) : Sign-on bonus ($50K max)](https://spacejobs.now/jobs/l3harris/scientist-thermal-analyst-mechanical-engineer-space-systems-sign-on-bonus-50k-max?utm_source=github&utm_medium=cleared-list) | Remote (United States) |  | Nov 30 |
+| **L3Harris** | [Scientist, Thermal Analyst Mechanical Engineer (Space Systems) : Sign-on bonus ($50K max)](https://spacejobs.now/jobs/l3harris/scientist-thermal-analyst-mechanical-engineer-space-systems-sign-on-bonus-50k-max?utm_source=github&utm_medium=cleared-list) | Remote (United States) | $146,000–$271,000/yr | Nov 30 |
 | **Lockheed Martin** | [Electro-Optical Engineer Senior Staff](https://spacejobs.now/jobs/lockheed-martin/electro-optical-engineer-senior-staff?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA | $185,400–$344,400/yr | Nov 27 |
 | **Johns Hopkins APL** | [PhD Graduate - Space Physics Analyst](https://spacejobs.now/jobs/johns-hopkins-apl/phd-graduate-space-physics-analyst?utm_source=github&utm_medium=cleared-list) | Laurel, MD | $105,000/yr | Nov 25 |
 | **Voyager Technologies** | [Senior Scientific ML Engineer – Neural Operators, PINNs & Uncertainty Quantification](https://spacejobs.now/jobs/voyager/senior-scientific-ml-engineer-neural-operators-pinns-uncertainty-quantification?utm_source=github&utm_medium=cleared-list) | Remote (United States) | $170,000–$225,000/yr | Nov 24 |
@@ -66,7 +69,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Data Scientist - E2](https://spacejobs.now/jobs/lockheed-martin/data-scientist-e2?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $91,200–$169,400/yr | Oct 6 |
 | **Northrop Grumman** | [Principal Engineer Optical](https://spacejobs.now/jobs/northrop-grumman/principal-engineer-optical?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $125,300–$187,900/yr | Oct 2 |
 | **SpaceX** | [Intelligence Analyst](https://spacejobs.now/jobs/spacex/intelligence-analyst?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more |  | Sep 29 |
-| **SciTec** | [Associate / Staff Mission Data Analyst (Clearance Required)](https://spacejobs.now/jobs/scitec/associate-staff-mission-data-analyst-clearance-required?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $88,000–$127,000/yr | Sep 29 |
 | **Lockheed Martin** | [A/AI Research Engineer Sr Mgr - L6](https://spacejobs.now/jobs/lockheed-martin/a-ai-research-engineer-sr-mgr-l6?utm_source=github&utm_medium=cleared-list) | Palo Alto, CA and 2 more | $228,100–$423,700/yr | Sep 23 |
 | **Lockheed Martin** | [Quantum Electro-Optical Engineer Sr](https://spacejobs.now/jobs/lockheed-martin/quantum-electro-optical-engineer-sr?utm_source=github&utm_medium=cleared-list) | Louisville, CO | $110,300–$204,900/yr | Sep 21 |
 | **Lockheed Martin** | [Data Scientist Asc - E1](https://spacejobs.now/jobs/lockheed-martin/data-scientist-asc-e1?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $75,400–$140,000/yr | Sep 18 |
@@ -76,3 +78,4 @@ US roles whose posting names a security clearance, read each night from each com
 | **Anduril** | [Signal Processing Engineer, Space](https://spacejobs.now/jobs/anduril/signal-processing-engineer-space?utm_source=github&utm_medium=cleared-list) | Lake Forest, California | $147,000–$196,000/yr | Apr 21 |
 | **Johns Hopkins APL** | [Radiation Belt Theory & Modeling Researcher](https://spacejobs.now/jobs/johns-hopkins-apl/radiation-belt-theory-modeling-researcher?utm_source=github&utm_medium=cleared-list) | Laurel, MD | $105,000/yr | Mar 2 |
 | **Anduril** | [Computer Vision Engineer, Space](https://spacejobs.now/jobs/anduril/computer-vision-engineer-space?utm_source=github&utm_medium=cleared-list) | Costa Mesa, California | $167,000–$222,000/yr | Jan 7 |
+| **Deimos-One** | [Entry, Descent, and Landing (EDL) Engineer](https://spacejobs.now/jobs/deimos-one/entry-descent-and-landing-edl-engineer?utm_source=github&utm_medium=cleared-list) | Remote (United States) | $160,000–$175,000/yr | Jan 25 |

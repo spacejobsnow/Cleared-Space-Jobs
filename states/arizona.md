@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Arizona"
-description: "116 open space roles in Arizona (Northrop Grumman, General Dynamics Mission Systems, Rocket Lab, Viasat, RTX), that name a security clearance, updated daily."
+description: "114 open space roles in Arizona (Northrop Grumman, General Dynamics Mission Systems, Rocket Lab, Viasat, RTX), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Arizona
 
-**116 open at 6 companies, most at Northrop Grumman, General Dynamics Mission Systems, Rocket Lab, Viasat, RTX. Updated 22 Dec 2026.**
+**114 open at 6 companies, most at Northrop Grumman, General Dynamics Mission Systems, Rocket Lab, Viasat, RTX. Updated 23 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/arizona?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,6 +13,8 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Rocket Lab** | [Senior Master Scheduler II](https://spacejobs.now/jobs/rocket-lab/senior-master-scheduler-ii?utm_source=github&utm_medium=cleared-list) | Phoenix, AZ and 1 more |  | Dec 22 |
+| **Northrop Grumman** | [Industrial Security Analyst - Level 3](https://spacejobs.now/jobs/northrop-grumman/industrial-security-analyst-level-3?utm_source=github&utm_medium=cleared-list) | Englewood, CO and 4 more | $84,000–$141,200/yr | Dec 22 |
 | **Rocket Lab** | [Senior Global Supply Manager I](https://spacejobs.now/jobs/rocket-lab/senior-global-supply-manager-i?utm_source=github&utm_medium=cleared-list) | Phoenix, AZ and 2 more |  | Dec 21 |
 | **Rocket Lab** | [Global Supply Manager II](https://spacejobs.now/jobs/rocket-lab/global-supply-manager-ii?utm_source=github&utm_medium=cleared-list) | Phoenix, AZ |  | Dec 21 |
 | **Northrop Grumman** | [Integration & Test Electrical Engineer - Level 2 or 3](https://spacejobs.now/jobs/northrop-grumman/integration-test-electrical-engineer-level-2-or-3?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $81,500–$122,000/yr | Dec 21 |
@@ -47,11 +49,10 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [Mission Assurance Engineer – Level 3](https://spacejobs.now/jobs/northrop-grumman/mission-assurance-engineer-level-3?utm_source=github&utm_medium=cleared-list) | Gilbert, AZ | $101,500–$152,500/yr | Dec 10 |
 | **Northrop Grumman** | [Payload Interface Systems Engineer - Level 2/3](https://spacejobs.now/jobs/northrop-grumman/payload-interface-systems-engineer-level-2-3?utm_source=github&utm_medium=cleared-list) | Gilbert, AZ and 1 more | $81,500–$122,000/yr | Dec 9 |
 | **Northrop Grumman** | [Payload Interface Systems Engineer – Level 4.](https://spacejobs.now/jobs/northrop-grumman/payload-interface-systems-engineer-level-4?utm_source=github&utm_medium=cleared-list) | Gilbert, AZ and 1 more | $127,000–$191,000/yr | Dec 9 |
-| **Northrop Grumman** | [Sr Principal Engineer Systems](https://spacejobs.now/jobs/northrop-grumman/sr-principal-engineer-systems?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA and 2 more | $127,000–$213,400/yr | Dec 9 |
+| **Northrop Grumman** | [Sr Principal Engineer Systems](https://spacejobs.now/jobs/northrop-grumman/sr-principal-engineer-systems?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA and 1 more | $127,000–$213,400/yr | Dec 9 |
 | **Northrop Grumman** | [Calibration Technician Level 2](https://spacejobs.now/jobs/northrop-grumman/calibration-technician-level-2?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $49,900–$83,100/yr | Dec 9 |
 | **Northrop Grumman** | [Calibration Technician Level 2 or 3](https://spacejobs.now/jobs/northrop-grumman/calibration-technician-level-2-or-3?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $49,900–$83,100/yr | Dec 9 |
 | **Rocket Lab** | [Chief Engineer, Space Payloads](https://spacejobs.now/jobs/rocket-lab/chief-engineer-space-payloads?utm_source=github&utm_medium=cleared-list) | Tucson, AZ |  | Dec 8 |
-| **Northrop Grumman** | [2027 Associate Systems Engineer/Systems Engineer - Gilbert AZ](https://spacejobs.now/jobs/northrop-grumman/2027-associate-systems-engineer-systems-engineer-gilbert-az?utm_source=github&utm_medium=cleared-list) | Gilbert, AZ | $65,800–$98,800/yr | Dec 8 |
 | **Northrop Grumman** | [Mechanical Engineer Level 3 or Level 4 (2nd Shift Only)](https://spacejobs.now/jobs/northrop-grumman/mechanical-engineer-level-3-or-level-4-2nd-shift-only?utm_source=github&utm_medium=cleared-list) | Gilbert, AZ | $89,400–$134,200/yr | Dec 7 |
 | **Northrop Grumman** | [Systems Engineer - Level 4 - Space AHT](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-level-4-space-aht?utm_source=github&utm_medium=cleared-list) | Chandler, AZ and 1 more | $127,000–$203,600/yr | Dec 7 |
 | **Northrop Grumman** | [Sr. Principal Electrical Engineer](https://spacejobs.now/jobs/northrop-grumman/sr-principal-electrical-engineer?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $118,600–$178,000/yr | Dec 7 |
@@ -66,7 +67,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [Systems Engineer - Level 3 (AHT)](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-level-3-aht?utm_source=github&utm_medium=cleared-list) | Chandler, AZ and 1 more | $101,500–$171,000/yr | Dec 1 |
 | **Northrop Grumman** | [Industrial Security Manager - Level 3](https://spacejobs.now/jobs/northrop-grumman/industrial-security-manager-level-3?utm_source=github&utm_medium=cleared-list) | Chandler, AZ and 1 more | $142,500–$214,000/yr | Dec 1 |
 | **Northrop Grumman** | [Manager 2 - Contracts Administration](https://spacejobs.now/jobs/northrop-grumman/manager-2-contracts-administration?utm_source=github&utm_medium=cleared-list) | Gilbert, AZ | $118,000–$177,500/yr | Nov 24 |
-| **Northrop Grumman** | [Industrial Security Analyst - Level 3](https://spacejobs.now/jobs/northrop-grumman/industrial-security-analyst-level-3?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO and 3 more | $84,000–$141,200/yr | Nov 21 |
 | **Northrop Grumman** | [Structural Engineer - Level 3 or Level 4](https://spacejobs.now/jobs/northrop-grumman/structural-engineer-level-3-or-level-4?utm_source=github&utm_medium=cleared-list) | Gilbert, AZ | $98,400–$152,500/yr | Nov 21 |
 | **Iridium** | [Lead Service Operations Specialist, Government Programs](https://spacejobs.now/jobs/iridium/lead-service-operations-specialist-government-programs?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $130,000–$166,000/yr | Nov 21 |
 | **Viasat** | [Senior Mechanical Design Engineer](https://spacejobs.now/jobs/viasat/senior-mechanical-design-engineer?utm_source=github&utm_medium=cleared-list) | Tempe, AZ | $141,500–$224,000/yr | Nov 19 |
@@ -97,7 +97,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Iridium** | [Senior Cloud DevSecOps Engineer](https://spacejobs.now/jobs/iridium/senior-cloud-devsecops-engineer?utm_source=github&utm_medium=cleared-list) | Reston, VA and 1 more | $120,000–$161,000/yr | Oct 30 |
 | **Northrop Grumman** | [GNC Engineer/Technical Lead: Nav Modeling Analysis & Sim - Level 5](https://spacejobs.now/jobs/northrop-grumman/gnc-engineer-technical-lead-nav-modeling-analysis-sim-level-5?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $152,900–$229,300/yr | Oct 30 |
 | **Viasat** | [Systems Test Engineer](https://spacejobs.now/jobs/viasat/systems-test-engineer?utm_source=github&utm_medium=cleared-list) | Tempe, AZ and 1 more | $120,500–$190,000/yr | Oct 28 |
-| **RTX** | [Program Operations Manager](https://spacejobs.now/jobs/rtx/program-operations-manager?utm_source=github&utm_medium=cleared-list) | Tucson, AZ | $132,400–$251,600/yr | Oct 27 |
 | **Northrop Grumman** | [GNC Engineer: Aerodynamics - Level 5 (Secret) Chandler (AHT)](https://spacejobs.now/jobs/northrop-grumman/gnc-engineer-aerodynamics-level-5-secret-chandler-aht?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $152,900–$229,300/yr | Oct 27 |
 | **Viasat** | [Mechanical Design Engineer](https://spacejobs.now/jobs/viasat/mechanical-design-engineer?utm_source=github&utm_medium=cleared-list) | Tempe, AZ | $120,500–$190,000/yr | Oct 26 |
 | **Northrop Grumman** | [GNC Engineering Mgr 1 - Secret (Chandler)](https://spacejobs.now/jobs/northrop-grumman/gnc-engineering-mgr-1-secret-chandler?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $114,900–$172,300/yr | Oct 26 |
@@ -105,7 +104,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [GNC Engineering Mgr 2 - Secret (Chandler)](https://spacejobs.now/jobs/northrop-grumman/gnc-engineering-mgr-2-secret-chandler?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $139,100–$208,700/yr | Oct 22 |
 | **Rocket Lab** | [Principal Program Manager](https://spacejobs.now/jobs/rocket-lab/principal-program-manager?utm_source=github&utm_medium=cleared-list) | Tucson, AZ |  | Oct 14 |
 | **Rocket Lab** | [Principal Integration & Test Engineer](https://spacejobs.now/jobs/rocket-lab/principal-integration-test-engineer?utm_source=github&utm_medium=cleared-list) | Tucson, AZ |  | Oct 14 |
-| **Northrop Grumman** | [Electrical Integration & Test Engineer (Level 3 or 4)](https://spacejobs.now/jobs/northrop-grumman/electrical-integration-test-engineer-level-3-or-4?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $98,400–$147,600/yr | Oct 14 |
 | **Northrop Grumman** | [Systems Engineer Level 5 - Mission Modeling Simulation](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-level-5-mission-modeling-simulation?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $152,900–$229,300/yr | Oct 14 |
 | **Rocket Lab** | [Scientist (EO/IR Image Analysis)](https://spacejobs.now/jobs/rocket-lab/scientist-eo-ir-image-analysis?utm_source=github&utm_medium=cleared-list) | Tucson, AZ |  | Oct 11 |
 | **Rocket Lab** | [Principal Algorithm Engineer (EO/IR Image Analysis)](https://spacejobs.now/jobs/rocket-lab/principal-algorithm-engineer-eo-ir-image-analysis?utm_source=github&utm_medium=cleared-list) | Tucson, AZ and 2 more |  | Oct 11 |

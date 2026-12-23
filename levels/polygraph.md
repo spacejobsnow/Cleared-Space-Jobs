@@ -1,11 +1,11 @@
 ---
 title: "Polygraph space jobs"
-description: "226 open polygraph roles at US space companies (BAE Systems Space & Mission Systems, Lockheed Martin, Northrop Grumman, CACI, RTX), updated daily."
+description: "230 open polygraph roles at US space companies (BAE Systems Space & Mission Systems, Lockheed Martin, Northrop Grumman, CACI, RTX), updated daily."
 ---
 
 # Polygraph space jobs
 
-**226 open at 35 companies, most at BAE Systems Space & Mission Systems, Lockheed Martin, Northrop Grumman, CACI, RTX. Updated 22 Dec 2026.**
+**230 open at 35 companies, most at BAE Systems Space & Mission Systems, Lockheed Martin, Northrop Grumman, CACI, RTX. Updated 23 Dec 2026.**
 
 Roles whose posting names a polygraph (CI or full-scope) beside the clearance. The same list with pay and filters: [polygraph space jobs on SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/polygraph?utm_source=github&utm_medium=cleared-list).
 
@@ -13,12 +13,16 @@ Roles whose posting names a polygraph (CI or full-scope) beside the clearance. T
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **US Space Force** | [Intelligence Specialist](https://spacejobs.now/jobs/us-space-force/intelligence-specialist?utm_source=github&utm_medium=cleared-list) | Arlington, VA | $143,913–$187,093/yr | Dec 23 |
+| **True Anomaly** | [Staff Security Architect, Mission Software Products](https://spacejobs.now/jobs/true-anomaly/staff-security-architect-mission-software-products?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $170,000–$250,000/yr | Dec 22 |
 | **Leidos** | [Satellite Communications Engineer](https://spacejobs.now/jobs/leidos/satellite-communications-engineer?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $135,250–$244,400/yr | Dec 22 |
+| **Omitron** | [Director of Intelligence Community (IC) Business](https://spacejobs.now/jobs/omitron/director-of-intelligence-community-ic-business?utm_source=github&utm_medium=cleared-list) | VA | $160,000–$225,000/yr | Dec 22 |
+| **Northrop Grumman** | [Industrial Security Analyst - Level 3](https://spacejobs.now/jobs/northrop-grumman/industrial-security-analyst-level-3?utm_source=github&utm_medium=cleared-list) | Englewood, CO and 4 more | $84,000–$141,200/yr | Dec 22 |
 | **L3Harris** | [Senior Specialist, Systems Engineering (Model and Simulation Systems Engineer)](https://spacejobs.now/jobs/l3harris/senior-specialist-systems-engineering-model-and-simulation-systems-engineer?utm_source=github&utm_medium=cleared-list) | Schriever AFB, CO | $92,500–$171,500/yr | Dec 21 |
 | **SEAKR Engineering** | [Senior Director, Business Development](https://spacejobs.now/jobs/seakr/senior-director-business-development?utm_source=github&utm_medium=cleared-list) | Centennial, Colorado | $225,000–$275,000/yr | Dec 18 |
 | **BAE Systems Space & Mission Systems** | [Manager III – Strategic Development (Principal Investigator)](https://spacejobs.now/jobs/bae-systems-space/manager-iii-strategic-development-principal-investigator?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $153,377–$260,743/yr | Dec 18 |
 | **Vantor** | [DevOps Engineer (TS/SCI)](https://spacejobs.now/jobs/vantor/devops-engineer-ts-sci?utm_source=github&utm_medium=cleared-list) | Herndon, VA |  | Dec 18 |
-| **Vantor** | [Machine Learning Engineer (TS/SCI)](https://spacejobs.now/jobs/vantor/machine-learning-engineer-ts-sci?utm_source=github&utm_medium=cleared-list) | Herndon, VA |  | Dec 18 |
+| **Vantor** | [Machine Learning Engineer (TS/SCI)](https://spacejobs.now/jobs/vantor/machine-learning-engineer-ts-sci?utm_source=github&utm_medium=cleared-list) | Herndon, VA | $165,000–$205,700/yr | Dec 18 |
 | **US Space Force** | [Space Operations Specialist](https://spacejobs.now/jobs/us-space-force/space-operations-specialist?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $104,349–$161,313/yr | Dec 18 |
 | **L3Harris** | [Senior Specialist, Systems Engineer - Tactical Planner - Current Plans](https://spacejobs.now/jobs/l3harris/senior-specialist-systems-engineer-tactical-planner-current-plans?utm_source=github&utm_medium=cleared-list) | Springfield, VA | $106,500–$197,500/yr | Dec 18 |
 | **Omitron** | [Systems Engineer](https://spacejobs.now/jobs/omitron/systems-engineer?utm_source=github&utm_medium=cleared-list) | Herndon, VA | $155,000–$230,000/yr | Dec 17 |
@@ -168,8 +172,8 @@ Roles whose posting names a polygraph (CI or full-scope) beside the clearance. T
 | **RTX** | [Sr. Systems Operations Engineer - Onsite](https://spacejobs.now/jobs/rtx/sr-systems-operations-engineer-onsite?utm_source=github&utm_medium=cleared-list) | Springfield, VA | $86,800–$165,200/yr | Oct 29 |
 | **RTX** | [Systems Operations Engineer - Onsite](https://spacejobs.now/jobs/rtx/systems-operations-engineer-onsite?utm_source=github&utm_medium=cleared-list) | Springfield, VA | $68,900–$131,100/yr | Oct 29 |
 | **L3Harris** | [Specialist, Systems Engineering (Space Operations Astrodynamics)](https://spacejobs.now/jobs/l3harris/specialist-systems-engineering-space-operations-astrodynamics?utm_source=github&utm_medium=cleared-list) | Schriever AFB, CO | $80,500–$149,500/yr | Oct 29 |
-| **Lockheed Martin** | [Electrician, Maintenance (W23160)](https://spacejobs.now/jobs/lockheed-martin/electrician-maintenance-w23160?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL |  | Oct 28 |
-| **Lockheed Martin** | [Environmental Technician (W30090)](https://spacejobs.now/jobs/lockheed-martin/environmental-technician-w30090?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL |  | Oct 28 |
+| **Lockheed Martin** | [Electrician, Maintenance (W23160)](https://spacejobs.now/jobs/lockheed-martin/electrician-maintenance-w23160?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $28.10/hr | Oct 28 |
+| **Lockheed Martin** | [Environmental Technician (W30090)](https://spacejobs.now/jobs/lockheed-martin/environmental-technician-w30090?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $24.00/hr | Oct 28 |
 | **CACI** | [Space Operations Integrator](https://spacejobs.now/jobs/caci/space-operations-integrator?utm_source=github&utm_medium=cleared-list) | Fort Campbell, KY and 1 more | $73,800–$163,800/yr | Oct 28 |
 | **Trinzic** | [Space Vehicle Systems Engineer](https://spacejobs.now/jobs/trinzic/space-vehicle-systems-engineer?utm_source=github&utm_medium=cleared-list) | Chantilly, Virginia | $176,000–$215,000/yr | Oct 27 |
 | **CACI** | [Senior Proposal Solution Architect](https://spacejobs.now/jobs/caci/senior-proposal-solution-architect?utm_source=github&utm_medium=cleared-list) | Reston, VA | $114,600–$252,100/yr | Oct 27 |
