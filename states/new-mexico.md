@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in New Mexico"
-description: "33 open space roles in New Mexico (Lockheed Martin, Omitron, Space Dynamics Laboratory, X-Bow Systems, Stellar Solutions), that name a security clearance, updated daily."
+description: "33 open space roles in New Mexico (Lockheed Martin, Omitron, X-Bow Systems, Space Dynamics Laboratory, Stellar Solutions), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in New Mexico
 
-**33 open at 9 companies, most at Lockheed Martin, Omitron, Space Dynamics Laboratory, X-Bow Systems, Stellar Solutions. Updated 23 Dec 2026.**
+**33 open at 9 companies, most at Lockheed Martin, Omitron, X-Bow Systems, Space Dynamics Laboratory, Stellar Solutions. Updated 23 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/new-mexico?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -22,12 +22,12 @@ US roles whose posting names a security clearance, read each night from each com
 | **Rocket Lab** | [Principal Contracts Manager](https://spacejobs.now/jobs/rocket-lab/principal-contracts-manager?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM |  | Dec 3 |
 | **Boeing** | [Senior Software Engineer – Ground Segment Software Lead](https://spacejobs.now/jobs/boeing/senior-software-engineer-ground-segment-software-lead?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM | $198,050–$286,350/yr | Nov 25 |
 | **Space Dynamics Laboratory** | [Senior Systems Engineer](https://spacejobs.now/jobs/space-dynamics-laboratory/senior-systems-engineer?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM and 2 more | $157,000–$235,000/yr | Nov 25 |
+| **Omitron** | [Lead Systems Engineer](https://spacejobs.now/jobs/omitron/lead-systems-engineer?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM |  | Nov 25 |
 | **Omitron** | [Cybersecurity Engineer](https://spacejobs.now/jobs/omitron/cybersecurity-engineer?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM |  | Nov 25 |
+| **Omitron** | [Task Order Manager](https://spacejobs.now/jobs/omitron/task-order-manager?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM |  | Nov 25 |
 | **Omitron** | [Cybersecurity Engineer/Information Assurance (IA) Specialist](https://spacejobs.now/jobs/omitron/cybersecurity-engineer-information-assurance-ia-specialist?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM |  | Nov 25 |
 | **Omitron** | [Junior Software Engineer (C++/Python)](https://spacejobs.now/jobs/omitron/junior-software-engineer-c-python?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM |  | Nov 25 |
-| **Omitron** | [Lead Systems Engineer](https://spacejobs.now/jobs/omitron/lead-systems-engineer?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM |  | Nov 25 |
 | **Omitron** | [Senior Software Engineer (C++/Python)](https://spacejobs.now/jobs/omitron/senior-software-engineer-c-python?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM |  | Nov 25 |
-| **Omitron** | [Task Order Manager](https://spacejobs.now/jobs/omitron/task-order-manager?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM |  | Nov 25 |
 | **Boeing** | [Space Vehicle Engineer (Associate or Mid-Level)](https://spacejobs.now/jobs/boeing/space-vehicle-engineer-associate-or-mid-level?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM | $85,000–$115,000/yr | Nov 22 |
 | **Stellar Solutions** | [Program Management & Acquisition Support - Space RCO](https://spacejobs.now/jobs/stellar-solutions/program-management-acquisition-support-space-rco?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM | $135,000–$165,000/yr | Nov 21 |
 | **Lockheed Martin** | [Systems Administration Sr - E3](https://spacejobs.now/jobs/lockheed-martin/systems-administration-sr-e3?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO and 3 more | $85,300–$178,100/yr | Nov 17 |

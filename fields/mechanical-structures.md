@@ -1,11 +1,11 @@
 ---
 title: "Cleared mechanical, structures and thermal jobs in space"
-description: "188 open mechanical, structures and thermal roles at US space companies (Lockheed Martin, Northrop Grumman, Inversion Space, L3Harris, True Anomaly), that name a security clearance, updated daily."
+description: "190 open mechanical, structures and thermal roles at US space companies (Lockheed Martin, Northrop Grumman, Inversion Space, True Anomaly, L3Harris), that name a security clearance, updated daily."
 ---
 
 # Cleared mechanical, structures and thermal jobs in space
 
-**188 open at 23 companies, most at Lockheed Martin, Northrop Grumman, Inversion Space, L3Harris, True Anomaly. Updated 23 Dec 2026.**
+**190 open at 25 companies, most at Lockheed Martin, Northrop Grumman, Inversion Space, True Anomaly, L3Harris. Updated 23 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/mechanical-structures?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,6 +13,7 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **MIT Lincoln Laboratory** | [Technical Staff - Thermal-Fluids and Space Thermal Engineer](https://spacejobs.now/jobs/mit-lincoln-laboratory/technical-staff-thermal-fluids-and-space-thermal-engineer?utm_source=github&utm_medium=cleared-list) | Lexington, MA | $140,000–$187,000/yr | Dec 23 |
 | **SpaceX** | [Sr. Mechanical Engineer (Starshield)](https://spacejobs.now/jobs/spacex/sr-mechanical-engineer-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $155,000–$215,000/yr | Dec 22 |
 | **L3Harris** | [Senior Specialist, Structural Engineer](https://spacejobs.now/jobs/l3harris/senior-specialist-structural-engineer?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA and 1 more | $102,000–$189,000/yr | Dec 22 |
 | **Rocket Lab** | [Senior Mechanical Engineer I](https://spacejobs.now/jobs/rocket-lab/senior-mechanical-engineer-i?utm_source=github&utm_medium=cleared-list) | Long Beach, CA and 2 more | $100,000–$233,275/yr | Dec 21 |
@@ -123,8 +124,8 @@ US roles whose posting names a security clearance, read each night from each com
 | **Ursa Major** | [Senior Design Engineer, Solid Rocket Motor Nozzles](https://spacejobs.now/jobs/ursa-major/senior-design-engineer-solid-rocket-motor-nozzles?utm_source=github&utm_medium=cleared-list) | Berthoud, Colorado | $105,840–$132,300/yr | Nov 2 |
 | **Ursa Major** | [Senior Design Engineer, TVC](https://spacejobs.now/jobs/ursa-major/senior-design-engineer-tvc?utm_source=github&utm_medium=cleared-list) | Berthoud, Colorado | $105,840–$132,300/yr | Nov 2 |
 | **Northrop Grumman** | [Materials and Process Engineer – Level 3 or Level 4](https://spacejobs.now/jobs/northrop-grumman/materials-and-process-engineer-level-3-or-level-4?utm_source=github&utm_medium=cleared-list) | Manhattan Beach, CA | $103,600–$155,400/yr | Nov 2 |
-| **Northrop Grumman** | [Principal / Sr Principal Computer Aided Design and Modeling Engineer (AHT)](https://spacejobs.now/jobs/northrop-grumman/principal-sr-principal-computer-aided-design-and-modeling-engineer-aht?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $94,200–$141,200/yr | Nov 2 |
 | **Northrop Grumman** | [Sr. Engineering Design Manager – 3](https://spacejobs.now/jobs/northrop-grumman/sr-engineering-design-manager-3?utm_source=github&utm_medium=cleared-list) | San Diego, CA | $175,400–$263,200/yr | Nov 2 |
+| **Northrop Grumman** | [Principal / Sr Principal Computer Aided Design and Modeling Engineer (AHT)](https://spacejobs.now/jobs/northrop-grumman/principal-sr-principal-computer-aided-design-and-modeling-engineer-aht?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $94,200–$141,200/yr | Nov 2 |
 | **L3Harris** | [Sr Specialist, Structural Mechanical Engineer (Space Optical Payloads)](https://spacejobs.now/jobs/l3harris/sr-specialist-structural-mechanical-engineer-space-optical-payloads?utm_source=github&utm_medium=cleared-list) | Fort Wayne, IN |  | Oct 30 |
 | **Boeing** | [Associate or Experienced Fatigue & Fracture Analysis Engineer](https://spacejobs.now/jobs/boeing/associate-or-experienced-fatigue-fracture-analysis-engineer?utm_source=github&utm_medium=cleared-list) | Berkeley, MO | $103,700–$140,300/yr | Oct 30 |
 | **Northrop Grumman** | [Mechanical Engineer - Level 3 or 4 - Space AHT](https://spacejobs.now/jobs/northrop-grumman/mechanical-engineer-level-3-or-4-space-aht?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $98,900–$148,300/yr | Oct 29 |
@@ -153,9 +154,9 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Loads and Dynamics Engineer - Level 2](https://spacejobs.now/jobs/lockheed-martin/loads-and-dynamics-engineer-level-2?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $79,300–$147,300/yr | Oct 7 |
 | **Lockheed Martin** | [Loads and Dynamics Engineer - Level 4](https://spacejobs.now/jobs/lockheed-martin/loads-and-dynamics-engineer-level-4?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $118,000–$219,100/yr | Oct 7 |
 | **Lockheed Martin** | [Opto-Mechanical Engineer II](https://spacejobs.now/jobs/lockheed-martin/opto-mechanical-engineer-ii?utm_source=github&utm_medium=cleared-list) | Louisville, CO | $91,200–$169,400/yr | Oct 6 |
+| **Northrop Grumman** | [Thermal Systems Engineer - Level 3 or 4 (Active TS or SCI)](https://spacejobs.now/jobs/northrop-grumman/thermal-systems-engineer-level-3-or-4-active-ts-or-sci?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $114,000–$171,000/yr | Oct 5 |
 | **Northrop Grumman** | [Construction Design Engineer 2 (AHT)](https://spacejobs.now/jobs/northrop-grumman/construction-design-engineer-2-aht?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $75,800–$113,800/yr | Oct 5 |
 | **Northrop Grumman** | [Principal or Senior Principal Mechanical Engineer](https://spacejobs.now/jobs/northrop-grumman/principal-or-senior-principal-mechanical-engineer?utm_source=github&utm_medium=cleared-list) | Annapolis, MD | $98,800–$148,300/yr | Oct 5 |
-| **Northrop Grumman** | [Thermal Systems Engineer - Level 3 or 4 (Active TS or SCI)](https://spacejobs.now/jobs/northrop-grumman/thermal-systems-engineer-level-3-or-4-active-ts-or-sci?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $114,000–$171,000/yr | Oct 5 |
 | **Inversion Space** | [Parachute Systems Engineer II](https://spacejobs.now/jobs/inversion-space/parachute-systems-engineer-ii?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $106,000–$150,000/yr | Oct 2 |
 | **Northrop Grumman** | [Mechanical Antenna Engineer - Level 3/4 - Dulles](https://spacejobs.now/jobs/northrop-grumman/mechanical-antenna-engineer-level-3-4-dulles?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $114,000–$171,000/yr | Sep 28 |
 | **Johns Hopkins APL** | [Space Science Instrumentation – Senior Opto-Mechanical Engineer](https://spacejobs.now/jobs/johns-hopkins-apl/space-science-instrumentation-senior-opto-mechanical-engineer?utm_source=github&utm_medium=cleared-list) | Laurel, MD | $105,000/yr | Sep 24 |
@@ -201,3 +202,4 @@ US roles whose posting names a security clearance, read each night from each com
 | **True Anomaly** | [Structural Integrity Lead, Space Based Interceptor](https://spacejobs.now/jobs/true-anomaly/structural-integrity-lead-space-based-interceptor?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $190,000–$275,000/yr | Nov 18 |
 | **Inversion Space** | [Senior TPS Design Engineer](https://spacejobs.now/jobs/inversion-space/senior-tps-design-engineer?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $150,000–$210,000/yr | Oct 20 |
 | **Anduril** | [Thermal Engineer, Space](https://spacejobs.now/jobs/anduril/thermal-engineer-space?utm_source=github&utm_medium=cleared-list) | Costa Mesa, California | $132,000–$175,000/yr | Sep 25 |
+| **Deimos-One** | [Senior Aerospace Engineer](https://spacejobs.now/jobs/deimos-one/senior-aerospace-engineer?utm_source=github&utm_medium=cleared-list) | Remote (United States) | $160,000–$200,000/yr | Feb 11 |

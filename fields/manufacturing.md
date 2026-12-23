@@ -1,11 +1,11 @@
 ---
 title: "Cleared manufacturing jobs in space"
-description: "135 open manufacturing roles at US space companies (Lockheed Martin, L3Harris, Northrop Grumman, Millennium Space Systems, Inversion Space), that name a security clearance, updated daily."
+description: "137 open manufacturing roles at US space companies (Lockheed Martin, L3Harris, Northrop Grumman, Millennium Space Systems, Inversion Space), that name a security clearance, updated daily."
 ---
 
 # Cleared manufacturing jobs in space
 
-**135 open at 19 companies, most at Lockheed Martin, L3Harris, Northrop Grumman, Millennium Space Systems, Inversion Space. Updated 23 Dec 2026.**
+**137 open at 20 companies, most at Lockheed Martin, L3Harris, Northrop Grumman, Millennium Space Systems, Inversion Space. Updated 23 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/manufacturing?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,6 +13,8 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **MIT Lincoln Laboratory** | [G94 Technician A (Electronic)](https://spacejobs.now/jobs/mit-lincoln-laboratory/g94-technician-a-electronic?utm_source=github&utm_medium=cleared-list) | Lexington, MA |  | Dec 23 |
+| **MIT Lincoln Laboratory** | [Technician A (Electronics)](https://spacejobs.now/jobs/mit-lincoln-laboratory/technician-a-electronics?utm_source=github&utm_medium=cleared-list) | Westford, MA |  | Dec 23 |
 | **L3Harris** | [Senior Specialist, Manufacturing Engineer (Assembly/Welding/Machining) 1](https://spacejobs.now/jobs/l3harris/senior-specialist-manufacturing-engineer-assembly-welding-machining-1?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $96,000–$178,000/yr | Dec 22 |
 | **SpaceX** | [Launch Pad Technician - Multiple Shifts](https://spacejobs.now/jobs/spacex/launch-pad-technician-multiple-shifts?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $25.00–$31.00/hr | Dec 21 |
 | **L3Harris** | [Lead, Manufacturing Engineering](https://spacejobs.now/jobs/l3harris/lead-manufacturing-engineering?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 19 |

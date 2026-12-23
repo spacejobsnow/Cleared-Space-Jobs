@@ -1,11 +1,11 @@
 ---
 title: "Entry-level cleared space jobs"
-description: "61 open entry-level cleared roles at US space companies (Lockheed Martin, Rocket Lab, Omitron, SpaceX, BAE Systems Space & Mission Systems), updated daily."
+description: "62 open entry-level cleared roles at US space companies (Lockheed Martin, Rocket Lab, BAE Systems Space & Mission Systems, Omitron, SpaceX), updated daily."
 ---
 
 # Entry-level cleared space jobs
 
-**61 open at 17 companies, most at Lockheed Martin, Rocket Lab, Omitron, SpaceX, BAE Systems Space & Mission Systems. Updated 23 Dec 2026.**
+**62 open at 18 companies, most at Lockheed Martin, Rocket Lab, BAE Systems Space & Mission Systems, Omitron, SpaceX. Updated 23 Dec 2026.**
 
 Cleared roles whose posting takes people with no or little experience. The same list with pay and filters: [entry-level cleared space jobs on SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/entry-level?utm_source=github&utm_medium=cleared-list).
 
@@ -13,6 +13,7 @@ Cleared roles whose posting takes people with no or little experience. The same 
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **MIT Lincoln Laboratory** | [Electronics for Contested Space IT Co-Op (Spring 2027) - Group 09-94](https://spacejobs.now/jobs/mit-lincoln-laboratory/electronics-for-contested-space-it-co-op-spring-2027-group-09-94?utm_source=github&utm_medium=cleared-list) | Lexington, MA | $25–$32/hr | Dec 23 |
 | **Millennium Space Systems** | [Astrodynamics Engineer (Entry-Level)](https://spacejobs.now/jobs/millennium-space-systems/astrodynamics-engineer-entry-level?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $80,750–$118,750/yr | Dec 17 |
 | **Lockheed Martin** | [Mechanical Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-asc-early-career?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $65,500–$121,700/yr | Dec 16 |
 | **Lockheed Martin** | [Component Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/component-engineer-asc-early-career?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $65,500–$121,700/yr | Dec 16 |

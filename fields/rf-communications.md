@@ -1,11 +1,11 @@
 ---
 title: "Cleared rf, communications and payloads jobs in space"
-description: "110 open rf, communications and payloads roles at US space companies (Lockheed Martin, BAE Systems Space & Mission Systems, Rocket Lab, Northrop Grumman, Viasat), that name a security clearance, updated daily."
+description: "112 open rf, communications and payloads roles at US space companies (Lockheed Martin, BAE Systems Space & Mission Systems, Rocket Lab, Northrop Grumman, SpaceX), that name a security clearance, updated daily."
 ---
 
 # Cleared rf, communications and payloads jobs in space
 
-**110 open at 25 companies, most at Lockheed Martin, BAE Systems Space & Mission Systems, Rocket Lab, Northrop Grumman, Viasat. Updated 23 Dec 2026.**
+**112 open at 26 companies, most at Lockheed Martin, BAE Systems Space & Mission Systems, Rocket Lab, Northrop Grumman, SpaceX. Updated 23 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/rf-communications?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,6 +13,8 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **MIT Lincoln Laboratory** | [Associate Staff - RF System Design and Electromagnetic Spectrum Operations](https://spacejobs.now/jobs/mit-lincoln-laboratory/associate-staff-rf-system-design-and-electromagnetic-spectrum-operations?utm_source=github&utm_medium=cleared-list) | Lexington, MA | $116,400–$150,000/yr | Dec 23 |
+| **MIT Lincoln Laboratory** | [Technical Staff - RF System Design and Electromagnetic Spectrum Operations](https://spacejobs.now/jobs/mit-lincoln-laboratory/technical-staff-rf-system-design-and-electromagnetic-spectrum-operations?utm_source=github&utm_medium=cleared-list) | Lexington, MA | $145,200–$170,000/yr | Dec 23 |
 | **BAE Systems Space & Mission Systems** | [Principal Engineer - RF Payload Calibration](https://spacejobs.now/jobs/bae-systems-space/principal-engineer-rf-payload-calibration?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $118,095–$200,762/yr | Dec 22 |
 | **Leidos** | [Satellite Communications Engineer](https://spacejobs.now/jobs/leidos/satellite-communications-engineer?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $135,250–$244,400/yr | Dec 22 |
 | **Iridium** | [Government Solutions Engineer](https://spacejobs.now/jobs/iridium/government-solutions-engineer?utm_source=github&utm_medium=cleared-list) | McLean, VA | $108,000–$140,000/yr | Dec 17 |
