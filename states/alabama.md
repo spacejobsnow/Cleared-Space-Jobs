@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Alabama"
-description: "145 open space roles in Alabama (Lockheed Martin, L3Harris, Northrop Grumman, Voyager Technologies, X-Bow Systems), that name a security clearance, updated daily."
+description: "145 open space roles in Alabama (Lockheed Martin, L3Harris, Northrop Grumman, Voyager Technologies, Iridium), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Alabama
 
-**145 open at 15 companies, most at Lockheed Martin, L3Harris, Northrop Grumman, Voyager Technologies, X-Bow Systems. Updated 24 Dec 2026.**
+**145 open at 15 companies, most at Lockheed Martin, L3Harris, Northrop Grumman, Voyager Technologies, Iridium. Updated 24 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/alabama?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
