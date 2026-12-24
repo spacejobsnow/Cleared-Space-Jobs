@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Washington, DC"
-description: "108 open space roles in Washington, DC (SpaceX, True Anomaly, Anduril, ASRC Federal, Bluestaq), that name a security clearance, updated daily."
+description: "111 open space roles in Washington, DC (SpaceX, True Anomaly, Anduril, ASRC Federal, Bluestaq), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Washington, DC
 
-**108 open at 21 companies, most at SpaceX, True Anomaly, Anduril, ASRC Federal, Bluestaq. Updated 23 Dec 2026.**
+**111 open at 23 companies, most at SpaceX, True Anomaly, Anduril, ASRC Federal, Bluestaq. Updated 24 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/district-of-columbia?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -23,16 +23,18 @@ US roles whose posting names a security clearance, read each night from each com
 | **SpaceX** | [Principal Security Software Engineer (Starshield)](https://spacejobs.now/jobs/spacex/principal-security-software-engineer-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA and 1 more | $255,000–$340,000/yr | Dec 15 |
 | **ASRC Federal** | [Space Systems Engineer](https://spacejobs.now/jobs/asrc-federal/space-systems-engineer?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more |  | Dec 11 |
 | **SpaceX** | [Sr. Software Engineer (Starshield SI)](https://spacejobs.now/jobs/spacex/sr-software-engineer-starshield-si?utm_source=github&utm_medium=cleared-list) | Washington, DC | $165,000–$265,000/yr | Dec 10 |
+| **X-Bow Systems** | [Business Development Specialist](https://spacejobs.now/jobs/x-bow-systems/business-development-specialist?utm_source=github&utm_medium=cleared-list) | Washington, DC |  | Dec 8 |
 | **Rocket Lab** | [Manager, Government Operations](https://spacejobs.now/jobs/rocket-lab/manager-government-operations?utm_source=github&utm_medium=cleared-list) | Washington, DC | $133,500–$178,000/yr | Dec 8 |
 | **SpaceX** | [Regional Director, AI Deployment, Public Sector](https://spacejobs.now/jobs/spacex/regional-director-ai-deployment-public-sector?utm_source=github&utm_medium=cleared-list) | Washington, DC | $245,000–$280,000/yr | Dec 7 |
 | **Slingshot Aerospace** | [Director, Business Development, DoW & Intelligence Community](https://spacejobs.now/jobs/slingshot-aerospace/director-business-development-dow-intelligence-community?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more |  | Dec 7 |
-| **X-Bow Systems** | [Business Development Specialist](https://spacejobs.now/jobs/x-bow-systems/business-development-specialist?utm_source=github&utm_medium=cleared-list) | Washington, DC |  | Dec 7 |
 | **SpaceX** | [Sr. COMSEC Analyst](https://spacejobs.now/jobs/spacex/sr-comsec-analyst?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more | $130,000–$195,000/yr | Dec 4 |
 | **SpaceX** | [COMSEC Analyst](https://spacejobs.now/jobs/spacex/comsec-analyst?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more | $85,000–$115,000/yr | Dec 4 |
 | **Voyager Technologies** | [Senior Director, Advanced Technology](https://spacejobs.now/jobs/voyager/senior-director-advanced-technology?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA and 1 more | $225,000–$275,000/yr | Dec 4 |
 | **Northwood Space** | [Mission Manager](https://spacejobs.now/jobs/northwood-space/mission-manager?utm_source=github&utm_medium=cleared-list) | Torrance, CA and 1 more |  | Dec 1 |
 | **SpaceX** | [Security Engineer, GRC Federal Frameworks](https://spacejobs.now/jobs/spacex/security-engineer-grc-federal-frameworks?utm_source=github&utm_medium=cleared-list) | Washington, DC and 3 more |  | Nov 30 |
 | **SpaceX** | [Forward Deployed Engineer - Public Sector](https://spacejobs.now/jobs/spacex/forward-deployed-engineer-public-sector?utm_source=github&utm_medium=cleared-list) | Washington, DC | $235,000–$320,000/yr | Nov 30 |
+| **York Space Systems** | [Business Development Director – Autonomous & Unmanned Mission Systems](https://spacejobs.now/jobs/york-space-systems/business-development-director-autonomous-unmanned-mission-systems?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more | $180,000–$260,000/yr | Nov 25 |
+| **York Space Systems** | [Defense Programs, Strategy & Resources Lead](https://spacejobs.now/jobs/york-space-systems/defense-programs-strategy-resources-lead?utm_source=github&utm_medium=cleared-list) | Washington, DC | $150,000–$240,000/yr | Nov 25 |
 | **Albedo** | [Capture Manager](https://spacejobs.now/jobs/albedo/capture-manager?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more | $134,525–$164,214/yr | Nov 24 |
 | **True Anomaly** | [Facility Security Officer (FSO)](https://spacejobs.now/jobs/true-anomaly/facility-security-officer-fso?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO and 1 more | $85,000–$120,000/yr | Nov 24 |
 | **SpaceX** | [Contracts Director](https://spacejobs.now/jobs/spacex/contracts-director?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA and 1 more | $185,000–$240,000/yr | Nov 23 |
@@ -52,6 +54,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **SpaceX** | [Sr. Offensive Security Engineer (Starshield)](https://spacejobs.now/jobs/spacex/sr-offensive-security-engineer-starshield?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more | $170,000–$265,000/yr | Nov 16 |
 | **SpaceX** | [Sr. Incident Response Engineer (Starshield)](https://spacejobs.now/jobs/spacex/sr-incident-response-engineer-starshield?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more | $170,000–$265,000/yr | Nov 16 |
 | **SpaceX** | [Sr. Adversarial Emulation Engineer (Starshield)](https://spacejobs.now/jobs/spacex/sr-adversarial-emulation-engineer-starshield?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more | $170,000–$265,000/yr | Nov 16 |
+| **Tomorrow.io** | [Government Engagement & Growth Manager, North America](https://spacejobs.now/jobs/tomorrow-io/government-engagement-growth-manager-north-america?utm_source=github&utm_medium=cleared-list) | Washington, District of Columbia |  | Nov 13 |
 | **Loft Federal** | [Director, Business Development](https://spacejobs.now/jobs/loft-federal/director-business-development?utm_source=github&utm_medium=cleared-list) | Arvada, CO and 1 more | $200,000–$250,000/yr | Nov 12 |
 | **Bluestaq** | [Senior Solutions Engineer](https://spacejobs.now/jobs/bluestaq/senior-solutions-engineer?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more | $140,000–$180,000/yr | Nov 12 |
 | **SpaceX** | [Sr. Government Affairs Manager (National Security/ Appropriations)](https://spacejobs.now/jobs/spacex/sr-government-affairs-manager-national-security-appropriations?utm_source=github&utm_medium=cleared-list) | Washington, DC | $155,000–$220,000/yr | Nov 10 |
@@ -59,8 +62,8 @@ US roles whose posting names a security clearance, read each night from each com
 | **Vast** | [Associate General Counsel](https://spacejobs.now/jobs/vast/associate-general-counsel?utm_source=github&utm_medium=cleared-list) | Houston, Texas and 2 more | $196,000–$279,000/yr | Nov 7 |
 | **SpaceX** | [Software Engineer, Telemetry - Top Secret Clearance (Starlink)](https://spacejobs.now/jobs/spacex/software-engineer-telemetry-top-secret-clearance-starlink?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more | $125,000–$160,000/yr | Nov 5 |
 | **SpaceX** | [Sr. AI Security Software Engineer (Starshield)](https://spacejobs.now/jobs/spacex/sr-ai-security-software-engineer-starshield?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more | $170,000–$265,000/yr | Nov 2 |
-| **Trinzic** | [Space Systems Engineer (Senior)](https://spacejobs.now/jobs/trinzic/space-systems-engineer-senior?utm_source=github&utm_medium=cleared-list) | Washington, District of Columbia | $160,000–$202,000/yr | Nov 2 |
-| **Trinzic** | [Space Systems Engineer (Senior / Sme)](https://spacejobs.now/jobs/trinzic/space-systems-engineer-senior-sme?utm_source=github&utm_medium=cleared-list) | Washington, District of Columbia | $180,000–$220,000/yr | Nov 2 |
+| **Trinzic** | [Space Systems Engineer (Senior)](https://spacejobs.now/jobs/trinzic/space-systems-engineer-senior?utm_source=github&utm_medium=cleared-list) | Washington, DC | $160,000–$202,000/yr | Nov 2 |
+| **Trinzic** | [Space Systems Engineer (Senior / Sme)](https://spacejobs.now/jobs/trinzic/space-systems-engineer-senior-sme?utm_source=github&utm_medium=cleared-list) | Washington, DC | $180,000–$220,000/yr | Nov 2 |
 | **Lockheed Martin** | [Circuit Design Engineer III](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-iii?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 4 more | $110,300–$204,900/yr | Oct 31 |
 | **Apex** | [Senior Director, Capture](https://spacejobs.now/jobs/apex/senior-director-capture?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA and 4 more |  | Oct 30 |
 | **Quindar** | [Contracts & Subcontracts Administrator](https://spacejobs.now/jobs/quindar/contracts-subcontracts-administrator?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more |  | Oct 29 |

@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Utah"
-description: "67 open space roles in Utah (Northrop Grumman, Space Dynamics Laboratory, Lockheed Martin, L3Harris, ASRC Federal), that name a security clearance, updated daily."
+description: "74 open space roles in Utah (Northrop Grumman, Space Dynamics Laboratory, Lockheed Martin, L3Harris, ASRC Federal), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Utah
 
-**67 open at 5 companies, most at Northrop Grumman, Space Dynamics Laboratory, Lockheed Martin, L3Harris, ASRC Federal. Updated 23 Dec 2026.**
+**74 open at 5 companies, most at Northrop Grumman, Space Dynamics Laboratory, Lockheed Martin, L3Harris, ASRC Federal. Updated 24 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/utah?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,10 +13,17 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Northrop Grumman** | [Sentinel - Manager Program Planning 1 - (20925)](https://spacejobs.now/jobs/northrop-grumman/sentinel-manager-program-planning-1-20925?utm_source=github&utm_medium=cleared-list) | Roy, UT |  | Dec 23 |
+| **Northrop Grumman** | [Sentinel - Principal/Sr Principal Systems Engineer - 20684](https://spacejobs.now/jobs/northrop-grumman/sentinel-principal-sr-principal-systems-engineer-20684?utm_source=github&utm_medium=cleared-list) | Roy, UT | $101,500–$152,500/yr | Dec 22 |
+| **Northrop Grumman** | [Environmental Health & Safety Engineer Level 2 or 3](https://spacejobs.now/jobs/northrop-grumman/environmental-health-safety-engineer-level-2-or-3?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $72,100–$108,100/yr | Dec 22 |
 | **Northrop Grumman** | [Project Engineer 3 / 4](https://spacejobs.now/jobs/northrop-grumman/project-engineer-3-4?utm_source=github&utm_medium=cleared-list) | Corinne, UT and 1 more | $101,500–$152,500/yr | Dec 22 |
+| **Northrop Grumman** | [Sentinel - Program Planning and Scheduling Analyst (2 or 3) 20705*](https://spacejobs.now/jobs/northrop-grumman/sentinel-program-planning-and-scheduling-analyst-2-or-3-20705?utm_source=github&utm_medium=cleared-list) | Roy, UT | $72,100–$108,100/yr | Dec 22 |
+| **Northrop Grumman** | [Sentinel – Program/ Principal Program Control Analyst (20976/20977)](https://spacejobs.now/jobs/northrop-grumman/sentinel-program-principal-program-control-analyst-20976-20977?utm_source=github&utm_medium=cleared-list) | Roy, UT | $67,500–$101,000/yr | Dec 22 |
+| **Northrop Grumman** | [Sentinel - Principal/Sr Principal Systems Engineer (20895)](https://spacejobs.now/jobs/northrop-grumman/sentinel-principal-sr-principal-systems-engineer-20895?utm_source=github&utm_medium=cleared-list) | Roy, UT | $101,500–$152,500/yr | Dec 22 |
+| **Northrop Grumman** | [Systems Test / Principal Systems Test Engineer - 20817](https://spacejobs.now/jobs/northrop-grumman/systems-test-principal-systems-test-engineer-20817?utm_source=github&utm_medium=cleared-list) | Roy, UT | $74,000–$111,000/yr | Dec 22 |
 | **Space Dynamics Laboratory** | [Sentinel Lead Engineer](https://spacejobs.now/jobs/space-dynamics-laboratory/sentinel-lead-engineer?utm_source=github&utm_medium=cleared-list) | Ogden, UT | $151,000–$240,000/yr | Dec 21 |
-| **Northrop Grumman** | [Principal / Sr. Principal Software Engineer](https://spacejobs.now/jobs/northrop-grumman/principal-sr-principal-software-engineer?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA and 2 more | $101,500–$176,500/yr | Dec 21 |
 | **Northrop Grumman** | [EH&S Engineer – Level 3 or Level 4](https://spacejobs.now/jobs/northrop-grumman/eh-s-engineer-level-3-or-level-4?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA and 1 more | $92,500–$160,500/yr | Dec 21 |
+| **Northrop Grumman** | [Principal / Sr. Principal Software Engineer](https://spacejobs.now/jobs/northrop-grumman/principal-sr-principal-software-engineer?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA and 2 more | $101,500–$176,500/yr | Dec 21 |
 | **Northrop Grumman** | [Property and Asset Management Analyst - Level 2](https://spacejobs.now/jobs/northrop-grumman/property-and-asset-management-analyst-level-2?utm_source=github&utm_medium=cleared-list) | Magna, UT | $59,600–$89,400/yr | Dec 21 |
 | **Lockheed Martin** | [Systems Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 9 more | $85,300–$198,000/yr | Dec 17 |
 | **Northrop Grumman** | [Principal Adhesives and Coatings Research Scientist - 3](https://spacejobs.now/jobs/northrop-grumman/principal-adhesives-and-coatings-research-scientist-3?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $101,500–$152,500/yr | Dec 17 |
@@ -55,8 +62,8 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [Program Manager 3 - Advanced Programs](https://spacejobs.now/jobs/northrop-grumman/program-manager-3-advanced-programs?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $172,500–$259,000/yr | Nov 24 |
 | **Lockheed Martin** | [Stress Analyst - Clearance Required](https://spacejobs.now/jobs/lockheed-martin/stress-analyst-clearance-required?utm_source=github&utm_medium=cleared-list) | Hill AFB, UT | $85,300–$158,300/yr | Nov 13 |
 | **Lockheed Martin** | [Systems Engineer III (Senior) - Secret clearance](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-iii-senior-secret-clearance?utm_source=github&utm_medium=cleared-list) | Hill AFB, UT | $85,300–$158,300/yr | Nov 9 |
+| **Space Dynamics Laboratory** | [Electro-Optical Systems Engineer](https://spacejobs.now/jobs/space-dynamics-laboratory/electro-optical-systems-engineer?utm_source=github&utm_medium=cleared-list) | North Logan, UT | $126,000–$200,000/yr | Nov 9 |
 | **Northrop Grumman** | [Sentinel - Sr Principal Logistics Engineer (20106)](https://spacejobs.now/jobs/northrop-grumman/sentinel-sr-principal-logistics-engineer-20106?utm_source=github&utm_medium=cleared-list) | Roy, UT | $92,200–$138,400/yr | Nov 5 |
-| **Space Dynamics Laboratory** | [Electro-Optical Systems Engineer](https://spacejobs.now/jobs/space-dynamics-laboratory/electro-optical-systems-engineer?utm_source=github&utm_medium=cleared-list) | North Logan, UT | $126,000–$200,000/yr | Nov 2 |
 | **Northrop Grumman** | [Principal/Controls Engineer - Level 2 or 3](https://spacejobs.now/jobs/northrop-grumman/principal-controls-engineer-level-2-or-3?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $79,300–$118,900/yr | Nov 2 |
 | **Northrop Grumman** | [Business Development Manager 2 ( Secret Clearance)](https://spacejobs.now/jobs/northrop-grumman/business-development-manager-2-secret-clearance?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $126,600–$189,900/yr | Nov 2 |
 | **Northrop Grumman** | [Principal Contracts Administrator](https://spacejobs.now/jobs/northrop-grumman/principal-contracts-administrator?utm_source=github&utm_medium=cleared-list) | Magna, UT | $81,400–$122,000/yr | Nov 2 |

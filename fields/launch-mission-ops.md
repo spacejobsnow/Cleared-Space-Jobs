@@ -1,11 +1,11 @@
 ---
 title: "Cleared launch and mission operations jobs in space"
-description: "98 open launch and mission operations roles at US space companies (Northrop Grumman, L3Harris, Peraton, BAE Systems Space & Mission Systems, SpaceX), that name a security clearance, updated daily."
+description: "99 open launch and mission operations roles at US space companies (Northrop Grumman, L3Harris, Peraton, BAE Systems Space & Mission Systems, SpaceX), that name a security clearance, updated daily."
 ---
 
 # Cleared launch and mission operations jobs in space
 
-**98 open at 31 companies, most at Northrop Grumman, L3Harris, Peraton, BAE Systems Space & Mission Systems, SpaceX. Updated 23 Dec 2026.**
+**99 open at 31 companies, most at Northrop Grumman, L3Harris, Peraton, BAE Systems Space & Mission Systems, SpaceX. Updated 24 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/launch-mission-ops?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,6 +13,7 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Kymeta** | [Senior NOC Support Engineer](https://spacejobs.now/jobs/kymeta/senior-noc-support-engineer?utm_source=github&utm_medium=cleared-list) | Woodinville, WA | $40.87–$67.31/hr | Dec 22 |
 | **Rocket Lab** | [Mission Manager- TS/SCI Clearance](https://spacejobs.now/jobs/rocket-lab/mission-manager-ts-sci-clearance?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $107,200–$196,275/yr | Dec 21 |
 | **US Space Force** | [Space Operations Specialist](https://spacejobs.now/jobs/us-space-force/space-operations-specialist?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $104,349–$161,313/yr | Dec 18 |
 | **Millennium Space Systems** | [Mission Operations Systems Engineer](https://spacejobs.now/jobs/millennium-space-systems/mission-operations-systems-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $99,000–$215,000/yr | Dec 18 |
@@ -40,7 +41,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Software Engineer Sr - Mission Planning - Level 3 (Top Secret)](https://spacejobs.now/jobs/lockheed-martin/software-engineer-sr-mission-planning-level-3-top-secret?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $110,300–$204,900/yr | Nov 23 |
 | **Lockheed Martin** | [Software Engineer - Mission Planning - Level 2 (Top Secret)](https://spacejobs.now/jobs/lockheed-martin/software-engineer-mission-planning-level-2-top-secret?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $91,200–$169,400/yr | Nov 23 |
 | **SpaceX** | [Supervisor, Falcon Payloads (Falcon Operations West) - 3rd Shift](https://spacejobs.now/jobs/spacex/supervisor-falcon-payloads-falcon-operations-west-3rd-shift?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $115,000–$155,000/yr | Nov 23 |
-| **Boeing** | [Space Vehicle Engineer (Associate or Mid-Level)](https://spacejobs.now/jobs/boeing/space-vehicle-engineer-associate-or-mid-level?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM | $85,000–$115,000/yr | Nov 22 |
 | **Millennium Space Systems** | [Ground Systems Engineer (Lead/Senior)](https://spacejobs.now/jobs/millennium-space-systems/ground-systems-engineer-lead-senior?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $111,000–$165,000/yr | Nov 22 |
 | **Northwood Space** | [Forward Deployed Engineer](https://spacejobs.now/jobs/northwood-space/forward-deployed-engineer?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more |  | Nov 19 |
 | **ASRC Federal** | [SOCC Operator (supporting the Air Force Research Lab)](https://spacejobs.now/jobs/asrc-federal/socc-operator-supporting-the-air-force-research-lab?utm_source=github&utm_medium=cleared-list) | Edwards Air Force Base, CA |  | Nov 19 |
@@ -48,16 +48,22 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [Systems Engineer Level 4 - Activation Team Mission Operations Lead](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-level-4-activation-team-mission-operations-lead?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $142,200–$213,400/yr | Nov 13 |
 | **Northrop Grumman** | [Systems Engineer Level 5 - Activation Team Mission Operations Lead](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-level-5-activation-team-mission-operations-lead?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $177,000–$265,600/yr | Nov 13 |
 | **Stellar Solutions** | [Lessons Learned Analyst / Exercise Plans Branch](https://spacejobs.now/jobs/stellar-solutions/lessons-learned-analyst-exercise-plans-branch?utm_source=github&utm_medium=cleared-list) | Springfield, VA | $150,000–$175,000/yr | Nov 9 |
+| **Omitron** | [Flight Safety Analyst](https://spacejobs.now/jobs/omitron/flight-safety-analyst?utm_source=github&utm_medium=cleared-list) | Alexandria, VA | $90,000–$113,000/yr | Nov 9 |
 | **Omitron** | [Junior Orbital Analyst](https://spacejobs.now/jobs/omitron/junior-orbital-analyst?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $90,000–$130,000/yr | Nov 9 |
 | **Omitron** | [Orbital Analyst - Evergreen](https://spacejobs.now/jobs/omitron/orbital-analyst-evergreen?utm_source=github&utm_medium=cleared-list) | United States | $85,000–$180,000/yr | Nov 9 |
+| **Omitron** | [Technical Lead](https://spacejobs.now/jobs/omitron/technical-lead?utm_source=github&utm_medium=cleared-list) | Alexandria, VA | $128,000–$136,000/yr | Nov 9 |
 | **Northrop Grumman** | [Satellite Systems Engineer-Spacecraft Operations (Level 4)](https://spacejobs.now/jobs/northrop-grumman/satellite-systems-engineer-spacecraft-operations-level-4?utm_source=github&utm_medium=cleared-list) | Grand Forks, ND | $122,800–$184,200/yr | Nov 9 |
+| **CACI** | [Intel Ops Controller, Space Mission](https://spacejobs.now/jobs/caci/intel-ops-controller-space-mission?utm_source=github&utm_medium=cleared-list) | Herndon, VA | $55,600–$135,600/yr | Nov 8 |
 | **Peraton** | [Battlespace Awareness (BSA) Operator intermediate](https://spacejobs.now/jobs/peraton/battlespace-awareness-bsa-operator-intermediate?utm_source=github&utm_medium=cleared-list) | Schriever AFB, CO | $104,000–$166,000/yr | Nov 8 |
 | **Peraton** | [Senior Space Enterprise Coordinator](https://spacejobs.now/jobs/peraton/senior-space-enterprise-coordinator?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $135,000–$216,000/yr | Nov 8 |
 | **BAE Systems Space & Mission Systems** | [Space Operations Specialist I – Space Systems Ops & Sustainment](https://spacejobs.now/jobs/bae-systems-space/space-operations-specialist-i-space-systems-ops-sustainment?utm_source=github&utm_medium=cleared-list) | Las Cruces, New Mexico | $53,122–$90,306/yr | Nov 6 |
 | **L3Harris** | [Senior Associate, Systems Engineer - Spacecraft Operator](https://spacejobs.now/jobs/l3harris/senior-associate-systems-engineer-spacecraft-operator?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Nov 4 |
-| **Trinzic** | [Orbital Analyst, Operator, and Trainer](https://spacejobs.now/jobs/trinzic/orbital-analyst-operator-and-trainer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO |  | Nov 3 |
+| **Trinzic** | [Orbital Analyst, Operator, and Trainer](https://spacejobs.now/jobs/trinzic/orbital-analyst-operator-and-trainer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $130,000–$190,000/yr | Nov 3 |
+| **BAE Systems Space & Mission Systems** | [Principal Engineer - Mission Operations Sustainment Systems Engineer](https://spacejobs.now/jobs/bae-systems-space/principal-engineer-mission-operations-sustainment-systems-engineer?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $118,095–$200,762/yr | Oct 30 |
+| **BAE Systems Space & Mission Systems** | [Principal Engineer – Mission Operations Systems](https://spacejobs.now/jobs/bae-systems-space/principal-engineer-mission-operations-systems?utm_source=github&utm_medium=cleared-list) | Broomfield, CO and 1 more | $118,095–$200,762/yr | Oct 30 |
 | **Lockheed Martin** | [Systems Engineer-IT Sr - E3](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-it-sr-e3?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO and 1 more | $85,300–$178,100/yr | Oct 30 |
-| **MITRE** | [Lead GPS Ground Control Systems Engineer](https://spacejobs.now/jobs/mitre/lead-gps-ground-control-systems-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $146,400–$183,000/yr | Oct 30 |
+| **MITRE** | [Lead GPS Ground Control Systems Engineer](https://spacejobs.now/jobs/mitre/lead-gps-ground-control-systems-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $183,000–$219,600/yr | Oct 30 |
+| **CACI** | [Satellite Operations Engineer](https://spacejobs.now/jobs/caci/satellite-operations-engineer?utm_source=github&utm_medium=cleared-list) | Danbury, CT | $79,400–$198,200/yr | Oct 30 |
 | **Peraton** | [Aerospace Spacecraft Operations Controller (LCRD) / Active TS / Space Programs](https://spacejobs.now/jobs/peraton/aerospace-spacecraft-operations-controller-lcrd-active-ts-space-programs?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM | $51,000–$82,000/yr | Oct 30 |
 | **Peraton** | [Satellite Ground Terminal Operator](https://spacejobs.now/jobs/peraton/satellite-ground-terminal-operator?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $80,000–$128,000/yr | Oct 30 |
 | **Peraton** | [Satellite Operations Controller (Active TS/SCI/Poly)](https://spacejobs.now/jobs/peraton/satellite-operations-controller-active-ts-sci-poly?utm_source=github&utm_medium=cleared-list) | Schriever AFB, CO | $51,000–$82,000/yr | Oct 30 |
@@ -79,7 +85,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Viasat** | [Senior Space Mission Operations Engineer](https://spacejobs.now/jobs/viasat/senior-space-mission-operations-engineer?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA and 1 more | $120,500–$190,000/yr | Oct 14 |
 | **RTX** | [Principal Systems Engineer (Onsite)](https://spacejobs.now/jobs/rtx/principal-systems-engineer-onsite?utm_source=github&utm_medium=cleared-list) | Alexandria, VA | $107,500–$204,500/yr | Oct 13 |
 | **Northrop Grumman** | [Infrastructure Systems Eng. Launch Equipment Manager 2 - 17128](https://spacejobs.now/jobs/northrop-grumman/infrastructure-systems-eng-launch-equipment-manager-2-17128?utm_source=github&utm_medium=cleared-list) | Manhattan Beach, CA | $161,100–$241,700/yr | Oct 13 |
-| **BAE Systems Space & Mission Systems** | [Principal Engineer - Mission Operations Sustainment Systems Engineer](https://spacejobs.now/jobs/bae-systems-space/principal-engineer-mission-operations-sustainment-systems-engineer?utm_source=github&utm_medium=cleared-list) | Broomfield, Colorado | $118,095–$200,762/yr | Oct 12 |
 | **L3Harris** | [Senior Specialist, Systems Engineer - Flight Safety Test Coordinator](https://spacejobs.now/jobs/l3harris/senior-specialist-systems-engineer-flight-safety-test-coordinator?utm_source=github&utm_medium=cleared-list) | Springfield, VA |  | Oct 10 |
 | **L3Harris** | [Specialist, Systems Engineer - Battlespace Operator](https://spacejobs.now/jobs/l3harris/specialist-systems-engineer-battlespace-operator?utm_source=github&utm_medium=cleared-list) | Springfield, VA | $92,500–$171,500/yr | Oct 10 |
 | **L3Harris** | [Specialist, Systems Engineer- Watch Officer](https://spacejobs.now/jobs/l3harris/specialist-systems-engineer-watch-officer?utm_source=github&utm_medium=cleared-list) | Springfield, VA | $92,500–$171,500/yr | Oct 10 |
@@ -92,13 +97,10 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [Systems Engineer Level 2 - Mission Operations Factory Support](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-level-2-mission-operations-factory-support?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $91,800–$137,600/yr | Oct 2 |
 | **Rocket Lab** | [Senior Spacecraft Operations Engineer I](https://spacejobs.now/jobs/rocket-lab/senior-spacecraft-operations-engineer-i?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $115,200–$158,400/yr | Oct 1 |
 | **Rocket Lab** | [Flight Analysis Engineer I/II](https://spacejobs.now/jobs/rocket-lab/flight-analysis-engineer-i-ii?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $100,000–$125,000/yr | Sep 30 |
-| **CACI** | [Satellite Operations Engineer](https://spacejobs.now/jobs/caci/satellite-operations-engineer?utm_source=github&utm_medium=cleared-list) | Danbury, CT | $79,400–$198,200/yr | Sep 30 |
+| **York Space Systems** | [Mission Operations Lead](https://spacejobs.now/jobs/york-space-systems/mission-operations-lead?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO | $155,000–$205,000/yr | Sep 28 |
 | **Viasat** | [Satellite Ground Station Engineer](https://spacejobs.now/jobs/viasat/satellite-ground-station-engineer?utm_source=github&utm_medium=cleared-list) | Duluth, GA | $82,000–$129,500/yr | Sep 25 |
-| **CACI** | [Intel Ops Controller, Space Mission](https://spacejobs.now/jobs/caci/intel-ops-controller-space-mission?utm_source=github&utm_medium=cleared-list) | Herndon, VA | $55,600–$135,600/yr | Sep 25 |
-| **Omitron** | [Technical Lead](https://spacejobs.now/jobs/omitron/technical-lead?utm_source=github&utm_medium=cleared-list) | Alexandria, VA | $128,000–$136,000/yr | Sep 22 |
 | **Viasat** | [Network Operations Center Manager](https://spacejobs.now/jobs/viasat/network-operations-center-manager?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $144,000–$227,500/yr | Sep 17 |
 | **SpaceX** | [Integration Technician (Payloads) - Multiple Shifts](https://spacejobs.now/jobs/spacex/integration-technician-payloads-multiple-shifts?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $23.00–$29.75/hr | Sep 16 |
-| **Omitron** | [Flight Safety Analyst](https://spacejobs.now/jobs/omitron/flight-safety-analyst?utm_source=github&utm_medium=cleared-list) | Alexandria, VA | $90,000–$113,000/yr | Sep 11 |
 | **Varda Space Industries** | [Launch and Recovery Engineering Manager](https://spacejobs.now/jobs/varda/launch-and-recovery-engineering-manager?utm_source=github&utm_medium=cleared-list) | El Segundo, California | $170,280–$245,960/yr | Sep 10 |
 | **ASRC Federal** | [Spacecraft Engineer](https://spacejobs.now/jobs/asrc-federal/spacecraft-engineer?utm_source=github&utm_medium=cleared-list) | Welcome, MD |  | Sep 8 |
 | **SpaceX** | [Integration Technician, Mission Management](https://spacejobs.now/jobs/spacex/integration-technician-mission-management?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $23.00–$29.75/hr | Sep 4 |
@@ -106,7 +108,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Ursa Major** | [Senior Mission Engineer](https://spacejobs.now/jobs/ursa-major/senior-mission-engineer?utm_source=github&utm_medium=cleared-list) | Berthoud, Colorado | $120,000–$150,000/yr | Aug 18 |
 | **ASRC Federal** | [Field Service Engineer](https://spacejobs.now/jobs/asrc-federal/field-service-engineer?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA |  | Aug 3 |
 | **True Anomaly** | [Lead Operations Engineer](https://spacejobs.now/jobs/true-anomaly/lead-operations-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $150,000–$250,000/yr | Jul 13 |
-| **Amazon Leo** | [Mission Operations Engineer, Amazon Leo For Government](https://spacejobs.now/jobs/amazon-leo/mission-operations-engineer-amazon-leo-for-government?utm_source=github&utm_medium=cleared-list) | El Segundo, California | $129,200–$174,800/yr | Jul 8 |
 | **K2 Space** | [Senior Mission Payload Engineer (TS//SCI)](https://spacejobs.now/jobs/k2-space/senior-mission-payload-engineer-ts-sci?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $135,000–$175,000/yr | Jul 6 |
 | **K2 Space** | [Principal Launch Mission Manager](https://spacejobs.now/jobs/k2-space/principal-launch-mission-manager?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $175,000–$200,000/yr | Jun 29 |
 | **SpaceX** | [Software Engineer, Vehicle Operations (Starshield)](https://spacejobs.now/jobs/spacex/software-engineer-vehicle-operations-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $125,000–$150,000/yr | Jun 26 |

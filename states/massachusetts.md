@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Massachusetts"
-description: "39 open space roles in Massachusetts (MIT Lincoln Laboratory, L3Harris, Shield AI, Northrop Grumman, Viasat), that name a security clearance, updated daily."
+description: "38 open space roles in Massachusetts (MIT Lincoln Laboratory, L3Harris, Shield AI, Viasat, Lockheed Martin), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Massachusetts
 
-**39 open at 8 companies, most at MIT Lincoln Laboratory, L3Harris, Shield AI, Northrop Grumman, Viasat. Updated 23 Dec 2026.**
+**38 open at 8 companies, most at MIT Lincoln Laboratory, L3Harris, Shield AI, Viasat, Lockheed Martin. Updated 24 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/massachusetts?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -36,7 +36,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **L3Harris** | [Lead, Optical Engineering](https://spacejobs.now/jobs/l3harris/lead-optical-engineering?utm_source=github&utm_medium=cleared-list) | Fort Wayne, IN and 1 more |  | Dec 12 |
 | **Lockheed Martin** | [Subcontract Program Management Sr Staff](https://spacejobs.now/jobs/lockheed-martin/subcontract-program-management-sr-staff?utm_source=github&utm_medium=cleared-list) | Chelmsford, MA | $145,100–$269,500/yr | Dec 10 |
 | **L3Harris** | [Sr Manager, Program Finance (Agile Electro-Optical Business)](https://spacejobs.now/jobs/l3harris/sr-manager-program-finance-agile-electro-optical-business?utm_source=github&utm_medium=cleared-list) | Wilmington, MA | $126,000–$234,000/yr | Dec 7 |
-| **Northrop Grumman** | [Principal Supply Chain Planning Specialist](https://spacejobs.now/jobs/northrop-grumman/principal-supply-chain-planning-specialist?utm_source=github&utm_medium=cleared-list) | Oxnard, CA and 1 more | $94,200–$146,000/yr | Dec 6 |
 | **L3Harris** | [Specialist, Mechanical Engineer (Space Structures) : Sign-on bonus ($15K max) 1 1](https://spacejobs.now/jobs/l3harris/specialist-mechanical-engineer-space-structures-sign-on-bonus-15k-max-1-1?utm_source=github&utm_medium=cleared-list) | Wilmington, MA | $88,500–$164,500/yr | Dec 3 |
 | **L3Harris** | [Scientist, Mechanical Engineer (Space Mechanisms) : Sign-on bonus ($50K max)](https://spacejobs.now/jobs/l3harris/scientist-mechanical-engineer-space-mechanisms-sign-on-bonus-50k-max?utm_source=github&utm_medium=cleared-list) | Wilmington, MA | $146,000–$271,000/yr | Nov 30 |
 | **L3Harris** | [Senior Specialist, Project Engineering (Space Systems) : Sign-on bonus ($20K max)](https://spacejobs.now/jobs/l3harris/senior-specialist-project-engineering-space-systems-sign-on-bonus-20k-max?utm_source=github&utm_medium=cleared-list) | Wilmington, MA | $106,500–$197,500/yr | Nov 17 |
@@ -46,7 +45,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **L3Harris** | [Senior Program Manager](https://spacejobs.now/jobs/l3harris/senior-program-manager?utm_source=github&utm_medium=cleared-list) | Wilmington, MA | $153,000–$284,000/yr | Nov 12 |
 | **L3Harris** | [Sr Manager, Electrical TM (Technical Manager) - Space Systems : Sign-on bonus ($50K max)](https://spacejobs.now/jobs/l3harris/sr-manager-electrical-tm-technical-manager-space-systems-sign-on-bonus-50k-max?utm_source=github&utm_medium=cleared-list) | Wilmington, MA | $153,000–$284,000/yr | Nov 11 |
 | **L3Harris** | [Lead, Systems Engineer (Deputy CSE) - Space Optical Payloads : Sign-on bonus ($30K max)](https://spacejobs.now/jobs/l3harris/lead-systems-engineer-deputy-cse-space-optical-payloads-sign-on-bonus-30k-max?utm_source=github&utm_medium=cleared-list) | Wilmington, MA | $127,500–$236,500/yr | Nov 10 |
-| **CACI** | [Technical Director, Business Development-Space](https://spacejobs.now/jobs/caci/technical-director-business-development-space?utm_source=github&utm_medium=cleared-list) | Danbury, CT and 4 more | $137,400–$302,300/yr | Nov 6 |
+| **CACI** | [Technical Director, Business Development-Space](https://spacejobs.now/jobs/caci/technical-director-business-development-space?utm_source=github&utm_medium=cleared-list) | Danbury, CT and 4 more | $137,400–$302,300/yr | Nov 8 |
 | **Northrop Grumman** | [Engineer Structural - Level 3 - Devens](https://spacejobs.now/jobs/northrop-grumman/engineer-structural-level-3-devens?utm_source=github&utm_medium=cleared-list) | Devens, MA | $114,000–$171,000/yr | Nov 5 |
 | **Viasat** | [Embedded Software Engineer, Early Career](https://spacejobs.now/jobs/viasat/embedded-software-engineer-early-career?utm_source=github&utm_medium=cleared-list) | Marlborough, MA | $95,000–$150,000/yr | Oct 27 |
 | **L3Harris** | [Sr Specialist, Thermal Analyst Mechanical Engineer (Space Systems) : Sign-on bonus ($20K max)](https://spacejobs.now/jobs/l3harris/sr-specialist-thermal-analyst-mechanical-engineer-space-systems-sign-on-bonus-20k-max?utm_source=github&utm_medium=cleared-list) | Wilmington, MA |  | Oct 20 |
