@@ -1,11 +1,11 @@
 ---
 title: "Cleared science, imaging and earth data jobs in space"
-description: "68 open science, imaging and earth data roles at US space companies (Lockheed Martin, L3Harris, SciTec, Johns Hopkins APL, Northrop Grumman), that name a security clearance, updated daily."
+description: "68 open science, imaging and earth data roles at US space companies (Lockheed Martin, L3Harris, SciTec, Northrop Grumman, Johns Hopkins APL), that name a security clearance, updated daily."
 ---
 
 # Cleared science, imaging and earth data jobs in space
 
-**68 open at 24 companies, most at Lockheed Martin, L3Harris, SciTec, Johns Hopkins APL, Northrop Grumman. Updated 25 Dec 2026.**
+**68 open at 24 companies, most at Lockheed Martin, L3Harris, SciTec, Northrop Grumman, Johns Hopkins APL. Updated 25 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/science-imaging?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 

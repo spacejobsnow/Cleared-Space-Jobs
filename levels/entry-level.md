@@ -1,11 +1,11 @@
 ---
 title: "Entry-level cleared space jobs"
-description: "69 open entry-level cleared roles at US space companies (Lockheed Martin, Rocket Lab, Omitron, BAE Systems Space & Mission Systems, SpaceX), updated daily."
+description: "69 open entry-level cleared roles at US space companies (Lockheed Martin, Rocket Lab, BAE Systems Space & Mission Systems, Omitron, SpaceX), updated daily."
 ---
 
 # Entry-level cleared space jobs
 
-**69 open at 19 companies, most at Lockheed Martin, Rocket Lab, Omitron, BAE Systems Space & Mission Systems, SpaceX. Updated 25 Dec 2026.**
+**69 open at 19 companies, most at Lockheed Martin, Rocket Lab, BAE Systems Space & Mission Systems, Omitron, SpaceX. Updated 25 Dec 2026.**
 
 Cleared roles whose posting takes people with no or little experience. The same list with pay and filters: [entry-level cleared space jobs on SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/entry-level?utm_source=github&utm_medium=cleared-list).
 

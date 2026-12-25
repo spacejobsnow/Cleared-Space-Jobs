@@ -10,6 +10,8 @@ A role is added when the company posts it and taken off when the company takes i
 
 - Entry-level cleared roles: the first table below
 - How clearances work for space jobs (and what ITAR means): [ITAR and security clearance guide](https://spacejobs.now/learn/itar-security-clearance-space-jobs?utm_source=github&utm_medium=cleared-list)
+- Transitioning military & veterans (MOS/AFSC/SFSC/NEC code matcher & DoD SkillBridge): [Space Jobs for Veterans](https://spacejobs.now/space-jobs-for-veterans?utm_source=github&utm_medium=cleared-list)
+- DoD SkillBridge space employers and active fellowships: [DoD SkillBridge Space Guide](https://spacejobs.now/learn/dod-skillbridge-space-companies?utm_source=github&utm_medium=cleared-list)
 - Internships at space companies: [Summer2027-Space-Internships](https://github.com/spacejobsnow/Summer2027-Space-Internships)
 - New graduates: [New-Grad-Space-Jobs](https://github.com/spacejobsnow/New-Grad-Space-Jobs)
 - The same list as data: [data/jobs.json](data/jobs.json) (CC BY 4.0)

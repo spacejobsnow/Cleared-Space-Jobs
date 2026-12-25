@@ -1,11 +1,11 @@
 ---
 title: "Cleared business and programs jobs in space"
-description: "449 open business and programs roles at US space companies (Lockheed Martin, Northrop Grumman, L3Harris, Viasat, CACI), that name a security clearance, updated daily."
+description: "449 open business and programs roles at US space companies (Lockheed Martin, Northrop Grumman, L3Harris, Viasat, Amazon Leo), that name a security clearance, updated daily."
 ---
 
 # Cleared business and programs jobs in space
 
-**449 open at 68 companies, most at Lockheed Martin, Northrop Grumman, L3Harris, Viasat, CACI. Updated 25 Dec 2026.**
+**449 open at 68 companies, most at Lockheed Martin, Northrop Grumman, L3Harris, Viasat, Amazon Leo. Updated 25 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/business-programs?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
