@@ -1,11 +1,11 @@
 ---
 title: "Cleared avionics and electrical jobs in space"
-description: "174 open avionics and electrical roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, L3Harris, Amazon Leo), that name a security clearance, updated daily."
+description: "179 open avionics and electrical roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, L3Harris, Amazon Leo), that name a security clearance, updated daily."
 ---
 
 # Cleared avionics and electrical jobs in space
 
-**174 open at 27 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, L3Harris, Amazon Leo. Updated 24 Dec 2026.**
+**179 open at 27 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, L3Harris, Amazon Leo. Updated 25 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/avionics-electrical?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,10 +13,13 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Lockheed Martin** | [Senior Battery Engineer III](https://spacejobs.now/jobs/lockheed-martin/senior-battery-engineer-iii?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $95,900–$178,100/yr | Dec 23 |
+| **Lockheed Martin** | [D5LE Avionics EGSE Sr Mgr - Avionics Deputy](https://spacejobs.now/jobs/lockheed-martin/d5le-avionics-egse-sr-mgr-avionics-deputy?utm_source=github&utm_medium=cleared-list) | Titusville, FL | $182,500–$338,900/yr | Dec 23 |
 | **MIT Lincoln Laboratory** | [Assistant Staff 1/2 - Electronics, Circuits & Test Engineer](https://spacejobs.now/jobs/mit-lincoln-laboratory/assistant-staff-1-2-electronics-circuits-test-engineer?utm_source=github&utm_medium=cleared-list) | Lexington, MA | $92,000–$110,000/yr | Dec 23 |
 | **MIT Lincoln Laboratory** | [Associate Staff 3/4 - Electronics, Circuits & Test Engineer](https://spacejobs.now/jobs/mit-lincoln-laboratory/associate-staff-3-4-electronics-circuits-test-engineer?utm_source=github&utm_medium=cleared-list) | Lexington, MA | $114,000–$148,000/yr | Dec 23 |
 | **MIT Lincoln Laboratory** | [Multi-Level: Associate Staff 3/4](https://spacejobs.now/jobs/mit-lincoln-laboratory/multi-level-associate-staff-3-4?utm_source=github&utm_medium=cleared-list) | Lexington, MA | $114,000–$148,000/yr | Dec 23 |
 | **BAE Systems Space & Mission Systems** | [Project Engineer II – Electrical Harness](https://spacejobs.now/jobs/bae-systems-space/project-engineer-ii-electrical-harness?utm_source=github&utm_medium=cleared-list) | Westminster, CO | $132,962–$226,035/yr | Dec 23 |
+| **Lockheed Martin** | [FPGA Design or Verification Intern - Graduate Student](https://spacejobs.now/jobs/lockheed-martin/fpga-design-or-verification-intern-graduate-student?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 1 more | $33.51–$44.19/hr | Dec 23 |
 | **Northrop Grumman** | [Principal Engineer Digital - Linthicum](https://spacejobs.now/jobs/northrop-grumman/principal-engineer-digital-linthicum?utm_source=github&utm_medium=cleared-list) | Linthicum Heights, MD | $123,500–$185,500/yr | Dec 23 |
 | **Amazon Leo** | [FPGA Engineer, Amazon Leo for Government](https://spacejobs.now/jobs/amazon-leo/fpga-engineer-amazon-leo-for-government?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $153,600–$215,000/yr | Dec 23 |
 | **Rocket Lab** | [Senior Avionics Engineer I](https://spacejobs.now/jobs/rocket-lab/senior-avionics-engineer-i?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $115,000–$246,275/yr | Dec 21 |
@@ -27,7 +30,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Circuit Design Engineer II](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-ii?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $91,200–$169,400/yr | Dec 16 |
 | **Lockheed Martin** | [Electrical Engineer Associate - Early Career](https://spacejobs.now/jobs/lockheed-martin/electrical-engineer-associate-early-career?utm_source=github&utm_medium=cleared-list) | Kings Bay Base, GA | $58,200–$108,200/yr | Dec 15 |
 | **Lockheed Martin** | [Circuit Design Engineer V](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-v?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $166,900–$309,900/yr | Dec 15 |
-| **Northrop Grumman** | [Manager Electronics Engineering 3](https://spacejobs.now/jobs/northrop-grumman/manager-electronics-engineering-3?utm_source=github&utm_medium=cleared-list) | Manhattan Beach, CA | $193,000–$289,600/yr | Dec 15 |
 | **Lockheed Martin** | [Electrical/Avionics Systems Integration Engineer](https://spacejobs.now/jobs/lockheed-martin/electrical-avionics-systems-integration-engineer?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 1 more | $95,900–$194,700/yr | Dec 14 |
 | **Lockheed Martin** | [Senior Electrical System Engineer](https://spacejobs.now/jobs/lockheed-martin/senior-electrical-system-engineer?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $95,900–$178,100/yr | Dec 14 |
 | **Lockheed Martin** | [System Power Engineer](https://spacejobs.now/jobs/lockheed-martin/system-power-engineer?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $118,000–$219,100/yr | Dec 14 |
@@ -51,6 +53,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Electronics Engineering Aide Spec - N3](https://spacejobs.now/jobs/lockheed-martin/electronics-engineering-aide-spec-n3?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $57,800–$107,400/yr | Dec 9 |
 | **Northrop Grumman** | [Digital Hardware Design Engineer – Level 3/4 - Northern Virginia](https://spacejobs.now/jobs/northrop-grumman/digital-hardware-design-engineer-level-3-4-northern-virginia?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $114,000–$171,000/yr | Dec 9 |
 | **Northrop Grumman** | [Engineer Electrical Level 2 - Command & Data Handling - Dulles](https://spacejobs.now/jobs/northrop-grumman/engineer-electrical-level-2-command-data-handling-dulles?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $94,000–$141,500/yr | Dec 9 |
+| **Millennium Space Systems** | [Senior Avionics Systems Engineer](https://spacejobs.now/jobs/millennium-space-systems/senior-avionics-systems-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $146,200–$215,000/yr | Dec 9 |
 | **Lockheed Martin** | [Circuit Design Engineer Level V](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-level-v?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $166,900–$309,900/yr | Dec 8 |
 | **Airbus U.S. Space & Defense** | [Principal Avionics Engineer (C and DH)](https://spacejobs.now/jobs/airbus-us-space-and-defense/principal-avionics-engineer-c-and-dh?utm_source=github&utm_medium=cleared-list) | Remote (United States) |  | Dec 8 |
 | **Lockheed Martin** | [Electronics Engineer III, Secret Clearance](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-iii-secret-clearance?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 1 more | $95,900–$178,100/yr | Dec 7 |
@@ -103,9 +106,11 @@ US roles whose posting names a security clearance, read each night from each com
 | **SpaceX** | [Avionics Systems Engineer (Special Programs)](https://spacejobs.now/jobs/spacex/avionics-systems-engineer-special-programs?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $105,000–$140,000/yr | Nov 3 |
 | **Northrop Grumman** | [Electrical Engineer - Level 3](https://spacejobs.now/jobs/northrop-grumman/electrical-engineer-level-3?utm_source=github&utm_medium=cleared-list) | Chandler, AZ |  | Nov 2 |
 | **Lockheed Martin** | [Circuit Design Engineer III](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-iii?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 4 more | $110,300–$204,900/yr | Oct 31 |
+| **Lockheed Martin** | [Electronics Engineer II](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-ii?utm_source=github&utm_medium=cleared-list) | Englewood, CO and 2 more | $70,500–$147,300/yr | Oct 31 |
 | **Lockheed Martin** | [Electronics Engineering Associate Manager](https://spacejobs.now/jobs/lockheed-martin/electronics-engineering-associate-manager?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $118,000–$219,100/yr | Oct 31 |
 | **Lockheed Martin** | [Electronics Engineering Manager](https://spacejobs.now/jobs/lockheed-martin/electronics-engineering-manager?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 1 more | $129,000–$239,600/yr | Oct 30 |
 | **Lockheed Martin** | [Electronics Engineer V](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-v?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 1 more | $129,000–$239,600/yr | Oct 30 |
+| **BAE Systems Space & Mission Systems** | [Engineer Senior Principal - Mechanical Harnessing - $40K Sign-On Bonus](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-mechanical-harnessing-40k-sign-on-bonus?utm_source=github&utm_medium=cleared-list) | Westminster, CO | $132,962–$226,035/yr | Oct 30 |
 | **BAE Systems Space & Mission Systems** | [Engineer Sr Principal - EMI/EMC - $40,000 Sign-On Bonus](https://spacejobs.now/jobs/bae-systems-space/engineer-sr-principal-emi-emc-40-000-sign-on-bonus?utm_source=github&utm_medium=cleared-list) | Westminster, CO | $132,962–$226,035/yr | Oct 30 |
 | **Turion Space** | [Electrical Engineer](https://spacejobs.now/jobs/turion-space/electrical-engineer?utm_source=github&utm_medium=cleared-list) | Irvine, CA |  | Oct 29 |
 | **Lockheed Martin** | [Circuit Design Engineering Asc Mgr - L4](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineering-asc-mgr-l4?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $135,700–$251,900/yr | Oct 29 |

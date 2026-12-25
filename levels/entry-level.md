@@ -1,11 +1,11 @@
 ---
 title: "Entry-level cleared space jobs"
-description: "64 open entry-level cleared roles at US space companies (Lockheed Martin, Rocket Lab, SpaceX, Omitron, BAE Systems Space & Mission Systems), updated daily."
+description: "69 open entry-level cleared roles at US space companies (Lockheed Martin, Rocket Lab, Omitron, BAE Systems Space & Mission Systems, SpaceX), updated daily."
 ---
 
 # Entry-level cleared space jobs
 
-**64 open at 19 companies, most at Lockheed Martin, Rocket Lab, SpaceX, Omitron, BAE Systems Space & Mission Systems. Updated 24 Dec 2026.**
+**69 open at 19 companies, most at Lockheed Martin, Rocket Lab, Omitron, BAE Systems Space & Mission Systems, SpaceX. Updated 25 Dec 2026.**
 
 Cleared roles whose posting takes people with no or little experience. The same list with pay and filters: [entry-level cleared space jobs on SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/entry-level?utm_source=github&utm_medium=cleared-list).
 
@@ -14,6 +14,10 @@ Cleared roles whose posting takes people with no or little experience. The same 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
 | **MIT Lincoln Laboratory** | [Electronics for Contested Space IT Co-Op (Spring 2027) - Group 09-94](https://spacejobs.now/jobs/mit-lincoln-laboratory/electronics-for-contested-space-it-co-op-spring-2027-group-09-94?utm_source=github&utm_medium=cleared-list) | Lexington, MA | $25–$32/hr | Dec 23 |
+| **Lockheed Martin** | [Systems Engineer Intern](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-intern?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA | $25.18–$35.19/hr | Dec 23 |
+| **Lockheed Martin** | [FPGA Design or Verification Intern - Graduate Student](https://spacejobs.now/jobs/lockheed-martin/fpga-design-or-verification-intern-graduate-student?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 1 more | $33.51–$44.19/hr | Dec 23 |
+| **Lockheed Martin** | [Mechanical Engineer - Intern](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-intern?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $20.14–$28.15/hr | Dec 22 |
+| **Lockheed Martin** | [College Student - Technical - Summer Intern](https://spacejobs.now/jobs/lockheed-martin/college-student-technical-summer-intern?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 2 more | $20.14–$35.19/hr | Dec 18 |
 | **Millennium Space Systems** | [Astrodynamics Engineer (Entry-Level)](https://spacejobs.now/jobs/millennium-space-systems/astrodynamics-engineer-entry-level?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $80,750–$118,750/yr | Dec 17 |
 | **Lockheed Martin** | [Mechanical Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-asc-early-career?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $65,500–$121,700/yr | Dec 16 |
 | **Lockheed Martin** | [Component Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/component-engineer-asc-early-career?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $65,500–$121,700/yr | Dec 16 |
@@ -47,6 +51,7 @@ Cleared roles whose posting takes people with no or little experience. The same 
 | **Northrop Grumman** | [Vehicle Engineer Level 1/2 - Spacecraft Operations - Colorado Springs](https://spacejobs.now/jobs/northrop-grumman/vehicle-engineer-level-1-2-spacecraft-operations-colorado-springs?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $71,500–$107,000/yr | Dec 1 |
 | **Millennium Space Systems** | [Spacecraft Thermal Engineer (Early Career)](https://spacejobs.now/jobs/millennium-space-systems/spacecraft-thermal-engineer-early-career?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $63,000–$113,000/yr | Nov 30 |
 | **Rocket Lab** | [Radar Phased Array Engineer I](https://spacejobs.now/jobs/rocket-lab/radar-phased-array-engineer-i?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $88,000–$121,000/yr | Nov 27 |
+| **Lockheed Martin** | [Software Engineer - Early Career](https://spacejobs.now/jobs/lockheed-martin/software-engineer-early-career?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 2 more | $67,000–$140,000/yr | Nov 27 |
 | **Omitron** | [Junior Software Engineer (C++/Python)](https://spacejobs.now/jobs/omitron/junior-software-engineer-c-python?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM |  | Nov 25 |
 | **Rocket Lab** | [Spacecraft GNC Engineer I](https://spacejobs.now/jobs/rocket-lab/spacecraft-gnc-engineer-i?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $81,000–$112,000/yr | Nov 24 |
 | **Rocket Lab** | [RF Radar Design Engineer I](https://spacejobs.now/jobs/rocket-lab/rf-radar-design-engineer-i?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $88,000–$132,000/yr | Nov 20 |
@@ -54,9 +59,9 @@ Cleared roles whose posting takes people with no or little experience. The same 
 | **Lockheed Martin** | [Production Planner/Scheduler - Level 1](https://spacejobs.now/jobs/lockheed-martin/production-planner-scheduler-level-1?utm_source=github&utm_medium=cleared-list) | MS and 1 more | $49,500–$91,900/yr | Nov 14 |
 | **BAE Systems Space & Mission Systems** | [Engineer I – Embedded Software](https://spacejobs.now/jobs/bae-systems-space/engineer-i-embedded-software?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $64,926–$110,374/yr | Nov 11 |
 | **Omitron** | [Junior Orbital Analyst](https://spacejobs.now/jobs/omitron/junior-orbital-analyst?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $90,000–$130,000/yr | Nov 9 |
-| **BAE Systems Space & Mission Systems** | [Space Operations Specialist I – Space Systems Ops & Sustainment](https://spacejobs.now/jobs/bae-systems-space/space-operations-specialist-i-space-systems-ops-sustainment?utm_source=github&utm_medium=cleared-list) | Las Cruces, New Mexico | $53,122–$90,306/yr | Nov 6 |
+| **BAE Systems Space & Mission Systems** | [Space Operations Specialist I – Space Systems Ops & Sustainment](https://spacejobs.now/jobs/bae-systems-space/space-operations-specialist-i-space-systems-ops-sustainment?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM | $53,122–$90,306/yr | Nov 6 |
 | **Lockheed Martin** | [Integrated Program Planner Asc - Level 1](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-asc-level-1?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $55,700–$103,400/yr | Oct 30 |
-| **BAE Systems Space & Mission Systems** | [Systems Engineer I – Core Systems Engineering - $5,000 Sign On Bonus](https://spacejobs.now/jobs/bae-systems-space/systems-engineer-i-core-systems-engineering-5-000-sign-on-bonus?utm_source=github&utm_medium=cleared-list) | Broomfield, Colorado and 1 more | $64,926–$110,374/yr | Oct 30 |
+| **BAE Systems Space & Mission Systems** | [Systems Engineer I – Core Systems Engineering - $5,000 Sign On Bonus](https://spacejobs.now/jobs/bae-systems-space/systems-engineer-i-core-systems-engineering-5-000-sign-on-bonus?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $64,926–$110,374/yr | Oct 30 |
 | **United Launch Alliance** | [Contamination Control Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/contamination-control-engineer-1?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL and 1 more |  | Oct 30 |
 | **Rocket Lab** | [RF Phased Array Engineer I](https://spacejobs.now/jobs/rocket-lab/rf-phased-array-engineer-i?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $88,000–$132,000/yr | Oct 28 |
 | **Rocket Lab** | [Radar Systems Engineer I](https://spacejobs.now/jobs/rocket-lab/radar-systems-engineer-i?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $88,000–$132,000/yr | Oct 28 |

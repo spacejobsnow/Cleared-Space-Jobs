@@ -1,11 +1,11 @@
 ---
 title: "Cleared launch and mission operations jobs in space"
-description: "99 open launch and mission operations roles at US space companies (Northrop Grumman, L3Harris, Peraton, BAE Systems Space & Mission Systems, SpaceX), that name a security clearance, updated daily."
+description: "99 open launch and mission operations roles at US space companies (Northrop Grumman, L3Harris, Peraton, BAE Systems Space & Mission Systems, Omitron), that name a security clearance, updated daily."
 ---
 
 # Cleared launch and mission operations jobs in space
 
-**99 open at 31 companies, most at Northrop Grumman, L3Harris, Peraton, BAE Systems Space & Mission Systems, SpaceX. Updated 24 Dec 2026.**
+**99 open at 31 companies, most at Northrop Grumman, L3Harris, Peraton, BAE Systems Space & Mission Systems, Omitron. Updated 25 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/launch-mission-ops?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -56,7 +56,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **CACI** | [Intel Ops Controller, Space Mission](https://spacejobs.now/jobs/caci/intel-ops-controller-space-mission?utm_source=github&utm_medium=cleared-list) | Herndon, VA | $55,600–$135,600/yr | Nov 8 |
 | **Peraton** | [Battlespace Awareness (BSA) Operator intermediate](https://spacejobs.now/jobs/peraton/battlespace-awareness-bsa-operator-intermediate?utm_source=github&utm_medium=cleared-list) | Schriever AFB, CO | $104,000–$166,000/yr | Nov 8 |
 | **Peraton** | [Senior Space Enterprise Coordinator](https://spacejobs.now/jobs/peraton/senior-space-enterprise-coordinator?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $135,000–$216,000/yr | Nov 8 |
-| **BAE Systems Space & Mission Systems** | [Space Operations Specialist I – Space Systems Ops & Sustainment](https://spacejobs.now/jobs/bae-systems-space/space-operations-specialist-i-space-systems-ops-sustainment?utm_source=github&utm_medium=cleared-list) | Las Cruces, New Mexico | $53,122–$90,306/yr | Nov 6 |
+| **BAE Systems Space & Mission Systems** | [Space Operations Specialist I – Space Systems Ops & Sustainment](https://spacejobs.now/jobs/bae-systems-space/space-operations-specialist-i-space-systems-ops-sustainment?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM | $53,122–$90,306/yr | Nov 6 |
 | **L3Harris** | [Senior Associate, Systems Engineer - Spacecraft Operator](https://spacejobs.now/jobs/l3harris/senior-associate-systems-engineer-spacecraft-operator?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Nov 4 |
 | **Trinzic** | [Orbital Analyst, Operator, and Trainer](https://spacejobs.now/jobs/trinzic/orbital-analyst-operator-and-trainer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $130,000–$190,000/yr | Nov 3 |
 | **BAE Systems Space & Mission Systems** | [Principal Engineer - Mission Operations Sustainment Systems Engineer](https://spacejobs.now/jobs/bae-systems-space/principal-engineer-mission-operations-sustainment-systems-engineer?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $118,095–$200,762/yr | Oct 30 |
@@ -68,6 +68,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Peraton** | [Satellite Ground Terminal Operator](https://spacejobs.now/jobs/peraton/satellite-ground-terminal-operator?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $80,000–$128,000/yr | Oct 30 |
 | **Peraton** | [Satellite Operations Controller (Active TS/SCI/Poly)](https://spacejobs.now/jobs/peraton/satellite-operations-controller-active-ts-sci-poly?utm_source=github&utm_medium=cleared-list) | Schriever AFB, CO | $51,000–$82,000/yr | Oct 30 |
 | **Peraton** | [Spacecraft Operations Controller (LMOC) / Active TS / Space Programs](https://spacejobs.now/jobs/peraton/spacecraft-operations-controller-lmoc-active-ts-space-programs?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM | $80,000–$128,000/yr | Oct 30 |
+| **BAE Systems Space & Mission Systems** | [Senior Principal Engineer II – Mission Operations Systems Engineer](https://spacejobs.now/jobs/bae-systems-space/senior-principal-engineer-ii-mission-operations-systems-engineer?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $149,603–$254,317/yr | Oct 30 |
 | **Iridium** | [Engineer III, Flight Dynamics Analyst](https://spacejobs.now/jobs/iridium/engineer-iii-flight-dynamics-analyst?utm_source=github&utm_medium=cleared-list) | Grand Forks AFB, ND | $90,000–$120,000/yr | Oct 30 |
 | **Apex** | [Staff Mission Manager](https://spacejobs.now/jobs/apex/staff-mission-manager?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA |  | Oct 29 |
 | **RTX** | [Principal Systems Operations Engineer](https://spacejobs.now/jobs/rtx/principal-systems-operations-engineer?utm_source=github&utm_medium=cleared-list) | Springfield, VA | $107,500–$204,500/yr | Oct 29 |
@@ -76,7 +77,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [Systems Engineer Level 3 & Level 4 - Mission Operations Factory Support](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-level-3-level-4-mission-operations-factory-support?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $114,000–$171,000/yr | Oct 29 |
 | **Northrop Grumman** | [Vehicle Engineer Level 3/4 - Spacecraft Operations - Colorado Springs](https://spacejobs.now/jobs/northrop-grumman/vehicle-engineer-level-3-4-spacecraft-operations-colorado-springs?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $103,600–$155,400/yr | Oct 29 |
 | **CACI** | [Space Operations Integrator](https://spacejobs.now/jobs/caci/space-operations-integrator?utm_source=github&utm_medium=cleared-list) | Fort Campbell, KY and 1 more | $73,800–$163,800/yr | Oct 28 |
-| **BAE Systems Space & Mission Systems** | [Senior Principal Engineer II – Mission Operations Systems Engineer](https://spacejobs.now/jobs/bae-systems-space/senior-principal-engineer-ii-mission-operations-systems-engineer?utm_source=github&utm_medium=cleared-list) | Broomfield, Colorado and 1 more | $149,603–$254,317/yr | Oct 23 |
 | **Northrop Grumman** | [Principal Field Engineer / Sr. Principal Field Engineer (AHT)](https://spacejobs.now/jobs/northrop-grumman/principal-field-engineer-sr-principal-field-engineer-aht?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $85,600–$128,400/yr | Oct 21 |
 | **Turion Space** | [Staff Mission Operations Engineer](https://spacejobs.now/jobs/turion-space/staff-mission-operations-engineer?utm_source=github&utm_medium=cleared-list) | Irvine, CA |  | Oct 19 |
 | **Northrop Grumman** | [Mission Analyst Level 3 or 4](https://spacejobs.now/jobs/northrop-grumman/mission-analyst-level-3-or-4?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $114,000–$171,000/yr | Oct 19 |

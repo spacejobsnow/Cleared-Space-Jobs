@@ -1,11 +1,11 @@
 ---
 title: "Cleared flight software and gnc jobs in space"
-description: "162 open flight software and gnc roles at US space companies (Northrop Grumman, SpaceX, True Anomaly, Rocket Lab, Lockheed Martin), that name a security clearance, updated daily."
+description: "166 open flight software and gnc roles at US space companies (Northrop Grumman, SpaceX, Rocket Lab, True Anomaly, Lockheed Martin), that name a security clearance, updated daily."
 ---
 
 # Cleared flight software and gnc jobs in space
 
-**162 open at 32 companies, most at Northrop Grumman, SpaceX, True Anomaly, Rocket Lab, Lockheed Martin. Updated 24 Dec 2026.**
+**166 open at 33 companies, most at Northrop Grumman, SpaceX, Rocket Lab, True Anomaly, Lockheed Martin. Updated 25 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/gnc-flight-software?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -24,6 +24,8 @@ US roles whose posting names a security clearance, read each night from each com
 | **Omitron** | [Orbital Safety Analyst](https://spacejobs.now/jobs/omitron/orbital-safety-analyst?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $100,000–$125,000/yr | Dec 22 |
 | **Omitron** | [Space Situational Awareness (SSA) Engineer](https://spacejobs.now/jobs/omitron/space-situational-awareness-ssa-engineer?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $100,000–$125,000/yr | Dec 22 |
 | **Northrop Grumman** | [Flight Software Lead - Level 5](https://spacejobs.now/jobs/northrop-grumman/flight-software-lead-level-5?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $183,500–$275,000/yr | Dec 22 |
+| **Lockheed Martin** | [Guidance/Navigation/Control Engineering - E2](https://spacejobs.now/jobs/lockheed-martin/guidance-navigation-control-engineering-e2?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $91,200–$188,200/yr | Dec 21 |
+| **Lockheed Martin** | [Guidance/Navigation/Control Engineering Sr - E3](https://spacejobs.now/jobs/lockheed-martin/guidance-navigation-control-engineering-sr-e3?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 2 more | $110,300–$227,600/yr | Dec 21 |
 | **Northrop Grumman** | [Flight Dynamics Software Developer (Level 2 or 3) - AHT](https://spacejobs.now/jobs/northrop-grumman/flight-dynamics-software-developer-level-2-or-3-aht?utm_source=github&utm_medium=cleared-list) | Azusa, CA and 1 more | $94,000–$141,500/yr | Dec 21 |
 | **Boeing** | [Spacecraft Autonomy Engineer (Experienced)](https://spacejobs.now/jobs/boeing/spacecraft-autonomy-engineer-experienced?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $124,100–$167,900/yr | Dec 21 |
 | **Shield AI** | [Manager of Engineering - Autonomous Pilot Integration - Emerging Domains](https://spacejobs.now/jobs/shield-ai/manager-of-engineering-autonomous-pilot-integration-emerging-domains?utm_source=github&utm_medium=cleared-list) | Arlington, VA |  | Dec 18 |
@@ -49,6 +51,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Rocket Lab** | [Senior Flight Software Engineer I](https://spacejobs.now/jobs/rocket-lab/senior-flight-software-engineer-i?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $114,000–$198,000/yr | Dec 9 |
 | **Rocket Lab** | [Spacecraft GNC Engineer II](https://spacejobs.now/jobs/rocket-lab/spacecraft-gnc-engineer-ii?utm_source=github&utm_medium=cleared-list) | Long Beach, CA and 1 more | $100,000–$155,000/yr | Dec 9 |
 | **Northrop Grumman** | [Embedded Software Engineer – Level 3 or 4](https://spacejobs.now/jobs/northrop-grumman/embedded-software-engineer-level-3-or-4?utm_source=github&utm_medium=cleared-list) | McLean, VA and 1 more | $114,000–$176,500/yr | Dec 9 |
+| **Millennium Space Systems** | [Astrodynamics Engineer (Lead/Senior)](https://spacejobs.now/jobs/millennium-space-systems/astrodynamics-engineer-lead-senior?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $123,000–$183,000/yr | Dec 9 |
 | **Rocket Lab** | [Flight Software Engineer I](https://spacejobs.now/jobs/rocket-lab/flight-software-engineer-i?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $81,000–$112,000/yr | Dec 8 |
 | **Lockheed Martin** | [Software Engineer Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/software-engineer-sr-stf-e5?utm_source=github&utm_medium=cleared-list) | Louisville, CO and 6 more | $166,900–$344,400/yr | Dec 7 |
 | **Millennium Space Systems** | [Guidance, Navigation & Controls Engineer (mid-level or lead)](https://spacejobs.now/jobs/millennium-space-systems/guidance-navigation-controls-engineer-mid-level-or-lead?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $123,000–$183,000/yr | Dec 6 |
@@ -68,12 +71,13 @@ US roles whose posting names a security clearance, read each night from each com
 | **Johns Hopkins APL** | [2027 PhD Graduate - Spacecraft Mission Design, Navigation, and Guidance and Control](https://spacejobs.now/jobs/johns-hopkins-apl/2027-phd-graduate-spacecraft-mission-design-navigation-and-guidance-and-control?utm_source=github&utm_medium=cleared-list) | Laurel, MD | $105,000/yr | Nov 10 |
 | **BAE Systems Space & Mission Systems** | [Engineer II – Embedded Software](https://spacejobs.now/jobs/bae-systems-space/engineer-ii-embedded-software?utm_source=github&utm_medium=cleared-list) | Westminster, CO and 1 more | $79,365–$134,921/yr | Nov 10 |
 | **Lockheed Martin** | [Guidance Navigation & Control Engineer III (Senior)](https://spacejobs.now/jobs/lockheed-martin/guidance-navigation-control-engineer-iii-senior?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 1 more | $110,300–$227,600/yr | Nov 9 |
+| **Universities Space Research Association** | [Engineer/Scientist, Aerospace](https://spacejobs.now/jobs/usra/engineer-scientist-aerospace?utm_source=github&utm_medium=cleared-list) | Remote (United States) |  | Nov 9 |
 | **Apex** | [Senior Software Engineer, Embedded (TS Cleared)](https://spacejobs.now/jobs/apex/senior-software-engineer-embedded-ts-cleared?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA and 1 more |  | Nov 8 |
 | **Viasat** | [Embedded Rust Software Developer, Viasat Government](https://spacejobs.now/jobs/viasat/embedded-rust-software-developer-viasat-government?utm_source=github&utm_medium=cleared-list) | Tampa, FL | $117,000–$185,000/yr | Nov 6 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Guidance and Control Engineer II - TS/SCI](https://spacejobs.now/jobs/jpl/guidance-and-control-engineer-ii-ts-sci?utm_source=github&utm_medium=cleared-list) | Pasadena, CA | $118,248–$144,144/yr | Nov 6 |
 | **York Space Systems** | [Sr Software Engineer, Embedded Flight Software](https://spacejobs.now/jobs/york-space-systems/sr-software-engineer-embedded-flight-software?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO | $145,000–$245,000/yr | Nov 3 |
 | **RTX** | [Senior Embedded Software Engineer, Onsite](https://spacejobs.now/jobs/rtx/senior-embedded-software-engineer-onsite?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $95,500–$181,700/yr | Nov 2 |
-| **BAE Systems Space & Mission Systems** | [Engineer Principal – Systems – Guidance, Navigation, and Controls (GN&C)](https://spacejobs.now/jobs/bae-systems-space/engineer-principal-systems-guidance-navigation-and-controls-gn-c?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $118,095–$200,762/yr | Oct 30 |
+| **BAE Systems Space & Mission Systems** | [Engineer Principal – Systems – Guidance, Navigation, and Controls (GN&C)](https://spacejobs.now/jobs/bae-systems-space/engineer-principal-systems-guidance-navigation-and-controls-gn-c?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $118,095–$200,762/yr | Oct 30 |
 | **Rocket Lab** | [Senior Flight Software Engineer II](https://spacejobs.now/jobs/rocket-lab/senior-flight-software-engineer-ii?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $151,000–$227,000/yr | Oct 30 |
 | **Boeing** | [Software Engineer / Vehicle Management Systems (Associate or Experienced)](https://spacejobs.now/jobs/boeing/software-engineer-vehicle-management-systems-associate-or-experienced?utm_source=github&utm_medium=cleared-list) | Seal Beach, CA | $106,250–$143,750/yr | Oct 30 |
 | **Rocket Lab** | [Principal Spacecraft GNC Engineer - Secret Clearance](https://spacejobs.now/jobs/rocket-lab/principal-spacecraft-gnc-engineer-secret-clearance?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $198,000–$270,000/yr | Oct 30 |

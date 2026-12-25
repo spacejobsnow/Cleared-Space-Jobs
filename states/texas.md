@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Texas"
-description: "31 open space roles in Texas (Lockheed Martin, Firefly Aerospace, York Space Systems, SpaceX, X-Bow Systems), that name a security clearance, updated daily."
+description: "31 open space roles in Texas (Lockheed Martin, Firefly Aerospace, York Space Systems, X-Bow Systems, SpaceX), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Texas
 
-**31 open at 11 companies, most at Lockheed Martin, Firefly Aerospace, York Space Systems, SpaceX, X-Bow Systems. Updated 24 Dec 2026.**
+**31 open at 11 companies, most at Lockheed Martin, Firefly Aerospace, York Space Systems, X-Bow Systems, SpaceX. Updated 25 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/texas?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,8 +13,9 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Lockheed Martin** | [Systems Integration/Test Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-e2?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 4 more | $70,500–$147,300/yr | Dec 23 |
+| **Lockheed Martin** | [Software Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/software-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 14 more | $95,900–$227,600/yr | Dec 23 |
 | **Lockheed Martin** | [Software Engineer Staff](https://spacejobs.now/jobs/lockheed-martin/software-engineer-staff?utm_source=github&utm_medium=cleared-list) | Herndon, VA and 4 more | $135,700–$251,900/yr | Dec 16 |
-| **Lockheed Martin** | [Software Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/software-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO and 14 more | $95,900–$227,600/yr | Dec 16 |
 | **Lockheed Martin** | [Subcontract Administration - E2](https://spacejobs.now/jobs/lockheed-martin/subcontract-administration-e2?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 4 more | $59,900–$125,200/yr | Dec 16 |
 | **Firefly Aerospace** | [Senior Program Controls Specialist](https://spacejobs.now/jobs/firefly-aerospace/senior-program-controls-specialist?utm_source=github&utm_medium=cleared-list) | Cedar Park, TX |  | Dec 16 |
 | **Lockheed Martin** | [Software Engineering Asc Mgr - L4](https://spacejobs.now/jobs/lockheed-martin/software-engineering-asc-mgr-l4?utm_source=github&utm_medium=cleared-list) | Boulder, CO and 6 more | $120,600–$251,900/yr | Dec 15 |
@@ -27,7 +28,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **E-Space** | [Senior Cost Accounting Analyst](https://spacejobs.now/jobs/e-space/senior-cost-accounting-analyst?utm_source=github&utm_medium=cleared-list) | Arlington, TX |  | Nov 16 |
 | **Lockheed Martin** | [Subcontract Management Sr - E3](https://spacejobs.now/jobs/lockheed-martin/subcontract-management-sr-e3?utm_source=github&utm_medium=cleared-list) | Englewood, CO and 6 more | $72,500–$151,300/yr | Nov 11 |
 | **CesiumAstro** | [Security Analyst II](https://spacejobs.now/jobs/cesiumastro/security-analyst-ii?utm_source=github&utm_medium=cleared-list) | Austin, TX |  | Nov 11 |
-| **Lockheed Martin** | [Systems Integration/Test Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-e2?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 4 more | $70,500–$147,300/yr | Nov 10 |
 | **X-Bow Systems** | [Mechanical Tooling/Equipment Development Engineer](https://spacejobs.now/jobs/x-bow-systems/mechanical-tooling-equipment-development-engineer?utm_source=github&utm_medium=cleared-list) | Luling, TX |  | Nov 9 |
 | **X-Bow Systems** | [Sr. Chemical Process Engineer](https://spacejobs.now/jobs/x-bow-systems/sr-chemical-process-engineer?utm_source=github&utm_medium=cleared-list) | Luling, TX |  | Nov 9 |
 | **X-Bow Systems** | [Safety Specialist](https://spacejobs.now/jobs/x-bow-systems/safety-specialist?utm_source=github&utm_medium=cleared-list) | MS and 2 more |  | Nov 9 |

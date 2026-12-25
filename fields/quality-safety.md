@@ -1,11 +1,11 @@
 ---
 title: "Cleared quality and mission assurance jobs in space"
-description: "92 open quality and mission assurance roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, K2 Space, L3Harris), that name a security clearance, updated daily."
+description: "93 open quality and mission assurance roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, NASA Jet Propulsion Laboratory (JPL), K2 Space), that name a security clearance, updated daily."
 ---
 
 # Cleared quality and mission assurance jobs in space
 
-**92 open at 21 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, K2 Space, L3Harris. Updated 24 Dec 2026.**
+**93 open at 20 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, NASA Jet Propulsion Laboratory (JPL), K2 Space. Updated 25 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/quality-safety?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,7 +13,9 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Lockheed Martin** | [Program Quality Engineer Asc - E1](https://spacejobs.now/jobs/lockheed-martin/program-quality-engineer-asc-e1?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $65,500–$121,700/yr | Dec 22 |
 | **Northrop Grumman** | [Environmental Health & Safety Engineer Level 2 or 3](https://spacejobs.now/jobs/northrop-grumman/environmental-health-safety-engineer-level-2-or-3?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $72,100–$108,100/yr | Dec 22 |
+| **Lockheed Martin** | [Software Quality Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/software-quality-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $85,300–$158,300/yr | Dec 21 |
 | **Northrop Grumman** | [EH&S Engineer – Level 3 or Level 4](https://spacejobs.now/jobs/northrop-grumman/eh-s-engineer-level-3-or-level-4?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA and 1 more | $92,500–$160,500/yr | Dec 21 |
 | **ASRC Federal** | [Software Quality Assurance Engineer III (Supporting JPL)](https://spacejobs.now/jobs/asrc-federal/software-quality-assurance-engineer-iii-supporting-jpl?utm_source=github&utm_medium=cleared-list) | Pasadena, CA |  | Dec 20 |
 | **L3Harris** | [Senior Specialist, Quality Engineer](https://spacejobs.now/jobs/l3harris/senior-specialist-quality-engineer?utm_source=github&utm_medium=cleared-list) | Huntsville, AL |  | Dec 18 |
@@ -49,11 +51,11 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [Sentinel Principal Software Quality Engineer - 17881 & 17883](https://spacejobs.now/jobs/northrop-grumman/sentinel-principal-software-quality-engineer-17881-17883?utm_source=github&utm_medium=cleared-list) | Roy, UT | $89,400–$134,200/yr | Dec 1 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Electronics Reliability Engineer IV](https://spacejobs.now/jobs/jpl/electronics-reliability-engineer-iv?utm_source=github&utm_medium=cleared-list) | Pasadena, CA | $169,520–$200,824/yr | Dec 1 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [System Safety Engineer IV](https://spacejobs.now/jobs/jpl/system-safety-engineer-iv?utm_source=github&utm_medium=cleared-list) | Pasadena, CA | $166,296–$197,704/yr | Dec 1 |
+| **Millennium Space Systems** | [Mechanical and Propulsion Engineer, Second Shift](https://spacejobs.now/jobs/millennium-space-systems/mechanical-and-propulsion-engineer-second-shift?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $119,850–$176,250/yr | Nov 27 |
 | **Lockheed Martin** | [Program Quality Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/program-quality-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $95,900–$178,100/yr | Nov 24 |
 | **Northrop Grumman** | [Senior Principal Engineer Quality](https://spacejobs.now/jobs/northrop-grumman/senior-principal-engineer-quality?utm_source=github&utm_medium=cleared-list) | San Diego, CA | $134,000–$201,000/yr | Nov 24 |
 | **Lockheed Martin** | [Supplier Quality Field Rep Sr - E3](https://spacejobs.now/jobs/lockheed-martin/supplier-quality-field-rep-sr-e3?utm_source=github&utm_medium=cleared-list) | Joplin, MO | $76,700–$142,500/yr | Nov 23 |
 | **Lockheed Martin** | [Inspector - Final Assembly Spec - N3](https://spacejobs.now/jobs/lockheed-martin/inspector-final-assembly-spec-n3?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $57,800–$107,400/yr | Nov 23 |
-| **Voyager Technologies** | [Supplier Quality Engineer III](https://spacejobs.now/jobs/voyager/supplier-quality-engineer-iii?utm_source=github&utm_medium=cleared-list) | Reno, NV and 2 more | $118,000–$132,000/yr | Nov 20 |
 | **K2 Space** | [Senior Industrial Security Analyst](https://spacejobs.now/jobs/k2-space/senior-industrial-security-analyst?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $130,000–$170,000/yr | Nov 20 |
 | **LeoLabs** | [Quality Assurance Automation Engineer](https://spacejobs.now/jobs/leolabs/quality-assurance-automation-engineer?utm_source=github&utm_medium=cleared-list) | Remote (United States) |  | Nov 19 |
 | **SpaceX** | [Hardware Reliability Engineer, Electrical (Starshield)](https://spacejobs.now/jobs/spacex/hardware-reliability-engineer-electrical-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $115,000–$140,000/yr | Nov 17 |
@@ -71,8 +73,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Peraton** | [Mission Protection Analyst - Senior](https://spacejobs.now/jobs/peraton/mission-protection-analyst-senior?utm_source=github&utm_medium=cleared-list) | Schriever AFB, CO | $135,000–$216,000/yr | Nov 8 |
 | **Northrop Grumman** | [Reliability Systems Engineer - Level 3 or 4 (AHT)](https://spacejobs.now/jobs/northrop-grumman/reliability-systems-engineer-level-3-or-4-aht?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $114,000–$171,000/yr | Nov 5 |
 | **Northrop Grumman** | [System Safety Engineer Level 3](https://spacejobs.now/jobs/northrop-grumman/system-safety-engineer-level-3?utm_source=github&utm_medium=cleared-list) | AL | $89,400–$134,200/yr | Nov 4 |
-| **Northrop Grumman** | [Manager Mission Assurance 2](https://spacejobs.now/jobs/northrop-grumman/manager-mission-assurance-2?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $146,600–$219,800/yr | Oct 31 |
-| **BAE Systems Space & Mission Systems** | [Engineer Senior – Quality Program](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-quality-program?utm_source=github&utm_medium=cleared-list) | Westminster, Colorado | $97,008–$164,914/yr | Oct 30 |
+| **BAE Systems Space & Mission Systems** | [Engineer Senior – Quality Program](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-quality-program?utm_source=github&utm_medium=cleared-list) | Westminster, CO | $97,008–$164,914/yr | Oct 30 |
 | **BAE Systems Space & Mission Systems** | [Inspector II](https://spacejobs.now/jobs/bae-systems-space/inspector-ii?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $47,614–$76,181/yr | Oct 30 |
 | **BAE Systems Space & Mission Systems** | [Senior Program Quality Engineer](https://spacejobs.now/jobs/bae-systems-space/senior-program-quality-engineer?utm_source=github&utm_medium=cleared-list) | Westminster, CO | $97,008–$164,914/yr | Oct 30 |
 | **Impulse Space** | [Senior Flight Reliability Engineer](https://spacejobs.now/jobs/impulse-space/senior-flight-reliability-engineer?utm_source=github&utm_medium=cleared-list) | Redondo Beach, California | $140,000–$200,000/yr | Oct 30 |

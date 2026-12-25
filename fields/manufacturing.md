@@ -1,11 +1,11 @@
 ---
 title: "Cleared manufacturing jobs in space"
-description: "142 open manufacturing roles at US space companies (Lockheed Martin, L3Harris, Northrop Grumman, Millennium Space Systems, Inversion Space), that name a security clearance, updated daily."
+description: "144 open manufacturing roles at US space companies (Lockheed Martin, L3Harris, Northrop Grumman, Millennium Space Systems, Inversion Space), that name a security clearance, updated daily."
 ---
 
 # Cleared manufacturing jobs in space
 
-**142 open at 23 companies, most at Lockheed Martin, L3Harris, Northrop Grumman, Millennium Space Systems, Inversion Space. Updated 24 Dec 2026.**
+**144 open at 23 companies, most at Lockheed Martin, L3Harris, Northrop Grumman, Millennium Space Systems, Inversion Space. Updated 25 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/manufacturing?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,11 +13,13 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **K2 Space** | [Lead, Payload Manufacturing Engineering](https://spacejobs.now/jobs/k2-space/lead-payload-manufacturing-engineering?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $160,000–$200,000/yr | Dec 24 |
 | **GITAI** | [Senior CNC Machinist](https://spacejobs.now/jobs/gitai/senior-cnc-machinist?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $50.00–$65.00/hr | Dec 23 |
 | **MIT Lincoln Laboratory** | [G94 Technician A (Electronic)](https://spacejobs.now/jobs/mit-lincoln-laboratory/g94-technician-a-electronic?utm_source=github&utm_medium=cleared-list) | Lexington, MA |  | Dec 23 |
 | **MIT Lincoln Laboratory** | [Technician A (Electronics)](https://spacejobs.now/jobs/mit-lincoln-laboratory/technician-a-electronics?utm_source=github&utm_medium=cleared-list) | Westford, MA |  | Dec 23 |
 | **L3Harris** | [Senior Specialist, Manufacturing Engineer (Assembly/Welding/Machining) 1](https://spacejobs.now/jobs/l3harris/senior-specialist-manufacturing-engineer-assembly-welding-machining-1?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $96,000–$178,000/yr | Dec 22 |
 | **SpaceX** | [Launch Pad Technician - Multiple Shifts](https://spacejobs.now/jobs/spacex/launch-pad-technician-multiple-shifts?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $25.00–$31.00/hr | Dec 21 |
+| **Lockheed Martin** | [Technician Spec](https://spacejobs.now/jobs/lockheed-martin/technician-spec?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $56,600–$105,000/yr | Dec 21 |
 | **L3Harris** | [Lead, Manufacturing Engineering](https://spacejobs.now/jobs/l3harris/lead-manufacturing-engineering?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 19 |
 | **Lockheed Martin** | [Manufacturing Engineering Asc Mgr - Level 4](https://spacejobs.now/jobs/lockheed-martin/manufacturing-engineering-asc-mgr-level-4?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $118,000–$219,100/yr | Dec 18 |
 | **Lockheed Martin** | [Technician - Production Sr - N2](https://spacejobs.now/jobs/lockheed-martin/technician-production-sr-n2?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $41,900–$77,700/yr | Dec 17 |
@@ -60,8 +62,8 @@ US roles whose posting names a security clearance, read each night from each com
 | **L3Harris** | [Composite Technician B - Weekend Day Shift](https://spacejobs.now/jobs/l3harris/composite-technician-b-weekend-day-shift?utm_source=github&utm_medium=cleared-list) | Huntsville, AL |  | Dec 7 |
 | **L3Harris** | [Senior Automation Engineer](https://spacejobs.now/jobs/l3harris/senior-automation-engineer?utm_source=github&utm_medium=cleared-list) | Orange, VA |  | Dec 7 |
 | **Millennium Space Systems** | [Manufacturing Engineer - Structures & Propulsion - 2nd Shift](https://spacejobs.now/jobs/millennium-space-systems/manufacturing-engineer-structures-propulsion-2nd-shift?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $90,950–$133,750/yr | Dec 6 |
+| **Millennium Space Systems** | [Manufacturing Engineering Manager - Harness](https://spacejobs.now/jobs/millennium-space-systems/manufacturing-engineering-manager-harness?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $151,300–$222,500/yr | Dec 6 |
 | **Millennium Space Systems** | [Senior Industrial Engineer](https://spacejobs.now/jobs/millennium-space-systems/senior-industrial-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $107,000–$157,500/yr | Dec 6 |
-| **Lockheed Martin** | [Manufacturing Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/manufacturing-engineer-e2?utm_source=github&utm_medium=cleared-list) | Courtland, AL and 2 more | $70,500–$163,700/yr | Dec 4 |
 | **Lockheed Martin** | [Maintenance Trainer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/maintenance-trainer-sr-e3?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $72,500–$134,600/yr | Dec 3 |
 | **Inversion Space** | [Senior Wire Harness Technician](https://spacejobs.now/jobs/inversion-space/senior-wire-harness-technician?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $46–$59/hr | Dec 2 |
 | **Millennium Space Systems** | [Production Operations Specialist (ATLO) 2nd Shift](https://spacejobs.now/jobs/millennium-space-systems/production-operations-specialist-atlo-2nd-shift?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $80,000–$143,000/yr | Dec 2 |

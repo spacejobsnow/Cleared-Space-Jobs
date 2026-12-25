@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Georgia"
-description: "24 open space roles in Georgia (Viasat, Lockheed Martin, SpaceWorks Enterprises, Leidos), that name a security clearance, updated daily."
+description: "24 open space roles in Georgia (Lockheed Martin, Viasat, SpaceWorks Enterprises, Leidos), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Georgia
 
-**24 open at 4 companies, most at Viasat, Lockheed Martin, SpaceWorks Enterprises, Leidos. Updated 24 Dec 2026.**
+**24 open at 4 companies, most at Lockheed Martin, Viasat, SpaceWorks Enterprises, Leidos. Updated 25 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/georgia?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,9 +13,9 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Lockheed Martin** | [Project Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/project-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 16 more |  | Dec 23 |
 | **Leidos** | [Satellite Analyst](https://spacejobs.now/jobs/leidos/satellite-analyst?utm_source=github&utm_medium=cleared-list) | Macon, GA | $60,900–$110,450/yr | Dec 22 |
 | **Lockheed Martin** | [Configuration Analyst - E2](https://spacejobs.now/jobs/lockheed-martin/configuration-analyst-e2?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 1 more | $59,900–$139,100/yr | Dec 16 |
-| **Lockheed Martin** | [Project Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/project-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL and 16 more |  | Dec 16 |
 | **Lockheed Martin** | [Missile Mechanic Asc](https://spacejobs.now/jobs/lockheed-martin/missile-mechanic-asc?utm_source=github&utm_medium=cleared-list) | Kings Bay Base, GA | $31.33–$40.97/hr | Dec 16 |
 | **SpaceWorks Enterprises** | [Senior GNC Engineer](https://spacejobs.now/jobs/spaceworks/senior-gnc-engineer?utm_source=github&utm_medium=cleared-list) | Atlanta, GA | $125–$170/hr | Dec 16 |
 | **Lockheed Martin** | [Electrical Engineer Associate - Early Career](https://spacejobs.now/jobs/lockheed-martin/electrical-engineer-associate-early-career?utm_source=github&utm_medium=cleared-list) | Kings Bay Base, GA | $58,200–$108,200/yr | Dec 15 |

@@ -5,7 +5,7 @@ description: "47 open space roles in Washington (Karman Space & Defense, SpaceX,
 
 # Security clearance space jobs in Washington
 
-**47 open at 8 companies, most at Karman Space & Defense, SpaceX, Lockheed Martin, Kymeta, Apex. Updated 24 Dec 2026.**
+**47 open at 8 companies, most at Karman Space & Defense, SpaceX, Lockheed Martin, Kymeta, Apex. Updated 25 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/washington?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,9 +13,9 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Lockheed Martin** | [Project Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/project-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 16 more |  | Dec 23 |
 | **Kymeta** | [Senior NOC Support Engineer](https://spacejobs.now/jobs/kymeta/senior-noc-support-engineer?utm_source=github&utm_medium=cleared-list) | Woodinville, WA | $40.87–$67.31/hr | Dec 22 |
 | **Karman Space & Defense** | [Technical Designer](https://spacejobs.now/jobs/karman-space-defense/technical-designer?utm_source=github&utm_medium=cleared-list) | Seattle, Washington | $93,000–$110,000/yr | Dec 18 |
-| **Lockheed Martin** | [Project Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/project-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL and 16 more |  | Dec 16 |
 | **Lockheed Martin** | [Missile Electronic Tech Asc](https://spacejobs.now/jobs/lockheed-martin/missile-electronic-tech-asc?utm_source=github&utm_medium=cleared-list) | Silverdale, WA | $35.92–$49.35/hr | Dec 16 |
 | **Lockheed Martin** | [Project Management & Planning Operations Rep - E2](https://spacejobs.now/jobs/lockheed-martin/project-management-planning-operations-rep-e2?utm_source=github&utm_medium=cleared-list) | Silverdale, WA | $79,300–$147,300/yr | Dec 15 |
 | **Lockheed Martin** | [Warehouse and Equipment Maintenance Sr Manager](https://spacejobs.now/jobs/lockheed-martin/warehouse-and-equipment-maintenance-sr-manager?utm_source=github&utm_medium=cleared-list) | Silverdale, WA | $151,800–$281,800/yr | Dec 15 |

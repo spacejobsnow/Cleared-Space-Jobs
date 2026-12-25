@@ -5,7 +5,7 @@ description: "103 open space roles in Maryland (Northrop Grumman, Johns Hopkins 
 
 # Security clearance space jobs in Maryland
 
-**103 open at 14 companies, most at Northrop Grumman, Johns Hopkins APL, Lockheed Martin, ASRC Federal, AST SpaceMobile. Updated 24 Dec 2026.**
+**103 open at 14 companies, most at Northrop Grumman, Johns Hopkins APL, Lockheed Martin, ASRC Federal, AST SpaceMobile. Updated 25 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/maryland?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,7 +13,9 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Lockheed Martin** | [Project Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/project-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 16 more |  | Dec 23 |
 | **Quantum Space** | [Contracts Manager](https://spacejobs.now/jobs/quantum-space/contracts-manager?utm_source=github&utm_medium=cleared-list) | Rockville, MD | $120,000–$150,000/yr | Dec 23 |
+| **Lockheed Martin** | [Software Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/software-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 14 more | $95,900–$227,600/yr | Dec 23 |
 | **ASRC Federal** | [Network Engineer Senior II](https://spacejobs.now/jobs/asrc-federal/network-engineer-senior-ii?utm_source=github&utm_medium=cleared-list) | Aberdeen Proving Ground, MD |  | Dec 23 |
 | **Northrop Grumman** | [Program Manager 2 - Mission and Payload Programs OU](https://spacejobs.now/jobs/northrop-grumman/program-manager-2-mission-and-payload-programs-ou?utm_source=github&utm_medium=cleared-list) | Rolling Meadows, IL and 1 more | $158,000–$237,000/yr | Dec 23 |
 | **Northrop Grumman** | [Principal Engineer Digital - Linthicum](https://spacejobs.now/jobs/northrop-grumman/principal-engineer-digital-linthicum?utm_source=github&utm_medium=cleared-list) | Linthicum Heights, MD | $123,500–$185,500/yr | Dec 23 |
@@ -27,8 +29,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [Sr Principal/Principal Engineer Systems](https://spacejobs.now/jobs/northrop-grumman/sr-principal-principal-engineer-systems?utm_source=github&utm_medium=cleared-list) | Elkton, MD | $112,500–$168,500/yr | Dec 21 |
 | **US Space Force** | [Logistics Analyst](https://spacejobs.now/jobs/us-space-force/logistics-analyst?utm_source=github&utm_medium=cleared-list) | Camp Springs, MD | $102,415–$158,322/yr | Dec 18 |
 | **Northrop Grumman** | [Program Planning and Scheduling Analyst - Level 3 or 4](https://spacejobs.now/jobs/northrop-grumman/program-planning-and-scheduling-analyst-level-3-or-4?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO and 2 more | $97,500–$155,400/yr | Dec 17 |
-| **Lockheed Martin** | [Software Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/software-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO and 14 more | $95,900–$227,600/yr | Dec 16 |
-| **Lockheed Martin** | [Project Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/project-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL and 16 more |  | Dec 16 |
 | **Northrop Grumman** | [International Trade Compliance Analyst - Level 4](https://spacejobs.now/jobs/northrop-grumman/international-trade-compliance-analyst-level-4?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA and 5 more | $116,000–$182,500/yr | Dec 16 |
 | **Lockheed Martin** | [Systems Engineer Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-sr-stf-e5?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 9 more | $129,000–$299,500/yr | Dec 15 |
 | **Lockheed Martin** | [Program Management Prin - E6](https://spacejobs.now/jobs/lockheed-martin/program-management-prin-e6?utm_source=github&utm_medium=cleared-list) | Highlands Ranch, CO and 1 more | $205,300–$381,300/yr | Dec 15 |

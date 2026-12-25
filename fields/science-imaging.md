@@ -1,11 +1,11 @@
 ---
 title: "Cleared science, imaging and earth data jobs in space"
-description: "66 open science, imaging and earth data roles at US space companies (Lockheed Martin, L3Harris, Northrop Grumman, SciTec, Johns Hopkins APL), that name a security clearance, updated daily."
+description: "68 open science, imaging and earth data roles at US space companies (Lockheed Martin, L3Harris, SciTec, Johns Hopkins APL, Northrop Grumman), that name a security clearance, updated daily."
 ---
 
 # Cleared science, imaging and earth data jobs in space
 
-**66 open at 24 companies, most at Lockheed Martin, L3Harris, Northrop Grumman, SciTec, Johns Hopkins APL. Updated 24 Dec 2026.**
+**68 open at 24 companies, most at Lockheed Martin, L3Harris, SciTec, Johns Hopkins APL, Northrop Grumman. Updated 25 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/science-imaging?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -15,10 +15,12 @@ US roles whose posting names a security clearance, read each night from each com
 |---|---|---|---|---|
 | **MIT Lincoln Laboratory** | [Technical Staff - Optical Engineering (Lens Design and Straylight Analysis)](https://spacejobs.now/jobs/mit-lincoln-laboratory/technical-staff-optical-engineering-lens-design-and-straylight-analysis?utm_source=github&utm_medium=cleared-list) | Lexington, MA | $140,000–$187,000/yr | Dec 23 |
 | **US Space Force** | [Intelligence Specialist](https://spacejobs.now/jobs/us-space-force/intelligence-specialist?utm_source=github&utm_medium=cleared-list) | Arlington, VA | $143,913–$187,093/yr | Dec 23 |
+| **Lockheed Martin** | [Multifunctional Engineering & Science Asc Mgr - L4](https://spacejobs.now/jobs/lockheed-martin/multifunctional-engineering-science-asc-mgr-l4?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $118,000–$219,100/yr | Dec 22 |
 | **Leidos** | [Satellite Analyst](https://spacejobs.now/jobs/leidos/satellite-analyst?utm_source=github&utm_medium=cleared-list) | Macon, GA | $60,900–$110,450/yr | Dec 22 |
 | **SciTec** | [Associate / Staff Analyst for Mission Data Processing (Clearance Required)](https://spacejobs.now/jobs/scitec/associate-staff-analyst-for-mission-data-processing-clearance-required?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $88,000–$127,000/yr | Dec 22 |
 | **L3Harris** | [Scientist, Systems Engineer (Innovation Chief Engineer) - Optical Payloads](https://spacejobs.now/jobs/l3harris/scientist-systems-engineer-innovation-chief-engineer-optical-payloads?utm_source=github&utm_medium=cleared-list) | Rochester, NY | $133,000–$247,000/yr | Dec 21 |
 | **Array Labs** | [HRR/ISAR Engineer](https://spacejobs.now/jobs/array-labs/hrr-isar-engineer?utm_source=github&utm_medium=cleared-list) | Redwood City, CA | $150,000–$300,000/yr | Dec 18 |
+| **Lockheed Martin** | [Research Scientist - E2](https://spacejobs.now/jobs/lockheed-martin/research-scientist-e2?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $91,200–$169,400/yr | Dec 18 |
 | **Vantor** | [Machine Learning Engineer (TS/SCI)](https://spacejobs.now/jobs/vantor/machine-learning-engineer-ts-sci?utm_source=github&utm_medium=cleared-list) | Herndon, VA | $165,000–$205,700/yr | Dec 18 |
 | **Lockheed Martin** | [Signal Image Process Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/signal-image-process-engineer-stf-e4?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $135,700–$251,900/yr | Dec 15 |
 | **Lockheed Martin** | [Satellite Mission Analysis - Data Scientist- E2](https://spacejobs.now/jobs/lockheed-martin/satellite-mission-analysis-data-scientist-e2?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $91,200–$169,400/yr | Dec 15 |
@@ -51,7 +53,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Space Dynamics Laboratory** | [Electro-Optical Systems Engineer](https://spacejobs.now/jobs/space-dynamics-laboratory/electro-optical-systems-engineer?utm_source=github&utm_medium=cleared-list) | North Logan, UT | $126,000–$200,000/yr | Nov 9 |
 | **Peraton** | [Collection Management - Intermediate](https://spacejobs.now/jobs/peraton/collection-management-intermediate?utm_source=github&utm_medium=cleared-list) | Schriever AFB, CO | $112,000–$179,000/yr | Nov 8 |
 | **Peraton** | [Collection Manager - Junior](https://spacejobs.now/jobs/peraton/collection-manager-junior?utm_source=github&utm_medium=cleared-list) | Schriever AFB, CO | $86,000–$138,000/yr | Nov 8 |
-| **BAE Systems Space & Mission Systems** | [Engineer Senior Principal II - Mission Modeling and Simulation Software Architect - $30K Sign-On Bonus](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-ii-mission-modeling-and-simulation-software-architect-30k-sign?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado and 1 more | $149,603–$254,317/yr | Oct 30 |
+| **BAE Systems Space & Mission Systems** | [Engineer Senior Principal II - Mission Modeling and Simulation Software Architect - $30K Sign-On Bonus](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-ii-mission-modeling-and-simulation-software-architect-30k-sign?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $149,603–$254,317/yr | Oct 30 |
 | **Virginia Space** | [Security Specialist CI](https://spacejobs.now/jobs/virginia-space/security-specialist-ci?utm_source=github&utm_medium=cleared-list) | Norfolk, VA and 1 more | $80,721–$105,322/yr | Oct 30 |
 | **Northrop Grumman** | [Systems Engineer - Radar Data Analyst – Level 3 or Level 4 (AHT)](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-radar-data-analyst-level-3-or-level-4-aht?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $103,600–$155,400/yr | Oct 30 |
 | **Lockheed Martin** | [Artificial Intelligence/Machine Learning (AI/ML) Research Scientist](https://spacejobs.now/jobs/lockheed-martin/artificial-intelligence-machine-learning-ai-ml-research-scientist?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 1 more | $83,700–$155,500/yr | Oct 29 |

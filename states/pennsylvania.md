@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Pennsylvania"
-description: "151 open space roles in Pennsylvania (Lockheed Martin, CACI, Voyager Technologies, General Dynamics Mission Systems, RTX), that name a security clearance, updated daily."
+description: "156 open space roles in Pennsylvania (Lockheed Martin, CACI, Voyager Technologies, RTX, General Dynamics Mission Systems), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Pennsylvania
 
-**151 open at 5 companies, most at Lockheed Martin, CACI, Voyager Technologies, General Dynamics Mission Systems, RTX. Updated 24 Dec 2026.**
+**156 open at 5 companies, most at Lockheed Martin, CACI, Voyager Technologies, RTX, General Dynamics Mission Systems. Updated 25 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/pennsylvania?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,6 +13,18 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Lockheed Martin** | [Senior Battery Engineer III](https://spacejobs.now/jobs/lockheed-martin/senior-battery-engineer-iii?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $95,900–$178,100/yr | Dec 23 |
+| **Lockheed Martin** | [Project Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/project-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 16 more |  | Dec 23 |
+| **Lockheed Martin** | [Software Engineer Sr - Level 3](https://spacejobs.now/jobs/lockheed-martin/software-engineer-sr-level-3?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 1 more | $110,300–$204,900/yr | Dec 23 |
+| **Lockheed Martin** | [Mechanical Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-stf-e4?utm_source=github&utm_medium=cleared-list) | Titusville, FL and 6 more | $104,900–$243,500/yr | Dec 23 |
+| **Lockheed Martin** | [Software Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/software-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 14 more | $95,900–$227,600/yr | Dec 23 |
+| **Lockheed Martin** | [Financial Management - E2](https://spacejobs.now/jobs/lockheed-martin/financial-management-e2?utm_source=github&utm_medium=cleared-list) | Englewood, CO and 4 more | $59,900–$125,200/yr | Dec 23 |
+| **Lockheed Martin** | [Software Engineer Sr - C2/Planning](https://spacejobs.now/jobs/lockheed-martin/software-engineer-sr-c2-planning?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $110,300–$204,900/yr | Dec 22 |
+| **Lockheed Martin** | [Systems Engineer Sr - Ground Software - Level 3 (Top Secret)](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-sr-ground-software-level-3-top-secret?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $95,900–$178,100/yr | Dec 22 |
+| **Lockheed Martin** | [Program Security Manager](https://spacejobs.now/jobs/lockheed-martin/program-security-manager?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $123,400–$229,200/yr | Dec 22 |
+| **Lockheed Martin** | [Systems Engineer Staff](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-staff?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 6 more |  | Dec 21 |
+| **Lockheed Martin** | [Systems Integration/Test Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 5 more | $85,300–$198,000/yr | Dec 21 |
+| **Lockheed Martin** | [Configuration Analyst Sr - E3](https://spacejobs.now/jobs/lockheed-martin/configuration-analyst-sr-e3?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 1 more | $81,500–$151,300/yr | Dec 18 |
 | **CACI** | [Product Manager](https://spacejobs.now/jobs/caci/product-manager?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 2 more | $126,100–$290,000/yr | Dec 18 |
 | **Lockheed Martin** | [Program Security Representative - E2 (Clearance Required)](https://spacejobs.now/jobs/lockheed-martin/program-security-representative-e2-clearance-required?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO and 1 more | $59,900–$125,200/yr | Dec 17 |
 | **Lockheed Martin** | [HR Business Partner Analyst Sr - E3](https://spacejobs.now/jobs/lockheed-martin/hr-business-partner-analyst-sr-e3?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $81,500–$151,300/yr | Dec 17 |
@@ -20,23 +32,17 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Information Systems Security Officer - E2 (Clearance Required)](https://spacejobs.now/jobs/lockheed-martin/information-systems-security-officer-e2-clearance-required?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 2 more | $70,500–$147,300/yr | Dec 17 |
 | **Lockheed Martin** | [Program Management Stf - E4](https://spacejobs.now/jobs/lockheed-martin/program-management-stf-e4?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 4 more | $135,700–$280,000/yr | Dec 17 |
 | **Lockheed Martin** | [Systems Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 9 more | $85,300–$198,000/yr | Dec 17 |
-| **Lockheed Martin** | [Software Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/software-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO and 14 more | $95,900–$227,600/yr | Dec 16 |
-| **Lockheed Martin** | [Project Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/project-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL and 16 more |  | Dec 16 |
 | **Lockheed Martin** | [Systems Engineer-IT Asc Mgr - L4](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-it-asc-mgr-l4?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $118,000–$219,100/yr | Dec 16 |
 | **Lockheed Martin** | [Financial Management Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/financial-management-asc-early-career?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 2 more | $55,700–$114,900/yr | Dec 15 |
-| **Lockheed Martin** | [Mechanical Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-stf-e4?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 5 more | $104,900–$243,500/yr | Dec 15 |
 | **Lockheed Martin** | [Mechanical Engineer Asc - E1](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-asc-e1?utm_source=github&utm_medium=cleared-list) | Englewood, CO and 1 more | $65,500–$121,700/yr | Dec 15 |
 | **Lockheed Martin** | [Systems Engineer Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-sr-stf-e5?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 9 more | $129,000–$299,500/yr | Dec 15 |
 | **Lockheed Martin** | [Signal Image Process Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/signal-image-process-engineer-stf-e4?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $135,700–$251,900/yr | Dec 15 |
 | **Lockheed Martin** | [Cyber Systems Security Engineering Sr - Level 3](https://spacejobs.now/jobs/lockheed-martin/cyber-systems-security-engineering-sr-level-3?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 1 more | $110,300–$204,900/yr | Dec 15 |
 | **Lockheed Martin** | [Cyber Systems Security Engineering Stf - Level 4](https://spacejobs.now/jobs/lockheed-martin/cyber-systems-security-engineering-stf-level-4?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO and 1 more | $135,700–$251,900/yr | Dec 15 |
 | **Lockheed Martin** | [Software Engineering Asc Mgr - L4](https://spacejobs.now/jobs/lockheed-martin/software-engineering-asc-mgr-l4?utm_source=github&utm_medium=cleared-list) | Boulder, CO and 6 more | $120,600–$251,900/yr | Dec 15 |
-| **Lockheed Martin** | [Financial Management - E2](https://spacejobs.now/jobs/lockheed-martin/financial-management-e2?utm_source=github&utm_medium=cleared-list) | Titusville, FL and 4 more | $59,900–$125,200/yr | Dec 15 |
 | **Lockheed Martin** | [Systems Engineer, Senior](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-senior?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL and 3 more | $85,300–$178,100/yr | Dec 14 |
-| **Lockheed Martin** | [Mechanical Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 7 more | $85,300–$198,000/yr | Dec 14 |
 | **Lockheed Martin** | [Software Engineer Stf - Level 4](https://spacejobs.now/jobs/lockheed-martin/software-engineer-stf-level-4?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 1 more | $135,700–$251,900/yr | Dec 14 |
 | **Lockheed Martin** | [Dev Sec Engineering - Level 2](https://spacejobs.now/jobs/lockheed-martin/dev-sec-engineering-level-2?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 1 more | $91,200–$169,400/yr | Dec 14 |
-| **Lockheed Martin** | [Mechanical Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-e2?utm_source=github&utm_medium=cleared-list) | Englewood, CO and 6 more | $70,500–$163,700/yr | Dec 14 |
 | **Lockheed Martin** | [Mechanical Engineer - Loads and Dynamics](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-loads-and-dynamics?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $79,300–$147,300/yr | Dec 14 |
 | **Lockheed Martin** | [Electro-Mechanical Test Technician - Level 2 (3rd Shift)](https://spacejobs.now/jobs/lockheed-martin/electro-mechanical-test-technician-level-2-3rd-shift?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $47,100–$87,500/yr | Dec 11 |
 | **Lockheed Martin** | [Manufacturing Project Engineer - Level 2](https://spacejobs.now/jobs/lockheed-martin/manufacturing-project-engineer-level-2?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $79,300–$147,300/yr | Dec 11 |
@@ -51,7 +57,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Software Engineer Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/software-engineer-sr-stf-e5?utm_source=github&utm_medium=cleared-list) | Louisville, CO and 6 more | $166,900–$344,400/yr | Dec 7 |
 | **Lockheed Martin** | [Electronics Engineer III, Secret Clearance](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-iii-secret-clearance?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 1 more | $95,900–$178,100/yr | Dec 7 |
 | **Lockheed Martin** | [Non-linear Structural Analyst (Experienced)](https://spacejobs.now/jobs/lockheed-martin/non-linear-structural-analyst-experienced?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $95,900–$178,100/yr | Dec 7 |
-| **Lockheed Martin** | [Manufacturing Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/manufacturing-engineer-e2?utm_source=github&utm_medium=cleared-list) | Courtland, AL and 2 more | $70,500–$163,700/yr | Dec 4 |
 | **Lockheed Martin** | [Dev Sec Engineering Sr - Level 3 (TS/SCI w/ Poly)](https://spacejobs.now/jobs/lockheed-martin/dev-sec-engineering-sr-level-3-ts-sci-w-poly?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $110,300–$204,900/yr | Dec 3 |
 | **Lockheed Martin** | [Dev Sec Engineering Sr - Level 3 (TS/SCI)](https://spacejobs.now/jobs/lockheed-martin/dev-sec-engineering-sr-level-3-ts-sci?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 1 more | $110,300–$204,900/yr | Dec 3 |
 | **Lockheed Martin** | [Inspector Sr Spec - N4](https://spacejobs.now/jobs/lockheed-martin/inspector-sr-spec-n4?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $67,900–$126,100/yr | Dec 3 |
@@ -67,6 +72,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Financial Management Sr - E3 (Top Secret Clearance Required)](https://spacejobs.now/jobs/lockheed-martin/financial-management-sr-e3-top-secret-clearance-required?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 1 more | $81,500–$151,300/yr | Dec 1 |
 | **RTX** | [Program Cost Controls, Level II Analyst](https://spacejobs.now/jobs/rtx/program-cost-controls-level-ii-analyst?utm_source=github&utm_medium=cleared-list) | State College, PA | $68,900–$131,100/yr | Dec 1 |
 | **Lockheed Martin** | [Project Engineer Asc](https://spacejobs.now/jobs/lockheed-martin/project-engineer-asc?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $65,500–$121,700/yr | Nov 30 |
+| **Lockheed Martin** | [Software Engineer - Early Career](https://spacejobs.now/jobs/lockheed-martin/software-engineer-early-career?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 2 more | $67,000–$140,000/yr | Nov 27 |
 | **Lockheed Martin** | [Production Integration Project Engineer - Level 3](https://spacejobs.now/jobs/lockheed-martin/production-integration-project-engineer-level-3?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $95,900–$178,100/yr | Nov 25 |
 | **Lockheed Martin** | [Electro-Mechanical Test Technician - Level 2](https://spacejobs.now/jobs/lockheed-martin/electro-mechanical-test-technician-level-2?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $47,100–$87,500/yr | Nov 25 |
 | **Lockheed Martin** | [Data Integration & Analytics Analyst - Level 3](https://spacejobs.now/jobs/lockheed-martin/data-integration-analytics-analyst-level-3?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $95,900–$178,100/yr | Nov 25 |
@@ -75,7 +81,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Dev Sec Engineering Sr - E3](https://spacejobs.now/jobs/lockheed-martin/dev-sec-engineering-sr-e3?utm_source=github&utm_medium=cleared-list) | Boulder, CO and 6 more | $110,300–$227,600/yr | Nov 24 |
 | **Lockheed Martin** | [Full Stack Software Engineer - Top Secret required](https://spacejobs.now/jobs/lockheed-martin/full-stack-software-engineer-top-secret-required?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $110,300–$204,900/yr | Nov 24 |
 | **Lockheed Martin** | [Systems Engineer-IT - Level 2 (Top Secret)](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-it-level-2-top-secret?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $79,300–$147,300/yr | Nov 23 |
-| **Lockheed Martin** | [Systems Engineer Sr - Ground Software - Level 3 (Top Secret)](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-sr-ground-software-level-3-top-secret?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $95,900–$178,100/yr | Nov 23 |
 | **Lockheed Martin** | [Software Engineer Sr - Mission Planning - Level 3 (Top Secret)](https://spacejobs.now/jobs/lockheed-martin/software-engineer-sr-mission-planning-level-3-top-secret?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $110,300–$204,900/yr | Nov 23 |
 | **Lockheed Martin** | [Software Engineer - Mission Planning - Level 2 (Top Secret)](https://spacejobs.now/jobs/lockheed-martin/software-engineer-mission-planning-level-2-top-secret?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $91,200–$169,400/yr | Nov 23 |
 | **Lockheed Martin** | [Software Engineer Sr - C2 Systems - Level 3 (Top Secret)](https://spacejobs.now/jobs/lockheed-martin/software-engineer-sr-c2-systems-level-3-top-secret?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $110,300–$204,900/yr | Nov 23 |
