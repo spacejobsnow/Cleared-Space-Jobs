@@ -28,6 +28,8 @@ CONFIG = {
     "links": lambda link: [
         "- Entry-level cleared roles: the first table below",
         f"- How clearances work for space jobs (and what ITAR means): [ITAR and security clearance guide]({link('/learn/itar-security-clearance-space-jobs')})",
+        f"- Transitioning military & veterans (MOS/AFSC/SFSC/NEC code matcher & DoD SkillBridge): [Space Jobs for Veterans]({link('/space-jobs-for-veterans')})",
+        f"- DoD SkillBridge space employers and active fellowships: [DoD SkillBridge Space Guide]({link('/learn/dod-skillbridge-space-companies')})",
         "- Internships at space companies: [Summer2027-Space-Internships](https://github.com/spacejobsnow/Summer2027-Space-Internships)",
         "- New graduates: [New-Grad-Space-Jobs](https://github.com/spacejobsnow/New-Grad-Space-Jobs)",
         "- The same list as data: [data/jobs.json](data/jobs.json) (CC BY 4.0)",
