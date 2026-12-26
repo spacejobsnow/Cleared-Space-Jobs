@@ -1,11 +1,11 @@
 ---
 title: "Cleared quality and mission assurance jobs in space"
-description: "93 open quality and mission assurance roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, K2 Space, L3Harris), that name a security clearance, updated daily."
+description: "92 open quality and mission assurance roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, NASA Jet Propulsion Laboratory (JPL), L3Harris), that name a security clearance, updated daily."
 ---
 
 # Cleared quality and mission assurance jobs in space
 
-**93 open at 20 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, K2 Space, L3Harris. Updated 25 Dec 2026.**
+**92 open at 20 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, NASA Jet Propulsion Laboratory (JPL), L3Harris. Updated 26 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/quality-safety?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -65,7 +65,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **SpaceX** | [Sr. Hardware Reliability Engineer, Electrical (Starshield)](https://spacejobs.now/jobs/spacex/sr-hardware-reliability-engineer-electrical-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $165,000–$230,000/yr | Nov 17 |
 | **SpaceX** | [Sr. Electrical Engineer, Hardware Reliability (Starshield)](https://spacejobs.now/jobs/spacex/sr-electrical-engineer-hardware-reliability-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $165,000–$230,000/yr | Nov 17 |
 | **United Launch Alliance** | [Aerospace Field Environ Tech](https://spacejobs.now/jobs/united-launch-alliance/aerospace-field-environ-tech?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL |  | Nov 10 |
-| **Lockheed Martin** | [Program Quality Eng Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/program-quality-eng-sr-stf-e5?utm_source=github&utm_medium=cleared-list) | Englewood, CO | $145,100–$269,500/yr | Nov 9 |
 | **Lockheed Martin** | [Quality Engineering Sr Mgr - L6](https://spacejobs.now/jobs/lockheed-martin/quality-engineering-sr-mgr-l6?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $158,700–$294,700/yr | Nov 9 |
 | **X-Bow Systems** | [Safety Specialist](https://spacejobs.now/jobs/x-bow-systems/safety-specialist?utm_source=github&utm_medium=cleared-list) | MS and 2 more |  | Nov 9 |
 | **Bastion Technologies** | [Software Quality Assurance Engineer (BT-26196)](https://spacejobs.now/jobs/bastion-technologies/software-quality-assurance-engineer-bt-26196?utm_source=github&utm_medium=cleared-list) | Pasadena, CA | $125,000–$200,000/yr | Nov 9 |

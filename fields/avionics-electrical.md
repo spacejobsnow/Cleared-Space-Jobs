@@ -1,11 +1,11 @@
 ---
 title: "Cleared avionics and electrical jobs in space"
-description: "179 open avionics and electrical roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, L3Harris, Amazon Leo), that name a security clearance, updated daily."
+description: "178 open avionics and electrical roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, L3Harris, Amazon Leo), that name a security clearance, updated daily."
 ---
 
 # Cleared avionics and electrical jobs in space
 
-**179 open at 27 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, L3Harris, Amazon Leo. Updated 25 Dec 2026.**
+**178 open at 27 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, L3Harris, Amazon Leo. Updated 26 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/avionics-electrical?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -89,7 +89,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Electronics Engineer Senior](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-senior?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $95,900–$178,100/yr | Nov 17 |
 | **L3Harris** | [Senior Specialist, Harness Design](https://spacejobs.now/jobs/l3harris/senior-specialist-harness-design?utm_source=github&utm_medium=cleared-list) | Fort Wayne, IN |  | Nov 17 |
 | **Lockheed Martin** | [Circuit Design Engineer V, Avionics, Secret Clearance](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-v-avionics-secret-clearance?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $166,900–$309,900/yr | Nov 16 |
-| **Lockheed Martin** | [Electro Mechanical Engineer Sr - Cables Design](https://spacejobs.now/jobs/lockheed-martin/electro-mechanical-engineer-sr-cables-design?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $95,900–$178,100/yr | Nov 16 |
 | **Lockheed Martin** | [ASIC & FPGA Design Engineer Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/asic-fpga-design-engineer-sr-stf-e5?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $185,400–$344,400/yr | Nov 14 |
 | **SpaceX** | [Lead PCB Designer (Starshield)](https://spacejobs.now/jobs/spacex/lead-pcb-designer-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $140,000–$230,000/yr | Nov 13 |
 | **BAE Systems Space & Mission Systems** | [Senior Principal Engineer – Electrical Power Systems - $20K Sign On Bonus](https://spacejobs.now/jobs/bae-systems-space/senior-principal-engineer-electrical-power-systems-20k-sign-on-bonus?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $132,962–$226,035/yr | Nov 13 |

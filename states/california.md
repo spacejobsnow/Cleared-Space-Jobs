@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in California"
-description: "1,027 open space roles in California (SpaceX, Northrop Grumman, Lockheed Martin, Rocket Lab, True Anomaly), that name a security clearance, updated daily."
+description: "1,023 open space roles in California (SpaceX, Northrop Grumman, Lockheed Martin, Rocket Lab, True Anomaly), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in California
 
-**1,027 open at 54 companies, most at SpaceX, Northrop Grumman, Lockheed Martin, Rocket Lab, True Anomaly. Updated 25 Dec 2026.**
+**1,023 open at 54 companies, most at SpaceX, Northrop Grumman, Lockheed Martin, Rocket Lab, True Anomaly. Updated 26 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/california?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -52,7 +52,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [Flight Software Lead - Level 5](https://spacejobs.now/jobs/northrop-grumman/flight-software-lead-level-5?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $183,500–$275,000/yr | Dec 22 |
 | **Northrop Grumman** | [Software Integration & Test Engineer (Level 5) - AHT](https://spacejobs.now/jobs/northrop-grumman/software-integration-test-engineer-level-5-aht?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $183,500–$275,000/yr | Dec 22 |
 | **Millennium Space Systems** | [Flight and Controls IPT Lead](https://spacejobs.now/jobs/millennium-space-systems/flight-and-controls-ipt-lead?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $144,500–$215,000/yr | Dec 22 |
-| **Millennium Space Systems** | [Leader of Global Supply Chain](https://spacejobs.now/jobs/millennium-space-systems/leader-of-global-supply-chain?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $177,650–$261,250/yr | Dec 22 |
 | **L3Harris** | [Senior Specialist, Structural Engineer](https://spacejobs.now/jobs/l3harris/senior-specialist-structural-engineer?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA and 1 more | $102,000–$189,000/yr | Dec 22 |
 | **L3Harris** | [Senior Specialist, Manufacturing Engineer (Assembly/Welding/Machining) 1](https://spacejobs.now/jobs/l3harris/senior-specialist-manufacturing-engineer-assembly-welding-machining-1?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $96,000–$178,000/yr | Dec 22 |
 | **Rocket Lab** | [Senior Ground Software Engineer II](https://spacejobs.now/jobs/rocket-lab/senior-ground-software-engineer-ii?utm_source=github&utm_medium=cleared-list) | Long Beach, CA and 1 more | $131,000–$227,000/yr | Dec 21 |
@@ -99,7 +98,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **ASRC Federal** | [Software Quality Assurance Engineer III (Supporting JPL)](https://spacejobs.now/jobs/asrc-federal/software-quality-assurance-engineer-iii-supporting-jpl?utm_source=github&utm_medium=cleared-list) | Pasadena, CA |  | Dec 20 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Senior Recruiter - Preferred TS/SCI Clearance - TMS](https://spacejobs.now/jobs/jpl/senior-recruiter-preferred-ts-sci-clearance-tms?utm_source=github&utm_medium=cleared-list) | Pasadena, CA | $142,792–$172,224/yr | Dec 19 |
 | **Array Labs** | [HRR/ISAR Engineer](https://spacejobs.now/jobs/array-labs/hrr-isar-engineer?utm_source=github&utm_medium=cleared-list) | Redwood City, CA | $150,000–$300,000/yr | Dec 18 |
-| **Lockheed Martin** | [College Student - Technical - Summer Intern](https://spacejobs.now/jobs/lockheed-martin/college-student-technical-summer-intern?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 2 more | $20.14–$35.19/hr | Dec 18 |
 | **K2 Space** | [Senior Crypto Engineer (TS/SCI)](https://spacejobs.now/jobs/k2-space/senior-crypto-engineer-ts-sci?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $160,000–$200,000/yr | Dec 18 |
 | **US Space Force** | [Space Operations Specialist](https://spacejobs.now/jobs/us-space-force/space-operations-specialist?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $104,349–$161,313/yr | Dec 18 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [MARMOT Deputy Project Systems Engineer - TS/SCI](https://spacejobs.now/jobs/jpl/marmot-deputy-project-systems-engineer-ts-sci?utm_source=github&utm_medium=cleared-list) | Pasadena, CA | $213,824–$266,552/yr | Dec 18 |
@@ -146,7 +144,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [Program Cost Control Analyst - Level 2 or 3](https://spacejobs.now/jobs/northrop-grumman/program-cost-control-analyst-level-2-or-3?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA and 1 more | $75,800–$117,000/yr | Dec 16 |
 | **Northrop Grumman** | [Program Cost Control Analyst - Level 3](https://spacejobs.now/jobs/northrop-grumman/program-cost-control-analyst-level-3?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA and 1 more | $88,500–$146,000/yr | Dec 16 |
 | **Northrop Grumman** | [Program Cost Control Analyst - Level 3 or 4](https://spacejobs.now/jobs/northrop-grumman/program-cost-control-analyst-level-3-or-4?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $97,500–$146,000/yr | Dec 16 |
-| **Lockheed Martin** | [Financial Management Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/financial-management-asc-early-career?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 2 more | $55,700–$114,900/yr | Dec 15 |
+| **Lockheed Martin** | [Financial Management Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/financial-management-asc-early-career?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 1 more | $55,700–$114,900/yr | Dec 15 |
 | **Inversion Space** | [RF Engineer I (Entry-Level)](https://spacejobs.now/jobs/inversion-space/rf-engineer-i-entry-level?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $77,000–$116,000/yr | Dec 15 |
 | **Lockheed Martin** | [Systems Engineer (Level 2)](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-level-2?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA | $88,100–$163,700/yr | Dec 15 |
 | **Viasat** | [Sr Manager, Systems Engineering](https://spacejobs.now/jobs/viasat/sr-manager-systems-engineering?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $177,500–$280,000/yr | Dec 15 |
@@ -197,7 +195,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **SpaceX** | [Software Engineer, C++ - Top Secret Clearance](https://spacejobs.now/jobs/spacex/software-engineer-c-top-secret-clearance?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $125,000–$160,000/yr | Dec 10 |
 | **Lockheed Martin** | [Systems Engineer](https://spacejobs.now/jobs/lockheed-martin/systems-engineer?utm_source=github&utm_medium=cleared-list) | Titusville, FL and 7 more | $70,500–$158,300/yr | Dec 10 |
 | **Lockheed Martin** | [Software Quality Engineer Sr](https://spacejobs.now/jobs/lockheed-martin/software-quality-engineer-sr?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA | $106,600–$198,000/yr | Dec 10 |
-| **Lockheed Martin** | [Electro Mechanical Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/electro-mechanical-engineer-asc-early-career?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 2 more | $58,200–$135,200/yr | Dec 10 |
 | **Millennium Space Systems** | [Integrated Product Team (IPT) Lead - Battery Design](https://spacejobs.now/jobs/millennium-space-systems/integrated-product-team-ipt-lead-battery-design?utm_source=github&utm_medium=cleared-list) | El Segundo, CA |  | Dec 10 |
 | **Millennium Space Systems** | [Integrated Product Team (IPT) Lead - Structures](https://spacejobs.now/jobs/millennium-space-systems/integrated-product-team-ipt-lead-structures?utm_source=github&utm_medium=cleared-list) | El Segundo, CA |  | Dec 10 |
 | **True Anomaly** | [VP, Information Security](https://spacejobs.now/jobs/true-anomaly/vp-information-security?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $290,000–$440,000/yr | Dec 10 |
@@ -228,7 +225,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Millennium Space Systems** | [Astrodynamics Engineer (Lead/Senior)](https://spacejobs.now/jobs/millennium-space-systems/astrodynamics-engineer-lead-senior?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $123,000–$183,000/yr | Dec 9 |
 | **Viasat** | [Director, Program Control](https://spacejobs.now/jobs/viasat/director-program-control?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $164,500–$260,000/yr | Dec 8 |
 | **Lockheed Martin** | [Systems Engineer Senior - E3](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-senior-e3?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO and 3 more | $85,300–$178,100/yr | Dec 8 |
-| **Lockheed Martin** | [Project Management Intern](https://spacejobs.now/jobs/lockheed-martin/project-management-intern?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA | $25.18–$35.19/hr | Dec 8 |
 | **Stellar Solutions** | [Mission Modeling & Simulation Engineer (OPIR / Mission Engineering)](https://spacejobs.now/jobs/stellar-solutions/mission-modeling-simulation-engineer-opir-mission-engineering?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $120,000–$150,000/yr | Dec 8 |
 | **Boeing** | [Space Vehicle Design Engineer (Experienced, Senior or Lead)](https://spacejobs.now/jobs/boeing/space-vehicle-design-engineer-experienced-senior-or-lead?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $111,350–$150,650/yr | Dec 8 |
 | **Lockheed Martin** | [Software Engineer II - TS/SCI](https://spacejobs.now/jobs/lockheed-martin/software-engineer-ii-ts-sci?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA | $101,400–$188,200/yr | Dec 7 |
@@ -275,6 +271,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Trinzic** | [Space Systems Integration Engineer](https://spacejobs.now/jobs/trinzic/space-systems-integration-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $150,000–$190,000/yr | Dec 4 |
 | **Bastion Technologies** | [Mechanical Engineering Group Lead (BT-26236)](https://spacejobs.now/jobs/bastion-technologies/mechanical-engineering-group-lead-bt-26236?utm_source=github&utm_medium=cleared-list) | Mountain View, CA |  | Dec 4 |
 | **Lockheed Martin** | [Guidance, Navigation & Control Engineering Manager](https://spacejobs.now/jobs/lockheed-martin/guidance-navigation-control-engineering-manager?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $166,900–$309,900/yr | Dec 3 |
+| **Lockheed Martin** | [Mechanical Engineer Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-sr-stf-e5?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 2 more | $161,300–$299,500/yr | Dec 3 |
 | **Lockheed Martin** | [Senior RF Engineer (Level III) - TS/SCI clearance](https://spacejobs.now/jobs/lockheed-martin/senior-rf-engineer-level-iii-ts-sci-clearance?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 1 more | $122,600–$227,600/yr | Dec 3 |
 | **Viasat** | [Frontend Software Engineer](https://spacejobs.now/jobs/viasat/frontend-software-engineer?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $117,000–$185,000/yr | Dec 3 |
 | **Millennium Space Systems** | [Data Platform & Analytics Manager](https://spacejobs.now/jobs/millennium-space-systems/data-platform-analytics-manager?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $173,400–$255,000/yr | Dec 3 |
@@ -314,7 +311,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Bastion Technologies** | [Electrical Engineering Group Lead (BT-26233)](https://spacejobs.now/jobs/bastion-technologies/electrical-engineering-group-lead-bt-26233?utm_source=github&utm_medium=cleared-list) | Mountain View, CA |  | Dec 1 |
 | **Amazon Leo** | [Senior Thermal Design Engineer, Hardware Development Engineer III](https://spacejobs.now/jobs/amazon-leo/senior-thermal-design-engineer-hardware-development-engineer-iii?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $137,300–$185,700/yr | Dec 1 |
 | **SpaceX** | [Security Engineer, GRC Federal Frameworks](https://spacejobs.now/jobs/spacex/security-engineer-grc-federal-frameworks?utm_source=github&utm_medium=cleared-list) | Washington, DC and 3 more |  | Nov 30 |
-| **Lockheed Martin** | [Business Development Analyst Sr - E3](https://spacejobs.now/jobs/lockheed-martin/business-development-analyst-sr-e3?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 3 more | $95,900–$178,100/yr | Nov 30 |
 | **Northrop Grumman** | [Deputy Ground IPT Lead](https://spacejobs.now/jobs/northrop-grumman/deputy-ground-ipt-lead?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $217,500–$326,000/yr | Nov 30 |
 | **Northrop Grumman** | [Manager Business Management 2](https://spacejobs.now/jobs/northrop-grumman/manager-business-management-2?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $137,000–$205,000/yr | Nov 30 |
 | **Millennium Space Systems** | [Spacecraft Thermal Engineer (Early Career)](https://spacejobs.now/jobs/millennium-space-systems/spacecraft-thermal-engineer-early-career?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $63,000–$113,000/yr | Nov 30 |
@@ -796,9 +792,9 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Electronics Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-stf-e4?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 2 more | $104,900–$219,100/yr | Sep 24 |
 | **Lockheed Martin** | [Electronics Engineer Staff (Level 4)](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-staff-level-4?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $118,000–$219,100/yr | Sep 24 |
 | **Lockheed Martin** | [Electronics Engineer Senior Staff (Level 5)](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-senior-staff-level-5?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $145,100–$269,500/yr | Sep 24 |
+| **Lockheed Martin** | [THAAD Futures AI Systems Engineering Lead](https://spacejobs.now/jobs/lockheed-martin/thaad-futures-ai-systems-engineering-lead?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 2 more | $148,300–$275,500/yr | Sep 24 |
 | **ASRC Federal** | [Space Portfolio Solution Architect](https://spacejobs.now/jobs/asrc-federal/space-portfolio-solution-architect?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 4 more |  | Sep 24 |
 | **Viasat** | [Secure Enterprise Training Manager](https://spacejobs.now/jobs/viasat/secure-enterprise-training-manager?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $140,500–$221,500/yr | Sep 23 |
-| **Lockheed Martin** | [A/AI Research Engineer Sr Mgr - L6](https://spacejobs.now/jobs/lockheed-martin/a-ai-research-engineer-sr-mgr-l6?utm_source=github&utm_medium=cleared-list) | Palo Alto, CA and 2 more | $228,100–$423,700/yr | Sep 23 |
 | **SpaceX** | [Electric Propulsion Engineer, Avionics (Starshield)](https://spacejobs.now/jobs/spacex/electric-propulsion-engineer-avionics-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $105,000–$140,000/yr | Sep 23 |
 | **SpaceX** | [Site Reliability Engineer (High Performance Computing)](https://spacejobs.now/jobs/spacex/site-reliability-engineer-high-performance-computing?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $125,000–$160,000/yr | Sep 23 |
 | **SpaceX** | [Sr. HPC Systems Engineer (High Performance Computing)](https://spacejobs.now/jobs/spacex/sr-hpc-systems-engineer-high-performance-computing?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $165,000–$265,000/yr | Sep 23 |

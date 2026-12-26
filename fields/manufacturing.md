@@ -1,11 +1,11 @@
 ---
 title: "Cleared manufacturing jobs in space"
-description: "144 open manufacturing roles at US space companies (Lockheed Martin, L3Harris, Northrop Grumman, Millennium Space Systems, Inversion Space), that name a security clearance, updated daily."
+description: "143 open manufacturing roles at US space companies (Lockheed Martin, L3Harris, Northrop Grumman, Millennium Space Systems, Inversion Space), that name a security clearance, updated daily."
 ---
 
 # Cleared manufacturing jobs in space
 
-**144 open at 23 companies, most at Lockheed Martin, L3Harris, Northrop Grumman, Millennium Space Systems, Inversion Space. Updated 25 Dec 2026.**
+**143 open at 23 companies, most at Lockheed Martin, L3Harris, Northrop Grumman, Millennium Space Systems, Inversion Space. Updated 26 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/manufacturing?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -25,7 +25,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Technician - Production Sr - N2](https://spacejobs.now/jobs/lockheed-martin/technician-production-sr-n2?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $41,900–$77,700/yr | Dec 17 |
 | **Lockheed Martin** | [Technician - Production Sr Spec - N4](https://spacejobs.now/jobs/lockheed-martin/technician-production-sr-spec-n4?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $60,300–$112,100/yr | Dec 17 |
 | **US Space Force** | [Firefighter (Hazardous Materials Technician/Basic Life SUPT)](https://spacejobs.now/jobs/us-space-force/firefighter-hazardous-materials-technician-basic-life-supt?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $56,262–$73,142/yr | Dec 17 |
-| **Lockheed Martin** | [Technician Spec - N3](https://spacejobs.now/jobs/lockheed-martin/technician-spec-n3?utm_source=github&utm_medium=cleared-list) | Courtland, AL and 4 more |  | Dec 17 |
+| **Lockheed Martin** | [Technician Spec - N3](https://spacejobs.now/jobs/lockheed-martin/technician-spec-n3?utm_source=github&utm_medium=cleared-list) | Courtland, AL and 3 more | $50,300–$105,000/yr | Dec 17 |
 | **Lockheed Martin** | [Technician Sr - N2](https://spacejobs.now/jobs/lockheed-martin/technician-sr-n2?utm_source=github&utm_medium=cleared-list) | Courtland, AL and 1 more | $41,900–$87,500/yr | Dec 17 |
 | **RTX** | [Satellite Communications (SATCOM) Technician (onsite)](https://spacejobs.now/jobs/rtx/satellite-communications-satcom-technician-onsite?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $86,800–$165,200/yr | Dec 17 |
 | **Northrop Grumman** | [Principal/Engineer Manufacturing (Level 2 or 3)](https://spacejobs.now/jobs/northrop-grumman/principal-engineer-manufacturing-level-2-or-3?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $74,000–$111,000/yr | Dec 17 |
@@ -53,7 +53,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [Calibration Technician Level 2](https://spacejobs.now/jobs/northrop-grumman/calibration-technician-level-2?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $49,900–$83,100/yr | Dec 9 |
 | **Northrop Grumman** | [Calibration Technician Level 2 or 3](https://spacejobs.now/jobs/northrop-grumman/calibration-technician-level-2-or-3?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $49,900–$83,100/yr | Dec 9 |
 | **L3Harris** | [Specialist, Manufacturing Engineer](https://spacejobs.now/jobs/l3harris/specialist-manufacturing-engineer?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 2 more |  | Dec 9 |
-| **Lockheed Martin** | [Manufacturing Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/manufacturing-engineer-asc-early-career?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $58,200–$108,200/yr | Dec 8 |
 | **Lockheed Martin** | [SMT Technician](https://spacejobs.now/jobs/lockheed-martin/smt-technician?utm_source=github&utm_medium=cleared-list) | Severn, MD | $41,000–$76,100/yr | Dec 8 |
 | **Lockheed Martin** | [Manufacturing Engineer Sr - Level 3](https://spacejobs.now/jobs/lockheed-martin/manufacturing-engineer-sr-level-3?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $95,900–$178,100/yr | Dec 8 |
 | **BAE Systems Space & Mission Systems** | [Engineer II – Manufacturing – Operational Engineering & Planning](https://spacejobs.now/jobs/bae-systems-space/engineer-ii-manufacturing-operational-engineering-planning?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $79,365–$134,921/yr | Dec 8 |

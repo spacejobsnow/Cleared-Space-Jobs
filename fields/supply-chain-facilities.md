@@ -1,11 +1,11 @@
 ---
 title: "Cleared supply chain and facilities jobs in space"
-description: "112 open supply chain and facilities roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, L3Harris, Millennium Space Systems), that name a security clearance, updated daily."
+description: "108 open supply chain and facilities roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, L3Harris, Rocket Lab), that name a security clearance, updated daily."
 ---
 
 # Cleared supply chain and facilities jobs in space
 
-**112 open at 31 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, L3Harris, Millennium Space Systems. Updated 25 Dec 2026.**
+**108 open at 31 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, L3Harris, Rocket Lab. Updated 26 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/supply-chain-facilities?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -16,7 +16,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [Logistics Support Level 4](https://spacejobs.now/jobs/northrop-grumman/logistics-support-level-4?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $54,300–$90,600/yr | Dec 23 |
 | **L3Harris** | [Principal, Supply Chain Program Management](https://spacejobs.now/jobs/l3harris/principal-supply-chain-program-management?utm_source=github&utm_medium=cleared-list) | Fort Wayne, IN |  | Dec 23 |
 | **Lockheed Martin** | [Program Security Manager](https://spacejobs.now/jobs/lockheed-martin/program-security-manager?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $123,400–$229,200/yr | Dec 22 |
-| **Millennium Space Systems** | [Leader of Global Supply Chain](https://spacejobs.now/jobs/millennium-space-systems/leader-of-global-supply-chain?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $177,650–$261,250/yr | Dec 22 |
 | **Rocket Lab** | [Senior Global Supply Manager I](https://spacejobs.now/jobs/rocket-lab/senior-global-supply-manager-i?utm_source=github&utm_medium=cleared-list) | Phoenix, AZ and 2 more |  | Dec 21 |
 | **Rocket Lab** | [Global Supply Manager II](https://spacejobs.now/jobs/rocket-lab/global-supply-manager-ii?utm_source=github&utm_medium=cleared-list) | Phoenix, AZ |  | Dec 21 |
 | **US Space Force** | [Logistics Analyst](https://spacejobs.now/jobs/us-space-force/logistics-analyst?utm_source=github&utm_medium=cleared-list) | Camp Springs, MD | $102,415–$158,322/yr | Dec 18 |
@@ -114,10 +113,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Physical Security Representative - E2](https://spacejobs.now/jobs/lockheed-martin/physical-security-representative-e2?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $67,400–$125,200/yr | Sep 29 |
 | **SpaceX** | [Investigations Analyst](https://spacejobs.now/jobs/spacex/investigations-analyst?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $85,000–$110,000/yr | Sep 29 |
 | **Lockheed Martin** | [Senior Security Representative](https://spacejobs.now/jobs/lockheed-martin/senior-security-representative?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA | $90,600–$168,200/yr | Sep 28 |
-| **Lockheed Martin** | [Tool Crib Attendant Spec - N3](https://spacejobs.now/jobs/lockheed-martin/tool-crib-attendant-spec-n3?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $50,300–$93,300/yr | Sep 28 |
-| **Lockheed Martin** | [Items Analyst - Level 2](https://spacejobs.now/jobs/lockheed-martin/items-analyst-level-2?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $59,900–$111,300/yr | Sep 24 |
 | **Voyager Technologies** | [Hazardous Materials Packaging Specialist](https://spacejobs.now/jobs/voyager/hazardous-materials-packaging-specialist?utm_source=github&utm_medium=cleared-list) | Pueblo, CO | $80,000–$115,000/yr | Sep 23 |
-| **Lockheed Martin** | [Integrated Program Planning Mgr/MRP-Demand Mgmt - Level 5](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planning-mgr-mrp-demand-mgmt-level-5?utm_source=github&utm_medium=cleared-list) | Titusville, FL | $109,700–$203,700/yr | Sep 23 |
 | **Lockheed Martin** | [Logistics Engineer - E2 Technical Writer](https://spacejobs.now/jobs/lockheed-martin/logistics-engineer-e2-technical-writer?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $59,900–$111,300/yr | Sep 18 |
 | **Star Catcher** | [Facility Security Officer](https://spacejobs.now/jobs/star-catcher/facility-security-officer?utm_source=github&utm_medium=cleared-list) | Jacksonville, Florida |  | Sep 16 |
 | **Lockheed Martin** | [Asset Specialist, Associate](https://spacejobs.now/jobs/lockheed-martin/asset-specialist-associate?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $24.34–$40.68/hr | Sep 15 |

@@ -1,11 +1,11 @@
 ---
 title: "Cleared software and it jobs in space"
-description: "463 open software and it roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, True Anomaly, L3Harris), that name a security clearance, updated daily."
+description: "458 open software and it roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, True Anomaly, L3Harris), that name a security clearance, updated daily."
 ---
 
 # Cleared software and it jobs in space
 
-**463 open at 55 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, True Anomaly, L3Harris. Updated 25 Dec 2026.**
+**458 open at 55 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, True Anomaly, L3Harris. Updated 26 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/ground-software?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -93,7 +93,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Software Engineer Sr](https://spacejobs.now/jobs/lockheed-martin/software-engineer-sr?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 3 more | $110,300–$204,900/yr | Dec 14 |
 | **Viasat** | [Full-Stack Software Engineer](https://spacejobs.now/jobs/viasat/full-stack-software-engineer?utm_source=github&utm_medium=cleared-list) | RI) and 1 more | $117,000–$221,500/yr | Dec 14 |
 | **Viasat** | [Software Engineer, Full Stack](https://spacejobs.now/jobs/viasat/software-engineer-full-stack?utm_source=github&utm_medium=cleared-list) | RI) and 1 more | $117,000–$185,000/yr | Dec 14 |
-| **Lockheed Martin** | [Software Engineer Stf - Level 4](https://spacejobs.now/jobs/lockheed-martin/software-engineer-stf-level-4?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 1 more | $135,700–$251,900/yr | Dec 14 |
 | **Lockheed Martin** | [Dev Sec Engineering - Level 2](https://spacejobs.now/jobs/lockheed-martin/dev-sec-engineering-level-2?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 1 more | $91,200–$169,400/yr | Dec 14 |
 | **Lockheed Martin** | [Information System Security Officer - E2 (Clearance Required)](https://spacejobs.now/jobs/lockheed-martin/information-system-security-officer-e2-clearance-required?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $70,500–$130,900/yr | Dec 14 |
 | **Northrop Grumman** | [Software Engineer Level 4 (AHT)](https://spacejobs.now/jobs/northrop-grumman/software-engineer-level-4-aht?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $147,500–$221,000/yr | Dec 14 |
@@ -165,7 +164,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Software Engineer - Early Career](https://spacejobs.now/jobs/lockheed-martin/software-engineer-early-career?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 2 more | $67,000–$140,000/yr | Nov 27 |
 | **Viasat** | [DevSecOps Lead](https://spacejobs.now/jobs/viasat/devsecops-lead?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $168,000–$265,000/yr | Nov 26 |
 | **Lockheed Martin** | [Multi Functional Info Systems Analyst Sr - E3](https://spacejobs.now/jobs/lockheed-martin/multi-functional-info-systems-analyst-sr-e3?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $85,300–$158,300/yr | Nov 25 |
-| **Lockheed Martin** | [Data Integration & Analytics Analyst - Level 3](https://spacejobs.now/jobs/lockheed-martin/data-integration-analytics-analyst-level-3?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $95,900–$178,100/yr | Nov 25 |
 | **Boeing** | [Senior Software Engineer – Ground Segment Software Lead](https://spacejobs.now/jobs/boeing/senior-software-engineer-ground-segment-software-lead?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM | $198,050–$286,350/yr | Nov 25 |
 | **Peraton** | [Software Architect- Space Systems](https://spacejobs.now/jobs/peraton/software-architect-space-systems?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $135,000–$216,000/yr | Nov 25 |
 | **Millennium Space Systems** | [Network Engineer](https://spacejobs.now/jobs/millennium-space-systems/network-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $102,850–$151,250/yr | Nov 25 |
@@ -241,15 +239,12 @@ US roles whose posting names a security clearance, read each night from each com
 | **General Dynamics Mission Systems** | [Space Force - Systems Network Engineer](https://spacejobs.now/jobs/general-dynamics-mission-systems/space-force-systems-network-engineer?utm_source=github&utm_medium=cleared-list) | Scottsdale, AZ | $139,662–$154,938/yr | Nov 11 |
 | **Lockheed Martin** | [Information Systems Security Officer - E3 (Clearance Required)](https://spacejobs.now/jobs/lockheed-martin/information-systems-security-officer-e3-clearance-required?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 1 more | $95,900–$178,100/yr | Nov 11 |
 | **Xona Space Systems** | [Senior Cybersecurity Engineer](https://spacejobs.now/jobs/xona-space/senior-cybersecurity-engineer?utm_source=github&utm_medium=cleared-list) | Burlingame, California |  | Nov 11 |
-| **Lockheed Martin** | [Cyber Systems Security Engineering Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/cyber-systems-security-engineering-sr-stf-e5?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 1 more | $166,900–$309,900/yr | Nov 10 |
 | **Bluestaq** | [Senior Systems Administrator (Commercial)](https://spacejobs.now/jobs/bluestaq/senior-systems-administrator-commercial?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $80,000–$105,000/yr | Nov 10 |
 | **Lockheed Martin** | [Network Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/network-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Boulder, CO and 4 more | $85,300–$178,100/yr | Nov 10 |
 | **Peraton** | [Physical Scientist, Software Developer](https://spacejobs.now/jobs/peraton/physical-scientist-software-developer?utm_source=github&utm_medium=cleared-list) | MS | $86,000–$138,000/yr | Nov 10 |
 | **Lockheed Martin** | [Cyber Software Eng - E2](https://spacejobs.now/jobs/lockheed-martin/cyber-software-eng-e2?utm_source=github&utm_medium=cleared-list) | Louisville, CO | $91,200–$169,400/yr | Nov 10 |
 | **L3Harris** | [Lead, Software Engineer - Backend /Integration - TS/SCI](https://spacejobs.now/jobs/l3harris/lead-software-engineer-backend-integration-ts-sci?utm_source=github&utm_medium=cleared-list) | Patrick AFB, FL |  | Nov 10 |
 | **Logos Space** | [Manager, Control Plane Software](https://spacejobs.now/jobs/logos-space/manager-control-plane-software?utm_source=github&utm_medium=cleared-list) | Mountain View, CA and 1 more |  | Nov 9 |
-| **Lockheed Martin** | [Systems Engineer-IT Stf - Level 4 (TS/SCI)](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-it-stf-level-4-ts-sci?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $118,000–$219,100/yr | Nov 9 |
-| **Lockheed Martin** | [Systems Engineer-IT Sr - Level 3 (TS/SCI)](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-it-sr-level-3-ts-sci?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $95,900–$178,100/yr | Nov 9 |
 | **Stellar Solutions** | [Cyber Architect and Integration Lead (SDIN)](https://spacejobs.now/jobs/stellar-solutions/cyber-architect-and-integration-lead-sdin?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $135,000–$175,000/yr | Nov 9 |
 | **Stellar Solutions** | [Lead Ground Systems Engineer (ESS-SR)](https://spacejobs.now/jobs/stellar-solutions/lead-ground-systems-engineer-ess-sr?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $150,000–$175,000/yr | Nov 9 |
 | **SciTec** | [Infrastructure Architect](https://spacejobs.now/jobs/scitec/infrastructure-architect?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $157,000–$193,000/yr | Nov 9 |

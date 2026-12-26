@@ -5,7 +5,7 @@ description: "99 open launch and mission operations roles at US space companies 
 
 # Cleared launch and mission operations jobs in space
 
-**99 open at 31 companies, most at Northrop Grumman, L3Harris, Peraton, BAE Systems Space & Mission Systems, Omitron. Updated 25 Dec 2026.**
+**99 open at 31 companies, most at Northrop Grumman, L3Harris, Peraton, BAE Systems Space & Mission Systems, Omitron. Updated 26 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/launch-mission-ops?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 

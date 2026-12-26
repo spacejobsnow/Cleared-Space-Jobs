@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Virginia"
-description: "259 open space roles in Virginia (Northrop Grumman, Lockheed Martin, CACI, L3Harris, Iridium), that name a security clearance, updated daily."
+description: "258 open space roles in Virginia (Northrop Grumman, Lockheed Martin, CACI, L3Harris, Iridium), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Virginia
 
-**259 open at 32 companies, most at Northrop Grumman, Lockheed Martin, CACI, L3Harris, Iridium. Updated 25 Dec 2026.**
+**258 open at 32 companies, most at Northrop Grumman, Lockheed Martin, CACI, L3Harris, Iridium. Updated 26 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/virginia?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -71,7 +71,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [Staff Space Systems Engineer - Space Superiority](https://spacejobs.now/jobs/northrop-grumman/staff-space-systems-engineer-space-superiority?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $183,000–$275,000/yr | Dec 15 |
 | **Northrop Grumman** | [Systems Engineer/Principal Systems Engineer *](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-principal-systems-engineer?utm_source=github&utm_medium=cleared-list) | Dulles, VA and 1 more | $91,800–$141,500/yr | Dec 15 |
 | **Northrop Grumman** | [Contracts Administrator - Level 2 or 3](https://spacejobs.now/jobs/northrop-grumman/contracts-administrator-level-2-or-3?utm_source=github&utm_medium=cleared-list) | Chandler, AZ and 3 more | $67,500–$117,000/yr | Dec 15 |
-| **Lockheed Martin** | [Software Engineer Stf - Level 4](https://spacejobs.now/jobs/lockheed-martin/software-engineer-stf-level-4?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 1 more | $135,700–$251,900/yr | Dec 14 |
 | **Lockheed Martin** | [Dev Sec Engineering - Level 2](https://spacejobs.now/jobs/lockheed-martin/dev-sec-engineering-level-2?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 1 more | $91,200–$169,400/yr | Dec 14 |
 | **Anduril** | [Computer Vision Engineer, Space Special Programs](https://spacejobs.now/jobs/anduril/computer-vision-engineer-space-special-programs?utm_source=github&utm_medium=cleared-list) | Chantilly, Virginia | $191,000–$254,000/yr | Dec 14 |
 | **Northrop Grumman** | [Electrical Engineer Level 3/4 - Electrical Ground Support Equipment - Dulles](https://spacejobs.now/jobs/northrop-grumman/electrical-engineer-level-3-4-electrical-ground-support-equipment-dulles?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $114,000–$171,000/yr | Dec 14 |

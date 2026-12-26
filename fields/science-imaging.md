@@ -1,11 +1,11 @@
 ---
 title: "Cleared science, imaging and earth data jobs in space"
-description: "68 open science, imaging and earth data roles at US space companies (Lockheed Martin, L3Harris, Northrop Grumman, Johns Hopkins APL, SciTec), that name a security clearance, updated daily."
+description: "67 open science, imaging and earth data roles at US space companies (Lockheed Martin, L3Harris, Johns Hopkins APL, Northrop Grumman, SciTec), that name a security clearance, updated daily."
 ---
 
 # Cleared science, imaging and earth data jobs in space
 
-**68 open at 24 companies, most at Lockheed Martin, L3Harris, Northrop Grumman, Johns Hopkins APL, SciTec. Updated 25 Dec 2026.**
+**67 open at 24 companies, most at Lockheed Martin, L3Harris, Johns Hopkins APL, Northrop Grumman, SciTec. Updated 26 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/science-imaging?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -26,7 +26,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Satellite Mission Analysis - Data Scientist- E2](https://spacejobs.now/jobs/lockheed-martin/satellite-mission-analysis-data-scientist-e2?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $91,200–$169,400/yr | Dec 15 |
 | **Northrop Grumman** | [Principal Data Scientist/Sr. Principal Data Scientist](https://spacejobs.now/jobs/northrop-grumman/principal-data-scientist-sr-principal-data-scientist?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $129,500–$194,500/yr | Dec 15 |
 | **Northrop Grumman** | [Space Systems Principal/Sr Principal AI Engineer Software](https://spacejobs.now/jobs/northrop-grumman/space-systems-principal-sr-principal-ai-engineer-software?utm_source=github&utm_medium=cleared-list) | Linthicum Heights, MD | $136,000–$204,000/yr | Dec 15 |
-| **Lockheed Martin** | [Optical Engineer Senior](https://spacejobs.now/jobs/lockheed-martin/optical-engineer-senior?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $110,300–$204,900/yr | Dec 14 |
 | **Lockheed Martin** | [Electro-Optical Engineer Staff](https://spacejobs.now/jobs/lockheed-martin/electro-optical-engineer-staff?utm_source=github&utm_medium=cleared-list) | Louisville, CO and 1 more | $135,700–$280,000/yr | Dec 14 |
 | **Anduril** | [Computer Vision Engineer, Space Special Programs](https://spacejobs.now/jobs/anduril/computer-vision-engineer-space-special-programs?utm_source=github&utm_medium=cleared-list) | Chantilly, Virginia | $191,000–$254,000/yr | Dec 14 |
 | **L3Harris** | [Lead, Optical Engineering](https://spacejobs.now/jobs/l3harris/lead-optical-engineering?utm_source=github&utm_medium=cleared-list) | Fort Wayne, IN and 1 more |  | Dec 12 |
@@ -57,6 +56,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Virginia Space** | [Security Specialist CI](https://spacejobs.now/jobs/virginia-space/security-specialist-ci?utm_source=github&utm_medium=cleared-list) | Norfolk, VA and 1 more | $80,721–$105,322/yr | Oct 30 |
 | **Northrop Grumman** | [Systems Engineer - Radar Data Analyst – Level 3 or Level 4 (AHT)](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-radar-data-analyst-level-3-or-level-4-aht?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $103,600–$155,400/yr | Oct 30 |
 | **Lockheed Martin** | [Artificial Intelligence/Machine Learning (AI/ML) Research Scientist](https://spacejobs.now/jobs/lockheed-martin/artificial-intelligence-machine-learning-ai-ml-research-scientist?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 1 more | $83,700–$155,500/yr | Oct 29 |
+| **Lockheed Martin** | [Optical Engineer Senior](https://spacejobs.now/jobs/lockheed-martin/optical-engineer-senior?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $110,300–$204,900/yr | Oct 28 |
 | **Northrop Grumman** | [Sr. Principal Research Scientist - 4](https://spacejobs.now/jobs/northrop-grumman/sr-principal-research-scientist-4?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $122,800–$184,200/yr | Oct 28 |
 | **SciTec** | [Senior Staff / Senior Algorithm Engineer](https://spacejobs.now/jobs/scitec/senior-staff-senior-algorithm-engineer?utm_source=github&utm_medium=cleared-list) | Dayton, Ohio | $114,000–$174,000/yr | Oct 26 |
 | **Anduril** | [Systems Engineer - Machine Learning](https://spacejobs.now/jobs/anduril/systems-engineer-machine-learning?utm_source=github&utm_medium=cleared-list) | Colorado Springs, Colorado and 1 more |  | Oct 23 |
@@ -72,7 +72,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Data Scientist - E2](https://spacejobs.now/jobs/lockheed-martin/data-scientist-e2?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $91,200–$169,400/yr | Oct 6 |
 | **Northrop Grumman** | [Principal Engineer Optical](https://spacejobs.now/jobs/northrop-grumman/principal-engineer-optical?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $125,300–$187,900/yr | Oct 2 |
 | **SpaceX** | [Intelligence Analyst](https://spacejobs.now/jobs/spacex/intelligence-analyst?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more |  | Sep 29 |
-| **Lockheed Martin** | [A/AI Research Engineer Sr Mgr - L6](https://spacejobs.now/jobs/lockheed-martin/a-ai-research-engineer-sr-mgr-l6?utm_source=github&utm_medium=cleared-list) | Palo Alto, CA and 2 more | $228,100–$423,700/yr | Sep 23 |
 | **Lockheed Martin** | [Data Scientist Asc - E1](https://spacejobs.now/jobs/lockheed-martin/data-scientist-asc-e1?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $75,400–$140,000/yr | Sep 18 |
 | **Johns Hopkins APL** | [2027 PhD Graduate - Space Algorithms and Technologies](https://spacejobs.now/jobs/johns-hopkins-apl/2027-phd-graduate-space-algorithms-and-technologies?utm_source=github&utm_medium=cleared-list) | Laurel, MD | $105,000/yr | Sep 15 |
 | **Lockheed Martin** | [Staff Quantum Optical Research Scientist](https://spacejobs.now/jobs/lockheed-martin/staff-quantum-optical-research-scientist?utm_source=github&utm_medium=cleared-list) | Louisville, CO | $135,700–$251,900/yr | Sep 10 |
