@@ -1,11 +1,11 @@
 ---
 title: "Entry-level cleared space jobs"
-description: "83 open entry-level cleared roles at US space companies (Lockheed Martin, RTX, Rocket Lab, Northrop Grumman, SpaceX), updated daily."
+description: "83 open entry-level cleared roles at US space companies (Lockheed Martin, RTX, Rocket Lab, SpaceX, BAE Systems Space & Mission Systems), updated daily."
 ---
 
 # Entry-level cleared space jobs
 
-**83 open at 19 companies, most at Lockheed Martin, RTX, Rocket Lab, Northrop Grumman, SpaceX. Updated 27 Dec 2026.**
+**83 open at 19 companies, most at Lockheed Martin, RTX, Rocket Lab, SpaceX, BAE Systems Space & Mission Systems. Updated 27 Dec 2026.**
 
 Cleared roles whose posting takes people with no or little experience. The same list with pay and filters: [entry-level cleared space jobs on SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/entry-level?utm_source=github&utm_medium=cleared-list).
 

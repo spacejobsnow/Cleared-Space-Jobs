@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Massachusetts"
-description: "40 open space roles in Massachusetts (L3Harris, MIT Lincoln Laboratory, Shield AI, RTX, Lockheed Martin), that name a security clearance, updated daily."
+description: "40 open space roles in Massachusetts (L3Harris, MIT Lincoln Laboratory, RTX, Shield AI, Viasat), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Massachusetts
 
-**40 open at 8 companies, most at L3Harris, MIT Lincoln Laboratory, Shield AI, RTX, Lockheed Martin. Updated 27 Dec 2026.**
+**40 open at 8 companies, most at L3Harris, MIT Lincoln Laboratory, RTX, Shield AI, Viasat. Updated 27 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/massachusetts?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
