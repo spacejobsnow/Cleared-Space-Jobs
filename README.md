@@ -4,7 +4,7 @@ Open US space and aerospace jobs whose posting names a security clearance (Secre
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance?utm_source=github&utm_medium=cleared-list), a free job board for the space industry. A clearance requires US citizenship; each role's page shows what its posting states about the level and when it is needed.
 
-**2,690 open in the United States at 92 companies, most at Lockheed Martin, Northrop Grumman, L3Harris, SpaceX, BAE Systems Space & Mission Systems. Updated 26 Dec 2026.**
+**2,800 open in the United States at 99 companies, most at Lockheed Martin, Northrop Grumman, L3Harris, SpaceX, BAE Systems Space & Mission Systems. Updated 27 Dec 2026.**
 
 A role is added when the company posts it and taken off when the company takes it down. Pay is shown only where the posting states it. Each role opens its page on SpaceJobs.Now with the full posting and how to apply.
 
@@ -18,45 +18,48 @@ A role is added when the company posts it and taken off when the company takes i
 
 ## By field
 
-- [Software and IT](fields/ground-software.md) (458)
-- [Flight software and GNC](fields/gnc-flight-software.md) (166)
-- [Mechanical, structures and thermal](fields/mechanical-structures.md) (196)
-- [Avionics and electrical](fields/avionics-electrical.md) (178)
-- [RF, communications and payloads](fields/rf-communications.md) (113)
-- [Propulsion](fields/propulsion.md) (42)
-- [Systems, integration and test](fields/systems-test.md) (569)
-- [Launch and mission operations](fields/launch-mission-ops.md) (99)
+- [Software and IT](fields/ground-software.md) (475)
+- [Flight software and GNC](fields/gnc-flight-software.md) (169)
+- [Mechanical, structures and thermal](fields/mechanical-structures.md) (202)
+- [Avionics and electrical](fields/avionics-electrical.md) (190)
+- [RF, communications and payloads](fields/rf-communications.md) (118)
+- [Propulsion](fields/propulsion.md) (43)
+- [Systems, integration and test](fields/systems-test.md) (594)
+- [Launch and mission operations](fields/launch-mission-ops.md) (101)
 - [Manufacturing](fields/manufacturing.md) (143)
-- [Quality and mission assurance](fields/quality-safety.md) (92)
-- [Science, imaging and Earth data](fields/science-imaging.md) (67)
-- [Business and programs](fields/business-programs.md) (445)
-- [Supply chain and facilities](fields/supply-chain-facilities.md) (108)
+- [Quality and mission assurance](fields/quality-safety.md) (96)
+- [Science, imaging and Earth data](fields/science-imaging.md) (72)
+- [Business and programs](fields/business-programs.md) (473)
+- [Supply chain and facilities](fields/supply-chain-facilities.md) (112)
 
 ## By clearance level
 
-- [entry-level cleared](levels/entry-level.md) (63)
-- [Secret clearance](levels/secret.md) (856)
-- [Top Secret clearance](levels/top-secret.md) (926)
-- [TS/SCI clearance](levels/ts-sci.md) (908)
-- [apply-without-a-clearance](levels/apply-without-a-clearance.md) (575)
-- [polygraph](levels/polygraph.md) (229)
+- [entry-level cleared](levels/entry-level.md) (83)
+- [Secret clearance](levels/secret.md) (900)
+- [Top Secret clearance](levels/top-secret.md) (946)
+- [TS/SCI clearance](levels/ts-sci.md) (954)
+- [apply-without-a-clearance](levels/apply-without-a-clearance.md) (599)
+- [polygraph](levels/polygraph.md) (245)
 
 ## By state
 
-[California](states/california.md) (1023), [Colorado](states/colorado.md) (821), [Virginia](states/virginia.md) (258), [Florida](states/florida.md) (156), [Pennsylvania](states/pennsylvania.md) (149), [Alabama](states/alabama.md) (147), [Arizona](states/arizona.md) (114), [Washington, DC](states/district-of-columbia.md) (111), [Maryland](states/maryland.md) (103), [Utah](states/utah.md) (73), [Washington](states/washington.md) (47), [Massachusetts](states/massachusetts.md) (38), [New Mexico](states/new-mexico.md) (32), [Texas](states/texas.md) (31), [Georgia](states/georgia.md) (24), [New York](states/new-york.md) (22), [Ohio](states/ohio.md) (16), [Mississippi](states/mississippi.md) (10)
+[California](states/california.md) (1052), [Colorado](states/colorado.md) (853), [Virginia](states/virginia.md) (270), [Florida](states/florida.md) (164), [Pennsylvania](states/pennsylvania.md) (154), [Alabama](states/alabama.md) (152), [Arizona](states/arizona.md) (120), [Washington, DC](states/district-of-columbia.md) (113), [Maryland](states/maryland.md) (103), [Utah](states/utah.md) (73), [Washington](states/washington.md) (48), [Massachusetts](states/massachusetts.md) (40), [New Mexico](states/new-mexico.md) (39), [Texas](states/texas.md) (32), [Georgia](states/georgia.md) (26), [New York](states/new-york.md) (22), [Ohio](states/ohio.md) (18), [Mississippi](states/mississippi.md) (9)
 
-## Entry-level cleared roles (63)
+## Entry-level cleared roles (83)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
 | **MIT Lincoln Laboratory** | [Electronics for Contested Space IT Co-Op (Spring 2027) - Group 09-94](https://spacejobs.now/jobs/mit-lincoln-laboratory/electronics-for-contested-space-it-co-op-spring-2027-group-09-94?utm_source=github&utm_medium=cleared-list) | Lexington, MA | $25–$32/hr | Dec 23 |
 | **Lockheed Martin** | [Systems Engineer Intern](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-intern?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA | $25.18–$35.19/hr | Dec 23 |
 | **Lockheed Martin** | [FPGA Design or Verification Intern - Graduate Student](https://spacejobs.now/jobs/lockheed-martin/fpga-design-or-verification-intern-graduate-student?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 1 more | $33.51–$44.19/hr | Dec 23 |
+| **Northrop Grumman** | [2027 Systems Engineering Intern – Charlottesville VA](https://spacejobs.now/jobs/northrop-grumman/2027-systems-engineering-intern-charlottesville-va?utm_source=github&utm_medium=cleared-list) | Charlottesville, VA | $18.50–$41.50/hr | Dec 23 |
 | **Lockheed Martin** | [Mechanical Engineer - Intern](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-intern?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $20.14–$28.15/hr | Dec 22 |
 | **Lockheed Martin** | [College Student - Technical - Summer Intern](https://spacejobs.now/jobs/lockheed-martin/college-student-technical-summer-intern?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $20.14–$28.15/hr | Dec 18 |
+| **Lockheed Martin** | [Systems Safety Engineer Intern](https://spacejobs.now/jobs/lockheed-martin/systems-safety-engineer-intern?utm_source=github&utm_medium=cleared-list) | Grand Prairie, TX | $20.14–$28.15/hr | Dec 17 |
 | **Millennium Space Systems** | [Astrodynamics Engineer (Entry-Level)](https://spacejobs.now/jobs/millennium-space-systems/astrodynamics-engineer-entry-level?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $80,750–$118,750/yr | Dec 17 |
 | **Lockheed Martin** | [Mechanical Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-asc-early-career?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $65,500–$121,700/yr | Dec 16 |
 | **Lockheed Martin** | [Component Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/component-engineer-asc-early-career?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $65,500–$121,700/yr | Dec 16 |
+| **Lockheed Martin** | [Reliability Engineer Intern - N5](https://spacejobs.now/jobs/lockheed-martin/reliability-engineer-intern-n5?utm_source=github&utm_medium=cleared-list) | Orlando, FL | $23.19–$39.20/hr | Dec 16 |
 | **United Launch Alliance** | [Systems Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/systems-engineer-1?utm_source=github&utm_medium=cleared-list) | Centennial, CO | $67,895–$113,159/yr | Dec 16 |
 | **Northrop Grumman** | [Systems Engineer - Level 1 or 2](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-level-1-or-2?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $78,500–$118,000/yr | Dec 16 |
 | **Lockheed Martin** | [Financial Management Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/financial-management-asc-early-career?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 1 more | $55,700–$114,900/yr | Dec 15 |
@@ -64,38 +67,54 @@ A role is added when the company posts it and taken off when the company takes i
 | **Lockheed Martin** | [Integrated Program Planner Associate - Early Career](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-associate-early-career?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $49,500–$91,900/yr | Dec 15 |
 | **Lockheed Martin** | [Electrical Engineer Associate - Early Career](https://spacejobs.now/jobs/lockheed-martin/electrical-engineer-associate-early-career?utm_source=github&utm_medium=cleared-list) | Kings Bay Base, GA | $58,200–$108,200/yr | Dec 15 |
 | **BAE Systems Space & Mission Systems** | [Estimating & Pricing Analyst I](https://spacejobs.now/jobs/bae-systems-space/estimating-pricing-analyst-i?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $56,401–$95,881/yr | Dec 15 |
+| **Lockheed Martin** | [Multifunctional IS Analyst - Intern](https://spacejobs.now/jobs/lockheed-martin/multifunctional-is-analyst-intern?utm_source=github&utm_medium=cleared-list) | Eielson AFB, AK | $20.14–$28.15/hr | Dec 14 |
+| **RTX** | [Chemical Analysis Intern (Summer 2027) (On-Site)](https://spacejobs.now/jobs/rtx/chemical-analysis-intern-summer-2027-on-site?utm_source=github&utm_medium=cleared-list) | Tucson, AZ | $37,000–$82,000/yr | Dec 14 |
 | **Lockheed Martin** | [Systems Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/systems-engineering-intern?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 1 more | $20.14–$35.19/hr | Dec 13 |
 | **SpaceX** | [New Graduate Software Engineer (Starshield)](https://spacejobs.now/jobs/spacex/new-graduate-software-engineer-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $125,000–$160,000/yr | Dec 11 |
 | **York Space Systems** | [AI&T Technician I](https://spacejobs.now/jobs/york-space-systems/ai-t-technician-i?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO | $27–$29/hr | Dec 11 |
 | **Lockheed Martin** | [Project Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/project-engineering-intern?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $22.66–$31.67/hr | Dec 10 |
 | **Lockheed Martin** | [Project Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/project-engineer-asc-early-career?utm_source=github&utm_medium=cleared-list) | Englewood, CO and 1 more | $65,500–$121,700/yr | Dec 10 |
 | **SpaceWorks Enterprises** | [Aerospace Engineering Intern - Summer 2027](https://spacejobs.now/jobs/spaceworks/aerospace-engineering-intern-summer-2027?utm_source=github&utm_medium=cleared-list) | Atlanta, GA |  | Dec 10 |
+| **RTX** | [Electrical Components Engineer Intern (Summer 2027) (Onsite)](https://spacejobs.now/jobs/rtx/electrical-components-engineer-intern-summer-2027-onsite?utm_source=github&utm_medium=cleared-list) | Tucson, AZ | $37,000–$82,000/yr | Dec 10 |
 | **Omitron** | [SOLACE - Junior Software Test Engineer](https://spacejobs.now/jobs/omitron/solace-junior-software-test-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $90,000–$120,000/yr | Dec 10 |
 | **Karman Space & Defense** | [Material and Process Engineer I](https://spacejobs.now/jobs/karman-space-defense/material-and-process-engineer-i?utm_source=github&utm_medium=cleared-list) | Seattle, Washington | $93,000–$110,000/yr | Dec 9 |
 | **CACI** | [Junior Systems Engineer](https://spacejobs.now/jobs/caci/junior-systems-engineer?utm_source=github&utm_medium=cleared-list) | Sarasota, FL | $55,100–$134,400/yr | Dec 9 |
-| **Peraton** | [Jr./Entry-Level Integration & Test Systems Engineer - Space Programs](https://spacejobs.now/jobs/peraton/jr-entry-level-integration-test-systems-engineer-space-programs?utm_source=github&utm_medium=cleared-list) | Wallops Island, VA | $51,000–$82,000/yr | Dec 9 |
+| **Lockheed Martin** | [Cyber Security Intern](https://spacejobs.now/jobs/lockheed-martin/cyber-security-intern?utm_source=github&utm_medium=cleared-list) | Cherry Hill Township, NJ | $22.66–$31.67/hr | Dec 9 |
+| **RTX** | [Advanced Integrated Surface Sensors - Product Management Intern (Summer 2027)](https://spacejobs.now/jobs/rtx/advanced-integrated-surface-sensors-product-management-intern-summer-2027?utm_source=github&utm_medium=cleared-list) | Tewksbury, MA | $37,000–$82,000/yr | Dec 9 |
+| **RTX** | [Advanced Technology AISS Engineering Intern (Summer 2027) (Onsite)](https://spacejobs.now/jobs/rtx/advanced-technology-aiss-engineering-intern-summer-2027-onsite?utm_source=github&utm_medium=cleared-list) | Tewksbury, MA | $37,000–$82,000/yr | Dec 9 |
 | **Viasat** | [Systems Integration Engineer - Antenna Systems, Early Career](https://spacejobs.now/jobs/viasat/systems-integration-engineer-antenna-systems-early-career?utm_source=github&utm_medium=cleared-list) | Duluth, GA | $77,000–$122,000/yr | Dec 8 |
 | **Rocket Lab** | [Flight Software Engineer I](https://spacejobs.now/jobs/rocket-lab/flight-software-engineer-i?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $81,000–$112,000/yr | Dec 8 |
 | **Lockheed Martin** | [Early Career Model Based Test Engineer](https://spacejobs.now/jobs/lockheed-martin/early-career-model-based-test-engineer?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $79,300–$147,300/yr | Dec 3 |
 | **Lockheed Martin** | [Integrated Program Planner Associate - Entry Level](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-associate-entry-level?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $55,700–$103,400/yr | Dec 3 |
 | **L3Harris** | [Associate, Integration / Test Engineer 1](https://spacejobs.now/jobs/l3harris/associate-integration-test-engineer-1?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $59,000–$110,000/yr | Dec 2 |
 | **Northrop Grumman** | [Vehicle Engineer Level 1/2 - Spacecraft Operations - Colorado Springs](https://spacejobs.now/jobs/northrop-grumman/vehicle-engineer-level-1-2-spacecraft-operations-colorado-springs?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $71,500–$107,000/yr | Dec 1 |
+| **RTX** | [Spectrum Dominance Intern (Summer 2027)](https://spacejobs.now/jobs/rtx/spectrum-dominance-intern-summer-2027?utm_source=github&utm_medium=cleared-list) | Arlington, VA | $42,000–$88,000/yr | Nov 30 |
 | **Millennium Space Systems** | [Spacecraft Thermal Engineer (Early Career)](https://spacejobs.now/jobs/millennium-space-systems/spacecraft-thermal-engineer-early-career?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $63,000–$113,000/yr | Nov 30 |
 | **Rocket Lab** | [Radar Phased Array Engineer I](https://spacejobs.now/jobs/rocket-lab/radar-phased-array-engineer-i?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $88,000–$121,000/yr | Nov 27 |
-| **Lockheed Martin** | [Software Engineer - Early Career](https://spacejobs.now/jobs/lockheed-martin/software-engineer-early-career?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 2 more | $67,000–$140,000/yr | Nov 27 |
 | **Omitron** | [Junior Software Engineer (C++/Python)](https://spacejobs.now/jobs/omitron/junior-software-engineer-c-python?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM |  | Nov 25 |
 | **Rocket Lab** | [Spacecraft GNC Engineer I](https://spacejobs.now/jobs/rocket-lab/spacecraft-gnc-engineer-i?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $81,000–$112,000/yr | Nov 24 |
+| **RTX** | [Electrical Engineering Electromagnetic Environmental Effects Intern (Summer 2027)](https://spacejobs.now/jobs/rtx/electrical-engineering-electromagnetic-environmental-effects-intern-summer-2027?utm_source=github&utm_medium=cleared-list) | Tucson, AZ | $37,000–$82,000/yr | Nov 23 |
 | **Rocket Lab** | [RF Radar Design Engineer I](https://spacejobs.now/jobs/rocket-lab/rf-radar-design-engineer-i?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $88,000–$132,000/yr | Nov 20 |
 | **Lockheed Martin** | [Systems Integration/Test Engineer Associate - Entry Level](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-associate-entry-level?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $65,500–$121,700/yr | Nov 19 |
+| **RTX** | [Systems Engineering Intern (Summer 2027) - Onsite](https://spacejobs.now/jobs/rtx/systems-engineering-intern-summer-2027-onsite?utm_source=github&utm_medium=cleared-list) | Cedar Rapids, IA | $37,000–$82,000/yr | Nov 18 |
+| **RTX** | [Systems Engineering Co-op - Open Systems Solutions - Summer/Fall 2027 - Onsite](https://spacejobs.now/jobs/rtx/systems-engineering-co-op-open-systems-solutions-summer-fall-2027-onsite?utm_source=github&utm_medium=cleared-list) | Cedar Rapids, IA | $37,000–$82,000/yr | Nov 17 |
+| **RTX** | [Systems Engineering Intern - Open Systems Solutions - Summer 2027 - Onsite](https://spacejobs.now/jobs/rtx/systems-engineering-intern-open-systems-solutions-summer-2027-onsite?utm_source=github&utm_medium=cleared-list) | Cedar Rapids, IA | $37,000–$82,000/yr | Nov 17 |
 | **Lockheed Martin** | [Production Planner/Scheduler - Level 1](https://spacejobs.now/jobs/lockheed-martin/production-planner-scheduler-level-1?utm_source=github&utm_medium=cleared-list) | MS and 1 more | $49,500–$91,900/yr | Nov 14 |
+| **Northrop Grumman** | [2027 Systems Engineering Intern - Graduate Level - Plymouth MN](https://spacejobs.now/jobs/northrop-grumman/2027-systems-engineering-intern-graduate-level-plymouth-mn?utm_source=github&utm_medium=cleared-list) | Plymouth, MN | $35.50–$44.75/hr | Nov 12 |
 | **BAE Systems Space & Mission Systems** | [Engineer I – Embedded Software](https://spacejobs.now/jobs/bae-systems-space/engineer-i-embedded-software?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $64,926–$110,374/yr | Nov 11 |
 | **Omitron** | [Junior Orbital Analyst](https://spacejobs.now/jobs/omitron/junior-orbital-analyst?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $90,000–$130,000/yr | Nov 9 |
+| **Lockheed Martin** | [Software Engineer - Early Career](https://spacejobs.now/jobs/lockheed-martin/software-engineer-early-career?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 3 more | $67,000–$155,500/yr | Nov 7 |
 | **BAE Systems Space & Mission Systems** | [Space Operations Specialist I – Space Systems Ops & Sustainment](https://spacejobs.now/jobs/bae-systems-space/space-operations-specialist-i-space-systems-ops-sustainment?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM | $53,122–$90,306/yr | Nov 6 |
+| **RTX** | [Systems Engineering Spring 2027 Co-op, Richardson, TX (Onsite)](https://spacejobs.now/jobs/rtx/systems-engineering-spring-2027-co-op-richardson-tx-onsite?utm_source=github&utm_medium=cleared-list) | Richardson, TX |  | Nov 5 |
+| **RTX** | [Part Time Systems Engineer Co-Op (Remote)](https://spacejobs.now/jobs/rtx/part-time-systems-engineer-co-op-remote?utm_source=github&utm_medium=cleared-list) | Aurora, CO and 1 more | $37,000–$82,000/yr | Nov 2 |
 | **BAE Systems Space & Mission Systems** | [Systems Engineer I – Core Systems Engineering - $5,000 Sign On Bonus](https://spacejobs.now/jobs/bae-systems-space/systems-engineer-i-core-systems-engineering-5-000-sign-on-bonus?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $64,926–$110,374/yr | Oct 30 |
 | **United Launch Alliance** | [Contamination Control Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/contamination-control-engineer-1?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL and 1 more |  | Oct 30 |
+| **RTX** | [Systems Engineer Intern (Summer 2027) - Tac Comm - Onsite](https://spacejobs.now/jobs/rtx/systems-engineer-intern-summer-2027-tac-comm-onsite?utm_source=github&utm_medium=cleared-list) | Cedar Rapids, IA | $37,000–$82,000/yr | Oct 30 |
 | **Rocket Lab** | [RF Phased Array Engineer I](https://spacejobs.now/jobs/rocket-lab/rf-phased-array-engineer-i?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $88,000–$132,000/yr | Oct 28 |
 | **Rocket Lab** | [Radar Systems Engineer I](https://spacejobs.now/jobs/rocket-lab/radar-systems-engineer-i?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $88,000–$132,000/yr | Oct 28 |
 | **Viasat** | [Embedded Software Engineer, Early Career](https://spacejobs.now/jobs/viasat/embedded-software-engineer-early-career?utm_source=github&utm_medium=cleared-list) | Marlborough, MA | $95,000–$150,000/yr | Oct 27 |
+| **RTX** | [Systems Engineer Intern](https://spacejobs.now/jobs/rtx/systems-engineer-intern?utm_source=github&utm_medium=cleared-list) | St. Petersburg, FL | $37,000–$82,000/yr | Oct 27 |
+| **RTX** | [Systems Engineering Co-op](https://spacejobs.now/jobs/rtx/systems-engineering-co-op?utm_source=github&utm_medium=cleared-list) | St. Petersburg, FL | $37,000–$82,000/yr | Oct 27 |
 | **Inversion Space** | [Hardware Test and Automation Engineer I](https://spacejobs.now/jobs/inversion-space/hardware-test-and-automation-engineer-i?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $77,000–$116,000/yr | Oct 22 |
 | **True Anomaly** | [Mission Security Administrator II](https://spacejobs.now/jobs/true-anomaly/mission-security-administrator-ii?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $85,000–$120,000/yr | Oct 20 |
 | **Omitron** | [Orbital Analyst Engineering Internship](https://spacejobs.now/jobs/omitron/orbital-analyst-engineering-internship?utm_source=github&utm_medium=cleared-list) | Remote (United States) | $28/hr | Oct 9 |
@@ -104,6 +123,7 @@ A role is added when the company posts it and taken off when the company takes i
 | **Lockheed Martin** | [System Integration & Test Engineer 1](https://spacejobs.now/jobs/lockheed-martin/system-integration-test-engineer-1?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $65,500–$121,700/yr | Oct 1 |
 | **L3Harris** | [Specialist, Integration and Test Engineer 1](https://spacejobs.now/jobs/l3harris/specialist-integration-and-test-engineer-1?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Oct 1 |
 | **Rocket Lab** | [Flight Analysis Engineer I/II](https://spacejobs.now/jobs/rocket-lab/flight-analysis-engineer-i-ii?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $100,000–$125,000/yr | Sep 30 |
+| **RTX** | [2027 Network Engineering Intern](https://spacejobs.now/jobs/rtx/2027-network-engineering-intern?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $37,000–$82,000/yr | Sep 25 |
 | **SpaceX** | [New Graduate Engineer, Security Software (Starshield)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-security-software-starshield?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more | $130,000–$160,000/yr | Sep 11 |
 | **SpaceX** | [New Graduate Engineer, Mechanical Design (Starshield)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-mechanical-design-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $100,000–$130,000/yr | Sep 10 |
 | **York Space Systems** | [Flight Software Engineering Intern](https://spacejobs.now/jobs/york-space-systems/flight-software-engineering-intern?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO | $22–$26/hr | Sep 2 |
@@ -113,10 +133,13 @@ A role is added when the company posts it and taken off when the company takes i
 | **Rocket Lab** | [Mechanical Engineer I](https://spacejobs.now/jobs/rocket-lab/mechanical-engineer-i?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $82,400–$123,600/yr | Aug 10 |
 | **SciTec** | [DoD Skillbridge Internship for Transitioning Military Service Members](https://spacejobs.now/jobs/scitec/dod-skillbridge-internship-for-transitioning-military-service-members?utm_source=github&utm_medium=cleared-list) | Princeton, California |  | Jan 8 |
 
-## Cleared roles you can apply to without a clearance (553)
+## Cleared roles you can apply to without a clearance (570)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Booz Allen Hamilton** | [Platform and Data Engineer](https://spacejobs.now/jobs/booz-allen/platform-and-data-engineer?utm_source=github&utm_medium=cleared-list) | Honolulu, HI | $61,900–$141,000/yr | Dec 27 |
+| **Booz Allen Hamilton** | [Integrated Master Scheduler](https://spacejobs.now/jobs/booz-allen/integrated-master-scheduler?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $77,600–$176,000/yr | Dec 27 |
+| **Booz Allen Hamilton** | [Spaceport Operations and Integration Expert](https://spacejobs.now/jobs/booz-allen/spaceport-operations-and-integration-expert?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $112,900–$257,000/yr | Dec 27 |
 | **Lockheed Martin** | [Senior Battery Engineer III](https://spacejobs.now/jobs/lockheed-martin/senior-battery-engineer-iii?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $95,900–$178,100/yr | Dec 23 |
 | **Lockheed Martin** | [Project Engineer Staff](https://spacejobs.now/jobs/lockheed-martin/project-engineer-staff?utm_source=github&utm_medium=cleared-list) | Englewood, CO and 1 more | $104,900–$219,100/yr | Dec 23 |
 | **MIT Lincoln Laboratory** | [Technical Staff - Thermal-Fluids and Space Thermal Engineer](https://spacejobs.now/jobs/mit-lincoln-laboratory/technical-staff-thermal-fluids-and-space-thermal-engineer?utm_source=github&utm_medium=cleared-list) | Lexington, MA | $140,000–$187,000/yr | Dec 23 |
@@ -152,10 +175,10 @@ A role is added when the company posts it and taken off when the company takes i
 | **Lockheed Martin** | [Software Quality Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/software-quality-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $85,300–$158,300/yr | Dec 21 |
 | **Lockheed Martin** | [Technician Spec](https://spacejobs.now/jobs/lockheed-martin/technician-spec?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $56,600–$105,000/yr | Dec 21 |
 | **Space Dynamics Laboratory** | [Sentinel Lead Engineer](https://spacejobs.now/jobs/space-dynamics-laboratory/sentinel-lead-engineer?utm_source=github&utm_medium=cleared-list) | Ogden, UT | $151,000–$240,000/yr | Dec 21 |
-| **Northrop Grumman** | [Software Integration & Test Engineer - Level 3/4](https://spacejobs.now/jobs/northrop-grumman/software-integration-test-engineer-level-3-4?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $118,000–$176,500/yr | Dec 21 |
-| **Northrop Grumman** | [Software Integration & Test Engineer - Level 5](https://spacejobs.now/jobs/northrop-grumman/software-integration-test-engineer-level-5?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $183,500–$275,000/yr | Dec 21 |
 | **Northrop Grumman** | [Software Engineer - Level 3/4](https://spacejobs.now/jobs/northrop-grumman/software-engineer-level-3-4?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA and 2 more | $114,000–$176,500/yr | Dec 21 |
 | **Northrop Grumman** | [Software Engineer - Level 5](https://spacejobs.now/jobs/northrop-grumman/software-engineer-level-5?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $183,500–$275,000/yr | Dec 21 |
+| **Northrop Grumman** | [Software Integration & Test Engineer - Level 3/4](https://spacejobs.now/jobs/northrop-grumman/software-integration-test-engineer-level-3-4?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $118,000–$176,500/yr | Dec 21 |
+| **Northrop Grumman** | [Software Integration & Test Engineer - Level 5](https://spacejobs.now/jobs/northrop-grumman/software-integration-test-engineer-level-5?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $183,500–$275,000/yr | Dec 21 |
 | **Northrop Grumman** | [Program Planning and Scheduling Analyst - Level 3](https://spacejobs.now/jobs/northrop-grumman/program-planning-and-scheduling-analyst-level-3?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $89,400–$134,200/yr | Dec 21 |
 | **L3Harris** | [Specialist, Software Engineering - C2 NDPP](https://spacejobs.now/jobs/l3harris/specialist-software-engineering-c2-ndpp?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $84,500–$157,500/yr | Dec 21 |
 | **L3Harris** | [Lead, Manufacturing Engineering](https://spacejobs.now/jobs/l3harris/lead-manufacturing-engineering?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 19 |
@@ -214,14 +237,39 @@ A role is added when the company posts it and taken off when the company takes i
 | **L3Harris** | [Engineering Technician C (Palm Bay, FL - Secret Clearance)](https://spacejobs.now/jobs/l3harris/engineering-technician-c-palm-bay-fl-secret-clearance?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 15 |
 | **L3Harris** | [Lead, Software Engineering](https://spacejobs.now/jobs/l3harris/lead-software-engineering?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL and 2 more |  | Dec 15 |
 | **L3Harris** | [Specialist, Integration and Test Engineer (2nd Shift - Palm Bay, FL - Secret Clearance)](https://spacejobs.now/jobs/l3harris/specialist-integration-and-test-engineer-2nd-shift-palm-bay-fl-secret-clearance?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 15 |
-| **L3Harris** | [Specialist, Integration and Test Engineer (2nd Shift - Palm Bay, FL - Top Secret Clearance)](https://spacejobs.now/jobs/l3harris/specialist-integration-and-test-engineer-2nd-shift-palm-bay-fl-top-secret-clearance?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 15 |
-| **L3Harris** | [Specialist, Integration and Test Engineer (Palm Bay, FL - Secret Clearance)](https://spacejobs.now/jobs/l3harris/specialist-integration-and-test-engineer-palm-bay-fl-secret-clearance?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 15 |
-| **L3Harris** | [Specialist, Integration and Test Engineer (Palm Bay, FL - Top Secret Clearance)](https://spacejobs.now/jobs/l3harris/specialist-integration-and-test-engineer-palm-bay-fl-top-secret-clearance?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 15 |
 
-## Newest cleared roles (latest 200 of 2627)
+## Newest cleared roles (latest 200 of 2717)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Firefly Aerospace** | [Chief Engineer, Spacecraft](https://spacejobs.now/jobs/firefly-aerospace/chief-engineer-spacecraft?utm_source=github&utm_medium=cleared-list) | Cedar Park, TX |  | Dec 27 |
+| **Parsons** | [Space-Enabled Terrestrial Kill Chain Systems Engineer](https://spacejobs.now/jobs/parsons/space-enabled-terrestrial-kill-chain-systems-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $134,100–$241,400/yr | Dec 27 |
+| **Parsons** | [Systems Engineer](https://spacejobs.now/jobs/parsons/systems-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $112,200–$196,400/yr | Dec 27 |
+| **Parsons** | [Network Engineer](https://spacejobs.now/jobs/parsons/network-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $103,500–$181,100/yr | Dec 27 |
+| **Parsons** | [Senior Systems Administrator/Technical Lead](https://spacejobs.now/jobs/parsons/senior-systems-administrator-technical-lead?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $125,100–$225,200/yr | Dec 27 |
+| **Parsons** | [Service Desk Technician](https://spacejobs.now/jobs/parsons/service-desk-technician?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $88,400–$154,700/yr | Dec 27 |
+| **Parsons** | [Software Engineer](https://spacejobs.now/jobs/parsons/software-engineer?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM | $74,800–$130,900/yr | Dec 27 |
+| **Parsons** | [Sr. Director, Space and Missile Defense Solutions Business Development & Capture](https://spacejobs.now/jobs/parsons/sr-director-space-and-missile-defense-solutions-business-development-capture?utm_source=github&utm_medium=cleared-list) | Denver, CO | $176,900–$332,400/yr | Dec 27 |
+| **Parsons** | [Aerospace Spacecraft Operations Controller](https://spacejobs.now/jobs/parsons/aerospace-spacecraft-operations-controller?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM | $88,400–$154,700/yr | Dec 27 |
+| **Parsons** | [Launch Operations Engineer](https://spacejobs.now/jobs/parsons/launch-operations-engineer?utm_source=github&utm_medium=cleared-list) | Torrance, CA | $88,400–$154,700/yr | Dec 27 |
+| **Parsons** | [System Administrator](https://spacejobs.now/jobs/parsons/system-administrator?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $103,500–$181,100/yr | Dec 27 |
+| **Booz Allen Hamilton** | [Systems Engineer](https://spacejobs.now/jobs/booz-allen/systems-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $86,800–$198,000/yr | Dec 27 |
+| **Booz Allen Hamilton** | [DevSecOps Engineer](https://spacejobs.now/jobs/booz-allen/devsecops-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $99,000–$225,000/yr | Dec 27 |
+| **Booz Allen Hamilton** | [GPS Information Assurance Lead](https://spacejobs.now/jobs/booz-allen/gps-information-assurance-lead?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $99,000–$225,000/yr | Dec 27 |
+| **Booz Allen Hamilton** | [Platform and Data Engineer](https://spacejobs.now/jobs/booz-allen/platform-and-data-engineer?utm_source=github&utm_medium=cleared-list) | Honolulu, HI | $61,900–$141,000/yr | Dec 27 |
+| **Booz Allen Hamilton** | [Satellite Communications Network Engineer](https://spacejobs.now/jobs/booz-allen/satellite-communications-network-engineer?utm_source=github&utm_medium=cleared-list) | Honolulu, HI | $77,600–$176,000/yr | Dec 27 |
+| **Booz Allen Hamilton** | [Current Operatioins Planner](https://spacejobs.now/jobs/booz-allen/current-operatioins-planner?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $62,000–$141,000/yr | Dec 27 |
+| **Booz Allen Hamilton** | [Integrated Master Scheduler](https://spacejobs.now/jobs/booz-allen/integrated-master-scheduler?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $77,600–$176,000/yr | Dec 27 |
+| **Booz Allen Hamilton** | [Space Domain Awareness Subject Matter Expert](https://spacejobs.now/jobs/booz-allen/space-domain-awareness-subject-matter-expert?utm_source=github&utm_medium=cleared-list) | Arlington, VA | $86,800–$198,000/yr | Dec 27 |
+| **Booz Allen Hamilton** | [Future Operations Planner](https://spacejobs.now/jobs/booz-allen/future-operations-planner?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $86,800–$198,000/yr | Dec 27 |
+| **Booz Allen Hamilton** | [Space Orbital Operator](https://spacejobs.now/jobs/booz-allen/space-orbital-operator?utm_source=github&utm_medium=cleared-list) | Alexandria, VA | $77,600–$176,000/yr | Dec 27 |
+| **Booz Allen Hamilton** | [Cyber Warfare Engineer](https://spacejobs.now/jobs/booz-allen/cyber-warfare-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $86,800–$198,000/yr | Dec 27 |
+| **Booz Allen Hamilton** | [Quality Management Analyst](https://spacejobs.now/jobs/booz-allen/quality-management-analyst?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $55,200–$126,000/yr | Dec 27 |
+| **Booz Allen Hamilton** | [Space and Counter-Space Intelligence Analyst, Senior](https://spacejobs.now/jobs/booz-allen/space-and-counter-space-intelligence-analyst-senior?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $77,500–$176,000/yr | Dec 27 |
+| **Booz Allen Hamilton** | [Space Counter-Space Intelligence Analyst, Senior](https://spacejobs.now/jobs/booz-allen/space-counter-space-intelligence-analyst-senior?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $77,500–$176,000/yr | Dec 27 |
+| **Booz Allen Hamilton** | [Wargaming, Exercise, and Readiness Specialist](https://spacejobs.now/jobs/booz-allen/wargaming-exercise-and-readiness-specialist?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $86,800–$198,000/yr | Dec 27 |
+| **Booz Allen Hamilton** | [Software Engineer](https://spacejobs.now/jobs/booz-allen/software-engineer?utm_source=github&utm_medium=cleared-list) | Chantilly, VA and 1 more | $69,400–$158,000/yr | Dec 27 |
+| **Booz Allen Hamilton** | [Spaceport Operations and Integration Expert](https://spacejobs.now/jobs/booz-allen/spaceport-operations-and-integration-expert?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $112,900–$257,000/yr | Dec 27 |
 | **K2 Space** | [Lead, Payload Manufacturing Engineering](https://spacejobs.now/jobs/k2-space/lead-payload-manufacturing-engineering?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $160,000–$200,000/yr | Dec 24 |
 | **Kepler Communications** | [Director of Sales – US Government](https://spacejobs.now/jobs/kepler/director-of-sales-us-government?utm_source=github&utm_medium=cleared-list) | United States and 1 more |  | Dec 24 |
 | **Millennium Space Systems** | [Survivability Engineer](https://spacejobs.now/jobs/millennium-space-systems/survivability-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA |  | Dec 24 |
@@ -275,10 +323,12 @@ A role is added when the company posts it and taken off when the company takes i
 | **L3Harris** | [Lead, Software Engineering - Real-time Embedded](https://spacejobs.now/jobs/l3harris/lead-software-engineering-real-time-embedded?utm_source=github&utm_medium=cleared-list) | Yorba Linda, CA | $135,000–$250,500/yr | Dec 23 |
 | **L3Harris** | [Specialist, Software Engineering - Real-time Embedded GPS](https://spacejobs.now/jobs/l3harris/specialist-software-engineering-real-time-embedded-gps?utm_source=github&utm_medium=cleared-list) | Yorba Linda, CA | $97,000–$180,000/yr | Dec 23 |
 | **L3Harris** | [Principal, Supply Chain Program Management](https://spacejobs.now/jobs/l3harris/principal-supply-chain-program-management?utm_source=github&utm_medium=cleared-list) | Fort Wayne, IN |  | Dec 23 |
+| **EnduroSat** | [Head of Security](https://spacejobs.now/jobs/endurosat/head-of-security?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $185,000–$220,000/yr | Dec 23 |
 | **CACI** | [Space Systems Cyber Security Engineer](https://spacejobs.now/jobs/caci/space-systems-cyber-security-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $75,200–$158,100/yr | Dec 23 |
 | **Amazon Leo** | [FPGA Engineer, Amazon Leo for Government](https://spacejobs.now/jobs/amazon-leo/fpga-engineer-amazon-leo-for-government?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $153,600–$215,000/yr | Dec 23 |
 | **SpaceX** | [Sr. Mechanical Engineer (Starshield)](https://spacejobs.now/jobs/spacex/sr-mechanical-engineer-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $155,000–$215,000/yr | Dec 22 |
 | **BAE Systems Space & Mission Systems** | [Principal Engineer - RF Payload Calibration](https://spacejobs.now/jobs/bae-systems-space/principal-engineer-rf-payload-calibration?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $118,095–$200,762/yr | Dec 22 |
+| **Qwaltec** | [Director of Operations – Spacecraft Operations & Mission Systems](https://spacejobs.now/jobs/qwaltec/director-of-operations-spacecraft-operations-mission-systems?utm_source=github&utm_medium=cleared-list) | Tempe, AZ | $150,000–$205,000/yr | Dec 22 |
 | **Rocket Lab** | [Senior Master Scheduler II](https://spacejobs.now/jobs/rocket-lab/senior-master-scheduler-ii?utm_source=github&utm_medium=cleared-list) | Phoenix, AZ and 1 more |  | Dec 22 |
 | **Lockheed Martin** | [Contract Negotiation Mgr - L5 (Leader) (Top Secret Clearance Required)](https://spacejobs.now/jobs/lockheed-martin/contract-negotiation-mgr-l5-leader-top-secret-clearance-required?utm_source=github&utm_medium=cleared-list) | Herndon, VA | $123,400–$229,200/yr | Dec 22 |
 | **Lockheed Martin** | [Program Quality Engineer Asc - E1](https://spacejobs.now/jobs/lockheed-martin/program-quality-engineer-asc-e1?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $65,500–$121,700/yr | Dec 22 |
@@ -288,6 +338,7 @@ A role is added when the company posts it and taken off when the company takes i
 | **Lockheed Martin** | [Mechanical Engineering Manager - L5](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineering-manager-l5?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA | $161,300–$299,500/yr | Dec 22 |
 | **Lockheed Martin** | [Systems Engineer Sr - Ground Software - Level 3 (Top Secret)](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-sr-ground-software-level-3-top-secret?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $95,900–$178,100/yr | Dec 22 |
 | **Lockheed Martin** | [Opto-Mechanical Engineer](https://spacejobs.now/jobs/lockheed-martin/opto-mechanical-engineer?utm_source=github&utm_medium=cleared-list) | Louisville, CO | $91,200–$169,400/yr | Dec 22 |
+| **Qwaltec** | [Federal Director of Business Development](https://spacejobs.now/jobs/qwaltec/federal-director-of-business-development?utm_source=github&utm_medium=cleared-list) | Tempe, AZ | $165,000–$230,000/yr | Dec 22 |
 | **Quindar** | [Proposal Manager](https://spacejobs.now/jobs/quindar/proposal-manager?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more |  | Dec 22 |
 | **Lockheed Martin** | [Program Security Manager](https://spacejobs.now/jobs/lockheed-martin/program-security-manager?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $123,400–$229,200/yr | Dec 22 |
 | **Lockheed Martin** | [Dev Sec Engineering - E2](https://spacejobs.now/jobs/lockheed-martin/dev-sec-engineering-e2?utm_source=github&utm_medium=cleared-list) | Boulder, CO and 3 more |  | Dec 22 |
@@ -308,7 +359,6 @@ A role is added when the company posts it and taken off when the company takes i
 | **Omitron** | [Orbital Analyst Engineer](https://spacejobs.now/jobs/omitron/orbital-analyst-engineer?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $100,000–$125,000/yr | Dec 22 |
 | **Omitron** | [Orbital Safety Analyst](https://spacejobs.now/jobs/omitron/orbital-safety-analyst?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $100,000–$125,000/yr | Dec 22 |
 | **Omitron** | [Space Situational Awareness (SSA) Engineer](https://spacejobs.now/jobs/omitron/space-situational-awareness-ssa-engineer?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $100,000–$125,000/yr | Dec 22 |
-| **Northrop Grumman** | [Sentinel - Principal/Sr Principal Systems Engineer - 20684](https://spacejobs.now/jobs/northrop-grumman/sentinel-principal-sr-principal-systems-engineer-20684?utm_source=github&utm_medium=cleared-list) | Roy, UT | $101,500–$152,500/yr | Dec 22 |
 | **Northrop Grumman** | [Front-End SW Engineer (Human Computer Interface) - Level 2 or 3 (AHT)](https://spacejobs.now/jobs/northrop-grumman/front-end-sw-engineer-human-computer-interface-level-2-or-3-aht?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $94,000–$141,500/yr | Dec 22 |
 | **Northrop Grumman** | [Ground Software Integration and Test - Level 3 / 4](https://spacejobs.now/jobs/northrop-grumman/ground-software-integration-and-test-level-3-4?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $114,000–$171,000/yr | Dec 22 |
 | **Northrop Grumman** | [Software Integration & Test Engineer (Level 2)](https://spacejobs.now/jobs/northrop-grumman/software-integration-test-engineer-level-2?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $94,000–$141,500/yr | Dec 22 |
@@ -320,6 +370,7 @@ A role is added when the company posts it and taken off when the company takes i
 | **Northrop Grumman** | [Project Engineer 3 / 4](https://spacejobs.now/jobs/northrop-grumman/project-engineer-3-4?utm_source=github&utm_medium=cleared-list) | Corinne, UT and 1 more | $101,500–$152,500/yr | Dec 22 |
 | **Northrop Grumman** | [Sentinel - Program Planning and Scheduling Analyst (2 or 3) 20705*](https://spacejobs.now/jobs/northrop-grumman/sentinel-program-planning-and-scheduling-analyst-2-or-3-20705?utm_source=github&utm_medium=cleared-list) | Roy, UT | $72,100–$108,100/yr | Dec 22 |
 | **Northrop Grumman** | [Sentinel – Program/ Principal Program Control Analyst (20976/20977)](https://spacejobs.now/jobs/northrop-grumman/sentinel-program-principal-program-control-analyst-20976-20977?utm_source=github&utm_medium=cleared-list) | Roy, UT | $67,500–$101,000/yr | Dec 22 |
+| **Northrop Grumman** | [Sentinel - Principal/Sr Principal Systems Engineer - 20684](https://spacejobs.now/jobs/northrop-grumman/sentinel-principal-sr-principal-systems-engineer-20684?utm_source=github&utm_medium=cleared-list) | Roy, UT | $101,500–$152,500/yr | Dec 22 |
 | **Northrop Grumman** | [Sentinel - Principal/Sr Principal Systems Engineer (20895)](https://spacejobs.now/jobs/northrop-grumman/sentinel-principal-sr-principal-systems-engineer-20895?utm_source=github&utm_medium=cleared-list) | Roy, UT | $101,500–$152,500/yr | Dec 22 |
 | **Northrop Grumman** | [Systems Test / Principal Systems Test Engineer - 20817](https://spacejobs.now/jobs/northrop-grumman/systems-test-principal-systems-test-engineer-20817?utm_source=github&utm_medium=cleared-list) | Roy, UT | $74,000–$111,000/yr | Dec 22 |
 | **Northrop Grumman** | [Systems Engineer/Principal Systems Engineer (AHT)](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-principal-systems-engineer-aht?utm_source=github&utm_medium=cleared-list) | Wright-Patterson AFB, OH and 1 more | $85,500–$128,500/yr | Dec 22 |
@@ -365,12 +416,9 @@ A role is added when the company posts it and taken off when the company takes i
 | **Northrop Grumman** | [Flight Dynamics Software Developer (Level 2 or 3) - AHT](https://spacejobs.now/jobs/northrop-grumman/flight-dynamics-software-developer-level-2-or-3-aht?utm_source=github&utm_medium=cleared-list) | Azusa, CA and 1 more | $94,000–$141,500/yr | Dec 21 |
 | **Northrop Grumman** | [EH&S Engineer – Level 3 or Level 4](https://spacejobs.now/jobs/northrop-grumman/eh-s-engineer-level-3-or-level-4?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA and 1 more | $92,500–$160,500/yr | Dec 21 |
 | **Northrop Grumman** | [Propulsion Engineer - Level 2 or Level 3](https://spacejobs.now/jobs/northrop-grumman/propulsion-engineer-level-2-or-level-3?utm_source=github&utm_medium=cleared-list) | Gilbert, AZ | $81,500–$122,000/yr | Dec 21 |
-| **Northrop Grumman** | [Lead R&V Systems Engineer - Level 5](https://spacejobs.now/jobs/northrop-grumman/lead-r-v-systems-engineer-level-5?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA and 1 more | $183,500–$275,000/yr | Dec 21 |
-| **Northrop Grumman** | [Software Integration & Test Engineer - Level 3/4](https://spacejobs.now/jobs/northrop-grumman/software-integration-test-engineer-level-3-4?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $118,000–$176,500/yr | Dec 21 |
-| **Northrop Grumman** | [Software Integration & Test Engineer - Level 5](https://spacejobs.now/jobs/northrop-grumman/software-integration-test-engineer-level-5?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $183,500–$275,000/yr | Dec 21 |
-| **Northrop Grumman** | [Space/Ground Systems Integration & Test Engineer - Level 3/4](https://spacejobs.now/jobs/northrop-grumman/space-ground-systems-integration-test-engineer-level-3-4?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $114,000–$171,000/yr | Dec 21 |
-| **Northrop Grumman** | [Staff Engineer Systems](https://spacejobs.now/jobs/northrop-grumman/staff-engineer-systems?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $177,000–$265,600/yr | Dec 21 |
-| **Northrop Grumman** | [Systems Engineer - Level 4](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-level-4?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA and 2 more | $142,200–$221,000/yr | Dec 21 |
+| **Northrop Grumman** | [Deputy Program Manager](https://spacejobs.now/jobs/northrop-grumman/deputy-program-manager?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $200,000–$299,500/yr | Dec 21 |
+| **Northrop Grumman** | [Principal / Senior Principal Communications Strategist (Level 3 or 4)](https://spacejobs.now/jobs/northrop-grumman/principal-senior-principal-communications-strategist-level-3-or-4?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $97,000–$146,000/yr | Dec 21 |
+| **Northrop Grumman** | [Senior Capture Manager 3 ( TS/SCI)](https://spacejobs.now/jobs/northrop-grumman/senior-capture-manager-3-ts-sci?utm_source=github&utm_medium=cleared-list) | Dulles, VA and 3 more | $200,000–$295,000/yr | Dec 21 |
 | **Northrop Grumman** | [Ground Software Systems Engineer - Level 3/4](https://spacejobs.now/jobs/northrop-grumman/ground-software-systems-engineer-level-3-4?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $114,000–$171,000/yr | Dec 21 |
 | **Northrop Grumman** | [Principal / Sr. Principal Software Engineer](https://spacejobs.now/jobs/northrop-grumman/principal-sr-principal-software-engineer?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA and 2 more | $101,500–$176,500/yr | Dec 21 |
 | **Northrop Grumman** | [Software Developer - Level 3/4](https://spacejobs.now/jobs/northrop-grumman/software-developer-level-3-4?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $118,000–$176,500/yr | Dec 21 |
@@ -379,9 +427,12 @@ A role is added when the company posts it and taken off when the company takes i
 | **Northrop Grumman** | [Software Engineer - Level 5](https://spacejobs.now/jobs/northrop-grumman/software-engineer-level-5?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $183,500–$275,000/yr | Dec 21 |
 | **Northrop Grumman** | [Software Engineer – Telemetry Tracking & Command (Level 3 or 4) AHT](https://spacejobs.now/jobs/northrop-grumman/software-engineer-telemetry-tracking-command-level-3-or-4-aht?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $118,000–$176,500/yr | Dec 21 |
 | **Northrop Grumman** | [Space Vehicle Simulation Software Engineer – Level 4 (AHT)](https://spacejobs.now/jobs/northrop-grumman/space-vehicle-simulation-software-engineer-level-4-aht?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $147,500–$221,000/yr | Dec 21 |
-| **Northrop Grumman** | [Deputy Program Manager](https://spacejobs.now/jobs/northrop-grumman/deputy-program-manager?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $200,000–$299,500/yr | Dec 21 |
-| **Northrop Grumman** | [Principal / Senior Principal Communications Strategist (Level 3 or 4)](https://spacejobs.now/jobs/northrop-grumman/principal-senior-principal-communications-strategist-level-3-or-4?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $97,000–$146,000/yr | Dec 21 |
-| **Northrop Grumman** | [Senior Capture Manager 3 ( TS/SCI)](https://spacejobs.now/jobs/northrop-grumman/senior-capture-manager-3-ts-sci?utm_source=github&utm_medium=cleared-list) | Dulles, VA and 3 more | $200,000–$295,000/yr | Dec 21 |
+| **Northrop Grumman** | [Lead R&V Systems Engineer - Level 5](https://spacejobs.now/jobs/northrop-grumman/lead-r-v-systems-engineer-level-5?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA and 1 more | $183,500–$275,000/yr | Dec 21 |
+| **Northrop Grumman** | [Software Integration & Test Engineer - Level 3/4](https://spacejobs.now/jobs/northrop-grumman/software-integration-test-engineer-level-3-4?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $118,000–$176,500/yr | Dec 21 |
+| **Northrop Grumman** | [Software Integration & Test Engineer - Level 5](https://spacejobs.now/jobs/northrop-grumman/software-integration-test-engineer-level-5?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $183,500–$275,000/yr | Dec 21 |
+| **Northrop Grumman** | [Space/Ground Systems Integration & Test Engineer - Level 3/4](https://spacejobs.now/jobs/northrop-grumman/space-ground-systems-integration-test-engineer-level-3-4?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $114,000–$171,000/yr | Dec 21 |
+| **Northrop Grumman** | [Staff Engineer Systems](https://spacejobs.now/jobs/northrop-grumman/staff-engineer-systems?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $177,000–$265,600/yr | Dec 21 |
+| **Northrop Grumman** | [Systems Engineer - Level 4](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-level-4?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA and 2 more | $142,200–$221,000/yr | Dec 21 |
 | **Northrop Grumman** | [Sr Principal Cybersecurity Analyst – Info Sys Security Officer (26-521)](https://spacejobs.now/jobs/northrop-grumman/sr-principal-cybersecurity-analyst-info-sys-security-officer-26-521?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $134,000–$201,000/yr | Dec 21 |
 | **Northrop Grumman** | [Sr Principal Software Engineer – SW CI/CD Engr (26-522)](https://spacejobs.now/jobs/northrop-grumman/sr-principal-software-engineer-sw-ci-cd-engr-26-522?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $134,000–$201,000/yr | Dec 21 |
 | **Northrop Grumman** | [Systems Administrator – Technician (26-524) AHT](https://spacejobs.now/jobs/northrop-grumman/systems-administrator-technician-26-524-aht?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $78,000–$117,000/yr | Dec 21 |
@@ -391,37 +442,6 @@ A role is added when the company posts it and taken off when the company takes i
 | **Northrop Grumman** | [Property and Asset Management Analyst - Level 2](https://spacejobs.now/jobs/northrop-grumman/property-and-asset-management-analyst-level-2?utm_source=github&utm_medium=cleared-list) | Magna, UT | $59,600–$89,400/yr | Dec 21 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Thermal Engineer III](https://spacejobs.now/jobs/jpl/thermal-engineer-iii?utm_source=github&utm_medium=cleared-list) | Pasadena, CA | $134,160–$161,512/yr | Dec 21 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Thermal Engineer III - TS/SCI](https://spacejobs.now/jobs/jpl/thermal-engineer-iii-ts-sci?utm_source=github&utm_medium=cleared-list) | Pasadena, CA | $134,160–$161,512/yr | Dec 21 |
-| **NASA Jet Propulsion Laboratory (JPL)** | [Thermal Engineer IV - TS/SCI](https://spacejobs.now/jobs/jpl/thermal-engineer-iv-ts-sci?utm_source=github&utm_medium=cleared-list) | Pasadena, CA | $159,952–$190,632/yr | Dec 21 |
-| **L3Harris** | [Integration & Test Engineering Manager](https://spacejobs.now/jobs/l3harris/integration-test-engineering-manager?utm_source=github&utm_medium=cleared-list) | Yorba Linda, CA | $122,000–$227,000/yr | Dec 21 |
-| **L3Harris** | [Senior Specialist, Systems Engineering (Model and Simulation Systems Engineer)](https://spacejobs.now/jobs/l3harris/senior-specialist-systems-engineering-model-and-simulation-systems-engineer?utm_source=github&utm_medium=cleared-list) | Schriever AFB, CO | $92,500–$171,500/yr | Dec 21 |
-| **L3Harris** | [Specialist, Software Engineering - C2 NDPP](https://spacejobs.now/jobs/l3harris/specialist-software-engineering-c2-ndpp?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $84,500–$157,500/yr | Dec 21 |
-| **L3Harris** | [Scientist, Systems Engineer (Innovation Chief Engineer) - Optical Payloads](https://spacejobs.now/jobs/l3harris/scientist-systems-engineer-innovation-chief-engineer-optical-payloads?utm_source=github&utm_medium=cleared-list) | Rochester, NY | $133,000–$247,000/yr | Dec 21 |
-| **Boeing** | [Spacecraft Autonomy Engineer (Experienced)](https://spacejobs.now/jobs/boeing/spacecraft-autonomy-engineer-experienced?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $124,100–$167,900/yr | Dec 21 |
-| **ASRC Federal** | [Software Quality Assurance Engineer III (Supporting JPL)](https://spacejobs.now/jobs/asrc-federal/software-quality-assurance-engineer-iii-supporting-jpl?utm_source=github&utm_medium=cleared-list) | Pasadena, CA |  | Dec 20 |
-| **Boeing** | [GPS IIF Comm & Network Systems Engineer](https://spacejobs.now/jobs/boeing/gps-iif-comm-network-systems-engineer?utm_source=github&utm_medium=cleared-list) | Schriever SFB, CO | $112,200–$151,800/yr | Dec 20 |
-| **NASA Jet Propulsion Laboratory (JPL)** | [Senior Recruiter - Preferred TS/SCI Clearance - TMS](https://spacejobs.now/jobs/jpl/senior-recruiter-preferred-ts-sci-clearance-tms?utm_source=github&utm_medium=cleared-list) | Pasadena, CA | $142,792–$172,224/yr | Dec 19 |
-| **L3Harris** | [Specialist, Cyber Intelligence (ISSO)](https://spacejobs.now/jobs/l3harris/specialist-cyber-intelligence-isso?utm_source=github&utm_medium=cleared-list) | Rochester, NY | $80,500–$149,500/yr | Dec 19 |
-| **L3Harris** | [Lead, Manufacturing Engineering](https://spacejobs.now/jobs/l3harris/lead-manufacturing-engineering?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 19 |
-| **L3Harris** | [Specialist , Project Engineering](https://spacejobs.now/jobs/l3harris/specialist-project-engineering?utm_source=github&utm_medium=cleared-list) | Huntsville, AL |  | Dec 19 |
-| **Array Labs** | [HRR/ISAR Engineer](https://spacejobs.now/jobs/array-labs/hrr-isar-engineer?utm_source=github&utm_medium=cleared-list) | Redwood City, CA | $150,000–$300,000/yr | Dec 18 |
-| **BAE Systems Space & Mission Systems** | [Senior Finance Manager, Space Systems (Hybrid)](https://spacejobs.now/jobs/bae-systems-space/senior-finance-manager-space-systems-hybrid?utm_source=github&utm_medium=cleared-list) | Hudson, NH | $138,710–$235,840/yr | Dec 18 |
-| **Muon Space** | [Mission Architect](https://spacejobs.now/jobs/muon-space/mission-architect?utm_source=github&utm_medium=cleared-list) | Remote (United States) | $159,000–$223,000/yr | Dec 18 |
-| **Lockheed Martin** | [Configuration Analyst Sr - E3](https://spacejobs.now/jobs/lockheed-martin/configuration-analyst-sr-e3?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 1 more | $81,500–$151,300/yr | Dec 18 |
-| **SEAKR Engineering** | [Senior Director, Business Development](https://spacejobs.now/jobs/seakr/senior-director-business-development?utm_source=github&utm_medium=cleared-list) | Centennial, Colorado | $225,000–$275,000/yr | Dec 18 |
-| **Shield AI** | [Manager of Engineering - Autonomous Pilot Integration - Emerging Domains](https://spacejobs.now/jobs/shield-ai/manager-of-engineering-autonomous-pilot-integration-emerging-domains?utm_source=github&utm_medium=cleared-list) | Arlington, VA |  | Dec 18 |
-| **Lockheed Martin** | [Research Scientist - E2](https://spacejobs.now/jobs/lockheed-martin/research-scientist-e2?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $91,200–$169,400/yr | Dec 18 |
-| **Redwire** | [Senior Vice President, Business Development, National Security Space](https://spacejobs.now/jobs/redwire/senior-vice-president-business-development-national-security-space?utm_source=github&utm_medium=cleared-list) | Remote (United States) |  | Dec 18 |
-| **US Space Force** | [Logistics Analyst](https://spacejobs.now/jobs/us-space-force/logistics-analyst?utm_source=github&utm_medium=cleared-list) | Camp Springs, MD | $102,415–$158,322/yr | Dec 18 |
-| **US Space Force** | [Program Analyst](https://spacejobs.now/jobs/us-space-force/program-analyst?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $93,216–$144,102/yr | Dec 18 |
-| **York Space Systems** | [Mission Lead Systems Engineer](https://spacejobs.now/jobs/york-space-systems/mission-lead-systems-engineer?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO | $155,000–$225,000/yr | Dec 18 |
-| **ASRC Federal** | [Senior Risk Management Analyst](https://spacejobs.now/jobs/asrc-federal/senior-risk-management-analyst?utm_source=github&utm_medium=cleared-list) | Washington, DC |  | Dec 18 |
-| **K2 Space** | [Senior Crypto Engineer (TS/SCI)](https://spacejobs.now/jobs/k2-space/senior-crypto-engineer-ts-sci?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $160,000–$200,000/yr | Dec 18 |
-| **Karman Space & Defense** | [Technical Designer](https://spacejobs.now/jobs/karman-space-defense/technical-designer?utm_source=github&utm_medium=cleared-list) | Seattle, Washington | $93,000–$110,000/yr | Dec 18 |
-| **Lockheed Martin** | [Manufacturing Engineering Asc Mgr - Level 4](https://spacejobs.now/jobs/lockheed-martin/manufacturing-engineering-asc-mgr-level-4?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $118,000–$219,100/yr | Dec 18 |
-| **Planet** | [USG Program Manager](https://spacejobs.now/jobs/planet/usg-program-manager?utm_source=github&utm_medium=cleared-list) | Arlington, VA | $118,170–$147,690/yr | Dec 18 |
-| **BAE Systems Space & Mission Systems** | [Manager III – Strategic Development (Principal Investigator)](https://spacejobs.now/jobs/bae-systems-space/manager-iii-strategic-development-principal-investigator?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $153,377–$260,743/yr | Dec 18 |
-| **Vantor** | [DevOps Engineer (TS/SCI)](https://spacejobs.now/jobs/vantor/devops-engineer-ts-sci?utm_source=github&utm_medium=cleared-list) | Herndon, VA |  | Dec 18 |
-| **Vantor** | [Machine Learning Engineer (TS/SCI)](https://spacejobs.now/jobs/vantor/machine-learning-engineer-ts-sci?utm_source=github&utm_medium=cleared-list) | Herndon, VA | $165,000–$205,700/yr | Dec 18 |
 
 ## Missing a company?
 

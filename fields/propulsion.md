@@ -1,11 +1,11 @@
 ---
 title: "Cleared propulsion jobs in space"
-description: "42 open propulsion roles at US space companies (True Anomaly, Northrop Grumman, L3Harris, Ursa Major, Voyager Technologies), that name a security clearance, updated daily."
+description: "43 open propulsion roles at US space companies (Northrop Grumman, True Anomaly, L3Harris, Ursa Major, Voyager Technologies), that name a security clearance, updated daily."
 ---
 
 # Cleared propulsion jobs in space
 
-**42 open at 16 companies, most at True Anomaly, Northrop Grumman, L3Harris, Ursa Major, Voyager Technologies. Updated 26 Dec 2026.**
+**43 open at 17 companies, most at Northrop Grumman, True Anomaly, L3Harris, Ursa Major, Voyager Technologies. Updated 27 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/propulsion?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -46,6 +46,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Ursa Major** | [Senior Design Engineer, Solid Rocket Motor Ignition Systems](https://spacejobs.now/jobs/ursa-major/senior-design-engineer-solid-rocket-motor-ignition-systems?utm_source=github&utm_medium=cleared-list) | Berthoud, Colorado | $120,720–$150,900/yr | Oct 7 |
 | **True Anomaly** | [Senior Propulsion Development Engineer, Test Stand](https://spacejobs.now/jobs/true-anomaly/senior-propulsion-development-engineer-test-stand?utm_source=github&utm_medium=cleared-list) | Denver, CO | $165,000/yr | Oct 5 |
 | **True Anomaly** | [Senior Propulsion Engineer, Design (Combustion Devices)](https://spacejobs.now/jobs/true-anomaly/senior-propulsion-engineer-design-combustion-devices?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $165,000/yr | Oct 5 |
+| **Lockheed Martin** | [Staff Propulsion Engineer](https://spacejobs.now/jobs/lockheed-martin/staff-propulsion-engineer?utm_source=github&utm_medium=cleared-list) | Highlands Ranch, CO and 1 more | $118,000–$219,100/yr | Sep 30 |
 | **True Anomaly** | [Engineering Manager, Propulsion Vehicle Subsystem](https://spacejobs.now/jobs/true-anomaly/engineering-manager-propulsion-vehicle-subsystem?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $165,000/yr | Sep 30 |
 | **Vaya Space** | [Laboratory Lead: Propellant Chemistry](https://spacejobs.now/jobs/vaya-space/laboratory-lead-propellant-chemistry?utm_source=github&utm_medium=cleared-list) | Cocoa, FL | $115,000–$120,000/yr | Sep 11 |
 | **True Anomaly** | [Engineering Manager, Propulsion Development and Test](https://spacejobs.now/jobs/true-anomaly/engineering-manager-propulsion-development-and-test?utm_source=github&utm_medium=cleared-list) | Denver, CO | $140,000/yr | Aug 20 |

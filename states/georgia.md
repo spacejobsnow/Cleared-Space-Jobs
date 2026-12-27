@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Georgia"
-description: "24 open space roles in Georgia (Viasat, Lockheed Martin, SpaceWorks Enterprises, Leidos), that name a security clearance, updated daily."
+description: "26 open space roles in Georgia (Lockheed Martin, Viasat, SpaceWorks Enterprises, Leidos), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Georgia
 
-**24 open at 4 companies, most at Viasat, Lockheed Martin, SpaceWorks Enterprises, Leidos. Updated 26 Dec 2026.**
+**26 open at 4 companies, most at Lockheed Martin, Viasat, SpaceWorks Enterprises, Leidos. Updated 27 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/georgia?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -28,6 +28,8 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Full Stack Adminstrator](https://spacejobs.now/jobs/lockheed-martin/full-stack-adminstrator?utm_source=github&utm_medium=cleared-list) | Kings Bay Base, GA | $85,300–$158,300/yr | Nov 16 |
 | **Lockheed Martin** | [Labor & Employee Relations Analyst Sr - E3](https://spacejobs.now/jobs/lockheed-martin/labor-employee-relations-analyst-sr-e3?utm_source=github&utm_medium=cleared-list) | Kings Bay Base, GA | $72,500–$134,600/yr | Nov 10 |
 | **Viasat** | [Systems Integration Engineer - Antenna Systems](https://spacejobs.now/jobs/viasat/systems-integration-engineer-antenna-systems?utm_source=github&utm_medium=cleared-list) | Duluth, GA | $95,000–$149,500/yr | Nov 4 |
+| **Lockheed Martin** | [Electrical Engineer Asc - E1](https://spacejobs.now/jobs/lockheed-martin/electrical-engineer-asc-e1?utm_source=github&utm_medium=cleared-list) | Kings Bay Base, GA | $58,200–$108,200/yr | Nov 4 |
+| **Lockheed Martin** | [Missile Material Handler Asc](https://spacejobs.now/jobs/lockheed-martin/missile-material-handler-asc?utm_source=github&utm_medium=cleared-list) | Kings Bay Base, GA | $24.72–$35.35/hr | Oct 29 |
 | **Viasat** | [Senior Systems Engineer, Contested Operations](https://spacejobs.now/jobs/viasat/senior-systems-engineer-contested-operations?utm_source=github&utm_medium=cleared-list) | Duluth, GA | $141,500–$224,000/yr | Oct 25 |
 | **Viasat** | [Sustainment Program Manager](https://spacejobs.now/jobs/viasat/sustainment-program-manager?utm_source=github&utm_medium=cleared-list) | Duluth, GA | $120,500–$190,000/yr | Oct 9 |
 | **Viasat** | [Sustainment Project Manager](https://spacejobs.now/jobs/viasat/sustainment-project-manager?utm_source=github&utm_medium=cleared-list) | Duluth, GA | $94,500–$149,000/yr | Oct 9 |

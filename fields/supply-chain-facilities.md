@@ -1,11 +1,11 @@
 ---
 title: "Cleared supply chain and facilities jobs in space"
-description: "108 open supply chain and facilities roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, L3Harris, Millennium Space Systems), that name a security clearance, updated daily."
+description: "112 open supply chain and facilities roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, L3Harris, Millennium Space Systems), that name a security clearance, updated daily."
 ---
 
 # Cleared supply chain and facilities jobs in space
 
-**108 open at 31 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, L3Harris, Millennium Space Systems. Updated 26 Dec 2026.**
+**112 open at 33 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, L3Harris, Millennium Space Systems. Updated 27 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/supply-chain-facilities?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -15,6 +15,7 @@ US roles whose posting names a security clearance, read each night from each com
 |---|---|---|---|---|
 | **Northrop Grumman** | [Logistics Support Level 4](https://spacejobs.now/jobs/northrop-grumman/logistics-support-level-4?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $54,300–$90,600/yr | Dec 23 |
 | **L3Harris** | [Principal, Supply Chain Program Management](https://spacejobs.now/jobs/l3harris/principal-supply-chain-program-management?utm_source=github&utm_medium=cleared-list) | Fort Wayne, IN |  | Dec 23 |
+| **EnduroSat** | [Head of Security](https://spacejobs.now/jobs/endurosat/head-of-security?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $185,000–$220,000/yr | Dec 23 |
 | **Lockheed Martin** | [Program Security Manager](https://spacejobs.now/jobs/lockheed-martin/program-security-manager?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $123,400–$229,200/yr | Dec 22 |
 | **Rocket Lab** | [Senior Global Supply Manager I](https://spacejobs.now/jobs/rocket-lab/senior-global-supply-manager-i?utm_source=github&utm_medium=cleared-list) | Phoenix, AZ and 2 more |  | Dec 21 |
 | **Rocket Lab** | [Global Supply Manager II](https://spacejobs.now/jobs/rocket-lab/global-supply-manager-ii?utm_source=github&utm_medium=cleared-list) | Phoenix, AZ |  | Dec 21 |
@@ -67,6 +68,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **SpaceX** | [Sr. Manager, Security](https://spacejobs.now/jobs/spacex/sr-manager-security?utm_source=github&utm_medium=cleared-list) | Memphis, TN |  | Nov 17 |
 | **Lockheed Martin** | [Property Analyst Sr - E3](https://spacejobs.now/jobs/lockheed-martin/property-analyst-sr-e3?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $72,500–$134,600/yr | Nov 16 |
 | **L3Harris** | [Facilities Technician](https://spacejobs.now/jobs/l3harris/facilities-technician?utm_source=github&utm_medium=cleared-list) | Lompoc, CA | $32.93–$61.05/hr | Nov 16 |
+| **Blue Canyon Technologies** | [Facility Security Officer](https://spacejobs.now/jobs/blue-canyon-technologies/facility-security-officer?utm_source=github&utm_medium=cleared-list) | Lafayette, CO | $90,000–$150,000/yr | Nov 16 |
 | **Lockheed Martin** | [Security Representative Sr - E3 (Clearance Required)](https://spacejobs.now/jobs/lockheed-martin/security-representative-sr-e3-clearance-required?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $81,500–$151,300/yr | Nov 12 |
 | **Lockheed Martin** | [Material Evaluator Processor](https://spacejobs.now/jobs/lockheed-martin/material-evaluator-processor?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA | $26.11–$44.50/hr | Nov 11 |
 | **Lockheed Martin** | [Inventory & Materials Assistant Spec - N3](https://spacejobs.now/jobs/lockheed-martin/inventory-materials-assistant-spec-n3?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $42,700–$79,300/yr | Nov 11 |
@@ -82,8 +84,10 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [General Maintenance Tech](https://spacejobs.now/jobs/lockheed-martin/general-maintenance-tech?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $20.92/hr | Oct 30 |
 | **BAE Systems Space & Mission Systems** | [Subcontracts Administrator Senior Principal](https://spacejobs.now/jobs/bae-systems-space/subcontracts-administrator-senior-principal?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $118,747–$201,870/yr | Oct 30 |
 | **Rocket Lab** | [Contractor Program Security Officer](https://spacejobs.now/jobs/rocket-lab/contractor-program-security-officer?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $88,000–$110,000/yr | Oct 30 |
+| **CACI** | [Facilities Engineer](https://spacejobs.now/jobs/caci/facilities-engineer?utm_source=github&utm_medium=cleared-list) | GB | $82,700–$173,900/yr | Oct 30 |
 | **Lockheed Martin** | [Logistics/Property Manager](https://spacejobs.now/jobs/lockheed-martin/logistics-property-manager?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $100,200–$186,200/yr | Oct 30 |
 | **Iridium** | [Senior Security Analyst / FSO](https://spacejobs.now/jobs/iridium/senior-security-analyst-fso?utm_source=github&utm_medium=cleared-list) | McLean, VA | $108,000–$140,000/yr | Oct 30 |
+| **Lockheed Martin** | [Missile Material Handler Asc](https://spacejobs.now/jobs/lockheed-martin/missile-material-handler-asc?utm_source=github&utm_medium=cleared-list) | Kings Bay Base, GA | $24.72–$35.35/hr | Oct 29 |
 | **SpaceX** | [Sourcing Manager, Electronics (Starshield)](https://spacejobs.now/jobs/spacex/sourcing-manager-electronics-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $120,000–$170,000/yr | Oct 28 |
 | **Lockheed Martin** | [Heating, Refrigeration & Air Conditioning](https://spacejobs.now/jobs/lockheed-martin/heating-refrigeration-air-conditioning?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $23.98/hr | Oct 28 |
 | **Lockheed Martin** | [Office Planner Sr - E3](https://spacejobs.now/jobs/lockheed-martin/office-planner-sr-e3?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $81,500–$151,300/yr | Oct 27 |

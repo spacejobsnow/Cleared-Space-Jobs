@@ -1,11 +1,11 @@
 ---
 title: "Cleared science, imaging and earth data jobs in space"
-description: "67 open science, imaging and earth data roles at US space companies (Lockheed Martin, L3Harris, Johns Hopkins APL, SciTec, Northrop Grumman), that name a security clearance, updated daily."
+description: "72 open science, imaging and earth data roles at US space companies (Lockheed Martin, L3Harris, SciTec, Northrop Grumman, Johns Hopkins APL), that name a security clearance, updated daily."
 ---
 
 # Cleared science, imaging and earth data jobs in space
 
-**67 open at 24 companies, most at Lockheed Martin, L3Harris, Johns Hopkins APL, SciTec, Northrop Grumman. Updated 26 Dec 2026.**
+**72 open at 25 companies, most at Lockheed Martin, L3Harris, SciTec, Northrop Grumman, Johns Hopkins APL. Updated 27 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/science-imaging?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,9 +13,10 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Booz Allen Hamilton** | [Space and Counter-Space Intelligence Analyst, Senior](https://spacejobs.now/jobs/booz-allen/space-and-counter-space-intelligence-analyst-senior?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $77,500–$176,000/yr | Dec 27 |
+| **Booz Allen Hamilton** | [Space Counter-Space Intelligence Analyst, Senior](https://spacejobs.now/jobs/booz-allen/space-counter-space-intelligence-analyst-senior?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $77,500–$176,000/yr | Dec 27 |
 | **MIT Lincoln Laboratory** | [Technical Staff - Optical Engineering (Lens Design and Straylight Analysis)](https://spacejobs.now/jobs/mit-lincoln-laboratory/technical-staff-optical-engineering-lens-design-and-straylight-analysis?utm_source=github&utm_medium=cleared-list) | Lexington, MA | $140,000–$187,000/yr | Dec 23 |
 | **US Space Force** | [Intelligence Specialist](https://spacejobs.now/jobs/us-space-force/intelligence-specialist?utm_source=github&utm_medium=cleared-list) | Arlington, VA | $143,913–$187,093/yr | Dec 23 |
-| **Lockheed Martin** | [Multifunctional Engineering & Science Asc Mgr - L4](https://spacejobs.now/jobs/lockheed-martin/multifunctional-engineering-science-asc-mgr-l4?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $118,000–$219,100/yr | Dec 22 |
 | **Leidos** | [Satellite Analyst](https://spacejobs.now/jobs/leidos/satellite-analyst?utm_source=github&utm_medium=cleared-list) | Macon, GA | $60,900–$110,450/yr | Dec 22 |
 | **SciTec** | [Associate / Staff Analyst for Mission Data Processing (Clearance Required)](https://spacejobs.now/jobs/scitec/associate-staff-analyst-for-mission-data-processing-clearance-required?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $88,000–$127,000/yr | Dec 22 |
 | **L3Harris** | [Scientist, Systems Engineer (Innovation Chief Engineer) - Optical Payloads](https://spacejobs.now/jobs/l3harris/scientist-systems-engineer-innovation-chief-engineer-optical-payloads?utm_source=github&utm_medium=cleared-list) | Rochester, NY | $133,000–$247,000/yr | Dec 21 |
@@ -50,8 +51,11 @@ US roles whose posting names a security clearance, read each night from each com
 | **L3Harris** | [Scientist, Optical Engineering (Technical Manager)](https://spacejobs.now/jobs/l3harris/scientist-optical-engineering-technical-manager?utm_source=github&utm_medium=cleared-list) | Rochester, NY | $140,500–$261,500/yr | Nov 10 |
 | **CACI** | [Expert Signals Analyst](https://spacejobs.now/jobs/caci/expert-signals-analyst?utm_source=github&utm_medium=cleared-list) | Sterling, VA | $109,800–$241,600/yr | Nov 10 |
 | **Space Dynamics Laboratory** | [Electro-Optical Systems Engineer](https://spacejobs.now/jobs/space-dynamics-laboratory/electro-optical-systems-engineer?utm_source=github&utm_medium=cleared-list) | North Logan, UT | $126,000–$200,000/yr | Nov 9 |
-| **Peraton** | [Collection Management - Intermediate](https://spacejobs.now/jobs/peraton/collection-management-intermediate?utm_source=github&utm_medium=cleared-list) | Schriever AFB, CO | $112,000–$179,000/yr | Nov 8 |
-| **Peraton** | [Collection Manager - Junior](https://spacejobs.now/jobs/peraton/collection-manager-junior?utm_source=github&utm_medium=cleared-list) | Schriever AFB, CO | $86,000–$138,000/yr | Nov 8 |
+| **Booz Allen Hamilton** | [Remote Sensing Software Engineer](https://spacejobs.now/jobs/booz-allen/remote-sensing-software-engineer?utm_source=github&utm_medium=cleared-list) | Dayton, OH | $69,300–$158,000/yr | Nov 5 |
+| **Booz Allen Hamilton** | [Remote Sensing Software Engineer, Senior](https://spacejobs.now/jobs/booz-allen/remote-sensing-software-engineer-senior?utm_source=github&utm_medium=cleared-list) | Dayton, OH | $86,800–$198,000/yr | Oct 30 |
+| **Lockheed Martin** | [A/AI Research Engineer Sr Mgr - L6](https://spacejobs.now/jobs/lockheed-martin/a-ai-research-engineer-sr-mgr-l6?utm_source=github&utm_medium=cleared-list) | Palo Alto, CA and 2 more | $228,100–$423,700/yr | Oct 30 |
+| **Lockheed Martin** | [Optical Engineer II](https://spacejobs.now/jobs/lockheed-martin/optical-engineer-ii?utm_source=github&utm_medium=cleared-list) | Louisville, CO | $91,200–$169,400/yr | Oct 30 |
+| **Lockheed Martin** | [Quantum Electro-Optical Engineer Sr](https://spacejobs.now/jobs/lockheed-martin/quantum-electro-optical-engineer-sr?utm_source=github&utm_medium=cleared-list) | Louisville, CO | $110,300–$204,900/yr | Oct 30 |
 | **BAE Systems Space & Mission Systems** | [Engineer Senior Principal II - Mission Modeling and Simulation Software Architect - $30K Sign-On Bonus](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-ii-mission-modeling-and-simulation-software-architect-30k-sign?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $149,603–$254,317/yr | Oct 30 |
 | **Virginia Space** | [Security Specialist CI](https://spacejobs.now/jobs/virginia-space/security-specialist-ci?utm_source=github&utm_medium=cleared-list) | Norfolk, VA and 1 more | $80,721–$105,322/yr | Oct 30 |
 | **Northrop Grumman** | [Systems Engineer - Radar Data Analyst – Level 3 or Level 4 (AHT)](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-radar-data-analyst-level-3-or-level-4-aht?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $103,600–$155,400/yr | Oct 30 |
@@ -72,6 +76,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Data Scientist - E2](https://spacejobs.now/jobs/lockheed-martin/data-scientist-e2?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $91,200–$169,400/yr | Oct 6 |
 | **Northrop Grumman** | [Principal Engineer Optical](https://spacejobs.now/jobs/northrop-grumman/principal-engineer-optical?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $125,300–$187,900/yr | Oct 2 |
 | **SpaceX** | [Intelligence Analyst](https://spacejobs.now/jobs/spacex/intelligence-analyst?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more |  | Sep 29 |
+| **Peraton** | [Intelligence Analyst](https://spacejobs.now/jobs/peraton/intelligence-analyst?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM |  | Sep 24 |
 | **Lockheed Martin** | [Data Scientist Asc - E1](https://spacejobs.now/jobs/lockheed-martin/data-scientist-asc-e1?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $75,400–$140,000/yr | Sep 18 |
 | **Johns Hopkins APL** | [2027 PhD Graduate - Space Algorithms and Technologies](https://spacejobs.now/jobs/johns-hopkins-apl/2027-phd-graduate-space-algorithms-and-technologies?utm_source=github&utm_medium=cleared-list) | Laurel, MD | $105,000/yr | Sep 15 |
 | **Lockheed Martin** | [Staff Quantum Optical Research Scientist](https://spacejobs.now/jobs/lockheed-martin/staff-quantum-optical-research-scientist?utm_source=github&utm_medium=cleared-list) | Louisville, CO | $135,700–$251,900/yr | Sep 10 |

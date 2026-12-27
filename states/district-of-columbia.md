@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Washington, DC"
-description: "111 open space roles in Washington, DC (SpaceX, True Anomaly, Anduril, Bluestaq, ASRC Federal), that name a security clearance, updated daily."
+description: "113 open space roles in Washington, DC (SpaceX, True Anomaly, Anduril, Bluestaq, ASRC Federal), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Washington, DC
 
-**111 open at 23 companies, most at SpaceX, True Anomaly, Anduril, Bluestaq, ASRC Federal. Updated 26 Dec 2026.**
+**113 open at 24 companies, most at SpaceX, True Anomaly, Anduril, Bluestaq, ASRC Federal. Updated 27 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/district-of-columbia?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -15,6 +15,7 @@ US roles whose posting names a security clearance, read each night from each com
 |---|---|---|---|---|
 | **Quindar** | [Proposal Manager](https://spacejobs.now/jobs/quindar/proposal-manager?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more |  | Dec 22 |
 | **ASRC Federal** | [Senior Program Resources Analyst](https://spacejobs.now/jobs/asrc-federal/senior-program-resources-analyst?utm_source=github&utm_medium=cleared-list) | Washington, DC and 2 more |  | Dec 22 |
+| **Aalyria** | [Proposal Manager](https://spacejobs.now/jobs/aalyria/proposal-manager?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more | $145,000–$190,000/yr | Dec 19 |
 | **ASRC Federal** | [Senior Risk Management Analyst](https://spacejobs.now/jobs/asrc-federal/senior-risk-management-analyst?utm_source=github&utm_medium=cleared-list) | Washington, DC |  | Dec 18 |
 | **SpaceX** | [Software Engineer (Starshield SI)](https://spacejobs.now/jobs/spacex/software-engineer-starshield-si?utm_source=github&utm_medium=cleared-list) | Washington, DC | $125,000–$160,000/yr | Dec 17 |
 | **CesiumAstro** | [Director of Business Development, National Security & Intelligence](https://spacejobs.now/jobs/cesiumastro/director-of-business-development-national-security-intelligence?utm_source=github&utm_medium=cleared-list) | Washington, DC | $225,000–$290,000/yr | Dec 16 |
@@ -119,6 +120,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **True Anomaly** | [Principal GNC Engineer](https://spacejobs.now/jobs/true-anomaly/principal-gnc-engineer?utm_source=github&utm_medium=cleared-list) | Denver, CO and 2 more | $220,000–$315,000/yr | Mar 25 |
 | **True Anomaly** | [Staff GNC Engineer](https://spacejobs.now/jobs/true-anomaly/staff-gnc-engineer?utm_source=github&utm_medium=cleared-list) | Denver, CO and 2 more | $195,000–$300,000/yr | Mar 24 |
 | **Planet** | [US Army Account Executive](https://spacejobs.now/jobs/planet/us-army-account-executive?utm_source=github&utm_medium=cleared-list) | Washington, DC | $105,150–$131,450/yr | Mar 16 |
+| **Aalyria** | [IT Support Specialist](https://spacejobs.now/jobs/aalyria/it-support-specialist?utm_source=github&utm_medium=cleared-list) | Washington, DC | $97,000–$137,000/yr | Jan 8 |
 | **Anduril** | [Senior Computer Vision Engineer, Space](https://spacejobs.now/jobs/anduril/senior-computer-vision-engineer-space?utm_source=github&utm_medium=cleared-list) | Washington, District of Columbia and 1 more | $191,000–$254,000/yr | Jan 7 |
 | **True Anomaly** | [Perception Engineer](https://spacejobs.now/jobs/true-anomaly/perception-engineer?utm_source=github&utm_medium=cleared-list) | Denver, CO and 2 more | $125,000–$270,000/yr | Dec 9 |
 | **True Anomaly** | [GNC Engineer, RPO](https://spacejobs.now/jobs/true-anomaly/gnc-engineer-rpo?utm_source=github&utm_medium=cleared-list) | Denver, CO and 2 more | $115,000–$300,000/yr | Dec 9 |

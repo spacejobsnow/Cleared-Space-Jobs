@@ -1,11 +1,11 @@
 ---
 title: "Cleared rf, communications and payloads jobs in space"
-description: "113 open rf, communications and payloads roles at US space companies (Lockheed Martin, Rocket Lab, BAE Systems Space & Mission Systems, Northrop Grumman, Viasat), that name a security clearance, updated daily."
+description: "118 open rf, communications and payloads roles at US space companies (Lockheed Martin, Rocket Lab, BAE Systems Space & Mission Systems, Northrop Grumman, Viasat), that name a security clearance, updated daily."
 ---
 
 # Cleared rf, communications and payloads jobs in space
 
-**113 open at 28 companies, most at Lockheed Martin, Rocket Lab, BAE Systems Space & Mission Systems, Northrop Grumman, Viasat. Updated 26 Dec 2026.**
+**118 open at 30 companies, most at Lockheed Martin, Rocket Lab, BAE Systems Space & Mission Systems, Northrop Grumman, Viasat. Updated 27 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/rf-communications?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -41,6 +41,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [Sr Principal RF Integrator (AHT)](https://spacejobs.now/jobs/northrop-grumman/sr-principal-rf-integrator-aht?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $147,500–$221,000/yr | Dec 2 |
 | **Omitron** | [HSF Communication Systems Engineer](https://spacejobs.now/jobs/omitron/hsf-communication-systems-engineer?utm_source=github&utm_medium=cleared-list) | Greenbelt, MD and 1 more | $130,000–$165,000/yr | Dec 1 |
 | **L3Harris** | [Specialist, Network Systems Engineering 1](https://spacejobs.now/jobs/l3harris/specialist-network-systems-engineering-1?utm_source=github&utm_medium=cleared-list) | Salt Lake City, UT |  | Dec 1 |
+| **RTX** | [Spectrum Dominance Intern (Summer 2027)](https://spacejobs.now/jobs/rtx/spectrum-dominance-intern-summer-2027?utm_source=github&utm_medium=cleared-list) | Arlington, VA | $42,000–$88,000/yr | Nov 30 |
 | **Rocket Lab** | [Radar Phased Array Engineer I](https://spacejobs.now/jobs/rocket-lab/radar-phased-array-engineer-i?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $88,000–$121,000/yr | Nov 27 |
 | **Northrop Grumman** | [Manager 2 - RF Microwave Design Engineer - Baltimore](https://spacejobs.now/jobs/northrop-grumman/manager-2-rf-microwave-design-engineer-baltimore?utm_source=github&utm_medium=cleared-list) | Linthicum Heights, MD | $158,000–$237,000/yr | Nov 25 |
 | **Northrop Grumman** | [RF Microwave Design Engineer Level 4 - Baltimore](https://spacejobs.now/jobs/northrop-grumman/rf-microwave-design-engineer-level-4-baltimore?utm_source=github&utm_medium=cleared-list) | Baltimore, MD | $140,500–$211,000/yr | Nov 25 |
@@ -67,12 +68,15 @@ US roles whose posting names a security clearance, read each night from each com
 | **Boeing** | [Satellite Payload Systems Engineer - Senior or Principal](https://spacejobs.now/jobs/boeing/satellite-payload-systems-engineer-senior-or-principal?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $176,800–$239,200/yr | Nov 9 |
 | **Amazon Leo** | [RF Engineer, Amazon Leo Government, Amazon Leo Government](https://spacejobs.now/jobs/amazon-leo/rf-engineer-amazon-leo-government-amazon-leo-government?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $126,300–$164,800/yr | Nov 9 |
 | **BAE Systems Space & Mission Systems** | [Engineer Senior Principal III – RF](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-iii-rf?utm_source=github&utm_medium=cleared-list) | Westminster, CO | $153,377–$260,743/yr | Nov 5 |
+| **Lockheed Martin** | [Hardware Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/hardware-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Bethesda, MD and 1 more | $85,300–$178,100/yr | Nov 4 |
 | **BAE Systems Space & Mission Systems** | [Engineer Senior – Spacecraft Optical Communications - $20K Sign On Bonus](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-spacecraft-optical-communications-20k-sign-on-bonus?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $97,008–$164,914/yr | Nov 3 |
 | **Rocket Lab** | [Senior RF Radar Systems Engineer I](https://spacejobs.now/jobs/rocket-lab/senior-rf-radar-systems-engineer-i?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $132,000–$198,000/yr | Nov 3 |
 | **Lockheed Martin** | [Radio Frequency Engineer Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/radio-frequency-engineer-sr-stf-e5?utm_source=github&utm_medium=cleared-list) | Severn, MD | $166,900–$309,900/yr | Oct 30 |
 | **Lockheed Martin** | [RF Engineer Staff (Level IV) - Secret clearance](https://spacejobs.now/jobs/lockheed-martin/rf-engineer-staff-level-iv-secret-clearance?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $135,700–$251,900/yr | Oct 30 |
 | **BAE Systems Space & Mission Systems** | [Engineer Principal - RF Systems Analyst - $25K Sign-On Bonus](https://spacejobs.now/jobs/bae-systems-space/engineer-principal-rf-systems-analyst-25k-sign-on-bonus?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $118,095–$200,762/yr | Oct 30 |
 | **BAE Systems Space & Mission Systems** | [Engineer Senior Principal III – RF Architect](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-iii-rf-architect?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $153,377–$260,743/yr | Oct 30 |
+| **Booz Allen Hamilton** | [Space Electronic Warfare and Counterspace Specialist](https://spacejobs.now/jobs/booz-allen/space-electronic-warfare-and-counterspace-specialist?utm_source=github&utm_medium=cleared-list) | Fort Belvoir, VA | $77,600–$176,000/yr | Oct 30 |
+| **Booz Allen Hamilton** | [Space Payload RF Engineer, Lead](https://spacejobs.now/jobs/booz-allen/space-payload-rf-engineer-lead?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $99,000–$225,000/yr | Oct 30 |
 | **BAE Systems Space & Mission Systems** | [Engineer Senior Principal II – EOIR Architect](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-ii-eoir-architect?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $149,603–$254,317/yr | Oct 30 |
 | **BAE Systems Space & Mission Systems** | [Engineer Senior Principal II – RF Systems Analyst - $25K Sign-On Bonus](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-ii-rf-systems-analyst-25k-sign-on-bonus?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $149,603–$254,317/yr | Oct 30 |
 | **General Dynamics Mission Systems** | [Satellite Communications Software Engineer / Software Defined Radio Engineer](https://spacejobs.now/jobs/general-dynamics-mission-systems/satellite-communications-software-engineer-software-defined-radio-engineer?utm_source=github&utm_medium=cleared-list) | Scottsdale, AZ | $124,397–$138,003/yr | Oct 30 |
@@ -87,6 +91,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Rocket Lab** | [Radar Systems Engineer I](https://spacejobs.now/jobs/rocket-lab/radar-systems-engineer-i?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $88,000–$132,000/yr | Oct 28 |
 | **MITRE** | [Senior SATCOM Engineer](https://spacejobs.now/jobs/mitre/senior-satcom-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $147,500–$177,000/yr | Oct 28 |
 | **L3Harris** | [Lead, Software Engineering - Signal Processing](https://spacejobs.now/jobs/l3harris/lead-software-engineering-signal-processing?utm_source=github&utm_medium=cleared-list) | Yorba Linda, CA | $135,000–$250,500/yr | Oct 28 |
+| **Peraton** | [Systems Engineer - Space Programs](https://spacejobs.now/jobs/peraton/systems-engineer-space-programs?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM |  | Oct 22 |
 | **Boeing** | [Space Communications Payload Systems Engineer (Associate, Experienced, or Lead)](https://spacejobs.now/jobs/boeing/space-communications-payload-systems-engineer-associate-experienced-or-lead?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $98,600–$133,400/yr | Oct 22 |
 | **L3Harris** | [Senior Specialist, Electrical Engineer- Mixed-Signal DSP Hardware Engineer](https://spacejobs.now/jobs/l3harris/senior-specialist-electrical-engineer-mixed-signal-dsp-hardware-engineer?utm_source=github&utm_medium=cleared-list) | San Diego, CA | $106,500–$197,500/yr | Oct 19 |
 | **Northrop Grumman** | [Principal / Sr Principal Software Signal Processing Engineer](https://spacejobs.now/jobs/northrop-grumman/principal-sr-principal-software-signal-processing-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $103,600–$155,400/yr | Oct 15 |

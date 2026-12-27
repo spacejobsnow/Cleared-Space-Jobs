@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Washington"
-description: "47 open space roles in Washington (Karman Space & Defense, SpaceX, Lockheed Martin, Kymeta, Apex), that name a security clearance, updated daily."
+description: "48 open space roles in Washington (Karman Space & Defense, SpaceX, Lockheed Martin, Kymeta, Apex), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Washington
 
-**47 open at 8 companies, most at Karman Space & Defense, SpaceX, Lockheed Martin, Kymeta, Apex. Updated 26 Dec 2026.**
+**48 open at 8 companies, most at Karman Space & Defense, SpaceX, Lockheed Martin, Kymeta, Apex. Updated 27 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/washington?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -48,6 +48,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Apex** | [Site Reliability Engineer](https://spacejobs.now/jobs/apex/site-reliability-engineer?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA and 1 more |  | Oct 29 |
 | **Kymeta** | [Senior Software Engineer](https://spacejobs.now/jobs/kymeta/senior-software-engineer?utm_source=github&utm_medium=cleared-list) | Redmond, WA | $140,000–$190,000/yr | Oct 29 |
 | **Kymeta** | [Staff RF Systems Engineer](https://spacejobs.now/jobs/kymeta/staff-rf-systems-engineer?utm_source=github&utm_medium=cleared-list) | Redmond, WA | $150,000–$230,000/yr | Oct 28 |
+| **Lockheed Martin** | [Technical Service Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/technical-service-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | McChord Air Force Base, WA | $81,500–$151,300/yr | Oct 6 |
 | **SpaceX** | [Software Engineer, AI Infrastructure (Starshield)](https://spacejobs.now/jobs/spacex/software-engineer-ai-infrastructure-starshield?utm_source=github&utm_medium=cleared-list) | Palo Alto, CA and 3 more | $125,000–$165,000/yr | Oct 1 |
 | **SpaceX** | [Sr. Software Engineer, AI Infrastructure (Starshield)](https://spacejobs.now/jobs/spacex/sr-software-engineer-ai-infrastructure-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA and 3 more | $165,000–$270,000/yr | Oct 1 |
 | **SpaceX** | [Sr. Site Reliability Engineer, AI Infrastructure (Starshield)](https://spacejobs.now/jobs/spacex/sr-site-reliability-engineer-ai-infrastructure-starshield?utm_source=github&utm_medium=cleared-list) | Palo Alto, CA and 3 more | $165,000–$270,000/yr | Sep 22 |

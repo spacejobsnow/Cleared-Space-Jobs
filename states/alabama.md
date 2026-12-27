@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Alabama"
-description: "147 open space roles in Alabama (Lockheed Martin, L3Harris, Northrop Grumman, Voyager Technologies, X-Bow Systems), that name a security clearance, updated daily."
+description: "152 open space roles in Alabama (Lockheed Martin, L3Harris, Northrop Grumman, Voyager Technologies, York Space Systems), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Alabama
 
-**147 open at 15 companies, most at Lockheed Martin, L3Harris, Northrop Grumman, Voyager Technologies, X-Bow Systems. Updated 26 Dec 2026.**
+**152 open at 16 companies, most at Lockheed Martin, L3Harris, Northrop Grumman, Voyager Technologies, York Space Systems. Updated 27 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/alabama?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -91,7 +91,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **L3Harris** | [Senior Specialist, Mechanical Engineer Design](https://spacejobs.now/jobs/l3harris/senior-specialist-mechanical-engineer-design?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $102,000–$189,000/yr | Dec 1 |
 | **L3Harris** | [Senior Specialist, Mechanical Engineering](https://spacejobs.now/jobs/l3harris/senior-specialist-mechanical-engineering?utm_source=github&utm_medium=cleared-list) | Huntsville, AL |  | Dec 1 |
 | **L3Harris** | [Specialist, Mechanical Engineer Design](https://spacejobs.now/jobs/l3harris/specialist-mechanical-engineer-design?utm_source=github&utm_medium=cleared-list) | Huntsville, AL |  | Dec 1 |
-| **Lockheed Martin** | [Software Engineer - Early Career](https://spacejobs.now/jobs/lockheed-martin/software-engineer-early-career?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 2 more | $67,000–$140,000/yr | Nov 27 |
+| **Lockheed Martin** | [Mechanical Engineer Staff](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-staff?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 1 more | $104,900–$219,100/yr | Nov 27 |
 | **Voyager Technologies** | [Modeling & Simulation Systems Engineer III](https://spacejobs.now/jobs/voyager/modeling-simulation-systems-engineer-iii?utm_source=github&utm_medium=cleared-list) | Long Beach, CA and 3 more | $97,945–$163,512/yr | Nov 25 |
 | **Lockheed Martin** | [Integrated Program Planner Stf - E4](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-stf-e4?utm_source=github&utm_medium=cleared-list) | Louisville, CO and 3 more | $100,200–$186,200/yr | Nov 23 |
 | **Lockheed Martin** | [Inspector - Final Assembly Spec - N3](https://spacejobs.now/jobs/lockheed-martin/inspector-final-assembly-spec-n3?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $57,800–$107,400/yr | Nov 23 |
@@ -116,18 +116,22 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Subcontract Administration Stf - E4](https://spacejobs.now/jobs/lockheed-martin/subcontract-administration-stf-e4?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 3 more | $89,100–$165,500/yr | Nov 9 |
 | **Stellar Solutions** | [Engineering & Technical Professionals - Huntsville, AL](https://spacejobs.now/jobs/stellar-solutions/engineering-technical-professionals-huntsville-al?utm_source=github&utm_medium=cleared-list) | Huntsville, AL |  | Nov 9 |
 | **X-Bow Systems** | [Solid Rocket Motor (SRM) Systems Engineer](https://spacejobs.now/jobs/x-bow-systems/solid-rocket-motor-srm-systems-engineer?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 1 more |  | Nov 9 |
+| **Lockheed Martin** | [Software Engineer - Early Career](https://spacejobs.now/jobs/lockheed-martin/software-engineer-early-career?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 3 more | $67,000–$155,500/yr | Nov 7 |
 | **Lockheed Martin** | [Ordinance Engineer Sr](https://spacejobs.now/jobs/lockheed-martin/ordinance-engineer-sr?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $85,300–$158,300/yr | Nov 6 |
 | **Lockheed Martin** | [Engineering Aide Senior Specialist](https://spacejobs.now/jobs/lockheed-martin/engineering-aide-senior-specialist?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $69,400–$128,800/yr | Nov 5 |
+| **Lockheed Martin** | [Systems Integration/Test Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-stf-e4?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 4 more | $104,900–$219,100/yr | Nov 5 |
 | **Northrop Grumman** | [System Safety Engineer Level 3](https://spacejobs.now/jobs/northrop-grumman/system-safety-engineer-level-3?utm_source=github&utm_medium=cleared-list) | AL | $89,400–$134,200/yr | Nov 4 |
+| **Lockheed Martin** | [Software Test Engineer](https://spacejobs.now/jobs/lockheed-martin/software-test-engineer?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $98,100–$182,100/yr | Oct 31 |
 | **Boeing** | [Systems Engineer (Experienced or Lead)](https://spacejobs.now/jobs/boeing/systems-engineer-experienced-or-lead?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO and 1 more | $112,200–$151,800/yr | Oct 31 |
 | **Lockheed Martin** | [Electronics Engineering Manager](https://spacejobs.now/jobs/lockheed-martin/electronics-engineering-manager?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 1 more | $129,000–$239,600/yr | Oct 30 |
 | **Lockheed Martin** | [Electronics Engineer V](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-v?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 1 more | $129,000–$239,600/yr | Oct 30 |
+| **Lockheed Martin** | [Integrated Program Planner Senior Staff - Level 5](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-senior-staff-level-5?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 1 more | $109,700–$203,700/yr | Oct 30 |
 | **Iridium** | [Senior Systems Administrator](https://spacejobs.now/jobs/iridium/senior-systems-administrator?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $116,000–$150,000/yr | Oct 30 |
 | **Iridium** | [Systems Engineer III, On-Orbit Test Coordinator](https://spacejobs.now/jobs/iridium/systems-engineer-iii-on-orbit-test-coordinator?utm_source=github&utm_medium=cleared-list) | Grand Forks AFB, ND and 1 more | $90,000–$120,000/yr | Oct 30 |
 | **Northrop Grumman** | [Mechanical Engineer - Level 3 or 4 - Space AHT](https://spacejobs.now/jobs/northrop-grumman/mechanical-engineer-level-3-or-4-space-aht?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $98,900–$148,300/yr | Oct 29 |
 | **Northrop Grumman** | [Engineer Electrical - Level 3 or 4 - Space AHT](https://spacejobs.now/jobs/northrop-grumman/engineer-electrical-level-3-or-4-space-aht?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $108,800–$163,200/yr | Oct 29 |
 | **Lockheed Martin** | [Software Configuration Management Engineer - Level 5](https://spacejobs.now/jobs/lockheed-martin/software-configuration-management-engineer-level-5?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $148,300–$275,500/yr | Oct 27 |
-| **Lockheed Martin** | [Systems Integration/Test Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-stf-e4?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 4 more | $104,900–$219,100/yr | Oct 27 |
+| **TriVector Services** | [Space Systems Engineer (Technical Lead)](https://spacejobs.now/jobs/trivector-services/space-systems-engineer-technical-lead?utm_source=github&utm_medium=cleared-list) | Huntsville, AL |  | Oct 26 |
 | **Lockheed Martin** | [Engineering Program Planner - Level 4](https://spacejobs.now/jobs/lockheed-martin/engineering-program-planner-level-4?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 1 more | $89,100–$165,500/yr | Oct 26 |
 | **Lockheed Martin** | [Electronics Engineer IV](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-iv?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 4 more | $104,900–$243,500/yr | Oct 26 |
 | **Lockheed Martin** | [Electronics Systems Architect Mgr - L5](https://spacejobs.now/jobs/lockheed-martin/electronics-systems-architect-mgr-l5?utm_source=github&utm_medium=cleared-list) | Highlands Ranch, CO and 6 more | $166,900–$309,900/yr | Oct 26 |
@@ -144,6 +148,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [Software Engineer - Level 3 or 4 - Space AHT](https://spacejobs.now/jobs/northrop-grumman/software-engineer-level-3-or-4-space-aht?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $108,800–$163,200/yr | Oct 7 |
 | **Lockheed Martin** | [Industrial Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/industrial-engineer-stf-e4?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $104,900–$194,700/yr | Oct 6 |
 | **Lockheed Martin** | [Multifunctional Manufacturing Mgr - L5](https://spacejobs.now/jobs/lockheed-martin/multifunctional-manufacturing-mgr-l5?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $109,700–$203,700/yr | Oct 2 |
+| **Lockheed Martin** | [Mechanical Engineer Stf](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-stf?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 1 more | $104,900–$194,700/yr | Oct 1 |
 | **Lockheed Martin** | [Systems Engineer Senior Staff (Level 5)](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-senior-staff-level-5?utm_source=github&utm_medium=cleared-list) | Highlands Ranch, CO and 2 more | $129,000–$269,500/yr | Sep 30 |
 | **Lockheed Martin** | [Electronics Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-stf-e4?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 2 more | $104,900–$219,100/yr | Sep 24 |
 | **Lockheed Martin** | [THAAD Futures AI Systems Engineering Lead](https://spacejobs.now/jobs/lockheed-martin/thaad-futures-ai-systems-engineering-lead?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 2 more | $148,300–$275,500/yr | Sep 24 |

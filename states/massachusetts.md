@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Massachusetts"
-description: "38 open space roles in Massachusetts (L3Harris, MIT Lincoln Laboratory, Shield AI, RTX, Lockheed Martin), that name a security clearance, updated daily."
+description: "40 open space roles in Massachusetts (L3Harris, MIT Lincoln Laboratory, Shield AI, RTX, Lockheed Martin), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Massachusetts
 
-**38 open at 8 companies, most at L3Harris, MIT Lincoln Laboratory, Shield AI, RTX, Lockheed Martin. Updated 26 Dec 2026.**
+**40 open at 8 companies, most at L3Harris, MIT Lincoln Laboratory, Shield AI, RTX, Lockheed Martin. Updated 27 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/massachusetts?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -35,6 +35,8 @@ US roles whose posting names a security clearance, read each night from each com
 | **L3Harris** | [Development Manual Machining Engineering Technician (Space Hardware) 1](https://spacejobs.now/jobs/l3harris/development-manual-machining-engineering-technician-space-hardware-1?utm_source=github&utm_medium=cleared-list) | Wilmington, MA | $62,500–$116,500/yr | Dec 14 |
 | **L3Harris** | [Lead, Optical Engineering](https://spacejobs.now/jobs/l3harris/lead-optical-engineering?utm_source=github&utm_medium=cleared-list) | Fort Wayne, IN and 1 more |  | Dec 12 |
 | **Lockheed Martin** | [Subcontract Program Management Sr Staff](https://spacejobs.now/jobs/lockheed-martin/subcontract-program-management-sr-staff?utm_source=github&utm_medium=cleared-list) | Chelmsford, MA | $145,100–$269,500/yr | Dec 10 |
+| **RTX** | [Advanced Integrated Surface Sensors - Product Management Intern (Summer 2027)](https://spacejobs.now/jobs/rtx/advanced-integrated-surface-sensors-product-management-intern-summer-2027?utm_source=github&utm_medium=cleared-list) | Tewksbury, MA | $37,000–$82,000/yr | Dec 9 |
+| **RTX** | [Advanced Technology AISS Engineering Intern (Summer 2027) (Onsite)](https://spacejobs.now/jobs/rtx/advanced-technology-aiss-engineering-intern-summer-2027-onsite?utm_source=github&utm_medium=cleared-list) | Tewksbury, MA | $37,000–$82,000/yr | Dec 9 |
 | **L3Harris** | [Sr Manager, Program Finance (Agile Electro-Optical Business)](https://spacejobs.now/jobs/l3harris/sr-manager-program-finance-agile-electro-optical-business?utm_source=github&utm_medium=cleared-list) | Wilmington, MA | $126,000–$234,000/yr | Dec 7 |
 | **L3Harris** | [Specialist, Mechanical Engineer (Space Structures) : Sign-on bonus ($15K max) 1 1](https://spacejobs.now/jobs/l3harris/specialist-mechanical-engineer-space-structures-sign-on-bonus-15k-max-1-1?utm_source=github&utm_medium=cleared-list) | Wilmington, MA | $88,500–$164,500/yr | Dec 3 |
 | **L3Harris** | [Scientist, Mechanical Engineer (Space Mechanisms) : Sign-on bonus ($50K max)](https://spacejobs.now/jobs/l3harris/scientist-mechanical-engineer-space-mechanisms-sign-on-bonus-50k-max?utm_source=github&utm_medium=cleared-list) | Wilmington, MA | $146,000–$271,000/yr | Nov 30 |

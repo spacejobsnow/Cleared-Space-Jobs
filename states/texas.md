@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Texas"
-description: "31 open space roles in Texas (Lockheed Martin, Firefly Aerospace, York Space Systems, X-Bow Systems, SpaceX), that name a security clearance, updated daily."
+description: "32 open space roles in Texas (Lockheed Martin, York Space Systems, Firefly Aerospace, SpaceX, X-Bow Systems), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Texas
 
-**31 open at 11 companies, most at Lockheed Martin, Firefly Aerospace, York Space Systems, X-Bow Systems, SpaceX. Updated 26 Dec 2026.**
+**32 open at 12 companies, most at Lockheed Martin, York Space Systems, Firefly Aerospace, SpaceX, X-Bow Systems. Updated 27 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/texas?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,8 +13,10 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Firefly Aerospace** | [Chief Engineer, Spacecraft](https://spacejobs.now/jobs/firefly-aerospace/chief-engineer-spacecraft?utm_source=github&utm_medium=cleared-list) | Cedar Park, TX |  | Dec 27 |
 | **Lockheed Martin** | [Systems Integration/Test Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-e2?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 4 more | $70,500–$147,300/yr | Dec 23 |
 | **Lockheed Martin** | [Software Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/software-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 14 more | $95,900–$227,600/yr | Dec 23 |
+| **Lockheed Martin** | [Systems Safety Engineer Intern](https://spacejobs.now/jobs/lockheed-martin/systems-safety-engineer-intern?utm_source=github&utm_medium=cleared-list) | Grand Prairie, TX | $20.14–$28.15/hr | Dec 17 |
 | **Lockheed Martin** | [Software Engineer Staff](https://spacejobs.now/jobs/lockheed-martin/software-engineer-staff?utm_source=github&utm_medium=cleared-list) | Herndon, VA and 4 more | $135,700–$251,900/yr | Dec 16 |
 | **Lockheed Martin** | [Subcontract Administration - E2](https://spacejobs.now/jobs/lockheed-martin/subcontract-administration-e2?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 4 more | $59,900–$125,200/yr | Dec 16 |
 | **Firefly Aerospace** | [Senior Program Controls Specialist](https://spacejobs.now/jobs/firefly-aerospace/senior-program-controls-specialist?utm_source=github&utm_medium=cleared-list) | Cedar Park, TX |  | Dec 16 |
@@ -32,8 +34,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **X-Bow Systems** | [Sr. Chemical Process Engineer](https://spacejobs.now/jobs/x-bow-systems/sr-chemical-process-engineer?utm_source=github&utm_medium=cleared-list) | Luling, TX |  | Nov 9 |
 | **X-Bow Systems** | [Safety Specialist](https://spacejobs.now/jobs/x-bow-systems/safety-specialist?utm_source=github&utm_medium=cleared-list) | MS and 2 more |  | Nov 9 |
 | **Vast** | [Associate General Counsel](https://spacejobs.now/jobs/vast/associate-general-counsel?utm_source=github&utm_medium=cleared-list) | Houston, Texas and 2 more | $196,000–$279,000/yr | Nov 7 |
-| **Firefly Aerospace** | [Information Systems Security Manager](https://spacejobs.now/jobs/firefly-aerospace/information-systems-security-manager?utm_source=github&utm_medium=cleared-list) | Cedar Park, TX |  | Nov 3 |
-| **Firefly Aerospace** | [Chief Engineer, Spacecraft](https://spacejobs.now/jobs/firefly-aerospace/chief-engineer-spacecraft?utm_source=github&utm_medium=cleared-list) | Cedar Park, TX |  | Oct 26 |
+| **RTX** | [Systems Engineering Spring 2027 Co-op, Richardson, TX (Onsite)](https://spacejobs.now/jobs/rtx/systems-engineering-spring-2027-co-op-richardson-tx-onsite?utm_source=github&utm_medium=cleared-list) | Richardson, TX |  | Nov 5 |
 | **Firefly Aerospace** | [Trade Compliance Manager](https://spacejobs.now/jobs/firefly-aerospace/trade-compliance-manager?utm_source=github&utm_medium=cleared-list) | Cedar Park, TX |  | Oct 26 |
 | **Firefly Aerospace** | [Chief Engineer, Launch Vehicles](https://spacejobs.now/jobs/firefly-aerospace/chief-engineer-launch-vehicles?utm_source=github&utm_medium=cleared-list) | Cedar Park, TX |  | Oct 20 |
 | **Northrop Grumman** | [Manager Subcontract Programs 3](https://spacejobs.now/jobs/northrop-grumman/manager-subcontract-programs-3?utm_source=github&utm_medium=cleared-list) | Bertram, TX | $175,400–$263,200/yr | Oct 14 |
