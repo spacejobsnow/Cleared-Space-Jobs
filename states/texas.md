@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Texas"
-description: "32 open space roles in Texas (Lockheed Martin, York Space Systems, Firefly Aerospace, X-Bow Systems, SpaceX), that name a security clearance, updated daily."
+description: "33 open space roles in Texas (Lockheed Martin, Firefly Aerospace, York Space Systems, X-Bow Systems, SpaceX), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Texas
 
-**32 open at 12 companies, most at Lockheed Martin, York Space Systems, Firefly Aerospace, X-Bow Systems, SpaceX. Updated 27 Dec 2026.**
+**33 open at 13 companies, most at Lockheed Martin, Firefly Aerospace, York Space Systems, X-Bow Systems, SpaceX. Updated 28 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/texas?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -27,6 +27,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **York Space Systems** | [Strategic Software Development Engineer](https://spacejobs.now/jobs/york-space-systems/strategic-software-development-engineer?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO and 1 more | $125,000–$235,000/yr | Dec 3 |
 | **SpaceX** | [Security Engineer, GRC Federal Frameworks](https://spacejobs.now/jobs/spacex/security-engineer-grc-federal-frameworks?utm_source=github&utm_medium=cleared-list) | Washington, DC and 3 more |  | Nov 30 |
 | **SpaceX** | [Security Protective Operations Center Operator (Night Shift)](https://spacejobs.now/jobs/spacex/security-protective-operations-center-operator-night-shift?utm_source=github&utm_medium=cleared-list) | Bastrop, TX and 1 more |  | Nov 21 |
+| **Mercury Systems** | [Sr. Director, Business Development - Space Systems](https://spacejobs.now/jobs/mercury-systems/sr-director-business-development-space-systems?utm_source=github&utm_medium=cleared-list) | Any City, CA and 28 more |  | Nov 16 |
 | **E-Space** | [Senior Cost Accounting Analyst](https://spacejobs.now/jobs/e-space/senior-cost-accounting-analyst?utm_source=github&utm_medium=cleared-list) | Arlington, TX |  | Nov 16 |
 | **Lockheed Martin** | [Subcontract Management Sr - E3](https://spacejobs.now/jobs/lockheed-martin/subcontract-management-sr-e3?utm_source=github&utm_medium=cleared-list) | Englewood, CO and 6 more | $72,500–$151,300/yr | Nov 11 |
 | **CesiumAstro** | [Security Analyst II](https://spacejobs.now/jobs/cesiumastro/security-analyst-ii?utm_source=github&utm_medium=cleared-list) | Austin, TX |  | Nov 11 |
@@ -40,7 +41,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [Manager Subcontract Programs 3](https://spacejobs.now/jobs/northrop-grumman/manager-subcontract-programs-3?utm_source=github&utm_medium=cleared-list) | Bertram, TX | $175,400–$263,200/yr | Oct 14 |
 | **York Space Systems** | [Software Engineering Manager - Simulation](https://spacejobs.now/jobs/york-space-systems/software-engineering-manager-simulation?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO and 1 more | $175,000–$245,000/yr | Oct 8 |
 | **York Space Systems** | [Junior Software Test Automation Engineer](https://spacejobs.now/jobs/york-space-systems/junior-software-test-automation-engineer?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO and 1 more | $100,000–$128,000/yr | Oct 6 |
-| **Shield AI** | [Chief Engineer, Autonomy — Space Domain (R5150)](https://spacejobs.now/jobs/shield-ai/chief-engineer-autonomy-space-domain-r5150?utm_source=github&utm_medium=cleared-list) | Arlington, VA and 3 more |  | Oct 2 |
+| **Shield AI** | [Chief Engineer, Autonomy — Space Domain (R5150)](https://spacejobs.now/jobs/shield-ai/chief-engineer-autonomy-space-domain-r5150?utm_source=github&utm_medium=cleared-list) | Arlington, VA and 3 more | $210,880–$316,320/yr | Oct 2 |
 | **SpaceX** | [Intelligence Analyst](https://spacejobs.now/jobs/spacex/intelligence-analyst?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more |  | Sep 29 |
 | **CesiumAstro** | [Senior Software Engineer - Fullstack](https://spacejobs.now/jobs/cesiumastro/senior-software-engineer-fullstack?utm_source=github&utm_medium=cleared-list) | Westminster, CO and 1 more |  | Sep 21 |
 | **Lockheed Martin** | [Subcontract Management, Staff](https://spacejobs.now/jobs/lockheed-martin/subcontract-management-staff?utm_source=github&utm_medium=cleared-list) | Highlands Ranch, CO and 3 more | $100,200–$186,200/yr | Sep 3 |

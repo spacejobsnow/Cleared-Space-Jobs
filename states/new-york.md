@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in New York"
-description: "22 open space roles in New York (L3Harris, SpaceX, CACI), that name a security clearance, updated daily."
+description: "23 open space roles in New York (L3Harris, CACI, SpaceX, Mercury Systems), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in New York
 
-**22 open at 3 companies, most at L3Harris, SpaceX, CACI. Updated 27 Dec 2026.**
+**23 open at 4 companies, most at L3Harris, CACI, SpaceX, Mercury Systems. Updated 28 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/new-york?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -27,6 +27,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **SpaceX** | [Security Engineer, GRC Federal Frameworks](https://spacejobs.now/jobs/spacex/security-engineer-grc-federal-frameworks?utm_source=github&utm_medium=cleared-list) | Washington, DC and 3 more |  | Nov 30 |
 | **L3Harris** | [Lead, Electrical Engineering - FPGA](https://spacejobs.now/jobs/l3harris/lead-electrical-engineering-fpga?utm_source=github&utm_medium=cleared-list) | Rochester, NY | $110,500–$205,500/yr | Nov 18 |
 | **L3Harris** | [Sr Specialist, Mechanical Engineering](https://spacejobs.now/jobs/l3harris/sr-specialist-mechanical-engineering?utm_source=github&utm_medium=cleared-list) | Rochester, NY | $88,500–$164,500/yr | Nov 17 |
+| **Mercury Systems** | [Sr. Director, Business Development - Space Systems](https://spacejobs.now/jobs/mercury-systems/sr-director-business-development-space-systems?utm_source=github&utm_medium=cleared-list) | Any City, CA and 28 more |  | Nov 16 |
 | **L3Harris** | [Scientist, Optical Engineering (Technical Manager)](https://spacejobs.now/jobs/l3harris/scientist-optical-engineering-technical-manager?utm_source=github&utm_medium=cleared-list) | Rochester, NY | $140,500–$261,500/yr | Nov 10 |
 | **L3Harris** | [Director, Business Development - Exquisite Imaging Systems - TS/SCI Clearance](https://spacejobs.now/jobs/l3harris/director-business-development-exquisite-imaging-systems-ts-sci-clearance?utm_source=github&utm_medium=cleared-list) | Rochester, NY | $152,500–$283,000/yr | Nov 10 |
 | **CACI** | [Technical Director, Business Development-Space](https://spacejobs.now/jobs/caci/technical-director-business-development-space?utm_source=github&utm_medium=cleared-list) | Danbury, CT and 4 more | $137,400–$302,300/yr | Nov 8 |

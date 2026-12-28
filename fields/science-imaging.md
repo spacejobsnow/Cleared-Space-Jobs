@@ -1,11 +1,11 @@
 ---
 title: "Cleared science, imaging and earth data jobs in space"
-description: "72 open science, imaging and earth data roles at US space companies (Lockheed Martin, L3Harris, SciTec, Johns Hopkins APL, Northrop Grumman), that name a security clearance, updated daily."
+description: "73 open science, imaging and earth data roles at US space companies (Lockheed Martin, L3Harris, SciTec, Northrop Grumman, Johns Hopkins APL), that name a security clearance, updated daily."
 ---
 
 # Cleared science, imaging and earth data jobs in space
 
-**72 open at 25 companies, most at Lockheed Martin, L3Harris, SciTec, Johns Hopkins APL, Northrop Grumman. Updated 27 Dec 2026.**
+**73 open at 25 companies, most at Lockheed Martin, L3Harris, SciTec, Northrop Grumman, Johns Hopkins APL. Updated 28 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/science-imaging?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,6 +13,7 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Booz Allen Hamilton** | [MASINT Analyst, Senior](https://spacejobs.now/jobs/booz-allen/masint-analyst-senior?utm_source=github&utm_medium=cleared-list) | Dayton, OH | $77,500–$176,000/yr | Dec 28 |
 | **Booz Allen Hamilton** | [Space and Counter-Space Intelligence Analyst, Senior](https://spacejobs.now/jobs/booz-allen/space-and-counter-space-intelligence-analyst-senior?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $77,500–$176,000/yr | Dec 27 |
 | **Booz Allen Hamilton** | [Space Counter-Space Intelligence Analyst, Senior](https://spacejobs.now/jobs/booz-allen/space-counter-space-intelligence-analyst-senior?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $77,500–$176,000/yr | Dec 27 |
 | **MIT Lincoln Laboratory** | [Technical Staff - Optical Engineering (Lens Design and Straylight Analysis)](https://spacejobs.now/jobs/mit-lincoln-laboratory/technical-staff-optical-engineering-lens-design-and-straylight-analysis?utm_source=github&utm_medium=cleared-list) | Lexington, MA | $140,000–$187,000/yr | Dec 23 |
@@ -33,7 +34,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **L3Harris** | [Scientist, Systems Engineering (Detection Algorithm Development)](https://spacejobs.now/jobs/l3harris/scientist-systems-engineering-detection-algorithm-development?utm_source=github&utm_medium=cleared-list) | Fort Wayne, IN |  | Dec 12 |
 | **L3Harris** | [Senior Specialist, Optical Engineering: Sign-On Bonus ($25K Max)](https://spacejobs.now/jobs/l3harris/senior-specialist-optical-engineering-sign-on-bonus-25k-max?utm_source=github&utm_medium=cleared-list) | Fort Wayne, IN |  | Dec 12 |
 | **SciTec** | [Staff/Senior Staff Analyst](https://spacejobs.now/jobs/scitec/staff-senior-staff-analyst?utm_source=github&utm_medium=cleared-list) | Dayton, Ohio | $86,000–$140,000/yr | Dec 11 |
-| **BAE Systems Space & Mission Systems** | [Engineering Manager II - Optics Department](https://spacejobs.now/jobs/bae-systems-space/engineering-manager-ii-optics-department?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $149,603–$254,317/yr | Dec 10 |
+| **BAE Systems** | [Engineering Manager II - Optics Department](https://spacejobs.now/jobs/bae-systems-space/engineering-manager-ii-optics-department?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $149,603–$254,317/yr | Dec 10 |
 | **Lockheed Martin** | [Satellite Mission Analysis SR - Data Scientist - E3](https://spacejobs.now/jobs/lockheed-martin/satellite-mission-analysis-sr-data-scientist-e3?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $110,300–$204,900/yr | Dec 10 |
 | **SciTec** | [Senior Staff / Senior Machine Learning Engineer - Time-Series Analytics](https://spacejobs.now/jobs/scitec/senior-staff-senior-machine-learning-engineer-time-series-analytics?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $127,000–$193,000/yr | Dec 10 |
 | **True Anomaly** | [Principal Investigator](https://spacejobs.now/jobs/true-anomaly/principal-investigator?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $220,000–$375,000/yr | Dec 9 |
@@ -56,7 +57,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [A/AI Research Engineer Sr Mgr - L6](https://spacejobs.now/jobs/lockheed-martin/a-ai-research-engineer-sr-mgr-l6?utm_source=github&utm_medium=cleared-list) | Palo Alto, CA and 2 more | $228,100–$423,700/yr | Oct 30 |
 | **Lockheed Martin** | [Optical Engineer II](https://spacejobs.now/jobs/lockheed-martin/optical-engineer-ii?utm_source=github&utm_medium=cleared-list) | Louisville, CO | $91,200–$169,400/yr | Oct 30 |
 | **Lockheed Martin** | [Quantum Electro-Optical Engineer Sr](https://spacejobs.now/jobs/lockheed-martin/quantum-electro-optical-engineer-sr?utm_source=github&utm_medium=cleared-list) | Louisville, CO | $110,300–$204,900/yr | Oct 30 |
-| **BAE Systems Space & Mission Systems** | [Engineer Senior Principal II - Mission Modeling and Simulation Software Architect - $30K Sign-On Bonus](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-ii-mission-modeling-and-simulation-software-architect-30k-sign?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $149,603–$254,317/yr | Oct 30 |
+| **BAE Systems** | [Engineer Senior Principal II - Mission Modeling and Simulation Software Architect - $30K Sign-On Bonus](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-ii-mission-modeling-and-simulation-software-architect-30k-sign?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $149,603–$254,317/yr | Oct 30 |
 | **Virginia Space** | [Security Specialist CI](https://spacejobs.now/jobs/virginia-space/security-specialist-ci?utm_source=github&utm_medium=cleared-list) | Norfolk, VA and 1 more | $80,721–$105,322/yr | Oct 30 |
 | **Northrop Grumman** | [Systems Engineer - Radar Data Analyst – Level 3 or Level 4 (AHT)](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-radar-data-analyst-level-3-or-level-4-aht?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $103,600–$155,400/yr | Oct 30 |
 | **Lockheed Martin** | [Artificial Intelligence/Machine Learning (AI/ML) Research Scientist](https://spacejobs.now/jobs/lockheed-martin/artificial-intelligence-machine-learning-ai-ml-research-scientist?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 1 more | $83,700–$155,500/yr | Oct 29 |

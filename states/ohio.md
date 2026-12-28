@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Ohio"
-description: "18 open space roles in Ohio (SciTec, Northrop Grumman, Booz Allen Hamilton, ASRC Federal), that name a security clearance, updated daily."
+description: "21 open space roles in Ohio (SciTec, Northrop Grumman, Booz Allen Hamilton, Rocketdyne, ASRC Federal), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Ohio
 
-**18 open at 4 companies, most at SciTec, Northrop Grumman, Booz Allen Hamilton, ASRC Federal. Updated 27 Dec 2026.**
+**21 open at 5 companies, most at SciTec, Northrop Grumman, Booz Allen Hamilton, Rocketdyne, ASRC Federal. Updated 28 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/ohio?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,6 +13,7 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Booz Allen Hamilton** | [MASINT Analyst, Senior](https://spacejobs.now/jobs/booz-allen/masint-analyst-senior?utm_source=github&utm_medium=cleared-list) | Dayton, OH | $77,500–$176,000/yr | Dec 28 |
 | **ASRC Federal** | [Senior Program Resources Analyst](https://spacejobs.now/jobs/asrc-federal/senior-program-resources-analyst?utm_source=github&utm_medium=cleared-list) | Washington, DC and 2 more |  | Dec 22 |
 | **Northrop Grumman** | [Systems Engineer/Principal Systems Engineer (AHT)](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-principal-systems-engineer-aht?utm_source=github&utm_medium=cleared-list) | Wright-Patterson AFB, OH and 1 more | $85,500–$128,500/yr | Dec 22 |
 | **SciTec** | [Staff/Senior Staff Analyst](https://spacejobs.now/jobs/scitec/staff-senior-staff-analyst?utm_source=github&utm_medium=cleared-list) | Dayton, Ohio | $86,000–$140,000/yr | Dec 11 |
@@ -27,7 +28,9 @@ US roles whose posting names a security clearance, read each night from each com
 | **Booz Allen Hamilton** | [Remote Sensing Software Engineer, Senior](https://spacejobs.now/jobs/booz-allen/remote-sensing-software-engineer-senior?utm_source=github&utm_medium=cleared-list) | Dayton, OH | $86,800–$198,000/yr | Oct 30 |
 | **SciTec** | [Senior Staff / Senior Algorithm Engineer](https://spacejobs.now/jobs/scitec/senior-staff-senior-algorithm-engineer?utm_source=github&utm_medium=cleared-list) | Dayton, Ohio | $114,000–$174,000/yr | Oct 26 |
 | **SciTec** | [Senior Staff / Senior DevSecOps Engineer](https://spacejobs.now/jobs/scitec/senior-staff-senior-devsecops-engineer?utm_source=github&utm_medium=cleared-list) | Dayton, Ohio | $114,000–$174,000/yr | Oct 26 |
+| **Rocketdyne** | [Senior Engineering Director](https://spacejobs.now/jobs/rocketdyne/senior-engineering-director?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA and 3 more | $165,000–$340,000/yr | Oct 20 |
 | **SciTec** | [Principal Software Engineer - Data Storage Lead](https://spacejobs.now/jobs/scitec/principal-software-engineer-data-storage-lead?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado and 1 more | $151,000–$218,000/yr | Oct 9 |
 | **SciTec** | [Principal Software Engineer - Workload Communications Domain Lead](https://spacejobs.now/jobs/scitec/principal-software-engineer-workload-communications-domain-lead?utm_source=github&utm_medium=cleared-list) | Huntsville, Ohio and 1 more | $151,000–$218,000/yr | Oct 9 |
 | **Northrop Grumman** | [Embedded Software Engineer (Leve 2 or Level 3)](https://spacejobs.now/jobs/northrop-grumman/embedded-software-engineer-leve-2-or-level-3?utm_source=github&utm_medium=cleared-list) | Cincinnati, OH | $91,800–$137,600/yr | Oct 2 |
 | **Northrop Grumman** | [Sr Principal Embedded Software Engineer (level 4)](https://spacejobs.now/jobs/northrop-grumman/sr-principal-embedded-software-engineer-level-4?utm_source=github&utm_medium=cleared-list) | Cincinnati, OH | $142,200–$213,200/yr | Oct 2 |
+| **Rocketdyne** | [Electrical Engineering Manager (VHDL)](https://spacejobs.now/jobs/rocketdyne/electrical-engineering-manager-vhdl?utm_source=github&utm_medium=cleared-list) | Mason, OH |  | Sep 10 |

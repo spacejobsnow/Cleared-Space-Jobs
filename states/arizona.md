@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Arizona"
-description: "120 open space roles in Arizona (Northrop Grumman, General Dynamics Mission Systems, RTX, Rocket Lab, Viasat), that name a security clearance, updated daily."
+description: "122 open space roles in Arizona (Northrop Grumman, General Dynamics Mission Systems, RTX, Rocket Lab, Viasat), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Arizona
 
-**120 open at 7 companies, most at Northrop Grumman, General Dynamics Mission Systems, RTX, Rocket Lab, Viasat. Updated 27 Dec 2026.**
+**122 open at 8 companies, most at Northrop Grumman, General Dynamics Mission Systems, RTX, Rocket Lab, Viasat. Updated 28 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/arizona?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -77,6 +77,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Iridium** | [Lead Service Operations Specialist, Government Programs](https://spacejobs.now/jobs/iridium/lead-service-operations-specialist-government-programs?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $130,000–$166,000/yr | Nov 21 |
 | **Viasat** | [Senior Mechanical Design Engineer](https://spacejobs.now/jobs/viasat/senior-mechanical-design-engineer?utm_source=github&utm_medium=cleared-list) | Tempe, AZ | $141,500–$224,000/yr | Nov 19 |
 | **Viasat** | [EMI / TEMPEST Test Technician](https://spacejobs.now/jobs/viasat/emi-tempest-test-technician?utm_source=github&utm_medium=cleared-list) | Tempe, AZ | $27.88–$44.23/hr | Nov 18 |
+| **Mercury Systems** | [Sr. Director, Business Development - Space Systems](https://spacejobs.now/jobs/mercury-systems/sr-director-business-development-space-systems?utm_source=github&utm_medium=cleared-list) | Any City, CA and 28 more |  | Nov 16 |
 | **Qwaltec** | [Solutions Architect](https://spacejobs.now/jobs/qwaltec/solutions-architect?utm_source=github&utm_medium=cleared-list) | Tempe, AZ and 1 more |  | Nov 16 |
 | **Viasat** | [Optical Communications Systems Engineer](https://spacejobs.now/jobs/viasat/optical-communications-systems-engineer?utm_source=github&utm_medium=cleared-list) | Tempe, AZ | $120,500–$190,000/yr | Nov 16 |
 | **General Dynamics Mission Systems** | [Space Force - Enterprise Services System Engineer](https://spacejobs.now/jobs/general-dynamics-mission-systems/space-force-enterprise-services-system-engineer?utm_source=github&utm_medium=cleared-list) | Scottsdale, AZ | $124,397–$166,298/yr | Nov 13 |
@@ -107,8 +108,9 @@ US roles whose posting names a security clearance, read each night from each com
 | **Viasat** | [Systems Test Engineer](https://spacejobs.now/jobs/viasat/systems-test-engineer?utm_source=github&utm_medium=cleared-list) | Tempe, AZ and 1 more | $120,500–$190,000/yr | Oct 28 |
 | **Northrop Grumman** | [GNC Engineer: Aerodynamics - Level 5 (Secret) Chandler (AHT)](https://spacejobs.now/jobs/northrop-grumman/gnc-engineer-aerodynamics-level-5-secret-chandler-aht?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $152,900–$229,300/yr | Oct 27 |
 | **Viasat** | [Mechanical Design Engineer](https://spacejobs.now/jobs/viasat/mechanical-design-engineer?utm_source=github&utm_medium=cleared-list) | Tempe, AZ | $120,500–$190,000/yr | Oct 26 |
-| **Northrop Grumman** | [GNC Engineering Mgr 1 - Secret (Chandler)](https://spacejobs.now/jobs/northrop-grumman/gnc-engineering-mgr-1-secret-chandler?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $114,900–$172,300/yr | Oct 26 |
 | **Northrop Grumman** | [Supply Chain Project Manager - Level 3 or 4](https://spacejobs.now/jobs/northrop-grumman/supply-chain-project-manager-level-3-or-4?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $81,400–$122,000/yr | Oct 26 |
+| **Northrop Grumman** | [GNC Engineering Mgr 1 - Secret (Chandler)](https://spacejobs.now/jobs/northrop-grumman/gnc-engineering-mgr-1-secret-chandler?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $114,900–$172,300/yr | Oct 26 |
+| **Mercury Systems** | [Space Processing Solutions Architect](https://spacejobs.now/jobs/mercury-systems/space-processing-solutions-architect?utm_source=github&utm_medium=cleared-list) | Hudson, NH and 3 more |  | Oct 23 |
 | **Northrop Grumman** | [GNC Engineering Mgr 2 - Secret (Chandler)](https://spacejobs.now/jobs/northrop-grumman/gnc-engineering-mgr-2-secret-chandler?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $139,100–$208,700/yr | Oct 22 |
 | **Rocket Lab** | [Principal Program Manager](https://spacejobs.now/jobs/rocket-lab/principal-program-manager?utm_source=github&utm_medium=cleared-list) | Tucson, AZ |  | Oct 14 |
 | **Rocket Lab** | [Principal Integration & Test Engineer](https://spacejobs.now/jobs/rocket-lab/principal-integration-test-engineer?utm_source=github&utm_medium=cleared-list) | Tucson, AZ |  | Oct 14 |

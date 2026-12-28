@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Alabama"
-description: "152 open space roles in Alabama (Lockheed Martin, L3Harris, Northrop Grumman, Voyager Technologies, York Space Systems), that name a security clearance, updated daily."
+description: "153 open space roles in Alabama (Lockheed Martin, L3Harris, Northrop Grumman, Voyager Technologies, X-Bow Systems), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Alabama
 
-**152 open at 16 companies, most at Lockheed Martin, L3Harris, Northrop Grumman, Voyager Technologies, York Space Systems. Updated 27 Dec 2026.**
+**153 open at 17 companies, most at Lockheed Martin, L3Harris, Northrop Grumman, Voyager Technologies, X-Bow Systems. Updated 28 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/alabama?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -101,6 +101,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Program Security Representative Sr - E3](https://spacejobs.now/jobs/lockheed-martin/program-security-representative-sr-e3?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $72,500–$134,600/yr | Nov 17 |
 | **Lockheed Martin** | [Electro Mechanical Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/electro-mechanical-engineer-e2?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $70,500–$130,900/yr | Nov 17 |
 | **Lockheed Martin** | [Manufacturing Engineering Associate Mgr - Level 4](https://spacejobs.now/jobs/lockheed-martin/manufacturing-engineering-associate-mgr-level-4?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $104,900–$194,700/yr | Nov 16 |
+| **Mercury Systems** | [Sr. Director, Business Development - Space Systems](https://spacejobs.now/jobs/mercury-systems/sr-director-business-development-space-systems?utm_source=github&utm_medium=cleared-list) | Any City, CA and 28 more |  | Nov 16 |
 | **Lockheed Martin** | [Property Analyst Sr - E3](https://spacejobs.now/jobs/lockheed-martin/property-analyst-sr-e3?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $72,500–$134,600/yr | Nov 16 |
 | **L3Harris** | [Specialist, Mechanical Engineer](https://spacejobs.now/jobs/l3harris/specialist-mechanical-engineer?utm_source=github&utm_medium=cleared-list) | Huntsville, AL |  | Nov 16 |
 | **Voyager Technologies** | [Mechanical Engineer III - Design](https://spacejobs.now/jobs/voyager/mechanical-engineer-iii-design?utm_source=github&utm_medium=cleared-list) | Reno, NV and 3 more | $108,800–$155,300/yr | Nov 13 |

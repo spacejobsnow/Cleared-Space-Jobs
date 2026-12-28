@@ -1,11 +1,11 @@
 ---
 title: "Cleared propulsion jobs in space"
-description: "43 open propulsion roles at US space companies (True Anomaly, Northrop Grumman, Ursa Major, L3Harris, Voyager Technologies), that name a security clearance, updated daily."
+description: "44 open propulsion roles at US space companies (True Anomaly, Northrop Grumman, L3Harris, Ursa Major, Voyager Technologies), that name a security clearance, updated daily."
 ---
 
 # Cleared propulsion jobs in space
 
-**43 open at 17 companies, most at True Anomaly, Northrop Grumman, Ursa Major, L3Harris, Voyager Technologies. Updated 27 Dec 2026.**
+**44 open at 18 companies, most at True Anomaly, Northrop Grumman, L3Harris, Ursa Major, Voyager Technologies. Updated 28 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/propulsion?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,6 +13,7 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **General Atomics** | [Propulsion Engineer](https://spacejobs.now/jobs/general-atomics/propulsion-engineer?utm_source=github&utm_medium=cleared-list) | Englewood, CO | $99,500–$170,750/yr | Dec 27 |
 | **Northrop Grumman** | [Propulsion Engineer - Level 2 or Level 3](https://spacejobs.now/jobs/northrop-grumman/propulsion-engineer-level-2-or-level-3?utm_source=github&utm_medium=cleared-list) | Gilbert, AZ | $81,500–$122,000/yr | Dec 21 |
 | **L3Harris** | [Specialist , Project Engineering](https://spacejobs.now/jobs/l3harris/specialist-project-engineering?utm_source=github&utm_medium=cleared-list) | Huntsville, AL |  | Dec 19 |
 | **SpaceX** | [Electric Propulsion Engineer, Mechanical (Starshield)](https://spacejobs.now/jobs/spacex/electric-propulsion-engineer-mechanical-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $115,000–$170,000/yr | Dec 16 |
@@ -36,7 +37,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Voyager Technologies** | [Principal Propulsion Test Engineer](https://spacejobs.now/jobs/voyager/principal-propulsion-test-engineer?utm_source=github&utm_medium=cleared-list) | Pueblo, CO | $128,000–$160,000/yr | Oct 30 |
 | **United Launch Alliance** | [Propulsions Design Engineer 4](https://spacejobs.now/jobs/united-launch-alliance/propulsions-design-engineer-4?utm_source=github&utm_medium=cleared-list) | Centennial, CO | $126,765–$211,275/yr | Oct 30 |
 | **Northrop Grumman** | [Staff Propulsion Engineer - Spacecraft Propulsion Subsystem](https://spacejobs.now/jobs/northrop-grumman/staff-propulsion-engineer-spacecraft-propulsion-subsystem?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $177,000–$265,600/yr | Oct 30 |
-| **Turion Space** | [Senior Propulsion Engineer, Cryogenic & Chemical Systems](https://spacejobs.now/jobs/turion-space/senior-propulsion-engineer-cryogenic-chemical-systems?utm_source=github&utm_medium=cleared-list) | Irvine, CA |  | Oct 29 |
+| **Turion Space** | [Senior Propulsion Engineer, Cryogenic & Chemical Systems](https://spacejobs.now/jobs/turion-space/senior-propulsion-engineer-cryogenic-chemical-systems?utm_source=github&utm_medium=cleared-list) | Irvine, CA | $150,000–$200,000/yr | Oct 29 |
 | **Rocket Lab** | [Senior Spacecraft Propulsion Systems Engineer II - Secret Clearance](https://spacejobs.now/jobs/rocket-lab/senior-spacecraft-propulsion-systems-engineer-ii-secret-clearance?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $132,000–$220,000/yr | Oct 29 |
 | **Rocket Lab** | [Senior Spacecraft Propulsion Systems Engineer I - Secret Clearance](https://spacejobs.now/jobs/rocket-lab/senior-spacecraft-propulsion-systems-engineer-i-secret-clearance?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $115,200–$172,800/yr | Oct 28 |
 | **Northrop Grumman** | [Propulsion Engineers / Design Engineer – 2 / 3](https://spacejobs.now/jobs/northrop-grumman/propulsion-engineers-design-engineer-2-3?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $79,300–$118,900/yr | Oct 21 |

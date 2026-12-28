@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Georgia"
-description: "26 open space roles in Georgia (Lockheed Martin, Viasat, SpaceWorks Enterprises, Leidos), that name a security clearance, updated daily."
+description: "27 open space roles in Georgia (Lockheed Martin, Viasat, SpaceWorks Enterprises, Leidos, Mercury Systems), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Georgia
 
-**26 open at 4 companies, most at Lockheed Martin, Viasat, SpaceWorks Enterprises, Leidos. Updated 27 Dec 2026.**
+**27 open at 5 companies, most at Lockheed Martin, Viasat, SpaceWorks Enterprises, Leidos, Mercury Systems. Updated 28 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/georgia?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -26,6 +26,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **SpaceWorks Enterprises** | [Senior Propulsion Engineer](https://spacejobs.now/jobs/spaceworks/senior-propulsion-engineer?utm_source=github&utm_medium=cleared-list) | Atlanta, GA | $120/hr | Nov 24 |
 | **Viasat** | [Antenna Systems Electrical Engineer](https://spacejobs.now/jobs/viasat/antenna-systems-electrical-engineer?utm_source=github&utm_medium=cleared-list) | Atlanta, GA | $120,500–$190,000/yr | Nov 19 |
 | **Lockheed Martin** | [Full Stack Adminstrator](https://spacejobs.now/jobs/lockheed-martin/full-stack-adminstrator?utm_source=github&utm_medium=cleared-list) | Kings Bay Base, GA | $85,300–$158,300/yr | Nov 16 |
+| **Mercury Systems** | [Sr. Director, Business Development - Space Systems](https://spacejobs.now/jobs/mercury-systems/sr-director-business-development-space-systems?utm_source=github&utm_medium=cleared-list) | Any City, CA and 28 more |  | Nov 16 |
 | **Lockheed Martin** | [Labor & Employee Relations Analyst Sr - E3](https://spacejobs.now/jobs/lockheed-martin/labor-employee-relations-analyst-sr-e3?utm_source=github&utm_medium=cleared-list) | Kings Bay Base, GA | $72,500–$134,600/yr | Nov 10 |
 | **Viasat** | [Systems Integration Engineer - Antenna Systems](https://spacejobs.now/jobs/viasat/systems-integration-engineer-antenna-systems?utm_source=github&utm_medium=cleared-list) | Duluth, GA | $95,000–$149,500/yr | Nov 4 |
 | **Lockheed Martin** | [Electrical Engineer Asc - E1](https://spacejobs.now/jobs/lockheed-martin/electrical-engineer-asc-e1?utm_source=github&utm_medium=cleared-list) | Kings Bay Base, GA | $58,200–$108,200/yr | Nov 4 |

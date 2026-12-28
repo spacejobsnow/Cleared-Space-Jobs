@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Utah"
-description: "73 open space roles in Utah (Northrop Grumman, Space Dynamics Laboratory, Lockheed Martin, L3Harris, ASRC Federal), that name a security clearance, updated daily."
+description: "74 open space roles in Utah (Northrop Grumman, Space Dynamics Laboratory, Lockheed Martin, L3Harris, ASRC Federal), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Utah
 
-**73 open at 5 companies, most at Northrop Grumman, Space Dynamics Laboratory, Lockheed Martin, L3Harris, ASRC Federal. Updated 27 Dec 2026.**
+**74 open at 6 companies, most at Northrop Grumman, Space Dynamics Laboratory, Lockheed Martin, L3Harris, ASRC Federal. Updated 28 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/utah?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -59,6 +59,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [Principal/ Controls Engineer](https://spacejobs.now/jobs/northrop-grumman/principal-controls-engineer?utm_source=github&utm_medium=cleared-list) | Magna, UT | $89,000–$109,000/yr | Nov 25 |
 | **Northrop Grumman** | [Sr. Principal/ Principal Controls Engineer](https://spacejobs.now/jobs/northrop-grumman/sr-principal-principal-controls-engineer?utm_source=github&utm_medium=cleared-list) | Clearfield, UT | $110,700–$135,300/yr | Nov 25 |
 | **Northrop Grumman** | [Program Manager 3 - Advanced Programs](https://spacejobs.now/jobs/northrop-grumman/program-manager-3-advanced-programs?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $172,500–$259,000/yr | Nov 24 |
+| **Mercury Systems** | [Sr. Director, Business Development - Space Systems](https://spacejobs.now/jobs/mercury-systems/sr-director-business-development-space-systems?utm_source=github&utm_medium=cleared-list) | Any City, CA and 28 more |  | Nov 16 |
 | **Lockheed Martin** | [Stress Analyst - Clearance Required](https://spacejobs.now/jobs/lockheed-martin/stress-analyst-clearance-required?utm_source=github&utm_medium=cleared-list) | Hill AFB, UT | $85,300–$158,300/yr | Nov 13 |
 | **Lockheed Martin** | [Systems Engineer III (Senior) - Secret clearance](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-iii-senior-secret-clearance?utm_source=github&utm_medium=cleared-list) | Hill AFB, UT | $85,300–$158,300/yr | Nov 9 |
 | **Space Dynamics Laboratory** | [Electro-Optical Systems Engineer](https://spacejobs.now/jobs/space-dynamics-laboratory/electro-optical-systems-engineer?utm_source=github&utm_medium=cleared-list) | North Logan, UT | $126,000–$200,000/yr | Nov 9 |

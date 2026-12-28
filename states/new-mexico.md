@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in New Mexico"
-description: "39 open space roles in New Mexico (Lockheed Martin, Peraton, Omitron, X-Bow Systems, Space Dynamics Laboratory), that name a security clearance, updated daily."
+description: "41 open space roles in New Mexico (Peraton, Lockheed Martin, Omitron, X-Bow Systems, Space Dynamics Laboratory), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in New Mexico
 
-**39 open at 10 companies, most at Lockheed Martin, Peraton, Omitron, X-Bow Systems, Space Dynamics Laboratory. Updated 27 Dec 2026.**
+**41 open at 10 companies, most at Peraton, Lockheed Martin, Omitron, X-Bow Systems, Space Dynamics Laboratory. Updated 28 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/new-mexico?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,10 +13,10 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
-| **Parsons** | [Software Engineer](https://spacejobs.now/jobs/parsons/software-engineer?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM | $74,800–$130,900/yr | Dec 27 |
+| **Parsons** | [Software Engineer](https://spacejobs.now/jobs/parsons/software-engineer?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM | $74,800–$130,900/yr | Dec 28 |
 | **Parsons** | [Aerospace Spacecraft Operations Controller](https://spacejobs.now/jobs/parsons/aerospace-spacecraft-operations-controller?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM | $88,400–$154,700/yr | Dec 27 |
 | **Lockheed Martin** | [Systems Administration Sr - E3](https://spacejobs.now/jobs/lockheed-martin/systems-administration-sr-e3?utm_source=github&utm_medium=cleared-list) | Boulder, CO and 3 more | $85,300–$178,100/yr | Dec 22 |
-| **BAE Systems Space & Mission Systems** | [Principal Engineer – Space Vehicle](https://spacejobs.now/jobs/bae-systems-space/principal-engineer-space-vehicle?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM | $96,623–$164,259/yr | Dec 15 |
+| **BAE Systems** | [Principal Engineer – Space Vehicle](https://spacejobs.now/jobs/bae-systems-space/principal-engineer-space-vehicle?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM | $96,623–$164,259/yr | Dec 15 |
 | **Lockheed Martin** | [Satellite Mission Engr Stf - E4](https://spacejobs.now/jobs/lockheed-martin/satellite-mission-engr-stf-e4?utm_source=github&utm_medium=cleared-list) | Fort Belvoir, VA and 2 more | $104,900–$219,100/yr | Dec 15 |
 | **Space Dynamics Laboratory** | [Mission Engineer - Spectrum Management & RF Coordination](https://spacejobs.now/jobs/space-dynamics-laboratory/mission-engineer-spectrum-management-rf-coordination?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM and 3 more | $123,000–$200,000/yr | Dec 12 |
 | **Lockheed Martin** | [Satellite Mission Engr Sr - E3](https://spacejobs.now/jobs/lockheed-martin/satellite-mission-engr-sr-e3?utm_source=github&utm_medium=cleared-list) | Grand Forks, ND and 4 more | $76,700–$178,100/yr | Dec 10 |
@@ -42,13 +42,15 @@ US roles whose posting names a security clearance, read each night from each com
 | **X-Bow Systems** | [Mech/Elec Technician (Solidworks CAD Experience Required)](https://spacejobs.now/jobs/x-bow-systems/mech-elec-technician-solidworks-cad-experience-required?utm_source=github&utm_medium=cleared-list) | Socorro, NM |  | Nov 9 |
 | **X-Bow Systems** | [Mechanical/Electrical Technician](https://spacejobs.now/jobs/x-bow-systems/mechanical-electrical-technician?utm_source=github&utm_medium=cleared-list) | Socorro, NM |  | Nov 9 |
 | **X-Bow Systems** | [Safety Specialist](https://spacejobs.now/jobs/x-bow-systems/safety-specialist?utm_source=github&utm_medium=cleared-list) | MS and 2 more |  | Nov 9 |
-| **BAE Systems Space & Mission Systems** | [Space Operations Specialist I – Space Systems Ops & Sustainment](https://spacejobs.now/jobs/bae-systems-space/space-operations-specialist-i-space-systems-ops-sustainment?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM | $53,122–$90,306/yr | Nov 6 |
+| **BAE Systems** | [Space Operations Specialist I – Space Systems Ops & Sustainment](https://spacejobs.now/jobs/bae-systems-space/space-operations-specialist-i-space-systems-ops-sustainment?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM | $53,122–$90,306/yr | Nov 6 |
 | **Peraton** | [Hardware Implementation Field Service Engineer / Space Programs](https://spacejobs.now/jobs/peraton/hardware-implementation-field-service-engineer-space-programs?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM |  | Nov 5 |
 | **Peraton** | [Senior Software Engineering Manager](https://spacejobs.now/jobs/peraton/senior-software-engineering-manager?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM |  | Nov 3 |
+| **Peraton** | [Spacecraft Operations Controller (LMOC) / Active TS / Space Programs](https://spacejobs.now/jobs/peraton/spacecraft-operations-controller-lmoc-active-ts-space-programs?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM |  | Oct 28 |
 | **Peraton** | [Systems Engineer - Space Programs](https://spacejobs.now/jobs/peraton/systems-engineer-space-programs?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM |  | Oct 22 |
 | **Peraton** | [CAD Operator/Draftsman](https://spacejobs.now/jobs/peraton/cad-operator-draftsman?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM |  | Oct 21 |
 | **Peraton** | [Senior Dev/Sec/Ops Software Engineer - Space Programs](https://spacejobs.now/jobs/peraton/senior-dev-sec-ops-software-engineer-space-programs?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM |  | Oct 14 |
 | **Lockheed Martin** | [Financial Management Stf - E4 (Top Secret SCI w/Poly Clearance Required)](https://spacejobs.now/jobs/lockheed-martin/financial-management-stf-e4-top-secret-sci-w-poly-clearance-required?utm_source=github&utm_medium=cleared-list) | Aurora, CO and 5 more | $100,200–$186,200/yr | Oct 7 |
+| **Peraton** | [Aerospace Spacecraft Operations Controller (LCRD) / Active TS / Space Programs](https://spacejobs.now/jobs/peraton/aerospace-spacecraft-operations-controller-lcrd-active-ts-space-programs?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM |  | Sep 24 |
 | **Peraton** | [Intelligence Analyst](https://spacejobs.now/jobs/peraton/intelligence-analyst?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM |  | Sep 24 |
 | **Lockheed Martin** | [Satellite Mission Engr Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/satellite-mission-engr-sr-stf-e5?utm_source=github&utm_medium=cleared-list) | White Sands, NM | $129,000–$239,600/yr | Aug 28 |
 | **Lockheed Martin** | [Chief Engineer Principal](https://spacejobs.now/jobs/lockheed-martin/chief-engineer-principal?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM | $182,500–$338,900/yr | Aug 14 |

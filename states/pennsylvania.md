@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Pennsylvania"
-description: "154 open space roles in Pennsylvania (Lockheed Martin, Voyager Technologies, CACI, RTX, General Dynamics Mission Systems), that name a security clearance, updated daily."
+description: "155 open space roles in Pennsylvania (Lockheed Martin, Voyager Technologies, CACI, General Dynamics Mission Systems, RTX), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Pennsylvania
 
-**154 open at 5 companies, most at Lockheed Martin, Voyager Technologies, CACI, RTX, General Dynamics Mission Systems. Updated 27 Dec 2026.**
+**155 open at 6 companies, most at Lockheed Martin, Voyager Technologies, CACI, General Dynamics Mission Systems, RTX. Updated 28 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/pennsylvania?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -94,6 +94,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Dev Sec Engineering Stf - Level 4 (TS/SCI)](https://spacejobs.now/jobs/lockheed-martin/dev-sec-engineering-stf-level-4-ts-sci?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $135,700–$251,900/yr | Nov 17 |
 | **Lockheed Martin** | [Dev Sec Engineering - Level 2 (Top Secret)](https://spacejobs.now/jobs/lockheed-martin/dev-sec-engineering-level-2-top-secret?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $91,200–$169,400/yr | Nov 17 |
 | **Lockheed Martin** | [Financial Management - E2 (Top Secret Clearance Required)](https://spacejobs.now/jobs/lockheed-martin/financial-management-e2-top-secret-clearance-required?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 1 more | $67,400–$139,100/yr | Nov 17 |
+| **Mercury Systems** | [Sr. Director, Business Development - Space Systems](https://spacejobs.now/jobs/mercury-systems/sr-director-business-development-space-systems?utm_source=github&utm_medium=cleared-list) | Any City, CA and 28 more |  | Nov 16 |
 | **Lockheed Martin** | [Cyber Systems Security Engineering Asc - E1](https://spacejobs.now/jobs/lockheed-martin/cyber-systems-security-engineering-asc-e1?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $75,400–$140,000/yr | Nov 13 |
 | **Lockheed Martin** | [Systems Engineer Sr - Level 3](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-sr-level-3?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $95,900–$178,100/yr | Nov 11 |
 | **Lockheed Martin** | [Experimental Machinist - Level 3 Specialist](https://spacejobs.now/jobs/lockheed-martin/experimental-machinist-level-3-specialist?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $56,600–$105,000/yr | Nov 11 |

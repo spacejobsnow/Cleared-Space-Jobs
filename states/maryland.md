@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Maryland"
-description: "103 open space roles in Maryland (Northrop Grumman, Johns Hopkins APL, Lockheed Martin, ASRC Federal, AST SpaceMobile), that name a security clearance, updated daily."
+description: "105 open space roles in Maryland (Northrop Grumman, Johns Hopkins APL, Lockheed Martin, ASRC Federal, AST SpaceMobile), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Maryland
 
-**103 open at 13 companies, most at Northrop Grumman, Johns Hopkins APL, Lockheed Martin, ASRC Federal, AST SpaceMobile. Updated 27 Dec 2026.**
+**105 open at 15 companies, most at Northrop Grumman, Johns Hopkins APL, Lockheed Martin, ASRC Federal, AST SpaceMobile. Updated 28 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/maryland?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -69,6 +69,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [Business Development Manager 3- RF Technology (Top Secret clearance)](https://spacejobs.now/jobs/northrop-grumman/business-development-manager-3-rf-technology-top-secret-clearance?utm_source=github&utm_medium=cleared-list) | Linthicum Heights, MD | $167,500–$251,300/yr | Nov 19 |
 | **ASRC Federal** | [Scheduler - NASA](https://spacejobs.now/jobs/asrc-federal/scheduler-nasa?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more |  | Nov 18 |
 | **L3Harris** | [Specialist, Technical Support Engineering / Transmission Control (TC)](https://spacejobs.now/jobs/l3harris/specialist-technical-support-engineering-transmission-control-tc?utm_source=github&utm_medium=cleared-list) | Fort George G Meade, MD | $73,000–$135,000/yr | Nov 18 |
+| **Mercury Systems** | [Sr. Director, Business Development - Space Systems](https://spacejobs.now/jobs/mercury-systems/sr-director-business-development-space-systems?utm_source=github&utm_medium=cleared-list) | Any City, CA and 28 more |  | Nov 16 |
 | **Viasat** | [RF Engineering Test Technician- Temp](https://spacejobs.now/jobs/viasat/rf-engineering-test-technician-temp?utm_source=github&utm_medium=cleared-list) | Germantown, MD | $32.21–$50.96/hr | Nov 11 |
 | **Johns Hopkins APL** | [2027 PhD Graduate - Spacecraft Mission Design, Navigation, and Guidance and Control](https://spacejobs.now/jobs/johns-hopkins-apl/2027-phd-graduate-spacecraft-mission-design-navigation-and-guidance-and-control?utm_source=github&utm_medium=cleared-list) | Laurel, MD | $105,000/yr | Nov 10 |
 | **ASRC Federal** | [Senior Program Control and Cost Estimating Specialist - NASA Goddard](https://spacejobs.now/jobs/asrc-federal/senior-program-control-and-cost-estimating-specialist-nasa-goddard?utm_source=github&utm_medium=cleared-list) | Greenbelt, MD |  | Nov 10 |
@@ -77,6 +78,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Johns Hopkins APL** | [Project Control/Financial Manager](https://spacejobs.now/jobs/johns-hopkins-apl/project-control-financial-manager?utm_source=github&utm_medium=cleared-list) | Laurel, MD | $62,900/yr | Nov 5 |
 | **Northrop Grumman** | [Program Planning and Scheduling Analyst - Level 2 or 3](https://spacejobs.now/jobs/northrop-grumman/program-planning-and-scheduling-analyst-level-2-or-3?utm_source=github&utm_medium=cleared-list) | Dulles, VA and 1 more | $79,600–$125,200/yr | Nov 5 |
 | **Lockheed Martin** | [Hardware Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/hardware-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Bethesda, MD and 1 more | $85,300–$178,100/yr | Nov 4 |
+| **Peraton** | [Satellite Communications/Ground Systems Integration & Test Engineer](https://spacejobs.now/jobs/peraton/satellite-communications-ground-systems-integration-test-engineer?utm_source=github&utm_medium=cleared-list) | Greenbelt, MD |  | Nov 3 |
 | **Lockheed Martin** | [Radio Frequency Engineer Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/radio-frequency-engineer-sr-stf-e5?utm_source=github&utm_medium=cleared-list) | Severn, MD | $166,900–$309,900/yr | Oct 30 |
 | **Johns Hopkins APL** | [Space Orbital Warfare Modeler](https://spacejobs.now/jobs/johns-hopkins-apl/space-orbital-warfare-modeler?utm_source=github&utm_medium=cleared-list) | Laurel, MD | $105,000/yr | Oct 30 |
 | **Johns Hopkins APL** | [Space Operations Planning and Simulation Engineer](https://spacejobs.now/jobs/johns-hopkins-apl/space-operations-planning-and-simulation-engineer?utm_source=github&utm_medium=cleared-list) | Laurel, MD | $100,000/yr | Oct 30 |
