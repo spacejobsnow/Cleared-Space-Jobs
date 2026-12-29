@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in New Mexico"
-description: "41 open space roles in New Mexico (Peraton, Lockheed Martin, Omitron, Space Dynamics Laboratory, X-Bow Systems), that name a security clearance, updated daily."
+description: "39 open space roles in New Mexico (Peraton, Lockheed Martin, Omitron, Space Dynamics Laboratory, Stellar Solutions), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in New Mexico
 
-**41 open at 10 companies, most at Peraton, Lockheed Martin, Omitron, Space Dynamics Laboratory, X-Bow Systems. Updated 29 Dec 2026.**
+**39 open at 10 companies, most at Peraton, Lockheed Martin, Omitron, Space Dynamics Laboratory, Stellar Solutions. Updated 29 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/new-mexico?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -39,9 +39,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Stellar Solutions** | [Digital Systems Engineer - Space RCO](https://spacejobs.now/jobs/stellar-solutions/digital-systems-engineer-space-rco?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM | $135,000–$165,000/yr | Nov 9 |
 | **Stellar Solutions** | [Systems Engineer - Space RCO](https://spacejobs.now/jobs/stellar-solutions/systems-engineer-space-rco?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM | $151,000–$170,000/yr | Nov 9 |
 | **X-Bow Systems** | [Mechanical Engineer (5+ years): Mechanical-Fluidic Systems](https://spacejobs.now/jobs/x-bow-systems/mechanical-engineer-5-years-mechanical-fluidic-systems?utm_source=github&utm_medium=cleared-list) | Socorro, NM |  | Nov 9 |
-| **X-Bow Systems** | [Mech/Elec Technician (Solidworks CAD Experience Required)](https://spacejobs.now/jobs/x-bow-systems/mech-elec-technician-solidworks-cad-experience-required?utm_source=github&utm_medium=cleared-list) | Socorro, NM |  | Nov 9 |
 | **X-Bow Systems** | [Mechanical/Electrical Technician](https://spacejobs.now/jobs/x-bow-systems/mechanical-electrical-technician?utm_source=github&utm_medium=cleared-list) | Socorro, NM |  | Nov 9 |
-| **X-Bow Systems** | [Safety Specialist](https://spacejobs.now/jobs/x-bow-systems/safety-specialist?utm_source=github&utm_medium=cleared-list) | MS and 2 more |  | Nov 9 |
 | **BAE Systems** | [Space Operations Specialist I – Space Systems Ops & Sustainment](https://spacejobs.now/jobs/bae-systems-space/space-operations-specialist-i-space-systems-ops-sustainment?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM | $53,122–$90,306/yr | Nov 6 |
 | **Peraton** | [Hardware Implementation Field Service Engineer / Space Programs](https://spacejobs.now/jobs/peraton/hardware-implementation-field-service-engineer-space-programs?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM |  | Nov 5 |
 | **Peraton** | [Senior Software Engineering Manager](https://spacejobs.now/jobs/peraton/senior-software-engineering-manager?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM |  | Nov 3 |

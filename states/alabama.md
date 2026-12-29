@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Alabama"
-description: "154 open space roles in Alabama (Lockheed Martin, L3Harris, Northrop Grumman, Voyager Technologies, York Space Systems), that name a security clearance, updated daily."
+description: "153 open space roles in Alabama (Lockheed Martin, L3Harris, Northrop Grumman, Voyager Technologies, York Space Systems), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Alabama
 
-**154 open at 17 companies, most at Lockheed Martin, L3Harris, Northrop Grumman, Voyager Technologies, York Space Systems. Updated 29 Dec 2026.**
+**153 open at 17 companies, most at Lockheed Martin, L3Harris, Northrop Grumman, Voyager Technologies, York Space Systems. Updated 29 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/alabama?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -116,7 +116,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Quality Engineering Sr Mgr - L6](https://spacejobs.now/jobs/lockheed-martin/quality-engineering-sr-mgr-l6?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $158,700–$294,700/yr | Nov 9 |
 | **Lockheed Martin** | [Subcontract Administration Stf - E4](https://spacejobs.now/jobs/lockheed-martin/subcontract-administration-stf-e4?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 3 more | $89,100–$165,500/yr | Nov 9 |
 | **Stellar Solutions** | [Engineering & Technical Professionals - Huntsville, AL](https://spacejobs.now/jobs/stellar-solutions/engineering-technical-professionals-huntsville-al?utm_source=github&utm_medium=cleared-list) | Huntsville, AL |  | Nov 9 |
-| **X-Bow Systems** | [Solid Rocket Motor (SRM) Systems Engineer](https://spacejobs.now/jobs/x-bow-systems/solid-rocket-motor-srm-systems-engineer?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 1 more |  | Nov 9 |
 | **Lockheed Martin** | [Software Engineer - Early Career](https://spacejobs.now/jobs/lockheed-martin/software-engineer-early-career?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 3 more | $67,000–$155,500/yr | Nov 7 |
 | **Lockheed Martin** | [Ordinance Engineer Sr](https://spacejobs.now/jobs/lockheed-martin/ordinance-engineer-sr?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $85,300–$158,300/yr | Nov 6 |
 | **Lockheed Martin** | [Engineering Aide Senior Specialist](https://spacejobs.now/jobs/lockheed-martin/engineering-aide-senior-specialist?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $69,400–$128,800/yr | Nov 5 |

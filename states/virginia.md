@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Virginia"
-description: "291 open space roles in Virginia (Northrop Grumman, Lockheed Martin, CACI, L3Harris, Iridium), that name a security clearance, updated daily."
+description: "303 open space roles in Virginia (Northrop Grumman, Lockheed Martin, CACI, L3Harris, Iridium), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Virginia
 
-**291 open at 36 companies, most at Northrop Grumman, Lockheed Martin, CACI, L3Harris, Iridium. Updated 29 Dec 2026.**
+**303 open at 37 companies, most at Northrop Grumman, Lockheed Martin, CACI, L3Harris, Iridium. Updated 29 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/virginia?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -179,6 +179,11 @@ US roles whose posting names a security clearance, read each night from each com
 | **Iridium** | [Systems Engineer III](https://spacejobs.now/jobs/iridium/systems-engineer-iii?utm_source=github&utm_medium=cleared-list) | Reston, VA and 1 more | $95,000–$125,000/yr | Nov 6 |
 | **Booz Allen Hamilton** | [Systems Engineer, Senior](https://spacejobs.now/jobs/booz-allen/systems-engineer-senior?utm_source=github&utm_medium=cleared-list) | Herndon, VA | $86,800–$198,000/yr | Nov 5 |
 | **Lockheed Martin** | [Contracts Management - E2 ( Top Secret Clearance Required)](https://spacejobs.now/jobs/lockheed-martin/contracts-management-e2-top-secret-clearance-required?utm_source=github&utm_medium=cleared-list) | Herndon, VA and 2 more | $67,400–$125,200/yr | Nov 5 |
+| **Trinzic** | [Defense & Intel (D&I) - Systems Engineering Internship](https://spacejobs.now/jobs/trinzic/defense-intel-d-i-systems-engineering-internship?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $18–$35/hr | Nov 5 |
+| **Trinzic** | [Defense & Intel (D&I) - Computer Science Internship](https://spacejobs.now/jobs/trinzic/defense-intel-d-i-computer-science-internship?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $18–$35/hr | Nov 5 |
+| **Trinzic** | [Defense & Intel (D&I) - Software Engineering Internship](https://spacejobs.now/jobs/trinzic/defense-intel-d-i-software-engineering-internship?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $18–$35/hr | Nov 5 |
+| **Trinzic** | [Defense & Intel (D&I) - Electrical or Computer Engineering Internship](https://spacejobs.now/jobs/trinzic/defense-intel-d-i-electrical-or-computer-engineering-internship?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $18–$35/hr | Nov 5 |
+| **Trinzic** | [Defense & Intel (D&I) - Mechanical Engineering Internship](https://spacejobs.now/jobs/trinzic/defense-intel-d-i-mechanical-engineering-internship?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $18–$35/hr | Nov 5 |
 | **Northrop Grumman** | [Sr. Principal Systems Engineer I&T Lead](https://spacejobs.now/jobs/northrop-grumman/sr-principal-systems-engineer-i-t-lead?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $142,200–$213,400/yr | Nov 5 |
 | **Northrop Grumman** | [Staff Systems Engineer I&T Lead](https://spacejobs.now/jobs/northrop-grumman/staff-systems-engineer-i-t-lead?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $177,000–$265,600/yr | Nov 5 |
 | **Northrop Grumman** | [Program Planning and Scheduling Analyst - Level 2 or 3](https://spacejobs.now/jobs/northrop-grumman/program-planning-and-scheduling-analyst-level-2-or-3?utm_source=github&utm_medium=cleared-list) | Dulles, VA and 1 more | $79,600–$125,200/yr | Nov 5 |
@@ -257,6 +262,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **L3Harris** | [Specialist, Systems Engineer- Watch Officer](https://spacejobs.now/jobs/l3harris/specialist-systems-engineer-watch-officer?utm_source=github&utm_medium=cleared-list) | Springfield, VA | $92,500–$171,500/yr | Oct 10 |
 | **Muon Space** | [Industrial Security Specialist / Assistant Facility Security Officer (AFSO)](https://spacejobs.now/jobs/muon-space/industrial-security-specialist-assistant-facility-security-officer-afso?utm_source=github&utm_medium=cleared-list) | Woodbridge, Virginia | $105,000–$110,000/yr | Oct 8 |
 | **Planet** | [Senior Solutions Architect I, Pre-Sales - US Government Defense & Intelligence](https://spacejobs.now/jobs/planet/senior-solutions-architect-i-pre-sales-us-government-defense-intelligence?utm_source=github&utm_medium=cleared-list) | Arlington, VA | $116,340–$147,690/yr | Oct 8 |
+| **Trinzic** | [KBR Mission Technology Solutions (MTS) - Defense & Intel Internship Program](https://spacejobs.now/jobs/trinzic/kbr-mission-technology-solutions-mts-defense-intel-internship-program?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $18–$35/hr | Oct 8 |
 | **Northrop Grumman** | [Staff Chief Engineer](https://spacejobs.now/jobs/northrop-grumman/staff-chief-engineer?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $177,000–$265,600/yr | Oct 8 |
 | **Lockheed Martin** | [Systems Architect Prin - E6](https://spacejobs.now/jobs/lockheed-martin/systems-architect-prin-e6?utm_source=github&utm_medium=cleared-list) | Highlands Ranch, CO and 3 more | $205,300–$381,300/yr | Oct 7 |
 | **Lockheed Martin** | [Financial Management Stf - E4 (Top Secret SCI w/Poly Clearance Required)](https://spacejobs.now/jobs/lockheed-martin/financial-management-stf-e4-top-secret-sci-w-poly-clearance-required?utm_source=github&utm_medium=cleared-list) | Aurora, CO and 5 more | $100,200–$186,200/yr | Oct 7 |
@@ -275,6 +281,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **ASRC Federal** | [Space Portfolio Solution Architect](https://spacejobs.now/jobs/asrc-federal/space-portfolio-solution-architect?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 4 more |  | Sep 24 |
 | **Amazon Leo** | [SATCOM Gov SysDev Engineer](https://spacejobs.now/jobs/amazon-leo/satcom-gov-sysdev-engineer?utm_source=github&utm_medium=cleared-list) | Arlington, Virginia | $173,900–$235,200/yr | Sep 24 |
 | **Anduril** | [IT Security Engineer, Space](https://spacejobs.now/jobs/anduril/it-security-engineer-space?utm_source=github&utm_medium=cleared-list) | Chantilly, Virginia | $147,000–$196,000/yr | Sep 23 |
+| **Sedaro** | [Senior Growth Manager](https://spacejobs.now/jobs/sedaro/senior-growth-manager?utm_source=github&utm_medium=cleared-list) | Arlington, VA | $140/hr | Sep 23 |
 | **CACI** | [Linux System Administrator](https://spacejobs.now/jobs/caci/linux-system-administrator?utm_source=github&utm_medium=cleared-list) | Sterling, VA and 1 more | $71,500–$218,100/yr | Sep 23 |
 | **Amazon Leo** | [Capture Manager, Amazon Leo Government](https://spacejobs.now/jobs/amazon-leo/capture-manager-amazon-leo-government?utm_source=github&utm_medium=cleared-list) | Arlington, Virginia | $147,900–$200,100/yr | Sep 21 |
 | **Northrop Grumman** | [Program Planning and Scheduling Analyst - Level 5](https://spacejobs.now/jobs/northrop-grumman/program-planning-and-scheduling-analyst-level-5?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA and 1 more | $161,000–$241,400/yr | Sep 20 |
@@ -298,9 +305,14 @@ US roles whose posting names a security clearance, read each night from each com
 | **Muon Space** | [Senior Software Engineer, Government Programs](https://spacejobs.now/jobs/muon-space/senior-software-engineer-government-programs?utm_source=github&utm_medium=cleared-list) | Northern, VA | $202,000–$225,000/yr | Aug 11 |
 | **Anduril** | [Ground Software Engineer, Space](https://spacejobs.now/jobs/anduril/ground-software-engineer-space?utm_source=github&utm_medium=cleared-list) | Chantilly, Virginia and 3 more | $144,000–$222,000/yr | Jul 30 |
 | **Anduril** | [Senior Ground Software Engineer, Space](https://spacejobs.now/jobs/anduril/senior-ground-software-engineer-space?utm_source=github&utm_medium=cleared-list) | Chantilly, Virginia and 3 more | $165,000–$254,000/yr | Jul 30 |
+| **Sedaro** | [Capture Lead](https://spacejobs.now/jobs/sedaro/capture-lead?utm_source=github&utm_medium=cleared-list) | Arlington, VA | $135/hr | Jul 29 |
 | **Muon Space** | [Staff Mission Lead Systems Engineer - General](https://spacejobs.now/jobs/muon-space/staff-mission-lead-systems-engineer-general?utm_source=github&utm_medium=cleared-list) | Northern, VA | $177,000–$246,000/yr | Jul 24 |
+| **Sedaro** | [Contracts & Program Operations Manager](https://spacejobs.now/jobs/sedaro/contracts-program-operations-manager?utm_source=github&utm_medium=cleared-list) | Arlington, VA | $115/hr | Jul 24 |
 | **HawkEye 360** | [Account Executive, Space Force](https://spacejobs.now/jobs/hawkeye-360/account-executive-space-force?utm_source=github&utm_medium=cleared-list) | Herndon, VA | $185,000–$230,000/yr | Jun 16 |
 | **Scout Space** | [Director of Engineering](https://spacejobs.now/jobs/scout-space/director-of-engineering?utm_source=github&utm_medium=cleared-list) | Reston, VA | $175,000–$230,000/yr | May 5 |
+| **Sedaro** | [Senior Modeling & Simulation Engineer](https://spacejobs.now/jobs/sedaro/senior-modeling-simulation-engineer?utm_source=github&utm_medium=cleared-list) | Arlington, VA | $135/hr | Apr 6 |
 | **Umbra** | [Staff Space Mission Systems Engineer](https://spacejobs.now/jobs/umbra/staff-space-mission-systems-engineer?utm_source=github&utm_medium=cleared-list) | Reston, Virginia | $200,000–$230,000/yr | Mar 23 |
 | **Amazon Leo** | [Sr. Solutions Architect, Amazon Leo for Government](https://spacejobs.now/jobs/amazon-leo/sr-solutions-architect-amazon-leo-for-government?utm_source=github&utm_medium=cleared-list) | Arlington, Virginia | $153,600–$207,800/yr | Jan 21 |
+| **Sedaro** | [Lead Modeling & Simulation Engineer](https://spacejobs.now/jobs/sedaro/lead-modeling-simulation-engineer?utm_source=github&utm_medium=cleared-list) | Arlington, VA | $115/hr | Dec 9 |
 | **BlackSky** | [Senior Product Manager, Analytics](https://spacejobs.now/jobs/blacksky/senior-product-manager-analytics?utm_source=github&utm_medium=cleared-list) | Herndon, VA and 1 more | $145,000–$165,000/yr | May 30 |
+| **Sedaro** | [Lead Software Engineer, DevOps](https://spacejobs.now/jobs/sedaro/lead-software-engineer-devops?utm_source=github&utm_medium=cleared-list) | Arlington, VA | $120/hr | Mar 20 |

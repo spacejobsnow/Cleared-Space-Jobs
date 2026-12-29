@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Washington"
-description: "52 open space roles in Washington (Karman Space & Defense, SpaceX, Lockheed Martin, Kymeta, Rocketdyne), that name a security clearance, updated daily."
+description: "53 open space roles in Washington (Karman Space & Defense, SpaceX, Lockheed Martin, Rocketdyne, Kymeta), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Washington
 
-**52 open at 10 companies, most at Karman Space & Defense, SpaceX, Lockheed Martin, Kymeta, Rocketdyne. Updated 29 Dec 2026.**
+**53 open at 11 companies, most at Karman Space & Defense, SpaceX, Lockheed Martin, Rocketdyne, Kymeta. Updated 29 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/washington?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -50,6 +50,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Kymeta** | [Senior Software Engineer](https://spacejobs.now/jobs/kymeta/senior-software-engineer?utm_source=github&utm_medium=cleared-list) | Redmond, WA | $140,000–$190,000/yr | Oct 29 |
 | **Kymeta** | [Staff RF Systems Engineer](https://spacejobs.now/jobs/kymeta/staff-rf-systems-engineer?utm_source=github&utm_medium=cleared-list) | Redmond, WA | $150,000–$230,000/yr | Oct 28 |
 | **Rocketdyne** | [Senior Engineering Director](https://spacejobs.now/jobs/rocketdyne/senior-engineering-director?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA and 3 more | $165,000–$340,000/yr | Oct 20 |
+| **Starcloud** | [Senior Information System Security Manager (Active TS/SCI)](https://spacejobs.now/jobs/starcloud/senior-information-system-security-manager-active-ts-sci?utm_source=github&utm_medium=cleared-list) | Woodinville, WA | $180,000–$200,000/yr | Oct 14 |
 | **Lockheed Martin** | [Technical Service Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/technical-service-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | McChord Air Force Base, WA | $81,500–$151,300/yr | Oct 6 |
 | **SpaceX** | [Software Engineer, AI Infrastructure (Starshield)](https://spacejobs.now/jobs/spacex/software-engineer-ai-infrastructure-starshield?utm_source=github&utm_medium=cleared-list) | Palo Alto, CA and 3 more | $125,000–$165,000/yr | Oct 1 |
 | **SpaceX** | [Sr. Software Engineer, AI Infrastructure (Starshield)](https://spacejobs.now/jobs/spacex/sr-software-engineer-ai-infrastructure-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA and 3 more | $165,000–$270,000/yr | Oct 1 |

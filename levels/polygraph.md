@@ -1,11 +1,11 @@
 ---
 title: "Polygraph space jobs"
-description: "250 open polygraph roles at US space companies (BAE Systems, Lockheed Martin, Northrop Grumman, CACI, Booz Allen Hamilton), updated daily."
+description: "250 open polygraph roles at US space companies (Lockheed Martin, BAE Systems, Northrop Grumman, CACI, Booz Allen Hamilton), updated daily."
 ---
 
 # Polygraph space jobs
 
-**250 open at 35 companies, most at BAE Systems, Lockheed Martin, Northrop Grumman, CACI, Booz Allen Hamilton. Updated 29 Dec 2026.**
+**250 open at 35 companies, most at Lockheed Martin, BAE Systems, Northrop Grumman, CACI, Booz Allen Hamilton. Updated 29 Dec 2026.**
 
 Roles whose posting names a polygraph (CI or full-scope) beside the clearance. The same list with pay and filters: [polygraph space jobs on SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/polygraph?utm_source=github&utm_medium=cleared-list).
 
@@ -97,8 +97,8 @@ Roles whose posting names a polygraph (CI or full-scope) beside the clearance. T
 | **Northrop Grumman** | [DevOps Engineer or Principal DevOps Engineer (AHT) - Position qualifies for sign-on bonus starting at $5k](https://spacejobs.now/jobs/northrop-grumman/devops-engineer-or-principal-devops-engineer-aht-position-qualifies-for-sign-on-bonus?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $94,000–$141,500/yr | Dec 1 |
 | **Northrop Grumman** | [Industrial Security Manager - Level 3](https://spacejobs.now/jobs/northrop-grumman/industrial-security-manager-level-3?utm_source=github&utm_medium=cleared-list) | Chandler, AZ and 1 more | $142,500–$214,000/yr | Dec 1 |
 | **Rocket Lab** | [Senior System Administrator I](https://spacejobs.now/jobs/rocket-lab/senior-system-administrator-i?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $100,000–$130,000/yr | Nov 30 |
-| **CACI** | [Cleared Software Engineer Intern - Summer 2027](https://spacejobs.now/jobs/caci/cleared-software-engineer-intern-summer-2027?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $39,900–$79,900/yr | Nov 30 |
 | **CACI** | [RF Systems Engineering Intern - Summer 2027](https://spacejobs.now/jobs/caci/rf-systems-engineering-intern-summer-2027?utm_source=github&utm_medium=cleared-list) | Sarasota, FL | $39,400–$75,900/yr | Nov 30 |
+| **CACI** | [Cleared Software Engineer Intern - Summer 2027](https://spacejobs.now/jobs/caci/cleared-software-engineer-intern-summer-2027?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $39,900–$79,900/yr | Nov 30 |
 | **Northrop Grumman** | [Manager 2 - RF Microwave Design Engineer - Baltimore](https://spacejobs.now/jobs/northrop-grumman/manager-2-rf-microwave-design-engineer-baltimore?utm_source=github&utm_medium=cleared-list) | Linthicum Heights, MD | $158,000–$237,000/yr | Nov 25 |
 | **CACI** | [Hardware Engineer](https://spacejobs.now/jobs/caci/hardware-engineer?utm_source=github&utm_medium=cleared-list) | GB | $82,700–$173,900/yr | Nov 25 |
 | **Lockheed Martin** | [Program Quality Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/program-quality-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $95,900–$178,100/yr | Nov 24 |

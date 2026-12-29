@@ -1,11 +1,11 @@
 ---
 title: "Cleared quality and mission assurance jobs in space"
-description: "96 open quality and mission assurance roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, K2 Space, L3Harris), that name a security clearance, updated daily."
+description: "97 open quality and mission assurance roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, NASA Jet Propulsion Laboratory (JPL), K2 Space), that name a security clearance, updated daily."
 ---
 
 # Cleared quality and mission assurance jobs in space
 
-**96 open at 20 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, K2 Space, L3Harris. Updated 29 Dec 2026.**
+**97 open at 21 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, NASA Jet Propulsion Laboratory (JPL), K2 Space. Updated 29 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/quality-safety?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -71,7 +71,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **SpaceX** | [Sr. Electrical Engineer, Hardware Reliability (Starshield)](https://spacejobs.now/jobs/spacex/sr-electrical-engineer-hardware-reliability-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $165,000–$230,000/yr | Nov 17 |
 | **United Launch Alliance** | [Aerospace Field Environ Tech](https://spacejobs.now/jobs/united-launch-alliance/aerospace-field-environ-tech?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL |  | Nov 10 |
 | **Lockheed Martin** | [Quality Engineering Sr Mgr - L6](https://spacejobs.now/jobs/lockheed-martin/quality-engineering-sr-mgr-l6?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $158,700–$294,700/yr | Nov 9 |
-| **X-Bow Systems** | [Safety Specialist](https://spacejobs.now/jobs/x-bow-systems/safety-specialist?utm_source=github&utm_medium=cleared-list) | MS and 2 more |  | Nov 9 |
+| **X-Bow Systems** | [Safety Specialist](https://spacejobs.now/jobs/x-bow-systems/safety-specialist?utm_source=github&utm_medium=cleared-list) | MS |  | Nov 9 |
 | **Bastion Technologies** | [Software Quality Assurance Engineer (BT-26196)](https://spacejobs.now/jobs/bastion-technologies/software-quality-assurance-engineer-bt-26196?utm_source=github&utm_medium=cleared-list) | Pasadena, CA | $125,000–$200,000/yr | Nov 9 |
 | **Bastion Technologies** | [System Safety Engineer, Subject Matter Expert (BT-26078)](https://spacejobs.now/jobs/bastion-technologies/system-safety-engineer-subject-matter-expert-bt-26078?utm_source=github&utm_medium=cleared-list) | Pasadena, CA | $160,000–$175,000/yr | Nov 9 |
 | **Northrop Grumman** | [Reliability Systems Engineer - Level 3 or 4 (AHT)](https://spacejobs.now/jobs/northrop-grumman/reliability-systems-engineer-level-3-or-4-aht?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $114,000–$171,000/yr | Nov 5 |
@@ -90,6 +90,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [Mission Assurance Engineer 2/3](https://spacejobs.now/jobs/northrop-grumman/mission-assurance-engineer-2-3?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $91,800–$137,600/yr | Oct 26 |
 | **SpaceX** | [Lead Hardware Reliability Engineer (Starshield)](https://spacejobs.now/jobs/spacex/lead-hardware-reliability-engineer-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $155,000–$215,000/yr | Oct 23 |
 | **Ursa Major** | [Staff Systems Engineer – Safety & Reliability - Solid Rocket Motors](https://spacejobs.now/jobs/ursa-major/staff-systems-engineer-safety-reliability-solid-rocket-motors?utm_source=github&utm_medium=cleared-list) | Berthoud, Colorado | $156,000–$195,000/yr | Oct 14 |
+| **Starcloud** | [Senior Information System Security Manager (Active TS/SCI)](https://spacejobs.now/jobs/starcloud/senior-information-system-security-manager-active-ts-sci?utm_source=github&utm_medium=cleared-list) | Woodinville, WA | $180,000–$200,000/yr | Oct 14 |
 | **Lockheed Martin** | [Environmental Health & Safety Engineer](https://spacejobs.now/jobs/lockheed-martin/environmental-health-safety-engineer?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $59,900–$111,300/yr | Oct 13 |
 | **Johns Hopkins APL** | [System Safety Engineer](https://spacejobs.now/jobs/johns-hopkins-apl/system-safety-engineer?utm_source=github&utm_medium=cleared-list) | Laurel, MD | $105,000/yr | Oct 9 |
 | **Lockheed Martin** | [Inspector Spec - N3](https://spacejobs.now/jobs/lockheed-martin/inspector-spec-n3?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $56,600–$105,000/yr | Oct 6 |

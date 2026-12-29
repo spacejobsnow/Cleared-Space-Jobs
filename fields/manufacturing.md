@@ -1,11 +1,11 @@
 ---
 title: "Cleared manufacturing jobs in space"
-description: "147 open manufacturing roles at US space companies (Lockheed Martin, L3Harris, Northrop Grumman, Millennium Space Systems, Inversion Space), that name a security clearance, updated daily."
+description: "145 open manufacturing roles at US space companies (Lockheed Martin, L3Harris, Northrop Grumman, Millennium Space Systems, Inversion Space), that name a security clearance, updated daily."
 ---
 
 # Cleared manufacturing jobs in space
 
-**147 open at 24 companies, most at Lockheed Martin, L3Harris, Northrop Grumman, Millennium Space Systems, Inversion Space. Updated 29 Dec 2026.**
+**145 open at 24 companies, most at Lockheed Martin, L3Harris, Northrop Grumman, Millennium Space Systems, Inversion Space. Updated 29 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/manufacturing?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -106,9 +106,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Manufacturing Support Team Member/Manufacturing Planner - Level 4](https://spacejobs.now/jobs/lockheed-martin/manufacturing-support-team-member-manufacturing-planner-level-4?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $89,100–$165,500/yr | Nov 10 |
 | **L3Harris** | [Specialist, Manufacturing Engineer (Assembly/Welding/Machining)](https://spacejobs.now/jobs/l3harris/specialist-manufacturing-engineer-assembly-welding-machining?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $84,000–$156,000/yr | Nov 10 |
 | **Lockheed Martin** | [Manufacturing Support/Production Scheduler - Level 4](https://spacejobs.now/jobs/lockheed-martin/manufacturing-support-production-scheduler-level-4?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $89,100–$165,500/yr | Nov 9 |
-| **X-Bow Systems** | [Mech/Elec Technician (Solidworks CAD Experience Required)](https://spacejobs.now/jobs/x-bow-systems/mech-elec-technician-solidworks-cad-experience-required?utm_source=github&utm_medium=cleared-list) | Socorro, NM |  | Nov 9 |
 | **X-Bow Systems** | [Mechanical/Electrical Technician](https://spacejobs.now/jobs/x-bow-systems/mechanical-electrical-technician?utm_source=github&utm_medium=cleared-list) | Socorro, NM |  | Nov 9 |
-| **X-Bow Systems** | [Sr. Chemical Process Engineer](https://spacejobs.now/jobs/x-bow-systems/sr-chemical-process-engineer?utm_source=github&utm_medium=cleared-list) | Luling, TX |  | Nov 9 |
 | **Lockheed Martin** | [Ordinance Engineer Sr](https://spacejobs.now/jobs/lockheed-martin/ordinance-engineer-sr?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $85,300–$158,300/yr | Nov 6 |
 | **Lockheed Martin** | [Systems Integration/Test Engineer Senior](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-senior?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $95,900–$178,100/yr | Nov 5 |
 | **Rocketdyne** | [Senior Manufacturing Engineer/Program Manager](https://spacejobs.now/jobs/rocketdyne/senior-manufacturing-engineer-program-manager?utm_source=github&utm_medium=cleared-list) | Daytona Beach, FL | $100,000–$120,000/yr | Nov 4 |

@@ -1,11 +1,11 @@
 ---
 title: "Cleared avionics and electrical jobs in space"
-description: "206 open avionics and electrical roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, General Atomics, L3Harris), that name a security clearance, updated daily."
+description: "207 open avionics and electrical roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, General Atomics, L3Harris), that name a security clearance, updated daily."
 ---
 
 # Cleared avionics and electrical jobs in space
 
-**206 open at 31 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, General Atomics, L3Harris. Updated 29 Dec 2026.**
+**207 open at 32 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, General Atomics, L3Harris. Updated 29 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/avionics-electrical?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -120,6 +120,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Amazon Leo** | [Sr Electrical Engineer, ALG, Amazon Leo Government](https://spacejobs.now/jobs/amazon-leo/sr-electrical-engineer-alg-amazon-leo-government?utm_source=github&utm_medium=cleared-list) | El Segundo, California | $137,300–$185,700/yr | Nov 6 |
 | **Lockheed Martin** | [Electronics Engineer III, Avionics Testing](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-iii-avionics-testing?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $95,900–$178,100/yr | Nov 5 |
 | **Lockheed Martin** | [Circuit Design Engineer III, Avionics](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-iii-avionics?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $110,300–$227,600/yr | Nov 5 |
+| **Trinzic** | [Defense & Intel (D&I) - Electrical or Computer Engineering Internship](https://spacejobs.now/jobs/trinzic/defense-intel-d-i-electrical-or-computer-engineering-internship?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $18–$35/hr | Nov 5 |
 | **Lockheed Martin** | [Electro Mechanical Engineer Senior](https://spacejobs.now/jobs/lockheed-martin/electro-mechanical-engineer-senior?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $95,900–$178,100/yr | Nov 4 |
 | **SpaceX** | [Sr. Avionics Systems Engineer (Special Programs) - Top Secret Clearance](https://spacejobs.now/jobs/spacex/sr-avionics-systems-engineer-special-programs-top-secret-clearance?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $140,000–$230,000/yr | Nov 3 |
 | **SpaceX** | [Sr. Avionics Systems Engineer (Special Programs)](https://spacejobs.now/jobs/spacex/sr-avionics-systems-engineer-special-programs?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $140,000–$230,000/yr | Nov 3 |

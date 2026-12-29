@@ -2265,6 +2265,7 @@
    "field": "quality-safety",
    "tags": [
     "apply-without-a-clearance",
+    "entry-level",
     "top-secret"
    ],
    "posted": "2026-12-22",
@@ -6597,6 +6598,7 @@
    "field": "manufacturing",
    "tags": [
     "apply-without-a-clearance",
+    "entry-level",
     "secret"
    ],
    "posted": "2026-12-16",
@@ -6613,6 +6615,7 @@
    "field": "manufacturing",
    "tags": [
     "apply-without-a-clearance",
+    "entry-level",
     "secret"
    ],
    "posted": "2026-12-16",
@@ -7226,6 +7229,7 @@
    "field": "mechanical-structures",
    "tags": [
     "apply-without-a-clearance",
+    "entry-level",
     "secret"
    ],
    "posted": "2026-12-15",
@@ -7242,6 +7246,7 @@
    "pay": "$55,700\u2013$103,400/yr",
    "field": "business-programs",
    "tags": [
+    "entry-level",
     "top-secret"
    ],
    "posted": "2026-12-15",
@@ -12030,6 +12035,7 @@
    "field": "business-programs",
    "tags": [
     "apply-without-a-clearance",
+    "entry-level",
     "top-secret"
    ],
    "posted": "2026-12-08",
@@ -12299,21 +12305,6 @@
    ],
    "posted": "2026-12-08",
    "url": "https://spacejobs.now/jobs/bae-systems-space/production-planner-iii-operations-engineering-planning?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "X-Bow Systems",
-   "title": "Business Development Specialist",
-   "location": "Washington, DC",
-   "states": [
-    "DC"
-   ],
-   "pay": null,
-   "field": "business-programs",
-   "tags": [
-    "secret"
-   ],
-   "posted": "2026-12-08",
-   "url": "https://spacejobs.now/jobs/x-bow-systems/business-development-specialist?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Boeing",
@@ -14697,19 +14688,6 @@
    "url": "https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-space-vehicle-engineer?utm_source=github&utm_medium=cleared-list"
   },
   {
-   "company": "X-Bow Systems",
-   "title": "Business Development Manager",
-   "location": "Remote (United States)",
-   "states": [],
-   "pay": null,
-   "field": "business-programs",
-   "tags": [
-    "secret"
-   ],
-   "posted": "2026-12-03",
-   "url": "https://spacejobs.now/jobs/x-bow-systems/business-development-manager?utm_source=github&utm_medium=cleared-list"
-  },
-  {
    "company": "SpaceX",
    "title": "Mission Manager, Launch",
    "location": "Vandenberg AFB, CA",
@@ -15181,6 +15159,7 @@
    "pay": "$55,700\u2013$103,400/yr",
    "field": "mechanical-structures",
    "tags": [
+    "entry-level",
     "top-secret"
    ],
    "posted": "2026-12-02",
@@ -15788,6 +15767,7 @@
    "field": "systems-test",
    "tags": [
     "apply-without-a-clearance",
+    "entry-level",
     "secret"
    ],
    "posted": "2026-12-01",
@@ -15804,6 +15784,7 @@
    "field": "ground-software",
    "tags": [
     "apply-without-a-clearance",
+    "entry-level",
     "ts-sci"
    ],
    "posted": "2026-12-01",
@@ -16398,6 +16379,7 @@
    "pay": "$65,500\u2013$121,700/yr",
    "field": "business-programs",
    "tags": [
+    "entry-level",
     "top-secret"
    ],
    "posted": "2026-11-30",
@@ -16679,6 +16661,24 @@
   },
   {
    "company": "CACI",
+   "title": "RF Systems Engineering Intern - Summer 2027",
+   "location": "Sarasota, FL",
+   "states": [
+    "FL"
+   ],
+   "pay": "$39,400\u2013$75,900/yr",
+   "field": "rf-communications",
+   "tags": [
+    "apply-without-a-clearance",
+    "entry-level",
+    "polygraph",
+    "ts-sci"
+   ],
+   "posted": "2026-11-30",
+   "url": "https://spacejobs.now/jobs/caci/rf-systems-engineering-intern-summer-2027?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "CACI",
    "title": "Cleared Software Engineer Intern - Summer 2027",
    "location": "Denver, CO and 1 more",
    "states": [
@@ -16695,24 +16695,6 @@
    ],
    "posted": "2026-11-30",
    "url": "https://spacejobs.now/jobs/caci/cleared-software-engineer-intern-summer-2027?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "CACI",
-   "title": "RF Systems Engineering Intern - Summer 2027",
-   "location": "Sarasota, FL",
-   "states": [
-    "FL"
-   ],
-   "pay": "$39,400\u2013$75,900/yr",
-   "field": "rf-communications",
-   "tags": [
-    "apply-without-a-clearance",
-    "entry-level",
-    "polygraph",
-    "ts-sci"
-   ],
-   "posted": "2026-11-30",
-   "url": "https://spacejobs.now/jobs/caci/rf-systems-engineering-intern-summer-2027?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Boeing",
@@ -18437,19 +18419,6 @@
    "url": "https://spacejobs.now/jobs/voyager/agentic-manufacturing-test-data-engineer-line-telemetry-analytics?utm_source=github&utm_medium=cleared-list"
   },
   {
-   "company": "Voyager Technologies",
-   "title": "Staff Software Engineer \u2013 Agentic Platform Core",
-   "location": "Remote (United States)",
-   "states": [],
-   "pay": "$180,000\u2013$230,000/yr",
-   "field": "ground-software",
-   "tags": [
-    "secret"
-   ],
-   "posted": "2026-11-23",
-   "url": "https://spacejobs.now/jobs/voyager/staff-software-engineer-agentic-platform-core?utm_source=github&utm_medium=cleared-list"
-  },
-  {
    "company": "Lockheed Martin",
    "title": "Software Engineer Sr - C2 Systems - Level 3 (Top Secret)",
    "location": "King of Prussia, PA",
@@ -20045,6 +20014,7 @@
    "field": "systems-test",
    "tags": [
     "apply-without-a-clearance",
+    "entry-level",
     "ts-sci"
    ],
    "posted": "2026-11-18",
@@ -20559,6 +20529,7 @@
    "field": "manufacturing",
    "tags": [
     "apply-without-a-clearance",
+    "entry-level",
     "top-secret"
    ],
    "posted": "2026-11-17",
@@ -21775,6 +21746,7 @@
    "pay": "$75,400\u2013$140,000/yr",
    "field": "ground-software",
    "tags": [
+    "entry-level",
     "top-secret"
    ],
    "posted": "2026-11-13",
@@ -23680,21 +23652,6 @@
   },
   {
    "company": "X-Bow Systems",
-   "title": "Solid Rocket Motor (SRM) Systems Engineer",
-   "location": "Huntsville, AL and 1 more",
-   "states": [
-    "AL"
-   ],
-   "pay": null,
-   "field": "systems-test",
-   "tags": [
-    "secret"
-   ],
-   "posted": "2026-11-09",
-   "url": "https://spacejobs.now/jobs/x-bow-systems/solid-rocket-motor-srm-systems-engineer?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "X-Bow Systems",
    "title": "Dynamics Engineer",
    "location": "Remote (United States)",
    "states": [],
@@ -23724,22 +23681,6 @@
   },
   {
    "company": "X-Bow Systems",
-   "title": "Mechanical Engineer II- Spencer Composites",
-   "location": "Sacramento, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$125,000\u2013$150,000/yr",
-   "field": "mechanical-structures",
-   "tags": [
-    "apply-without-a-clearance",
-    "secret"
-   ],
-   "posted": "2026-11-09",
-   "url": "https://spacejobs.now/jobs/x-bow-systems/mechanical-engineer-ii-spencer-composites?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "X-Bow Systems",
    "title": "Mechanical Tooling/Equipment Development Engineer",
    "location": "Luling, TX",
    "states": [
@@ -23753,22 +23694,6 @@
    ],
    "posted": "2026-11-09",
    "url": "https://spacejobs.now/jobs/x-bow-systems/mechanical-tooling-equipment-development-engineer?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "X-Bow Systems",
-   "title": "Mech/Elec Technician (Solidworks CAD Experience Required)",
-   "location": "Socorro, NM",
-   "states": [
-    "NM"
-   ],
-   "pay": null,
-   "field": "manufacturing",
-   "tags": [
-    "apply-without-a-clearance",
-    "secret"
-   ],
-   "posted": "2026-11-09",
-   "url": "https://spacejobs.now/jobs/x-bow-systems/mech-elec-technician-solidworks-cad-experience-required?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "X-Bow Systems",
@@ -23788,28 +23713,10 @@
   },
   {
    "company": "X-Bow Systems",
-   "title": "Sr. Chemical Process Engineer",
-   "location": "Luling, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": null,
-   "field": "manufacturing",
-   "tags": [
-    "apply-without-a-clearance",
-    "secret"
-   ],
-   "posted": "2026-11-09",
-   "url": "https://spacejobs.now/jobs/x-bow-systems/sr-chemical-process-engineer?utm_source=github&utm_medium=cleared-list"
-  },
-  {
-   "company": "X-Bow Systems",
    "title": "Safety Specialist",
-   "location": "MS and 2 more",
+   "location": "MS",
    "states": [
-    "MS",
-    "NM",
-    "TX"
+    "MS"
    ],
    "pay": null,
    "field": "quality-safety",
@@ -25048,6 +24955,86 @@
    "url": "https://spacejobs.now/jobs/lockheed-martin/contracts-management-e2-top-secret-clearance-required?utm_source=github&utm_medium=cleared-list"
   },
   {
+   "company": "Trinzic",
+   "title": "Defense & Intel (D&I) - Systems Engineering Internship",
+   "location": "Chantilly, VA",
+   "states": [
+    "VA"
+   ],
+   "pay": "$18\u2013$35/hr",
+   "field": "systems-test",
+   "tags": [
+    "entry-level",
+    "secret"
+   ],
+   "posted": "2026-11-05",
+   "url": "https://spacejobs.now/jobs/trinzic/defense-intel-d-i-systems-engineering-internship?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Trinzic",
+   "title": "Defense & Intel (D&I) - Computer Science Internship",
+   "location": "Chantilly, VA",
+   "states": [
+    "VA"
+   ],
+   "pay": "$18\u2013$35/hr",
+   "field": "ground-software",
+   "tags": [
+    "entry-level",
+    "secret"
+   ],
+   "posted": "2026-11-05",
+   "url": "https://spacejobs.now/jobs/trinzic/defense-intel-d-i-computer-science-internship?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Trinzic",
+   "title": "Defense & Intel (D&I) - Software Engineering Internship",
+   "location": "Chantilly, VA",
+   "states": [
+    "VA"
+   ],
+   "pay": "$18\u2013$35/hr",
+   "field": "ground-software",
+   "tags": [
+    "entry-level",
+    "secret"
+   ],
+   "posted": "2026-11-05",
+   "url": "https://spacejobs.now/jobs/trinzic/defense-intel-d-i-software-engineering-internship?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Trinzic",
+   "title": "Defense & Intel (D&I) - Electrical or Computer Engineering Internship",
+   "location": "Chantilly, VA",
+   "states": [
+    "VA"
+   ],
+   "pay": "$18\u2013$35/hr",
+   "field": "avionics-electrical",
+   "tags": [
+    "entry-level",
+    "secret"
+   ],
+   "posted": "2026-11-05",
+   "url": "https://spacejobs.now/jobs/trinzic/defense-intel-d-i-electrical-or-computer-engineering-internship?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Trinzic",
+   "title": "Defense & Intel (D&I) - Mechanical Engineering Internship",
+   "location": "Chantilly, VA",
+   "states": [
+    "VA"
+   ],
+   "pay": "$18\u2013$35/hr",
+   "field": "mechanical-structures",
+   "tags": [
+    "entry-level",
+    "secret"
+   ],
+   "posted": "2026-11-05",
+   "url": "https://spacejobs.now/jobs/trinzic/defense-intel-d-i-mechanical-engineering-internship?utm_source=github&utm_medium=cleared-list"
+  },
+  {
    "company": "RTX",
    "title": "Systems Engineering Spring 2027 Co-op, Richardson, TX (Onsite)",
    "location": "Richardson, TX",
@@ -25497,6 +25484,7 @@
    "field": "systems-test",
    "tags": [
     "apply-without-a-clearance",
+    "entry-level",
     "secret"
    ],
    "posted": "2026-11-04",
@@ -29347,6 +29335,7 @@
    "pay": "$24.72\u2013$35.35/hr",
    "field": "supply-chain-facilities",
    "tags": [
+    "entry-level",
     "secret"
    ],
    "posted": "2026-10-29",
@@ -33549,6 +33538,21 @@
    "url": "https://spacejobs.now/jobs/spacex/insider-threat-program-analyst?utm_source=github&utm_medium=cleared-list"
   },
   {
+   "company": "Starcloud",
+   "title": "Senior Information System Security Manager (Active TS/SCI)",
+   "location": "Woodinville, WA",
+   "states": [
+    "WA"
+   ],
+   "pay": "$180,000\u2013$200,000/yr",
+   "field": "quality-safety",
+   "tags": [
+    "top-secret"
+   ],
+   "posted": "2026-10-14",
+   "url": "https://spacejobs.now/jobs/starcloud/senior-information-system-security-manager-active-ts-sci?utm_source=github&utm_medium=cleared-list"
+  },
+  {
    "company": "Space Dynamics Laboratory",
    "title": "GNC Controls Engineer",
    "location": "North Logan, UT",
@@ -33758,6 +33762,7 @@
    "field": "manufacturing",
    "tags": [
     "apply-without-a-clearance",
+    "entry-level",
     "ts-sci"
    ],
    "posted": "2026-10-13",
@@ -34761,6 +34766,22 @@
    ],
    "posted": "2026-10-08",
    "url": "https://spacejobs.now/jobs/york-space-systems/software-engineering-manager-simulation?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Trinzic",
+   "title": "KBR Mission Technology Solutions (MTS) - Defense & Intel Internship Program",
+   "location": "Chantilly, VA",
+   "states": [
+    "VA"
+   ],
+   "pay": "$18\u2013$35/hr",
+   "field": "other",
+   "tags": [
+    "entry-level",
+    "ts-sci"
+   ],
+   "posted": "2026-10-08",
+   "url": "https://spacejobs.now/jobs/trinzic/kbr-mission-technology-solutions-mts-defense-intel-internship-program?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "RTX",
@@ -38118,6 +38139,21 @@
    "url": "https://spacejobs.now/jobs/anduril/it-security-engineer-space?utm_source=github&utm_medium=cleared-list"
   },
   {
+   "company": "Sedaro",
+   "title": "Senior Growth Manager",
+   "location": "Arlington, VA",
+   "states": [
+    "VA"
+   ],
+   "pay": "$140/hr",
+   "field": "business-programs",
+   "tags": [
+    "ts-sci"
+   ],
+   "posted": "2026-09-23",
+   "url": "https://spacejobs.now/jobs/sedaro/senior-growth-manager?utm_source=github&utm_medium=cleared-list"
+  },
+  {
    "company": "CACI",
    "title": "Linux System Administrator",
    "location": "Sterling, VA and 1 more",
@@ -38510,6 +38546,7 @@
    "pay": "$75,400\u2013$140,000/yr",
    "field": "science-imaging",
    "tags": [
+    "entry-level",
     "polygraph",
     "ts-sci"
    ],
@@ -41200,6 +41237,7 @@
    "pay": "$31.91\u2013$44.02/hr",
    "field": "manufacturing",
    "tags": [
+    "entry-level",
     "secret"
    ],
    "posted": "2026-08-18",
@@ -41838,6 +41876,21 @@
    "url": "https://spacejobs.now/jobs/spacex/software-engineer-data-top-secret-clearance-starlink?utm_source=github&utm_medium=cleared-list"
   },
   {
+   "company": "Sedaro",
+   "title": "Capture Lead",
+   "location": "Arlington, VA",
+   "states": [
+    "VA"
+   ],
+   "pay": "$135/hr",
+   "field": "business-programs",
+   "tags": [
+    "ts-sci"
+   ],
+   "posted": "2026-07-29",
+   "url": "https://spacejobs.now/jobs/sedaro/capture-lead?utm_source=github&utm_medium=cleared-list"
+  },
+  {
    "company": "SpaceX",
    "title": "Reliability Engineer, Satellite Systems (Starshield)",
    "location": "Hawthorne, CA",
@@ -41927,6 +41980,21 @@
    ],
    "posted": "2026-07-24",
    "url": "https://spacejobs.now/jobs/muon-space/staff-mission-lead-systems-engineer-general?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Sedaro",
+   "title": "Contracts & Program Operations Manager",
+   "location": "Arlington, VA",
+   "states": [
+    "VA"
+   ],
+   "pay": "$115/hr",
+   "field": "business-programs",
+   "tags": [
+    "secret"
+   ],
+   "posted": "2026-07-24",
+   "url": "https://spacejobs.now/jobs/sedaro/contracts-program-operations-manager?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "NASA Jet Propulsion Laboratory (JPL)",
@@ -43592,6 +43660,21 @@
    "url": "https://spacejobs.now/jobs/inversion-space/senior-tps-technician?utm_source=github&utm_medium=cleared-list"
   },
   {
+   "company": "Sedaro",
+   "title": "Senior Modeling & Simulation Engineer",
+   "location": "Arlington, VA",
+   "states": [
+    "VA"
+   ],
+   "pay": "$135/hr",
+   "field": "ground-software",
+   "tags": [
+    "ts-sci"
+   ],
+   "posted": "2026-04-06",
+   "url": "https://spacejobs.now/jobs/sedaro/senior-modeling-simulation-engineer?utm_source=github&utm_medium=cleared-list"
+  },
+  {
    "company": "True Anomaly",
    "title": "Senior Manager, Infrastructure Engineering",
    "location": "Denver, CO and 1 more",
@@ -44045,6 +44128,21 @@
    "url": "https://spacejobs.now/jobs/true-anomaly/senior-gnc-engineer?utm_source=github&utm_medium=cleared-list"
   },
   {
+   "company": "Sedaro",
+   "title": "Lead Modeling & Simulation Engineer",
+   "location": "Arlington, VA",
+   "states": [
+    "VA"
+   ],
+   "pay": "$115/hr",
+   "field": "ground-software",
+   "tags": [
+    "ts-sci"
+   ],
+   "posted": "2025-12-09",
+   "url": "https://spacejobs.now/jobs/sedaro/lead-modeling-simulation-engineer?utm_source=github&utm_medium=cleared-list"
+  },
+  {
    "company": "Anduril",
    "title": "Senior Technical Program Manager, Space Systems",
    "location": "Costa Mesa, California",
@@ -44300,6 +44398,21 @@
    ],
    "posted": "2025-05-30",
    "url": "https://spacejobs.now/jobs/blacksky/senior-product-manager-analytics?utm_source=github&utm_medium=cleared-list"
+  },
+  {
+   "company": "Sedaro",
+   "title": "Lead Software Engineer, DevOps",
+   "location": "Arlington, VA",
+   "states": [
+    "VA"
+   ],
+   "pay": "$120/hr",
+   "field": "ground-software",
+   "tags": [
+    "ts-sci"
+   ],
+   "posted": "2025-03-20",
+   "url": "https://spacejobs.now/jobs/sedaro/lead-software-engineer-devops?utm_source=github&utm_medium=cleared-list"
   },
   {
    "company": "Deimos-One",

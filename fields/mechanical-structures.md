@@ -5,7 +5,7 @@ description: "204 open mechanical, structures and thermal roles at US space comp
 
 # Cleared mechanical, structures and thermal jobs in space
 
-**204 open at 29 companies, most at Lockheed Martin, Northrop Grumman, Inversion Space, L3Harris, True Anomaly. Updated 29 Dec 2026.**
+**204 open at 30 companies, most at Lockheed Martin, Northrop Grumman, Inversion Space, L3Harris, True Anomaly. Updated 29 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/mechanical-structures?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -127,9 +127,9 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Mechanical Engineer II (Thermal Analysis)](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-ii-thermal-analysis?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA | $88,100–$163,700/yr | Nov 9 |
 | **X-Bow Systems** | [Dynamics Engineer](https://spacejobs.now/jobs/x-bow-systems/dynamics-engineer?utm_source=github&utm_medium=cleared-list) | Remote (United States) |  | Nov 9 |
 | **X-Bow Systems** | [Mechanical Engineer (5+ years): Mechanical-Fluidic Systems](https://spacejobs.now/jobs/x-bow-systems/mechanical-engineer-5-years-mechanical-fluidic-systems?utm_source=github&utm_medium=cleared-list) | Socorro, NM |  | Nov 9 |
-| **X-Bow Systems** | [Mechanical Engineer II- Spencer Composites](https://spacejobs.now/jobs/x-bow-systems/mechanical-engineer-ii-spencer-composites?utm_source=github&utm_medium=cleared-list) | Sacramento, CA | $125,000–$150,000/yr | Nov 9 |
 | **X-Bow Systems** | [Mechanical Tooling/Equipment Development Engineer](https://spacejobs.now/jobs/x-bow-systems/mechanical-tooling-equipment-development-engineer?utm_source=github&utm_medium=cleared-list) | Luling, TX |  | Nov 9 |
 | **Lockheed Martin** | [Engineering Aide Senior Specialist](https://spacejobs.now/jobs/lockheed-martin/engineering-aide-senior-specialist?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $69,400–$128,800/yr | Nov 5 |
+| **Trinzic** | [Defense & Intel (D&I) - Mechanical Engineering Internship](https://spacejobs.now/jobs/trinzic/defense-intel-d-i-mechanical-engineering-internship?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $18–$35/hr | Nov 5 |
 | **Northrop Grumman** | [Principal/Sr. Principal Structural Analysis Engineer (Active TS or SCI)](https://spacejobs.now/jobs/northrop-grumman/principal-sr-principal-structural-analysis-engineer-active-ts-or-sci?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $114,000–$171,000/yr | Nov 5 |
 | **Northrop Grumman** | [Structural Analysis Engineer Level 2/3 - Multi-Body Dynamics - Dulles](https://spacejobs.now/jobs/northrop-grumman/structural-analysis-engineer-level-2-3-multi-body-dynamics-dulles?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $91,800–$137,600/yr | Nov 5 |
 | **Northrop Grumman** | [Engineer Structural - Level 3 - Devens](https://spacejobs.now/jobs/northrop-grumman/engineer-structural-level-3-devens?utm_source=github&utm_medium=cleared-list) | Devens, MA | $114,000–$171,000/yr | Nov 5 |

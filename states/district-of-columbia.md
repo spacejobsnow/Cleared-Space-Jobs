@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Washington, DC"
-description: "113 open space roles in Washington, DC (SpaceX, True Anomaly, Anduril, ASRC Federal, Bluestaq), that name a security clearance, updated daily."
+description: "112 open space roles in Washington, DC (SpaceX, True Anomaly, Anduril, Bluestaq, ASRC Federal), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Washington, DC
 
-**113 open at 24 companies, most at SpaceX, True Anomaly, Anduril, ASRC Federal, Bluestaq. Updated 29 Dec 2026.**
+**112 open at 23 companies, most at SpaceX, True Anomaly, Anduril, Bluestaq, ASRC Federal. Updated 29 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/district-of-columbia?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -23,7 +23,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **SpaceX** | [Principal Security Software Engineer (Starshield)](https://spacejobs.now/jobs/spacex/principal-security-software-engineer-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA and 1 more | $255,000–$340,000/yr | Dec 15 |
 | **ASRC Federal** | [Space Systems Engineer](https://spacejobs.now/jobs/asrc-federal/space-systems-engineer?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more |  | Dec 11 |
 | **SpaceX** | [Sr. Software Engineer (Starshield SI)](https://spacejobs.now/jobs/spacex/sr-software-engineer-starshield-si?utm_source=github&utm_medium=cleared-list) | Washington, DC | $165,000–$265,000/yr | Dec 10 |
-| **X-Bow Systems** | [Business Development Specialist](https://spacejobs.now/jobs/x-bow-systems/business-development-specialist?utm_source=github&utm_medium=cleared-list) | Washington, DC |  | Dec 8 |
 | **Rocket Lab** | [Manager, Government Operations](https://spacejobs.now/jobs/rocket-lab/manager-government-operations?utm_source=github&utm_medium=cleared-list) | Washington, DC | $133,500–$178,000/yr | Dec 8 |
 | **SpaceX** | [Regional Director, AI Deployment, Public Sector](https://spacejobs.now/jobs/spacex/regional-director-ai-deployment-public-sector?utm_source=github&utm_medium=cleared-list) | Washington, DC | $245,000–$280,000/yr | Dec 7 |
 | **Slingshot Aerospace** | [Director, Business Development, DoW & Intelligence Community](https://spacejobs.now/jobs/slingshot-aerospace/director-business-development-dow-intelligence-community?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more | $171,168–$256,752/yr • Offers Equity • Offers Commission | Dec 7 |
