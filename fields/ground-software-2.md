@@ -7,10 +7,11 @@ description: "483 open software and it roles at US space companies (Lockheed Mar
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 349 to 483 of 483. Part [1](ground-software.md), 2
+Jobs 348 to 483 of 483. Part [1](ground-software.md), 2
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Northrop Grumman** | [AI/DevOps Engineer - Level 4 (AHT)](https://spacejobs.now/jobs/northrop-grumman/ai-devops-engineer-level-4-aht?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $172,100–$258,100/yr | Oct 12 |
 | **Trinzic** | [Senior Satellite Command & Control Systems Engineer](https://spacejobs.now/jobs/trinzic/senior-satellite-command-control-systems-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $191,100–$239,800/yr | Oct 10 |
 | **LeoLabs** | [Senior Site Reliability Engineer (SRE) Remote, California](https://spacejobs.now/jobs/leolabs/senior-site-reliability-engineer-sre-remote-california?utm_source=github&utm_medium=cleared-list) | Remote (United States) | $171,000–$192,000/yr | Oct 9 |
 | **Trinzic** | [Satellite Command & Control Systems Engineer](https://spacejobs.now/jobs/trinzic/satellite-command-control-systems-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $157,000–$196,200/yr | Oct 9 |

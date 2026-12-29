@@ -11,7 +11,7 @@ US roles whose posting names a security clearance, read each night from each com
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 1 to 348 of 483. Part 1, [2](ground-software-2.md)
+Jobs 1 to 347 of 483. Part 1, [2](ground-software-2.md)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
@@ -362,4 +362,3 @@ Jobs 1 to 348 of 483. Part 1, [2](ground-software-2.md)
 | **Viasat** | [Cloud Engineer - M365](https://spacejobs.now/jobs/viasat/cloud-engineer-m365?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $121,000–$191,000/yr | Oct 14 |
 | **Viasat** | [Cloud Specialist](https://spacejobs.now/jobs/viasat/cloud-specialist?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $120,500–$190,000/yr | Oct 13 |
 | **Lockheed Martin** | [Cyber Systems Security Engineering Senior Level](https://spacejobs.now/jobs/lockheed-martin/cyber-systems-security-engineering-senior-level?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 1 more | $110,300–$204,900/yr | Oct 13 |
-| **Northrop Grumman** | [AI/DevOps Engineer - Level 4 (AHT)](https://spacejobs.now/jobs/northrop-grumman/ai-devops-engineer-level-4-aht?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $172,100–$258,100/yr | Oct 12 |

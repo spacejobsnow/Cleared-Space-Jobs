@@ -11,7 +11,7 @@ Roles whose posting names a Top Secret clearance. The same list with pay and fil
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 1 to 345 of 967. Part 1, [2](top-secret-2.md), [3](top-secret-3.md)
+Jobs 1 to 344 of 967. Part 1, [2](top-secret-2.md), [3](top-secret-3.md)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
@@ -359,4 +359,3 @@ Jobs 1 to 345 of 967. Part 1, [2](top-secret-2.md), [3](top-secret-3.md)
 | **Space Dynamics Laboratory** | [Information Systems Engineer](https://spacejobs.now/jobs/space-dynamics-laboratory/information-systems-engineer?utm_source=github&utm_medium=cleared-list) | Stafford, VA | $102,000–$180,000/yr | Nov 30 |
 | **Northrop Grumman** | [Deputy Ground IPT Lead](https://spacejobs.now/jobs/northrop-grumman/deputy-ground-ipt-lead?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $217,500–$326,000/yr | Nov 30 |
 | **Boeing** | [Mid-Level, Lead or Senior Satellite Systems Ground Systems Engineer](https://spacejobs.now/jobs/boeing/mid-level-lead-or-senior-satellite-systems-ground-systems-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $119,850–$162,150/yr | Nov 30 |
-| **L3Harris** | [Business Development Operations Lead](https://spacejobs.now/jobs/l3harris/business-development-operations-lead?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL | $106,000–$197,000/yr | Nov 29 |

@@ -7,10 +7,11 @@ description: "975 open TS/SCI clearance roles at US space companies (Lockheed Ma
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 709 to 975 of 975. Part [1](ts-sci.md), [2](ts-sci-2.md), 3
+Jobs 708 to 975 of 975. Part [1](ts-sci.md), [2](ts-sci-2.md), 3
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **SpaceX** | [Insider Risk Analyst](https://spacejobs.now/jobs/spacex/insider-risk-analyst?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $85,000–$110,000/yr | Oct 14 |
 | **SpaceX** | [Insider Threat Program Analyst](https://spacejobs.now/jobs/spacex/insider-threat-program-analyst?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $85,000–$110,000/yr | Oct 14 |
 | **Space Dynamics Laboratory** | [GNC Controls Engineer](https://spacejobs.now/jobs/space-dynamics-laboratory/gnc-controls-engineer?utm_source=github&utm_medium=cleared-list) | North Logan, UT | $105,000–$180,000/yr | Oct 14 |
 | **Northrop Grumman** | [Electromechanical Engineer - Level 2](https://spacejobs.now/jobs/northrop-grumman/electromechanical-engineer-level-2?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $91,800–$137,600/yr | Oct 14 |

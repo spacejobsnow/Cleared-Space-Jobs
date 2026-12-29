@@ -11,7 +11,7 @@ US roles whose posting names a security clearance, read each night from each com
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 1 to 354 of 864. Part 1, [2](colorado-2.md), [3](colorado-3.md)
+Jobs 1 to 353 of 864. Part 1, [2](colorado-2.md), [3](colorado-3.md)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
@@ -368,4 +368,3 @@ Jobs 1 to 354 of 864. Part 1, [2](colorado-2.md), [3](colorado-3.md)
 | **Lockheed Martin** | [Focal Plane Product Lead](https://spacejobs.now/jobs/lockheed-martin/focal-plane-product-lead?utm_source=github&utm_medium=cleared-list) | Louisville, CO and 1 more | $166,900–$309,900/yr | Nov 23 |
 | **Lockheed Martin** | [Integrated Program Planner Stf - E4](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-stf-e4?utm_source=github&utm_medium=cleared-list) | Louisville, CO and 3 more | $100,200–$186,200/yr | Nov 23 |
 | **Lockheed Martin** | [Project Engineer Stf (Level IV)](https://spacejobs.now/jobs/lockheed-martin/project-engineer-stf-level-iv?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $118,000–$219,100/yr | Nov 23 |
-| **Ursa Major** | [Staff Design Engineer, Thrust Vector Control](https://spacejobs.now/jobs/ursa-major/staff-design-engineer-thrust-vector-control?utm_source=github&utm_medium=cleared-list) | Berthoud, Colorado | $143,360–$179,200/yr | Nov 23 |

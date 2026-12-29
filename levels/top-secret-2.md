@@ -7,10 +7,11 @@ description: "967 open Top Secret clearance roles at US space companies (Northro
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 346 to 686 of 967. Part [1](top-secret.md), 2, [3](top-secret-3.md)
+Jobs 345 to 685 of 967. Part [1](top-secret.md), 2, [3](top-secret-3.md)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **L3Harris** | [Business Development Operations Lead](https://spacejobs.now/jobs/l3harris/business-development-operations-lead?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL | $106,000–$197,000/yr | Nov 29 |
 | **Lockheed Martin** | [Electro-Optical Engineer Senior Staff](https://spacejobs.now/jobs/lockheed-martin/electro-optical-engineer-senior-staff?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA | $185,400–$344,400/yr | Nov 27 |
 | **Lockheed Martin** | [Mechanical Engineer Staff](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-staff?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 1 more | $104,900–$219,100/yr | Nov 27 |
 | **Northrop Grumman** | [Principal Engineer Level 3/4](https://spacejobs.now/jobs/northrop-grumman/principal-engineer-level-3-4?utm_source=github&utm_medium=cleared-list) | McLean, VA | $102,000–$153,500/yr | Nov 27 |
@@ -351,4 +352,3 @@ Jobs 346 to 686 of 967. Part [1](top-secret.md), 2, [3](top-secret-3.md)
 | **L3Harris** | [Senior Specialist, Software Engineer](https://spacejobs.now/jobs/l3harris/senior-specialist-software-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO and 1 more |  | Oct 19 |
 | **Lockheed Martin** | [Systems Engineering Ground Test - Pre-Production & Deployment System Test Manager](https://spacejobs.now/jobs/lockheed-martin/systems-engineering-ground-test-pre-production-deployment-system-test-manager?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $145,100–$269,500/yr | Oct 16 |
 | **Lockheed Martin** | [Materials Engineer Senior](https://spacejobs.now/jobs/lockheed-martin/materials-engineer-senior?utm_source=github&utm_medium=cleared-list) | Englewood, CO | $95,900–$178,100/yr | Oct 16 |
-| **Inversion Space** | [Senior CNC Programmer](https://spacejobs.now/jobs/inversion-space/senior-cnc-programmer?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $40.00–$75.00/hr | Oct 16 |

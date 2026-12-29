@@ -11,7 +11,7 @@ US roles whose posting names a security clearance, read each night from each com
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 1 to 357 of 478. Part 1, [2](business-programs-2.md)
+Jobs 1 to 356 of 478. Part 1, [2](business-programs-2.md)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
@@ -371,4 +371,3 @@ Jobs 1 to 357 of 478. Part 1, [2](business-programs-2.md)
 | **Lockheed Martin** | [Mk7 Thermal Protection Systems (TPS) Product Owner](https://spacejobs.now/jobs/lockheed-martin/mk7-thermal-protection-systems-tps-product-owner?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $135,700–$251,900/yr | Oct 20 |
 | **K2 Space** | [COMSEC Certification Lead (TS/SCI)](https://spacejobs.now/jobs/k2-space/comsec-certification-lead-ts-sci?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $140,000–$200,000/yr | Oct 20 |
 | **Northrop Grumman** | [Configuration Analyst - Level 2 or 3 (AHT)](https://spacejobs.now/jobs/northrop-grumman/configuration-analyst-level-2-or-3-aht?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $75,800–$113,800/yr | Oct 20 |
-| **NASA Jet Propulsion Laboratory (JPL)** | [Program Area Manager IV/V TS/SCI ( National Programs Office – U.S. Space Force)](https://spacejobs.now/jobs/jpl/program-area-manager-iv-v-ts-sci-national-programs-office-u-s-space-force?utm_source=github&utm_medium=cleared-list) | Pasadena, CA | $217,152–$263,848/yr | Oct 20 |

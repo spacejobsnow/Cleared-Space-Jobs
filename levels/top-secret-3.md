@@ -7,10 +7,11 @@ description: "967 open Top Secret clearance roles at US space companies (Northro
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 687 to 967 of 967. Part [1](top-secret.md), [2](top-secret-2.md), 3
+Jobs 686 to 967 of 967. Part [1](top-secret.md), [2](top-secret-2.md), 3
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Inversion Space** | [Senior CNC Programmer](https://spacejobs.now/jobs/inversion-space/senior-cnc-programmer?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $40.00–$75.00/hr | Oct 16 |
 | **Northrop Grumman** | [Machine Perception (MP) Optical Engineer – Level 2 or 3](https://spacejobs.now/jobs/northrop-grumman/machine-perception-mp-optical-engineer-level-2-or-3?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $79,300–$137,600/yr | Oct 16 |
 | **Northrop Grumman** | [Machine Perception (MP) Optical Engineer – Level 4](https://spacejobs.now/jobs/northrop-grumman/machine-perception-mp-optical-engineer-level-4?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $122,800–$213,400/yr | Oct 16 |
 | **Northrop Grumman** | [Deputy Program Manager 2- ESPASat Product Line (Active Top Secret required)](https://spacejobs.now/jobs/northrop-grumman/deputy-program-manager-2-espasat-product-line-active-top-secret-required?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $161,100–$241,700/yr | Oct 16 |

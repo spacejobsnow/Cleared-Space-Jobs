@@ -11,7 +11,7 @@ Cleared roles whose posting asks only that you can obtain the clearance and name
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 1 to 361 of 637. Part 1, [2](apply-without-a-clearance-2.md)
+Jobs 1 to 360 of 637. Part 1, [2](apply-without-a-clearance-2.md)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
@@ -375,4 +375,3 @@ Jobs 1 to 361 of 637. Part 1, [2](apply-without-a-clearance-2.md)
 | **Amazon Leo** | [Corporate Counsel, Lawful Intercept and Law Enforcement Response, Leo Legal](https://spacejobs.now/jobs/amazon-leo/corporate-counsel-lawful-intercept-and-law-enforcement-response-leo-legal?utm_source=github&utm_medium=cleared-list) | Arlington, Virginia | $153,900–$208,200/yr | Nov 10 |
 | **Lockheed Martin** | [Guidance Navigation & Control Engineer III (Senior)](https://spacejobs.now/jobs/lockheed-martin/guidance-navigation-control-engineer-iii-senior?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 1 more | $110,300–$227,600/yr | Nov 9 |
 | **Logos Space** | [Manager, Control Plane Software](https://spacejobs.now/jobs/logos-space/manager-control-plane-software?utm_source=github&utm_medium=cleared-list) | Mountain View, CA and 1 more | $220,000–$280,000/yr • Offers Equity | Nov 9 |
-| **Lockheed Martin** | [Subcontract Administration Stf - E4](https://spacejobs.now/jobs/lockheed-martin/subcontract-administration-stf-e4?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 3 more | $89,100–$165,500/yr | Nov 9 |

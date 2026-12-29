@@ -7,10 +7,11 @@ description: "864 open space roles in Colorado (Lockheed Martin, BAE Systems, No
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 355 to 697 of 864. Part [1](colorado.md), 2, [3](colorado-3.md)
+Jobs 354 to 696 of 864. Part [1](colorado.md), 2, [3](colorado-3.md)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Ursa Major** | [Staff Design Engineer, Thrust Vector Control](https://spacejobs.now/jobs/ursa-major/staff-design-engineer-thrust-vector-control?utm_source=github&utm_medium=cleared-list) | Berthoud, Colorado | $143,360–$179,200/yr | Nov 23 |
 | **Lockheed Martin** | [Mechanical Design Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/mechanical-design-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $95,900–$178,100/yr | Nov 23 |
 | **York Space Systems** | [Electro-Optical Engineer Senior](https://spacejobs.now/jobs/york-space-systems/electro-optical-engineer-senior?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO | $130,000–$205,000/yr | Nov 23 |
 | **Northrop Grumman** | [Full Stack Software Engineer / Principal Software Engineer (AHT)](https://spacejobs.now/jobs/northrop-grumman/full-stack-software-engineer-principal-software-engineer-aht?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $94,000–$141,500/yr | Nov 23 |
@@ -353,4 +354,3 @@ Jobs 355 to 697 of 864. Part [1](colorado.md), 2, [3](colorado-3.md)
 | **Northrop Grumman** | [Sr. Principal Systems Engineer – Ground-Based Radar](https://spacejobs.now/jobs/northrop-grumman/sr-principal-systems-engineer-ground-based-radar?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $122,800–$213,400/yr | Oct 6 |
 | **True Anomaly** | [Technical Program Manager, Payloads](https://spacejobs.now/jobs/true-anomaly/technical-program-manager-payloads?utm_source=github&utm_medium=cleared-list) | Denver, CO | $120,000–$175,000/yr | Oct 5 |
 | **True Anomaly** | [Senior Propulsion Development Engineer, Test Stand](https://spacejobs.now/jobs/true-anomaly/senior-propulsion-development-engineer-test-stand?utm_source=github&utm_medium=cleared-list) | Denver, CO | $165,000/yr | Oct 5 |
-| **True Anomaly** | [Senior Propulsion Engineer, Design (Combustion Devices)](https://spacejobs.now/jobs/true-anomaly/senior-propulsion-engineer-design-combustion-devices?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $165,000/yr | Oct 5 |

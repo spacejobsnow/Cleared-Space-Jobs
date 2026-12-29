@@ -7,10 +7,11 @@ description: "864 open space roles in Colorado (Lockheed Martin, BAE Systems, No
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 698 to 864 of 864. Part [1](colorado.md), [2](colorado-2.md), 3
+Jobs 697 to 864 of 864. Part [1](colorado.md), [2](colorado-2.md), 3
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **True Anomaly** | [Senior Propulsion Engineer, Design (Combustion Devices)](https://spacejobs.now/jobs/true-anomaly/senior-propulsion-engineer-design-combustion-devices?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $165,000/yr | Oct 5 |
 | **Lockheed Martin** | [Systems Administration Stf - E4](https://spacejobs.now/jobs/lockheed-martin/systems-administration-stf-e4?utm_source=github&utm_medium=cleared-list) | Boulder, CO and 1 more | $118,000–$219,100/yr | Oct 5 |
 | **Lockheed Martin** | [Electronics Engineer Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-sr-stf-e5?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $145,100–$269,500/yr | Oct 5 |
 | **Peraton** | [Mid-level Full Stack Software Engineer - SATCOM](https://spacejobs.now/jobs/peraton/mid-level-full-stack-software-engineer-satcom?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO |  | Oct 5 |

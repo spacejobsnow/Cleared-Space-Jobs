@@ -7,10 +7,11 @@ description: "600 open systems, integration and test roles at US space companies
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 349 to 600 of 600. Part [1](systems-test.md), 2
+Jobs 348 to 600 of 600. Part [1](systems-test.md), 2
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Lockheed Martin** | [Systems Integration/Test Engineering Mgr - L5](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineering-mgr-l5?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA | $161,300–$299,500/yr | Nov 5 |
 | **Lockheed Martin** | [Systems Integration/Test Engineer Stf (Level IV)](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-stf-level-iv?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $118,000–$219,100/yr | Nov 5 |
 | **Lockheed Martin** | [Systems Integration/Test Engineer Staff (Level IV)](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-staff-level-iv?utm_source=github&utm_medium=cleared-list) | Boulder, CO and 1 more | $118,000–$219,100/yr | Nov 5 |
 | **Lockheed Martin** | [Systems Engineer Staff (Level IV)](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-staff-level-iv?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $118,000–$219,100/yr | Nov 5 |

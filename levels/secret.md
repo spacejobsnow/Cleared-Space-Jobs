@@ -11,7 +11,7 @@ Roles whose posting names a Secret clearance. The same list with pay and filters
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 1 to 360 of 916. Part 1, [2](secret-2.md), [3](secret-3.md)
+Jobs 1 to 359 of 916. Part 1, [2](secret-2.md), [3](secret-3.md)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
@@ -374,4 +374,3 @@ Jobs 1 to 360 of 916. Part 1, [2](secret-2.md), [3](secret-3.md)
 | **Lockheed Martin** | [Inspector Sr Spec - N4](https://spacejobs.now/jobs/lockheed-martin/inspector-sr-spec-n4?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $67,900–$126,100/yr | Dec 3 |
 | **Viasat** | [Frontend Software Engineer](https://spacejobs.now/jobs/viasat/frontend-software-engineer?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $117,000–$185,000/yr | Dec 3 |
 | **Lockheed Martin** | [Maintenance Trainer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/maintenance-trainer-sr-e3?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $72,500–$134,600/yr | Dec 3 |
-| **York Space Systems** | [Strategic Software Development Engineer](https://spacejobs.now/jobs/york-space-systems/strategic-software-development-engineer?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO and 1 more | $125,000–$235,000/yr | Dec 3 |

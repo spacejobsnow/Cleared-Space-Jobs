@@ -11,7 +11,7 @@ US roles whose posting names a security clearance, read each night from each com
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 1 to 353 of 1,056. Part 1, [2](california-2.md), [3](california-3.md)
+Jobs 1 to 352 of 1,056. Part 1, [2](california-2.md), [3](california-3.md)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
@@ -367,4 +367,3 @@ Jobs 1 to 353 of 1,056. Part 1, [2](california-2.md), [3](california-3.md)
 | **Millennium Space Systems** | [Industrial Security Specialist](https://spacejobs.now/jobs/millennium-space-systems/industrial-security-specialist?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $77,350–$113,750/yr | Nov 24 |
 | **Umbra** | [Senior Site Reliability Engineer](https://spacejobs.now/jobs/umbra/senior-site-reliability-engineer?utm_source=github&utm_medium=cleared-list) | Santa Barbara, California | $160,000–$190,000/yr | Nov 24 |
 | **Northrop Grumman** | [Senior Principal Engineer Quality](https://spacejobs.now/jobs/northrop-grumman/senior-principal-engineer-quality?utm_source=github&utm_medium=cleared-list) | San Diego, CA | $134,000–$201,000/yr | Nov 24 |
-| **Northrop Grumman** | [Electrical/Hardware Systems Engineer – Level 2 or 3 (AHT)](https://spacejobs.now/jobs/northrop-grumman/electrical-hardware-systems-engineer-level-2-or-3-aht?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $94,000–$141,500/yr | Nov 24 |

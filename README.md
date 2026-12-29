@@ -46,7 +46,7 @@ A role is added when the company posts it and taken off when the company takes i
 
 [California](states/california.md) (1056), [Colorado](states/colorado.md) (864), [Virginia](states/virginia.md) (303), [Florida](states/florida.md) (182), [Pennsylvania](states/pennsylvania.md) (156), [Alabama](states/alabama.md) (153), [Arizona](states/arizona.md) (126), [Washington, DC](states/district-of-columbia.md) (112), [Maryland](states/maryland.md) (105), [Utah](states/utah.md) (74), [Washington](states/washington.md) (53), [Massachusetts](states/massachusetts.md) (48), [New Mexico](states/new-mexico.md) (39), [Texas](states/texas.md) (30), [Georgia](states/georgia.md) (26), [New York](states/new-york.md) (23), [Ohio](states/ohio.md) (20), [Mississippi](states/mississippi.md) (9)
 
-## Entry-level cleared roles (117 of 118, each company's newest first)
+## Entry-level cleared roles (113 of 118, each company's newest first)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
@@ -163,12 +163,8 @@ A role is added when the company posts it and taken off when the company takes i
 | **Lockheed Martin** | [Software Engineer - Early Career](https://spacejobs.now/jobs/lockheed-martin/software-engineer-early-career?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 3 more | $67,000–$155,500/yr | Nov 7 |
 | **Lockheed Martin** | [Electrical Engineer Asc - E1](https://spacejobs.now/jobs/lockheed-martin/electrical-engineer-asc-e1?utm_source=github&utm_medium=cleared-list) | Kings Bay Base, GA | $58,200–$108,200/yr | Nov 4 |
 | **Lockheed Martin** | [Missile Material Handler Asc](https://spacejobs.now/jobs/lockheed-martin/missile-material-handler-asc?utm_source=github&utm_medium=cleared-list) | Kings Bay Base, GA | $24.72–$35.35/hr | Oct 29 |
-| **Lockheed Martin** | [Electrician A - Maint, Asc](https://spacejobs.now/jobs/lockheed-martin/electrician-a-maint-asc?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $32.24–$46.01/hr | Oct 13 |
-| **Lockheed Martin** | [Systems Engineer Junior - MBSE Top Secret](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-junior-mbse-top-secret?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $79,300–$147,300/yr | Oct 6 |
-| **Lockheed Martin** | [System Integration & Test Engineer 1](https://spacejobs.now/jobs/lockheed-martin/system-integration-test-engineer-1?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $65,500–$121,700/yr | Oct 1 |
-| **Lockheed Martin** | [Data Scientist Asc - E1](https://spacejobs.now/jobs/lockheed-martin/data-scientist-asc-e1?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $75,400–$140,000/yr | Sep 18 |
 
-## Cleared roles you can apply to without a clearance (117 of 591, each company's newest first)
+## Cleared roles you can apply to without a clearance (114 of 591, each company's newest first)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
@@ -286,11 +282,8 @@ A role is added when the company posts it and taken off when the company takes i
 | **United Launch Alliance** | [Aerospace Maintenance](https://spacejobs.now/jobs/united-launch-alliance/aerospace-maintenance?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $29.75–$61.25/hr | Nov 25 |
 | **Voyager Technologies** | [Staff Agentic Engineer – Assured Software & Formal Methods (Lead)](https://spacejobs.now/jobs/voyager/staff-agentic-engineer-assured-software-formal-methods-lead?utm_source=github&utm_medium=cleared-list) | Remote (United States) | $180,000–$210,000/yr | Nov 24 |
 | **CACI** | [Senior Systems Engineer](https://spacejobs.now/jobs/caci/senior-systems-engineer?utm_source=github&utm_medium=cleared-list) | Danbury, CT | $94,400–$198,200/yr | Nov 23 |
-| **Rocket Lab** | [Legal Counsel](https://spacejobs.now/jobs/rocket-lab/legal-counsel?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $162,800–$217,000/yr | Nov 20 |
-| **Proteus Space** | [Spacecraft Subsystems Database Engineer](https://spacejobs.now/jobs/proteus-space/spacecraft-subsystems-database-engineer?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $130,000–$170,000/yr | Nov 18 |
-| **SpaceX** | [Integration Technician (Falcon Operations) - Multiple Shifts](https://spacejobs.now/jobs/spacex/integration-technician-falcon-operations-multiple-shifts?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $23.00–$29.75/hr | Nov 17 |
 
-## Roles that ask for an active clearance, or do not say (116 of 2,149, each company's newest first)
+## Roles that ask for an active clearance, or do not say (113 of 2,149, each company's newest first)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
@@ -407,9 +400,6 @@ A role is added when the company posts it and taken off when the company takes i
 | **SciTec** | [Associate / Staff Analyst for Mission Data Processing (Clearance Required)](https://spacejobs.now/jobs/scitec/associate-staff-analyst-for-mission-data-processing-clearance-required?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $88,000–$127,000/yr | Dec 22 |
 | **Omitron** | [Orbital Analyst Engineer](https://spacejobs.now/jobs/omitron/orbital-analyst-engineer?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $100,000–$125,000/yr | Dec 22 |
 | **Millennium Space Systems** | [Flight and Controls IPT Lead](https://spacejobs.now/jobs/millennium-space-systems/flight-and-controls-ipt-lead?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $144,500–$215,000/yr | Dec 22 |
-| **L3Harris** | [Lead, Systems Engineer](https://spacejobs.now/jobs/l3harris/lead-systems-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $110,500–$205,500/yr | Dec 22 |
-| **Quindar** | [Solutions Engineer](https://spacejobs.now/jobs/quindar/solutions-engineer?utm_source=github&utm_medium=cleared-list) | Denver, CO | $150,000–$180,000/yr • Offers Equity | Dec 21 |
-| **Anduril** | [Senior DevSecOps Engineer, Space](https://spacejobs.now/jobs/anduril/senior-devsecops-engineer-space?utm_source=github&utm_medium=cleared-list) | Costa Mesa, California | $183,000–$243,000/yr | Dec 21 |
 
 ## Missing a company?
 

@@ -7,10 +7,12 @@ description: "1,056 open space roles in California (SpaceX, Northrop Grumman, Lo
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 706 to 1,056 of 1,056. Part [1](california.md), [2](california-2.md), 3
+Jobs 704 to 1,056 of 1,056. Part [1](california.md), [2](california-2.md), 3
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Anduril** | [Production Mechanical Engineer, Space](https://spacejobs.now/jobs/anduril/production-mechanical-engineer-space?utm_source=github&utm_medium=cleared-list) | Costa Mesa, California | $132,000–$175,000/yr | Oct 14 |
+| **Turion Space** | [Program Director](https://spacejobs.now/jobs/turion-space/program-director?utm_source=github&utm_medium=cleared-list) | Irvine, CA | $225,000–$250,000/yr | Oct 14 |
 | **Viasat** | [Senior Technical Project Engineer – Multidisciplinary Development Programs](https://spacejobs.now/jobs/viasat/senior-technical-project-engineer-multidisciplinary-development-programs?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $141,500–$224,000/yr | Oct 14 |
 | **Viasat** | [Cloud Engineer - M365](https://spacejobs.now/jobs/viasat/cloud-engineer-m365?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $121,000–$191,000/yr | Oct 14 |
 | **Viasat** | [Senior Space Mission Operations Engineer](https://spacejobs.now/jobs/viasat/senior-space-mission-operations-engineer?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA and 1 more | $120,500–$190,000/yr | Oct 14 |

@@ -7,10 +7,11 @@ description: "916 open Secret clearance roles at US space companies (Lockheed Ma
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 715 to 916 of 916. Part [1](secret.md), [2](secret-2.md), 3
+Jobs 714 to 916 of 916. Part [1](secret.md), [2](secret-2.md), 3
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Northrop Grumman** | [Flight Systems Sr Principal Mechanical Engineer (Secret Clearance) - 19027](https://spacejobs.now/jobs/northrop-grumman/flight-systems-sr-principal-mechanical-engineer-secret-clearance-19027?utm_source=github&utm_medium=cleared-list) | Roy, UT | $111,700–$167,500/yr | Oct 22 |
 | **L3Harris** | [Sr. Associate, Test Engineer](https://spacejobs.now/jobs/l3harris/sr-associate-test-engineer?utm_source=github&utm_medium=cleared-list) | MS |  | Oct 22 |
 | **Boeing** | [Space Communications Payload Systems Engineer (Associate, Experienced, or Lead)](https://spacejobs.now/jobs/boeing/space-communications-payload-systems-engineer-associate-experienced-or-lead?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $98,600–$133,400/yr | Oct 22 |
 | **Lockheed Martin** | [Technician - Process Specialist - Level 3](https://spacejobs.now/jobs/lockheed-martin/technician-process-specialist-level-3?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $56,600–$105,000/yr | Oct 21 |

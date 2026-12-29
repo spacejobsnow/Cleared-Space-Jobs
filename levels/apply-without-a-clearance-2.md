@@ -7,10 +7,11 @@ description: "637 open apply-without-a-clearance roles at US space companies (Lo
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 362 to 637 of 637. Part [1](apply-without-a-clearance.md), 2
+Jobs 361 to 637 of 637. Part [1](apply-without-a-clearance.md), 2
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Lockheed Martin** | [Subcontract Administration Stf - E4](https://spacejobs.now/jobs/lockheed-martin/subcontract-administration-stf-e4?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 3 more | $89,100–$165,500/yr | Nov 9 |
 | **Johns Hopkins APL** | [RF & High-Frequency Hardware Engineer](https://spacejobs.now/jobs/johns-hopkins-apl/rf-high-frequency-hardware-engineer?utm_source=github&utm_medium=cleared-list) | Laurel, MD | $100,000/yr | Nov 9 |
 | **Sierra Lobo** | [Support Program Project Manager](https://spacejobs.now/jobs/sierra-lobo/support-program-project-manager?utm_source=github&utm_medium=cleared-list) | Edwards AFB, CA |  | Nov 9 |
 | **X-Bow Systems** | [Mechanical Engineer (5+ years): Mechanical-Fluidic Systems](https://spacejobs.now/jobs/x-bow-systems/mechanical-engineer-5-years-mechanical-fluidic-systems?utm_source=github&utm_medium=cleared-list) | Socorro, NM |  | Nov 9 |

@@ -7,10 +7,11 @@ description: "916 open Secret clearance roles at US space companies (Lockheed Ma
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 361 to 714 of 916. Part [1](secret.md), 2, [3](secret-3.md)
+Jobs 360 to 713 of 916. Part [1](secret.md), 2, [3](secret-3.md)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **York Space Systems** | [Strategic Software Development Engineer](https://spacejobs.now/jobs/york-space-systems/strategic-software-development-engineer?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO and 1 more | $125,000–$235,000/yr | Dec 3 |
 | **York Space Systems** | [Strategic Software Development Engineer - Laurel](https://spacejobs.now/jobs/york-space-systems/strategic-software-development-engineer-laurel?utm_source=github&utm_medium=cleared-list) | Laurel, MD | $125,000–$235,000/yr | Dec 3 |
 | **Millennium Space Systems** | [Data Platform & Analytics Manager](https://spacejobs.now/jobs/millennium-space-systems/data-platform-analytics-manager?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $173,400–$255,000/yr | Dec 3 |
 | **Northrop Grumman** | [Contracts Administrator - Level 3 or Level 4](https://spacejobs.now/jobs/northrop-grumman/contracts-administrator-level-3-or-level-4?utm_source=github&utm_medium=cleared-list) | Aurora, CO and 1 more | $97,500–$146,000/yr | Dec 3 |
@@ -364,4 +365,3 @@ Jobs 361 to 714 of 916. Part [1](secret.md), 2, [3](secret-3.md)
 | **Voyager Technologies** | [Sr. Manager, Material Program Management](https://spacejobs.now/jobs/voyager/sr-manager-material-program-management?utm_source=github&utm_medium=cleared-list) | Folsom, CA and 2 more | $185,000–$225,000/yr | Oct 22 |
 | **Northrop Grumman** | [(Skillbridge) Dimensional Calibration Technician 2](https://spacejobs.now/jobs/northrop-grumman/skillbridge-dimensional-calibration-technician-2?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $48,400–$80,600/yr | Oct 22 |
 | **Northrop Grumman** | [GNC Engineering Mgr 2 - Secret (Chandler)](https://spacejobs.now/jobs/northrop-grumman/gnc-engineering-mgr-2-secret-chandler?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $139,100–$208,700/yr | Oct 22 |
-| **Northrop Grumman** | [Flight Systems Sr Principal Mechanical Engineer (Secret Clearance) - 19027](https://spacejobs.now/jobs/northrop-grumman/flight-systems-sr-principal-mechanical-engineer-secret-clearance-19027?utm_source=github&utm_medium=cleared-list) | Roy, UT | $111,700–$167,500/yr | Oct 22 |

@@ -7,10 +7,11 @@ description: "975 open TS/SCI clearance roles at US space companies (Lockheed Ma
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 354 to 708 of 975. Part [1](ts-sci.md), 2, [3](ts-sci-3.md)
+Jobs 353 to 707 of 975. Part [1](ts-sci.md), 2, [3](ts-sci-3.md)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Umbra** | [Senior Site Reliability Engineer](https://spacejobs.now/jobs/umbra/senior-site-reliability-engineer?utm_source=github&utm_medium=cleared-list) | Santa Barbara, California | $160,000–$190,000/yr | Nov 24 |
 | **Northrop Grumman** | [Electromechanical Engineer Level 5 - Linthicum](https://spacejobs.now/jobs/northrop-grumman/electromechanical-engineer-level-5-linthicum?utm_source=github&utm_medium=cleared-list) | Linthicum Heights, MD | $175,000–$262,500/yr | Nov 24 |
 | **Northrop Grumman** | [Industrial Security Analyst - Level 2 or 3](https://spacejobs.now/jobs/northrop-grumman/industrial-security-analyst-level-2-or-3?utm_source=github&utm_medium=cleared-list) | McLean, VA | $75,800–$113,800/yr | Nov 24 |
 | **Northrop Grumman** | [Systems Engineer / Principal Systems Engineer - Modeling & Simulation](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-principal-systems-engineer-modeling-simulation?utm_source=github&utm_medium=cleared-list) | Rolling Meadows, IL | $87,600–$131,400/yr | Nov 24 |
@@ -365,4 +366,3 @@ Jobs 354 to 708 of 975. Part [1](ts-sci.md), 2, [3](ts-sci-3.md)
 | **Lockheed Martin** | [Systems Engineer Stf](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-stf?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $118,000–$219,100/yr | Oct 14 |
 | **Lockheed Martin** | [Systems Engineer Prin - E6](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-prin-e6?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $158,700–$294,700/yr | Oct 14 |
 | **SpaceX** | [Insider Threat Analyst](https://spacejobs.now/jobs/spacex/insider-threat-analyst?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $85,000–$110,000/yr | Oct 14 |
-| **SpaceX** | [Insider Risk Analyst](https://spacejobs.now/jobs/spacex/insider-risk-analyst?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $85,000–$110,000/yr | Oct 14 |

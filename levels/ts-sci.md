@@ -11,7 +11,7 @@ Roles whose posting names TS/SCI access. The same list with pay and filters: [TS
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 1 to 353 of 975. Part 1, [2](ts-sci-2.md), [3](ts-sci-3.md)
+Jobs 1 to 352 of 975. Part 1, [2](ts-sci-2.md), [3](ts-sci-3.md)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
@@ -367,4 +367,3 @@ Jobs 1 to 353 of 975. Part 1, [2](ts-sci-2.md), [3](ts-sci-3.md)
 | **Lockheed Martin** | [Program Quality Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/program-quality-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $95,900–$178,100/yr | Nov 24 |
 | **Peraton** | [Software Architect- Space Systems](https://spacejobs.now/jobs/peraton/software-architect-space-systems?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO |  | Nov 24 |
 | **Millennium Space Systems** | [Spacecraft Thermal Engineer (Mid to Senior Career)](https://spacejobs.now/jobs/millennium-space-systems/spacecraft-thermal-engineer-mid-to-senior-career?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $102,000–$182,500/yr | Nov 24 |
-| **Umbra** | [Senior Site Reliability Engineer](https://spacejobs.now/jobs/umbra/senior-site-reliability-engineer?utm_source=github&utm_medium=cleared-list) | Santa Barbara, California | $160,000–$190,000/yr | Nov 24 |

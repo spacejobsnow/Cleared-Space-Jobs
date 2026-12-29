@@ -11,7 +11,7 @@ US roles whose posting names a security clearance, read each night from each com
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 1 to 348 of 600. Part 1, [2](systems-test-2.md)
+Jobs 1 to 347 of 600. Part 1, [2](systems-test-2.md)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
@@ -362,4 +362,3 @@ Jobs 1 to 348 of 600. Part 1, [2](systems-test-2.md)
 | **Northrop Grumman** | [IR Plume Mod/Sim Systems Engineer - Level 2 or 3 (AHT)](https://spacejobs.now/jobs/northrop-grumman/ir-plume-mod-sim-systems-engineer-level-2-or-3-aht?utm_source=github&utm_medium=cleared-list) | Schriever AFB, CO | $83,400–$125,200/yr | Nov 6 |
 | **Peraton** | [Hardware Implementation Field Service Engineer / Space Programs](https://spacejobs.now/jobs/peraton/hardware-implementation-field-service-engineer-space-programs?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM |  | Nov 5 |
 | **Lockheed Martin** | [Sr. Satellite Test Engineer](https://spacejobs.now/jobs/lockheed-martin/sr-satellite-test-engineer?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $95,900–$178,100/yr | Nov 5 |
-| **Lockheed Martin** | [Systems Integration/Test Engineering Mgr - L5](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineering-mgr-l5?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA | $161,300–$299,500/yr | Nov 5 |

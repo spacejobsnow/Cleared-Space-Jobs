@@ -7,10 +7,11 @@ description: "1,056 open space roles in California (SpaceX, Northrop Grumman, Lo
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 354 to 705 of 1,056. Part [1](california.md), 2, [3](california-3.md)
+Jobs 353 to 703 of 1,056. Part [1](california.md), 2, [3](california-3.md)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Northrop Grumman** | [Electrical/Hardware Systems Engineer – Level 2 or 3 (AHT)](https://spacejobs.now/jobs/northrop-grumman/electrical-hardware-systems-engineer-level-2-or-3-aht?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $94,000–$141,500/yr | Nov 24 |
 | **Lockheed Martin** | [Circuit Design Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-e2?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA | $101,400–$188,200/yr | Nov 23 |
 | **Viasat** | [Principal Cyber Security Engineer, Strategy and Architecture](https://spacejobs.now/jobs/viasat/principal-cyber-security-engineer-strategy-and-architecture?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $230,000–$363,000/yr | Nov 23 |
 | **Voyager Technologies** | [Agentic Manufacturing Test & Data Engineer – Line Telemetry & Analytics](https://spacejobs.now/jobs/voyager/agentic-manufacturing-test-data-engineer-line-telemetry-analytics?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $140,000–$175,000/yr | Nov 23 |
@@ -361,5 +362,3 @@ Jobs 354 to 705 of 1,056. Part [1](california.md), 2, [3](california-3.md)
 | **Northrop Grumman** | [Operations Analysis Simulations Engineer LV 2/3 (CA or FL)](https://spacejobs.now/jobs/northrop-grumman/operations-analysis-simulations-engineer-lv-2-3-ca-or-fl?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $79,300–$137,600/yr | Oct 15 |
 | **SpaceX** | [FPGA Engineer (Starshield)](https://spacejobs.now/jobs/spacex/fpga-engineer-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $125,000–$160,000/yr | Oct 14 |
 | **Anduril** | [Mechanical Launch Integration Engineer, Space](https://spacejobs.now/jobs/anduril/mechanical-launch-integration-engineer-space?utm_source=github&utm_medium=cleared-list) | Costa Mesa, California | $132,000–$175,000/yr | Oct 14 |
-| **Anduril** | [Production Mechanical Engineer, Space](https://spacejobs.now/jobs/anduril/production-mechanical-engineer-space?utm_source=github&utm_medium=cleared-list) | Costa Mesa, California | $132,000–$175,000/yr | Oct 14 |
-| **Turion Space** | [Program Director](https://spacejobs.now/jobs/turion-space/program-director?utm_source=github&utm_medium=cleared-list) | Irvine, CA | $225,000–$250,000/yr | Oct 14 |
