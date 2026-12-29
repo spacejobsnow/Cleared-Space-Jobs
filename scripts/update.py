@@ -30,6 +30,7 @@ CONFIG = {
         f"- How clearances work for space jobs (and what ITAR means): [ITAR and security clearance guide]({link('/learn/itar-security-clearance-space-jobs')})",
         f"- Transitioning military & veterans (MOS/AFSC/SFSC/NEC code matcher & DoD SkillBridge): [Space Jobs for Veterans]({link('/space-jobs-for-veterans')})",
         f"- DoD SkillBridge space employers and active fellowships: [DoD SkillBridge Space Guide]({link('/learn/dod-skillbridge-space-companies')})",
+        "- Engineers and technicians with experience: [Aerospace and Defense Engineering Jobs, 2027](https://github.com/founden-bot/2027-Aerospace-Defense-Engineering-Jobs), by specialty, with pay and who may apply",
         "- Internships at space companies: [Summer2027-Space-Internships](https://github.com/spacejobsnow/Summer2027-Space-Internships)",
         "- New graduates: [New-Grad-Space-Jobs](https://github.com/spacejobsnow/New-Grad-Space-Jobs)",
         "- The same list as data: [data/jobs.json](data/jobs.json) (CC BY 4.0)",
@@ -49,9 +50,9 @@ CONFIG = {
     "tag_title": lambda label: f"{label[0].upper() + label[1:]} space jobs",
     "tag_heading": "By clearance level",
     "readme_tables": [
-        (lambda n: f"Entry-level cleared roles ({n})", lambda j: "entry-level" in j["tags"], 200),
-        (lambda n: f"Cleared roles you can apply to without a clearance ({n})", lambda j: "apply-without-a-clearance" in j["tags"] and "entry-level" not in j["tags"], 100),
-        (lambda n: f"Newest cleared roles (latest 200 of {n})", lambda j: "entry-level" not in j["tags"], 200),
+        ("Entry-level cleared roles", lambda j: "entry-level" in j["tags"]),
+        ("Cleared roles you can apply to without a clearance", lambda j: "apply-without-a-clearance" in j["tags"] and "entry-level" not in j["tags"]),
+        ("Roles that ask for an active clearance, or do not say", lambda j: "entry-level" not in j["tags"] and "apply-without-a-clearance" not in j["tags"]),
     ],
     "extra_lists": [],
 }
@@ -146,6 +147,24 @@ def rows(jobs, extra=None):
     return out
 
 
+# GitHub shows the first 512,000 bytes of a README: a longer table is cut in the middle of a row.
+SHOWN_BYTES = 500_000
+
+
+def fill(tables, room):
+    """The rows of each table that fit in the room, one more to each in turn, so a long table never crowds out a short one."""
+    taken = [0] * len(tables)
+    moving = True
+    while moving:
+        moving = False
+        for i, own in enumerate(tables):
+            if taken[i] < len(own) and len(own[taken[i]].encode()) + 1 <= room:
+                room -= len(own[taken[i]].encode()) + 1
+                taken[i] += 1
+                moving = True
+    return [own[:n] for own, n in zip(tables, taken)]
+
+
 def page(path, title, description, lines):
     full = os.path.join(ROOT, path)
     os.makedirs(os.path.dirname(full), exist_ok=True)
@@ -226,15 +245,15 @@ def main():
         head += [f"- [{label}](levels/{key}.md) ({sum(1 for j in us if key in j['tags'])})" for key, label, _, _ in CONFIG["tag_pages"] if any(key in j["tags"] for j in us)]
     head += ["", "## By state", ""]
     head.append(", ".join(f"[{STATES[c]}](states/{slug_of(c)}.md) ({len(v)})" for c, v in sorted(by_state.items(), key=lambda x: -len(x[1])) if len(v) >= 5))
-    for section_title, picker, limit in CONFIG["readme_tables"]:
-        picked = [j for j in us if picker(j)][:limit]
-        if picked:
-            head += ["", f"## {section_title(len([j for j in us if picker(j)]))}", ""] + rows(picked, CONFIG.get("extra"))
-    for extra_title, store, limit in CONFIG.get("extra_lists", []):
+    tables = [(name, [j for j in us if picker(j)], CONFIG.get("extra")) for name, picker in CONFIG["readme_tables"]]
+    for name, store in CONFIG.get("extra_lists", []):
         _, ej = read_list(store)
-        ej = [j for j in sorted(ej, key=lambda j: j.get("postedAt") or "", reverse=True) if in_us(j)][:limit]
-        if ej:
-            head += ["", f"## {extra_title(len(ej))}", ""] + rows(ej)
+        tables.append((name, [j for j in sorted(ej, key=lambda j: j.get("postedAt") or "", reverse=True) if in_us(j)], None))
+    tables = [t for t in tables if t[1]]
+    shown = fill([rows(tj, extra)[2:] for _, tj, extra in tables], SHOWN_BYTES - sum(len(line.encode()) + 1 for line in head) - 200 * len(tables) - 500)
+    for (name, tj, extra), own in zip(tables, shown):
+        many = f"({len(tj):,})" if len(own) == len(tj) else f"(newest {len(own):,} of {len(tj):,})"
+        head += ["", f"## {name} {many}", ""] + rows([], extra) + own
     foot = ["", "## Missing a company?", "", "Open an issue with the company's careers page and we look at adding it to the nightly read.", "",
             "The list is free to reuse with credit to SpaceJobs.Now (CC BY 4.0).", ""]
     with open(os.path.join(ROOT, "README.md"), "w") as f:
