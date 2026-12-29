@@ -5,7 +5,7 @@ description: "105 open space roles in Maryland (Northrop Grumman, Johns Hopkins 
 
 # Security clearance space jobs in Maryland
 
-**105 open at 15 companies, most at Northrop Grumman, Johns Hopkins APL, Lockheed Martin, ASRC Federal, AST SpaceMobile. Updated 28 Dec 2026.**
+**105 open at 15 companies, most at Northrop Grumman, Johns Hopkins APL, Lockheed Martin, ASRC Federal, AST SpaceMobile. Updated 29 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/maryland?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 

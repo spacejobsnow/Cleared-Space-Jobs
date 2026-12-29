@@ -5,7 +5,7 @@ description: "171 open flight software and gnc roles at US space companies (Nort
 
 # Cleared flight software and gnc jobs in space
 
-**171 open at 35 companies, most at Northrop Grumman, SpaceX, Rocket Lab, True Anomaly, Lockheed Martin. Updated 28 Dec 2026.**
+**171 open at 35 companies, most at Northrop Grumman, SpaceX, Rocket Lab, True Anomaly, Lockheed Martin. Updated 29 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/gnc-flight-software?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 

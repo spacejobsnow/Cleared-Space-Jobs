@@ -5,7 +5,7 @@ description: "74 open space roles in Utah (Northrop Grumman, Space Dynamics Labo
 
 # Security clearance space jobs in Utah
 
-**74 open at 6 companies, most at Northrop Grumman, Space Dynamics Laboratory, Lockheed Martin, L3Harris, ASRC Federal. Updated 28 Dec 2026.**
+**74 open at 6 companies, most at Northrop Grumman, Space Dynamics Laboratory, Lockheed Martin, L3Harris, ASRC Federal. Updated 29 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/utah?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
