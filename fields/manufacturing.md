@@ -1,11 +1,11 @@
 ---
 title: "Cleared manufacturing jobs in space"
-description: "148 open manufacturing roles at US space companies (Lockheed Martin, L3Harris, Northrop Grumman, Millennium Space Systems, Inversion Space), that name a security clearance, updated daily."
+description: "147 open manufacturing roles at US space companies (Lockheed Martin, L3Harris, Northrop Grumman, Millennium Space Systems, Inversion Space), that name a security clearance, updated daily."
 ---
 
 # Cleared manufacturing jobs in space
 
-**148 open at 25 companies, most at Lockheed Martin, L3Harris, Northrop Grumman, Millennium Space Systems, Inversion Space. Updated 29 Dec 2026.**
+**147 open at 24 companies, most at Lockheed Martin, L3Harris, Northrop Grumman, Millennium Space Systems, Inversion Space. Updated 29 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/manufacturing?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -27,7 +27,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Manufacturing Engineering Asc Mgr - Level 4](https://spacejobs.now/jobs/lockheed-martin/manufacturing-engineering-asc-mgr-level-4?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $118,000–$219,100/yr | Dec 18 |
 | **Lockheed Martin** | [Technician - Production Sr - N2](https://spacejobs.now/jobs/lockheed-martin/technician-production-sr-n2?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $41,900–$77,700/yr | Dec 17 |
 | **Lockheed Martin** | [Technician - Production Sr Spec - N4](https://spacejobs.now/jobs/lockheed-martin/technician-production-sr-spec-n4?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $60,300–$112,100/yr | Dec 17 |
-| **US Space Force** | [Firefighter (Hazardous Materials Technician/Basic Life SUPT)](https://spacejobs.now/jobs/us-space-force/firefighter-hazardous-materials-technician-basic-life-supt?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $56,262–$73,142/yr | Dec 17 |
 | **Lockheed Martin** | [Technician Spec - N3](https://spacejobs.now/jobs/lockheed-martin/technician-spec-n3?utm_source=github&utm_medium=cleared-list) | Courtland, AL and 3 more | $50,300–$105,000/yr | Dec 17 |
 | **Lockheed Martin** | [Technician Sr - N2](https://spacejobs.now/jobs/lockheed-martin/technician-sr-n2?utm_source=github&utm_medium=cleared-list) | Courtland, AL and 1 more | $41,900–$87,500/yr | Dec 17 |
 | **RTX** | [Satellite Communications (SATCOM) Technician (onsite)](https://spacejobs.now/jobs/rtx/satellite-communications-satcom-technician-onsite?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $86,800–$165,200/yr | Dec 17 |

@@ -1,11 +1,11 @@
 ---
 title: "Cleared flight software and gnc jobs in space"
-description: "171 open flight software and gnc roles at US space companies (Northrop Grumman, SpaceX, Rocket Lab, True Anomaly, Lockheed Martin), that name a security clearance, updated daily."
+description: "174 open flight software and gnc roles at US space companies (Northrop Grumman, SpaceX, Lockheed Martin, True Anomaly, Rocket Lab), that name a security clearance, updated daily."
 ---
 
 # Cleared flight software and gnc jobs in space
 
-**171 open at 35 companies, most at Northrop Grumman, SpaceX, Rocket Lab, True Anomaly, Lockheed Martin. Updated 29 Dec 2026.**
+**174 open at 35 companies, most at Northrop Grumman, SpaceX, Lockheed Martin, True Anomaly, Rocket Lab. Updated 29 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/gnc-flight-software?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,11 +13,15 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Shield AI** | [Senior Software Engineer, Autonomy Capabilities - Space](https://spacejobs.now/jobs/shield-ai/senior-software-engineer-autonomy-capabilities-space?utm_source=github&utm_medium=cleared-list) | Arlington, VA and 2 more | $167,680–$251,520/yr • Offers Equity • Offers Bonus | Dec 28 |
 | **US Space Force** | [Orbital Analyst](https://spacejobs.now/jobs/us-space-force/orbital-analyst?utm_source=github&utm_medium=cleared-list) | Schriever AFB, CO | $91,870–$142,022/yr | Dec 28 |
 | **L3Harris** | [Lead, Software Engineering - Embedded GPS/Cryptography](https://spacejobs.now/jobs/l3harris/lead-software-engineering-embedded-gps-cryptography?utm_source=github&utm_medium=cleared-list) | Yorba Linda, CA | $135,000–$250,500/yr | Dec 23 |
 | **L3Harris** | [Lead, Software Engineering - Navigation](https://spacejobs.now/jobs/l3harris/lead-software-engineering-navigation?utm_source=github&utm_medium=cleared-list) | Yorba Linda, CA | $135,000–$250,500/yr | Dec 23 |
 | **L3Harris** | [Lead, Software Engineering - Real-time Embedded](https://spacejobs.now/jobs/l3harris/lead-software-engineering-real-time-embedded?utm_source=github&utm_medium=cleared-list) | Yorba Linda, CA | $135,000–$250,500/yr | Dec 23 |
 | **L3Harris** | [Specialist, Software Engineering - Real-time Embedded GPS](https://spacejobs.now/jobs/l3harris/specialist-software-engineering-real-time-embedded-gps?utm_source=github&utm_medium=cleared-list) | Yorba Linda, CA | $97,000–$180,000/yr | Dec 23 |
+| **Republic Space** | [Sr. Fault Management Engineer](https://spacejobs.now/jobs/airbus-us-space-and-defense/sr-fault-management-engineer?utm_source=github&utm_medium=cleared-list) | Merritt Island, FL and 1 more |  | Dec 22 |
+| **Republic Space** | [Sr. Software Engineer (Contract)](https://spacejobs.now/jobs/airbus-us-space-and-defense/sr-software-engineer-contract?utm_source=github&utm_medium=cleared-list) | Merritt Island, FL and 1 more |  | Dec 22 |
+| **Republic Space** | [Principal Software Systems Engineer (Contract)](https://spacejobs.now/jobs/airbus-us-space-and-defense/principal-software-systems-engineer-contract?utm_source=github&utm_medium=cleared-list) | Merritt Island, FL and 1 more |  | Dec 22 |
 | **Rocket Lab** | [Senior Flight Dynamics Engineer I](https://spacejobs.now/jobs/rocket-lab/senior-flight-dynamics-engineer-i?utm_source=github&utm_medium=cleared-list) | Long Beach, CA and 1 more | $114,000–$198,000/yr | Dec 22 |
 | **Rocket Lab** | [Senior Flight Dynamics Engineer II](https://spacejobs.now/jobs/rocket-lab/senior-flight-dynamics-engineer-ii?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $162,000–$243,000/yr | Dec 22 |
 | **Rocket Lab** | [Flight Dynamics Engineer II](https://spacejobs.now/jobs/rocket-lab/flight-dynamics-engineer-ii?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $100,000–$158,000/yr | Dec 22 |
@@ -27,9 +31,12 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [Flight Software Lead - Level 5](https://spacejobs.now/jobs/northrop-grumman/flight-software-lead-level-5?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $183,500–$275,000/yr | Dec 22 |
 | **Lockheed Martin** | [Guidance/Navigation/Control Engineering - E2](https://spacejobs.now/jobs/lockheed-martin/guidance-navigation-control-engineering-e2?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $91,200–$188,200/yr | Dec 21 |
 | **Lockheed Martin** | [Guidance/Navigation/Control Engineering Sr - E3](https://spacejobs.now/jobs/lockheed-martin/guidance-navigation-control-engineering-sr-e3?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 2 more | $110,300–$227,600/yr | Dec 21 |
+| **Republic Space** | [GNC Engineer (Contract)](https://spacejobs.now/jobs/airbus-us-space-and-defense/gnc-engineer-contract?utm_source=github&utm_medium=cleared-list) | Merritt Island, FL and 1 more |  | Dec 21 |
+| **Republic Space** | [Software & Functional Avionics IPT Lead](https://spacejobs.now/jobs/airbus-us-space-and-defense/software-functional-avionics-ipt-lead?utm_source=github&utm_medium=cleared-list) | Merritt Island, FL |  | Dec 21 |
 | **Northrop Grumman** | [Flight Dynamics Software Developer (Level 2 or 3) - AHT](https://spacejobs.now/jobs/northrop-grumman/flight-dynamics-software-developer-level-2-or-3-aht?utm_source=github&utm_medium=cleared-list) | Azusa, CA and 1 more | $94,000–$141,500/yr | Dec 21 |
 | **Boeing** | [Spacecraft Autonomy Engineer (Experienced)](https://spacejobs.now/jobs/boeing/spacecraft-autonomy-engineer-experienced?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $124,100–$167,900/yr | Dec 21 |
 | **Shield AI** | [Manager of Engineering - Autonomous Pilot Integration - Emerging Domains](https://spacejobs.now/jobs/shield-ai/manager-of-engineering-autonomous-pilot-integration-emerging-domains?utm_source=github&utm_medium=cleared-list) | Arlington, VA | $225,000–$335,000/yr • Offers Equity • Offers Bonus | Dec 18 |
+| **Republic Space** | [Sr. Software Systems Engineer](https://spacejobs.now/jobs/airbus-us-space-and-defense/sr-software-systems-engineer?utm_source=github&utm_medium=cleared-list) | Merritt Island, FL and 1 more |  | Dec 18 |
 | **Shield AI** | [Staff Software Engineer, Autonomy Capabilities – Space](https://spacejobs.now/jobs/shield-ai/staff-software-engineer-autonomy-capabilities-space?utm_source=github&utm_medium=cleared-list) | Arlington, VA and 2 more | $200,000–$300,000/yr • Offers Equity • Offers Bonus | Dec 17 |
 | **Shield AI** | [Senior Staff Engineer, Autonomy Capabilities – Space](https://spacejobs.now/jobs/shield-ai/senior-staff-engineer-autonomy-capabilities-space?utm_source=github&utm_medium=cleared-list) | Arlington, VA and 1 more | $234,880–$352,320/yr • Offers Equity • Offers Bonus | Dec 17 |
 | **Northrop Grumman** | [Flight Software Engineer - Level 3/4 (AHT)](https://spacejobs.now/jobs/northrop-grumman/flight-software-engineer-level-3-4-aht?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $118,000–$176,500/yr | Dec 17 |
@@ -66,9 +73,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Rocket Lab** | [Spacecraft GNC Engineer I](https://spacejobs.now/jobs/rocket-lab/spacecraft-gnc-engineer-i?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $81,000–$112,000/yr | Nov 24 |
 | **Lockheed Martin** | [Embedded Software Engineer Stf - Space Protection Programs- E4](https://spacejobs.now/jobs/lockheed-martin/embedded-software-engineer-stf-space-protection-programs-e4?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $135,700–$251,900/yr | Nov 19 |
 | **Lockheed Martin** | [Guidance, Navigation, and Control (GNC) Manager](https://spacejobs.now/jobs/lockheed-martin/guidance-navigation-and-control-gnc-manager?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $166,900–$309,900/yr | Nov 16 |
-| **Airbus U.S. Space & Defense** | [GNC Engineer (Contract)](https://spacejobs.now/jobs/airbus-us-space-and-defense/gnc-engineer-contract?utm_source=github&utm_medium=cleared-list) | Remote (United States) |  | Nov 16 |
 | **L3Harris** | [Scientist, Chief Software Engineering - Embedded Flight Software : Sign-on bonus ($50K max)](https://spacejobs.now/jobs/l3harris/scientist-chief-software-engineering-embedded-flight-software-sign-on-bonus-50k-max?utm_source=github&utm_medium=cleared-list) | Wilmington, MA | $161,500–$300,500/yr | Nov 12 |
-| **Voyager Technologies** | [Embedded Software Engineer VI](https://spacejobs.now/jobs/voyager/embedded-software-engineer-vi?utm_source=github&utm_medium=cleared-list) | Folsom, CA | $190,000–$279,000/yr | Nov 11 |
 | **BAE Systems** | [Engineer I – Embedded Software](https://spacejobs.now/jobs/bae-systems-space/engineer-i-embedded-software?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $64,926–$110,374/yr | Nov 11 |
 | **Johns Hopkins APL** | [2027 PhD Graduate - Spacecraft Mission Design, Navigation, and Guidance and Control](https://spacejobs.now/jobs/johns-hopkins-apl/2027-phd-graduate-spacecraft-mission-design-navigation-and-guidance-and-control?utm_source=github&utm_medium=cleared-list) | Laurel, MD | $105,000/yr | Nov 10 |
 | **BAE Systems** | [Engineer II – Embedded Software](https://spacejobs.now/jobs/bae-systems-space/engineer-ii-embedded-software?utm_source=github&utm_medium=cleared-list) | Westminster, CO and 1 more | $79,365–$134,921/yr | Nov 10 |
@@ -79,6 +84,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **NASA Jet Propulsion Laboratory (JPL)** | [Guidance and Control Engineer II - TS/SCI](https://spacejobs.now/jobs/jpl/guidance-and-control-engineer-ii-ts-sci?utm_source=github&utm_medium=cleared-list) | Pasadena, CA | $118,248–$144,144/yr | Nov 6 |
 | **York Space Systems** | [Sr Software Engineer, Embedded Flight Software](https://spacejobs.now/jobs/york-space-systems/sr-software-engineer-embedded-flight-software?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO | $145,000–$245,000/yr | Nov 3 |
 | **RTX** | [Senior Embedded Software Engineer, Onsite](https://spacejobs.now/jobs/rtx/senior-embedded-software-engineer-onsite?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $95,500–$181,700/yr | Nov 2 |
+| **Lockheed Martin** | [Guidance/Navigation/Control Engineering Stf - E4](https://spacejobs.now/jobs/lockheed-martin/guidance-navigation-control-engineering-stf-e4?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 2 more | $135,700–$280,000/yr | Oct 30 |
 | **BAE Systems** | [Engineer Principal – Systems – Guidance, Navigation, and Controls (GN&C)](https://spacejobs.now/jobs/bae-systems-space/engineer-principal-systems-guidance-navigation-and-controls-gn-c?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $118,095–$200,762/yr | Oct 30 |
 | **Rocket Lab** | [Senior Flight Software Engineer II](https://spacejobs.now/jobs/rocket-lab/senior-flight-software-engineer-ii?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $151,000–$227,000/yr | Oct 30 |
 | **Boeing** | [Software Engineer / Vehicle Management Systems (Associate or Experienced)](https://spacejobs.now/jobs/boeing/software-engineer-vehicle-management-systems-associate-or-experienced?utm_source=github&utm_medium=cleared-list) | Seal Beach, CA | $106,250–$143,750/yr | Oct 30 |
@@ -133,7 +139,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **True Anomaly** | [Senior Flight Software Engineer](https://spacejobs.now/jobs/true-anomaly/senior-flight-software-engineer?utm_source=github&utm_medium=cleared-list) | Denver, CO and 2 more | $155,000–$225,000/yr | Sep 30 |
 | **True Anomaly** | [Flight Software Engineer III](https://spacejobs.now/jobs/true-anomaly/flight-software-engineer-iii?utm_source=github&utm_medium=cleared-list) | Denver, CO and 2 more | $120,000–$180,000/yr | Sep 30 |
 | **True Anomaly** | [Flight Software Engineer II](https://spacejobs.now/jobs/true-anomaly/flight-software-engineer-ii?utm_source=github&utm_medium=cleared-list) | Denver, CO and 2 more | $95,000–$140,000/yr | Sep 30 |
-| **Airbus U.S. Space & Defense** | [Sr. Software Systems Engineer](https://spacejobs.now/jobs/airbus-us-space-and-defense/sr-software-systems-engineer?utm_source=github&utm_medium=cleared-list) | Remote (United States) |  | Sep 29 |
 | **Viasat** | [Cybersecurity Embedded Software Engineer](https://spacejobs.now/jobs/viasat/cybersecurity-embedded-software-engineer?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $140,500–$221,500/yr | Sep 17 |
 | **Shield AI** | [Senior Software Engineer, Autonomy Capabilities – Space (R5338)](https://spacejobs.now/jobs/shield-ai/senior-software-engineer-autonomy-capabilities-space-r5338?utm_source=github&utm_medium=cleared-list) | Arlington, VA |  | Sep 17 |
 | **York Space Systems** | [DoW Skillbridge (Active US Military) - Flight Software](https://spacejobs.now/jobs/york-space-systems/dow-skillbridge-active-us-military-flight-software?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO |  | Sep 17 |
@@ -150,7 +155,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Inversion Space** | [Staff GNC Engineer (Guidance)](https://spacejobs.now/jobs/inversion-space/staff-gnc-engineer-guidance?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $161,000–$221,000/yr | Aug 13 |
 | **Inversion Space** | [Staff GNC Engineer (State Estimation)](https://spacejobs.now/jobs/inversion-space/staff-gnc-engineer-state-estimation?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $161,000–$221,000/yr | Aug 13 |
 | **True Anomaly** | [GNC Engineer](https://spacejobs.now/jobs/true-anomaly/gnc-engineer?utm_source=github&utm_medium=cleared-list) | Denver, CO and 2 more | $115,000–$300,000/yr | Aug 6 |
-| **Airbus U.S. Space & Defense** | [Sr. Software Engineer (Contract)](https://spacejobs.now/jobs/airbus-us-space-and-defense/sr-software-engineer-contract?utm_source=github&utm_medium=cleared-list) | Remote (United States) |  | Jul 29 |
 | **Anduril** | [Senior Firmware Engineer, Space Embedded Systems](https://spacejobs.now/jobs/anduril/senior-firmware-engineer-space-embedded-systems?utm_source=github&utm_medium=cleared-list) | Costa Mesa, California | $191,000–$254,000/yr | Jul 20 |
 | **Anduril** | [Firmware Engineer, Space Embedded Systems](https://spacejobs.now/jobs/anduril/firmware-engineer-space-embedded-systems?utm_source=github&utm_medium=cleared-list) | Costa Mesa, California | $167,000–$222,000/yr | Jul 20 |
 | **SpaceX** | [Software Engineer, Satellite Systems (Starshield)](https://spacejobs.now/jobs/spacex/software-engineer-satellite-systems-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $125,000–$150,000/yr | Jul 13 |
@@ -158,7 +162,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Amazon Leo** | [GNC Systems Engineer, Amazon Leo For Government](https://spacejobs.now/jobs/amazon-leo/gnc-systems-engineer-amazon-leo-for-government?utm_source=github&utm_medium=cleared-list) | El Segundo, California | $129,200–$174,800/yr | Jul 8 |
 | **SpaceX** | [Software Engineer (Starshield) - Top Secret Clearance](https://spacejobs.now/jobs/spacex/software-engineer-starshield-top-secret-clearance?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $125,000–$150,000/yr | Jul 7 |
 | **SpaceX** | [Software Engineer, Product Development (Starshield)](https://spacejobs.now/jobs/spacex/software-engineer-product-development-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $125,000–$150,000/yr | Jul 6 |
-| **Airbus U.S. Space & Defense** | [Principal Software Systems Engineer (Contract)](https://spacejobs.now/jobs/airbus-us-space-and-defense/principal-software-systems-engineer-contract?utm_source=github&utm_medium=cleared-list) | Remote (United States) |  | Jul 3 |
 | **SpaceX** | [Software Engineer (Starshield)](https://spacejobs.now/jobs/spacex/software-engineer-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $125,000–$150,000/yr | Jun 26 |
 | **Inversion Space** | [Senior Avionics Embedded Software Engineer](https://spacejobs.now/jobs/inversion-space/senior-avionics-embedded-software-engineer?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $139,000–$201,000/yr | Jun 26 |
 | **Inversion Space** | [Senior GNC Engineer](https://spacejobs.now/jobs/inversion-space/senior-gnc-engineer?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $139,000–$201,000/yr | Jun 25 |

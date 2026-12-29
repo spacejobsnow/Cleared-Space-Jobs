@@ -1,11 +1,11 @@
 ---
 title: "Cleared rf, communications and payloads jobs in space"
-description: "123 open rf, communications and payloads roles at US space companies (Lockheed Martin, BAE Systems, Rocket Lab, Northrop Grumman, Viasat), that name a security clearance, updated daily."
+description: "121 open rf, communications and payloads roles at US space companies (Lockheed Martin, BAE Systems, Rocket Lab, Northrop Grumman, SpaceX), that name a security clearance, updated daily."
 ---
 
 # Cleared rf, communications and payloads jobs in space
 
-**123 open at 31 companies, most at Lockheed Martin, BAE Systems, Rocket Lab, Northrop Grumman, Viasat. Updated 29 Dec 2026.**
+**121 open at 31 companies, most at Lockheed Martin, BAE Systems, Rocket Lab, Northrop Grumman, SpaceX. Updated 29 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/rf-communications?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -75,7 +75,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **BAE Systems** | [Engineer Senior Principal III – RF](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-iii-rf?utm_source=github&utm_medium=cleared-list) | Westminster, CO | $153,377–$260,743/yr | Nov 5 |
 | **Lockheed Martin** | [Hardware Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/hardware-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Bethesda, MD and 1 more | $85,300–$178,100/yr | Nov 4 |
 | **BAE Systems** | [Engineer Senior – Spacecraft Optical Communications - $20K Sign On Bonus](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-spacecraft-optical-communications-20k-sign-on-bonus?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $97,008–$164,914/yr | Nov 3 |
-| **Rocket Lab** | [Senior RF Radar Systems Engineer I](https://spacejobs.now/jobs/rocket-lab/senior-rf-radar-systems-engineer-i?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $132,000–$198,000/yr | Nov 3 |
 | **Lockheed Martin** | [Radio Frequency Engineer Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/radio-frequency-engineer-sr-stf-e5?utm_source=github&utm_medium=cleared-list) | Severn, MD | $166,900–$309,900/yr | Oct 30 |
 | **Lockheed Martin** | [RF Engineer Staff (Level IV) - Secret clearance](https://spacejobs.now/jobs/lockheed-martin/rf-engineer-staff-level-iv-secret-clearance?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $135,700–$251,900/yr | Oct 30 |
 | **BAE Systems** | [Engineer Principal - RF Systems Analyst - $25K Sign-On Bonus](https://spacejobs.now/jobs/bae-systems-space/engineer-principal-rf-systems-analyst-25k-sign-on-bonus?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $118,095–$200,762/yr | Oct 30 |
@@ -114,7 +113,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **York Space Systems** | [RF Engineer Senior](https://spacejobs.now/jobs/york-space-systems/rf-engineer-senior?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO | $130,000–$180,000/yr | Oct 2 |
 | **Proteus Space** | [Spacecraft RF Engineer](https://spacejobs.now/jobs/proteus-space/spacecraft-rf-engineer?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $150,000–$190,000/yr | Oct 1 |
 | **Viasat** | [Antenna Engineer](https://spacejobs.now/jobs/viasat/antenna-engineer?utm_source=github&utm_medium=cleared-list) | Duluth, GA | $120,500–$190,000/yr | Sep 29 |
-| **L3Harris** | [Expert RF Hardware Engineer - Military GPS & PNT](https://spacejobs.now/jobs/l3harris/expert-rf-hardware-engineer-military-gps-pnt?utm_source=github&utm_medium=cleared-list) | Yorba Linda, CA | $153,000–$284,000/yr | Sep 29 |
 | **Lockheed Martin** | [RF Engineer (Level IV) - TS/SCI w/Poly clearance](https://spacejobs.now/jobs/lockheed-martin/rf-engineer-level-iv-ts-sci-w-poly-clearance?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA | $150,800–$280,000/yr | Sep 14 |
 | **Rocket Lab** | [Director, Radar Payload](https://spacejobs.now/jobs/rocket-lab/director-radar-payload?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $198,000–$330,000/yr | Sep 3 |
 | **Rocket Lab** | [Senior RF Radar Engineer II](https://spacejobs.now/jobs/rocket-lab/senior-rf-radar-engineer-ii?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $151,500–$252,500/yr | Sep 3 |

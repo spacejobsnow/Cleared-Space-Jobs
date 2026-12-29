@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Alabama"
-description: "153 open space roles in Alabama (Lockheed Martin, L3Harris, Northrop Grumman, Voyager Technologies, X-Bow Systems), that name a security clearance, updated daily."
+description: "154 open space roles in Alabama (Lockheed Martin, L3Harris, Northrop Grumman, Voyager Technologies, X-Bow Systems), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Alabama
 
-**153 open at 17 companies, most at Lockheed Martin, L3Harris, Northrop Grumman, Voyager Technologies, X-Bow Systems. Updated 29 Dec 2026.**
+**154 open at 17 companies, most at Lockheed Martin, L3Harris, Northrop Grumman, Voyager Technologies, X-Bow Systems. Updated 29 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/alabama?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,6 +13,7 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **US Space Force** | [Program Analyst](https://spacejobs.now/jobs/us-space-force/program-analyst?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $93,216–$144,102/yr | Dec 29 |
 | **Lockheed Martin** | [Systems Integration/Test Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-e2?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 4 more | $70,500–$147,300/yr | Dec 23 |
 | **Lockheed Martin** | [Project Engineer Staff](https://spacejobs.now/jobs/lockheed-martin/project-engineer-staff?utm_source=github&utm_medium=cleared-list) | Englewood, CO and 1 more | $104,900–$219,100/yr | Dec 23 |
 | **Lockheed Martin** | [Computer Systems Security Analyst, COMSEC - E2](https://spacejobs.now/jobs/lockheed-martin/computer-systems-security-analyst-comsec-e2?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $70,500–$130,900/yr | Dec 23 |
@@ -26,7 +27,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Software Quality Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/software-quality-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $85,300–$158,300/yr | Dec 21 |
 | **Lockheed Martin** | [Systems Integration/Test Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 5 more | $85,300–$198,000/yr | Dec 21 |
 | **L3Harris** | [Specialist , Project Engineering](https://spacejobs.now/jobs/l3harris/specialist-project-engineering?utm_source=github&utm_medium=cleared-list) | Huntsville, AL |  | Dec 19 |
-| **US Space Force** | [Program Analyst](https://spacejobs.now/jobs/us-space-force/program-analyst?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $93,216–$144,102/yr | Dec 18 |
 | **Lockheed Martin** | [College Student - Technical - Summer Intern](https://spacejobs.now/jobs/lockheed-martin/college-student-technical-summer-intern?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $20.14–$28.15/hr | Dec 18 |
 | **L3Harris** | [Senior Specialist, Quality Engineer](https://spacejobs.now/jobs/l3harris/senior-specialist-quality-engineer?utm_source=github&utm_medium=cleared-list) | Huntsville, AL |  | Dec 18 |
 | **Lockheed Martin** | [Program Management Stf - E4](https://spacejobs.now/jobs/lockheed-martin/program-management-stf-e4?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 4 more | $135,700–$280,000/yr | Dec 17 |
@@ -124,6 +124,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [System Safety Engineer Level 3](https://spacejobs.now/jobs/northrop-grumman/system-safety-engineer-level-3?utm_source=github&utm_medium=cleared-list) | AL | $89,400–$134,200/yr | Nov 4 |
 | **Lockheed Martin** | [Software Test Engineer](https://spacejobs.now/jobs/lockheed-martin/software-test-engineer?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $98,100–$182,100/yr | Oct 31 |
 | **Boeing** | [Systems Engineer (Experienced or Lead)](https://spacejobs.now/jobs/boeing/systems-engineer-experienced-or-lead?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO and 1 more | $112,200–$151,800/yr | Oct 31 |
+| **Lockheed Martin** | [Guidance/Navigation/Control Engineering Stf - E4](https://spacejobs.now/jobs/lockheed-martin/guidance-navigation-control-engineering-stf-e4?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 2 more | $135,700–$280,000/yr | Oct 30 |
 | **Lockheed Martin** | [Electronics Engineering Manager](https://spacejobs.now/jobs/lockheed-martin/electronics-engineering-manager?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 1 more | $129,000–$239,600/yr | Oct 30 |
 | **Lockheed Martin** | [Electronics Engineer V](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-v?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 1 more | $129,000–$239,600/yr | Oct 30 |
 | **Lockheed Martin** | [Integrated Program Planner Senior Staff - Level 5](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-senior-staff-level-5?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 1 more | $109,700–$203,700/yr | Oct 30 |

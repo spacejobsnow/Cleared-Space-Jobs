@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Arizona"
-description: "122 open space roles in Arizona (Northrop Grumman, General Dynamics Mission Systems, RTX, Rocket Lab, Viasat), that name a security clearance, updated daily."
+description: "126 open space roles in Arizona (Northrop Grumman, General Dynamics Mission Systems, RTX, Rocket Lab, Viasat), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Arizona
 
-**122 open at 8 companies, most at Northrop Grumman, General Dynamics Mission Systems, RTX, Rocket Lab, Viasat. Updated 29 Dec 2026.**
+**126 open at 8 companies, most at Northrop Grumman, General Dynamics Mission Systems, RTX, Rocket Lab, Viasat. Updated 29 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/arizona?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,6 +13,9 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Northrop Grumman** | [Electrical Engineer 2 (EGSE)](https://spacejobs.now/jobs/northrop-grumman/electrical-engineer-2-egse?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $98,400–$147,600/yr | Dec 27 |
+| **Northrop Grumman** | [Principal Electrical Engineer 3 (EGSE)](https://spacejobs.now/jobs/northrop-grumman/principal-electrical-engineer-3-egse?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $98,400–$147,600/yr | Dec 27 |
+| **Northrop Grumman** | [Principal Electrical Engineer 4 (EGSE)](https://spacejobs.now/jobs/northrop-grumman/principal-electrical-engineer-4-egse?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $98,400–$147,600/yr | Dec 27 |
 | **Northrop Grumman** | [Principal Systems Engineer (AHT#)](https://spacejobs.now/jobs/northrop-grumman/principal-systems-engineer-aht?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $98,400–$147,600/yr | Dec 23 |
 | **Northrop Grumman** | [Logistics Support Level 4](https://spacejobs.now/jobs/northrop-grumman/logistics-support-level-4?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $54,300–$90,600/yr | Dec 23 |
 | **Qwaltec** | [Director of Operations – Spacecraft Operations & Mission Systems](https://spacejobs.now/jobs/qwaltec/director-of-operations-spacecraft-operations-mission-systems?utm_source=github&utm_medium=cleared-list) | Tempe, AZ | $150,000–$205,000/yr | Dec 22 |
@@ -104,6 +107,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Iridium** | [Senior Cloud DevSecOps Engineer](https://spacejobs.now/jobs/iridium/senior-cloud-devsecops-engineer?utm_source=github&utm_medium=cleared-list) | Reston, VA and 1 more | $120,000–$161,000/yr | Oct 30 |
 | **Iridium** | [Director, System Engineering, Integration and Test (SEIT)](https://spacejobs.now/jobs/iridium/director-system-engineering-integration-and-test-seit?utm_source=github&utm_medium=cleared-list) | Reston, VA and 1 more | $200,000–$260,000/yr | Oct 30 |
 | **Northrop Grumman** | [GNC Engineer/Technical Lead: Nav Modeling Analysis & Sim - Level 5](https://spacejobs.now/jobs/northrop-grumman/gnc-engineer-technical-lead-nav-modeling-analysis-sim-level-5?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $152,900–$229,300/yr | Oct 30 |
+| **Rocket Lab** | [Senior Contracts Manager II](https://spacejobs.now/jobs/rocket-lab/senior-contracts-manager-ii?utm_source=github&utm_medium=cleared-list) | Chantilly, VA and 1 more |  | Oct 29 |
 | **RTX** | [Senior Principal Spacecraft Concept & Mission Engineer/Sr Principal Systems Engineer Onsite](https://spacejobs.now/jobs/rtx/senior-principal-spacecraft-concept-mission-engineer-sr-principal-systems-engineer-onsite?utm_source=github&utm_medium=cleared-list) | Tucson, AZ | $145,600–$276,800/yr | Oct 29 |
 | **Viasat** | [Systems Test Engineer](https://spacejobs.now/jobs/viasat/systems-test-engineer?utm_source=github&utm_medium=cleared-list) | Tempe, AZ and 1 more | $120,500–$190,000/yr | Oct 28 |
 | **Northrop Grumman** | [GNC Engineer: Aerodynamics - Level 5 (Secret) Chandler (AHT)](https://spacejobs.now/jobs/northrop-grumman/gnc-engineer-aerodynamics-level-5-secret-chandler-aht?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $152,900–$229,300/yr | Oct 27 |

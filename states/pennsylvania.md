@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Pennsylvania"
-description: "155 open space roles in Pennsylvania (Lockheed Martin, Voyager Technologies, CACI, Mercury Systems, General Dynamics Mission Systems), that name a security clearance, updated daily."
+description: "156 open space roles in Pennsylvania (Lockheed Martin, CACI, Voyager Technologies, RTX, Mercury Systems), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Pennsylvania
 
-**155 open at 6 companies, most at Lockheed Martin, Voyager Technologies, CACI, Mercury Systems, General Dynamics Mission Systems. Updated 29 Dec 2026.**
+**156 open at 6 companies, most at Lockheed Martin, CACI, Voyager Technologies, RTX, Mercury Systems. Updated 29 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/pennsylvania?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,6 +13,7 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Lockheed Martin** | [Proposal Management Stf - E4](https://spacejobs.now/jobs/lockheed-martin/proposal-management-stf-e4?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $100,200–$186,200/yr | Dec 28 |
 | **Lockheed Martin** | [Senior Battery Engineer III](https://spacejobs.now/jobs/lockheed-martin/senior-battery-engineer-iii?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $95,900–$178,100/yr | Dec 23 |
 | **Lockheed Martin** | [Project Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/project-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 16 more |  | Dec 23 |
 | **Lockheed Martin** | [Software Engineer Sr - Level 3](https://spacejobs.now/jobs/lockheed-martin/software-engineer-sr-level-3?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 1 more | $110,300–$204,900/yr | Dec 23 |

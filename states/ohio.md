@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Ohio"
-description: "21 open space roles in Ohio (SciTec, Northrop Grumman, Booz Allen Hamilton, Rocketdyne, ASRC Federal), that name a security clearance, updated daily."
+description: "20 open space roles in Ohio (SciTec, Northrop Grumman, Booz Allen Hamilton, Rocketdyne, ASRC Federal), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Ohio
 
-**21 open at 5 companies, most at SciTec, Northrop Grumman, Booz Allen Hamilton, Rocketdyne, ASRC Federal. Updated 29 Dec 2026.**
+**20 open at 5 companies, most at SciTec, Northrop Grumman, Booz Allen Hamilton, Rocketdyne, ASRC Federal. Updated 29 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/ohio?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -27,7 +27,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Booz Allen Hamilton** | [Remote Sensing Software Engineer](https://spacejobs.now/jobs/booz-allen/remote-sensing-software-engineer?utm_source=github&utm_medium=cleared-list) | Dayton, OH | $69,300–$158,000/yr | Nov 5 |
 | **Booz Allen Hamilton** | [Remote Sensing Software Engineer, Senior](https://spacejobs.now/jobs/booz-allen/remote-sensing-software-engineer-senior?utm_source=github&utm_medium=cleared-list) | Dayton, OH | $86,800–$198,000/yr | Oct 30 |
 | **SciTec** | [Senior Staff / Senior Algorithm Engineer](https://spacejobs.now/jobs/scitec/senior-staff-senior-algorithm-engineer?utm_source=github&utm_medium=cleared-list) | Dayton, Ohio | $114,000–$174,000/yr | Oct 26 |
-| **SciTec** | [Senior Staff / Senior DevSecOps Engineer](https://spacejobs.now/jobs/scitec/senior-staff-senior-devsecops-engineer?utm_source=github&utm_medium=cleared-list) | Dayton, Ohio | $114,000–$174,000/yr | Oct 26 |
 | **Rocketdyne** | [Senior Engineering Director](https://spacejobs.now/jobs/rocketdyne/senior-engineering-director?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA and 3 more | $165,000–$340,000/yr | Oct 20 |
 | **SciTec** | [Principal Software Engineer - Data Storage Lead](https://spacejobs.now/jobs/scitec/principal-software-engineer-data-storage-lead?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado and 1 more | $151,000–$218,000/yr | Oct 9 |
 | **SciTec** | [Principal Software Engineer - Workload Communications Domain Lead](https://spacejobs.now/jobs/scitec/principal-software-engineer-workload-communications-domain-lead?utm_source=github&utm_medium=cleared-list) | Huntsville, Ohio and 1 more | $151,000–$218,000/yr | Oct 9 |

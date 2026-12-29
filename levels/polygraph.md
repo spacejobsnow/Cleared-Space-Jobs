@@ -1,11 +1,11 @@
 ---
 title: "Polygraph space jobs"
-description: "253 open polygraph roles at US space companies (BAE Systems, Lockheed Martin, Northrop Grumman, CACI, Booz Allen Hamilton), updated daily."
+description: "250 open polygraph roles at US space companies (Lockheed Martin, BAE Systems, Northrop Grumman, CACI, Booz Allen Hamilton), updated daily."
 ---
 
 # Polygraph space jobs
 
-**253 open at 36 companies, most at BAE Systems, Lockheed Martin, Northrop Grumman, CACI, Booz Allen Hamilton. Updated 29 Dec 2026.**
+**250 open at 35 companies, most at Lockheed Martin, BAE Systems, Northrop Grumman, CACI, Booz Allen Hamilton. Updated 29 Dec 2026.**
 
 Roles whose posting names a polygraph (CI or full-scope) beside the clearance. The same list with pay and filters: [polygraph space jobs on SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/polygraph?utm_source=github&utm_medium=cleared-list).
 
@@ -15,6 +15,7 @@ Roles whose posting names a polygraph (CI or full-scope) beside the clearance. T
 |---|---|---|---|---|
 | **Booz Allen Hamilton** | [MASINT Analyst, Senior](https://spacejobs.now/jobs/booz-allen/masint-analyst-senior?utm_source=github&utm_medium=cleared-list) | Dayton, OH | $77,500–$176,000/yr | Dec 28 |
 | **US Space Force** | [Orbital Analyst](https://spacejobs.now/jobs/us-space-force/orbital-analyst?utm_source=github&utm_medium=cleared-list) | Schriever AFB, CO | $91,870–$142,022/yr | Dec 28 |
+| **L3Harris** | [Lead, Systems Engineer - Flight Safety Test Coordinator](https://spacejobs.now/jobs/l3harris/lead-systems-engineer-flight-safety-test-coordinator?utm_source=github&utm_medium=cleared-list) | Springfield, VA | $127,500–$236,500/yr | Dec 28 |
 | **Parsons** | [Systems Engineer](https://spacejobs.now/jobs/parsons/systems-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $112,200–$196,400/yr | Dec 27 |
 | **Parsons** | [Network Engineer](https://spacejobs.now/jobs/parsons/network-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $103,500–$181,100/yr | Dec 27 |
 | **Parsons** | [Senior Systems Administrator/Technical Lead](https://spacejobs.now/jobs/parsons/senior-systems-administrator-technical-lead?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $125,100–$225,200/yr | Dec 27 |
@@ -45,7 +46,6 @@ Roles whose posting names a polygraph (CI or full-scope) beside the clearance. T
 | **L3Harris** | [Senior Specialist, Systems Engineer - STO Planner](https://spacejobs.now/jobs/l3harris/senior-specialist-systems-engineer-sto-planner?utm_source=github&utm_medium=cleared-list) | Alexandria, VA |  | Dec 16 |
 | **CACI** | [Sr. Manager, Business Development](https://spacejobs.now/jobs/caci/sr-manager-business-development?utm_source=github&utm_medium=cleared-list) | Florham Park, NJ and 3 more | $114,600–$252,100/yr | Dec 16 |
 | **BAE Systems** | [Principal Engineer – Space Vehicle](https://spacejobs.now/jobs/bae-systems-space/principal-engineer-space-vehicle?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM | $96,623–$164,259/yr | Dec 15 |
-| **BAE Systems** | [Estimating & Pricing Analyst I](https://spacejobs.now/jobs/bae-systems-space/estimating-pricing-analyst-i?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $56,401–$95,881/yr | Dec 15 |
 | **Northrop Grumman** | [Ground Systems Engineer Level 2 or 3 *](https://spacejobs.now/jobs/northrop-grumman/ground-systems-engineer-level-2-or-3?utm_source=github&utm_medium=cleared-list) | Dulles, VA and 1 more | $94,000–$141,500/yr | Dec 15 |
 | **Stellar Solutions** | [Mission Modeling & Simulation Engineer - Space Systems](https://spacejobs.now/jobs/stellar-solutions/mission-modeling-simulation-engineer-space-systems?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $155,000–$175,000/yr | Dec 13 |
 | **Stellar Solutions** | [Senior Ground Systems Engineer - Satellite Command & Control](https://spacejobs.now/jobs/stellar-solutions/senior-ground-systems-engineer-satellite-command-control?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $155,000–$175,000/yr | Dec 13 |
@@ -97,8 +97,8 @@ Roles whose posting names a polygraph (CI or full-scope) beside the clearance. T
 | **Northrop Grumman** | [DevOps Engineer or Principal DevOps Engineer (AHT) - Position qualifies for sign-on bonus starting at $5k](https://spacejobs.now/jobs/northrop-grumman/devops-engineer-or-principal-devops-engineer-aht-position-qualifies-for-sign-on-bonus?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $94,000–$141,500/yr | Dec 1 |
 | **Northrop Grumman** | [Industrial Security Manager - Level 3](https://spacejobs.now/jobs/northrop-grumman/industrial-security-manager-level-3?utm_source=github&utm_medium=cleared-list) | Chandler, AZ and 1 more | $142,500–$214,000/yr | Dec 1 |
 | **Rocket Lab** | [Senior System Administrator I](https://spacejobs.now/jobs/rocket-lab/senior-system-administrator-i?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $100,000–$130,000/yr | Nov 30 |
-| **CACI** | [RF Systems Engineering Intern - Summer 2027](https://spacejobs.now/jobs/caci/rf-systems-engineering-intern-summer-2027?utm_source=github&utm_medium=cleared-list) | Sarasota, FL | $39,400–$75,900/yr | Nov 30 |
 | **CACI** | [Cleared Software Engineer Intern - Summer 2027](https://spacejobs.now/jobs/caci/cleared-software-engineer-intern-summer-2027?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $39,900–$79,900/yr | Nov 30 |
+| **CACI** | [RF Systems Engineering Intern - Summer 2027](https://spacejobs.now/jobs/caci/rf-systems-engineering-intern-summer-2027?utm_source=github&utm_medium=cleared-list) | Sarasota, FL | $39,400–$75,900/yr | Nov 30 |
 | **Northrop Grumman** | [Manager 2 - RF Microwave Design Engineer - Baltimore](https://spacejobs.now/jobs/northrop-grumman/manager-2-rf-microwave-design-engineer-baltimore?utm_source=github&utm_medium=cleared-list) | Linthicum Heights, MD | $158,000–$237,000/yr | Nov 25 |
 | **CACI** | [Hardware Engineer](https://spacejobs.now/jobs/caci/hardware-engineer?utm_source=github&utm_medium=cleared-list) | GB | $82,700–$173,900/yr | Nov 25 |
 | **Lockheed Martin** | [Program Quality Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/program-quality-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $95,900–$178,100/yr | Nov 24 |
@@ -197,7 +197,6 @@ Roles whose posting names a polygraph (CI or full-scope) beside the clearance. T
 | **Lockheed Martin** | [Logistics/Property Manager](https://spacejobs.now/jobs/lockheed-martin/logistics-property-manager?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $100,200–$186,200/yr | Oct 30 |
 | **Iridium** | [Senior Security Analyst / FSO](https://spacejobs.now/jobs/iridium/senior-security-analyst-fso?utm_source=github&utm_medium=cleared-list) | McLean, VA | $108,000–$140,000/yr | Oct 30 |
 | **United Launch Alliance** | [Information Systems Security Officer (ISSO) Mid-Level](https://spacejobs.now/jobs/united-launch-alliance/information-systems-security-officer-isso-mid-level?utm_source=github&utm_medium=cleared-list) | Centennial, CO | $104,087–$173,479/yr | Oct 30 |
-| **Northrop Grumman** | [IT Infrastructure Field Engineer Level 5 (Active TS/SCI)](https://spacejobs.now/jobs/northrop-grumman/it-infrastructure-field-engineer-level-5-active-ts-sci?utm_source=github&utm_medium=cleared-list) | Honolulu, HI | $139,700–$209,500/yr | Oct 30 |
 | **RTX** | [Principal Systems Operations Engineer](https://spacejobs.now/jobs/rtx/principal-systems-operations-engineer?utm_source=github&utm_medium=cleared-list) | Springfield, VA | $107,500–$204,500/yr | Oct 29 |
 | **RTX** | [Sr. Systems Operations Engineer - Onsite](https://spacejobs.now/jobs/rtx/sr-systems-operations-engineer-onsite?utm_source=github&utm_medium=cleared-list) | Springfield, VA | $86,800–$165,200/yr | Oct 29 |
 | **RTX** | [Systems Operations Engineer - Onsite](https://spacejobs.now/jobs/rtx/systems-operations-engineer-onsite?utm_source=github&utm_medium=cleared-list) | Springfield, VA | $68,900–$131,100/yr | Oct 29 |
@@ -219,7 +218,6 @@ Roles whose posting names a polygraph (CI or full-scope) beside the clearance. T
 | **L3Harris** | [Lead, Software Engineer](https://spacejobs.now/jobs/l3harris/lead-software-engineer?utm_source=github&utm_medium=cleared-list) | Chantilly, VA and 4 more |  | Oct 19 |
 | **RTX** | [Intelligence Analyst](https://spacejobs.now/jobs/rtx/intelligence-analyst?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $57,200–$108,800/yr | Oct 16 |
 | **RTX** | [Principal Systems Engineer (Onsite)](https://spacejobs.now/jobs/rtx/principal-systems-engineer-onsite?utm_source=github&utm_medium=cleared-list) | Alexandria, VA | $107,500–$204,500/yr | Oct 13 |
-| **L3Harris** | [Senior Specialist, Systems Engineer - Flight Safety Test Coordinator](https://spacejobs.now/jobs/l3harris/senior-specialist-systems-engineer-flight-safety-test-coordinator?utm_source=github&utm_medium=cleared-list) | Springfield, VA |  | Oct 10 |
 | **L3Harris** | [Specialist, Systems Engineer - Battlespace Operator](https://spacejobs.now/jobs/l3harris/specialist-systems-engineer-battlespace-operator?utm_source=github&utm_medium=cleared-list) | Springfield, VA | $92,500–$171,500/yr | Oct 10 |
 | **L3Harris** | [Specialist, Systems Engineer- Watch Officer](https://spacejobs.now/jobs/l3harris/specialist-systems-engineer-watch-officer?utm_source=github&utm_medium=cleared-list) | Springfield, VA | $92,500–$171,500/yr | Oct 10 |
 | **SpaceX** | [IT Windows System Engineer - Top Secret Clearance](https://spacejobs.now/jobs/spacex/it-windows-system-engineer-top-secret-clearance?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $130,000–$175,000/yr | Oct 8 |
@@ -253,7 +251,6 @@ Roles whose posting names a polygraph (CI or full-scope) beside the clearance. T
 | **Lockheed Martin** | [Hardware Engineer Stf](https://spacejobs.now/jobs/lockheed-martin/hardware-engineer-stf?utm_source=github&utm_medium=cleared-list) | Bethesda, MD | $118,000–$219,100/yr | Aug 28 |
 | **MITRE** | [Space Systems Engineer (Intelligence Center)](https://spacejobs.now/jobs/mitre/space-systems-engineer-intelligence-center?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $203,000–$243,600/yr | Aug 28 |
 | **Lockheed Martin** | [Guidance, Navigation & Control Engineer III (Senior) - Top Secret](https://spacejobs.now/jobs/lockheed-martin/guidance-navigation-control-engineer-iii-senior-top-secret?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $110,300–$204,900/yr | Aug 27 |
-| **Aalyria** | [Technical Program Manager, Cleared](https://spacejobs.now/jobs/aalyria/technical-program-manager-cleared?utm_source=github&utm_medium=cleared-list) | Remote (United States) | $187,000–$207,000/yr | Aug 24 |
 | **Lockheed Martin** | [Information Systems Security Officer, Classified Cybersecurity](https://spacejobs.now/jobs/lockheed-martin/information-systems-security-officer-classified-cybersecurity?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $118,000–$219,100/yr | Aug 21 |
 | **Lockheed Martin** | [High Performance Computing (HPC) DevOps Engineer Sr - TS/SCI Poly Required](https://spacejobs.now/jobs/lockheed-martin/high-performance-computing-hpc-devops-engineer-sr-ts-sci-poly-required?utm_source=github&utm_medium=cleared-list) | Herndon, VA | $95,900–$178,100/yr | Aug 14 |
 | **True Anomaly** | [Principal Mission Cloud Engineer](https://spacejobs.now/jobs/true-anomaly/principal-mission-cloud-engineer?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $230,000–$340,000/yr | Aug 10 |

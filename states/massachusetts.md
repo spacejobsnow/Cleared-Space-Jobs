@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Massachusetts"
-description: "47 open space roles in Massachusetts (MIT Lincoln Laboratory, L3Harris, General Atomics, Shield AI, RTX), that name a security clearance, updated daily."
+description: "48 open space roles in Massachusetts (MIT Lincoln Laboratory, L3Harris, General Atomics, Shield AI, RTX), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Massachusetts
 
-**47 open at 10 companies, most at MIT Lincoln Laboratory, L3Harris, General Atomics, Shield AI, RTX. Updated 29 Dec 2026.**
+**48 open at 10 companies, most at MIT Lincoln Laboratory, L3Harris, General Atomics, Shield AI, RTX. Updated 29 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/massachusetts?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,25 +13,26 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Shield AI** | [Senior Software Engineer, Autonomy Capabilities - Space](https://spacejobs.now/jobs/shield-ai/senior-software-engineer-autonomy-capabilities-space?utm_source=github&utm_medium=cleared-list) | Arlington, VA and 2 more | $167,680–$251,520/yr • Offers Equity • Offers Bonus | Dec 28 |
 | **General Atomics** | [Lead Systems Integration and Test Engineer](https://spacejobs.now/jobs/general-atomics/lead-systems-integration-and-test-engineer?utm_source=github&utm_medium=cleared-list) | Acton, MA | $118,500–$207,750/yr | Dec 27 |
 | **General Atomics** | [Senior Project Engineer](https://spacejobs.now/jobs/general-atomics/senior-project-engineer?utm_source=github&utm_medium=cleared-list) | Acton, MA | $130,500–$228,375/yr | Dec 27 |
-| **General Atomics** | [Mechanical Engineer, Thermal Design](https://spacejobs.now/jobs/general-atomics/mechanical-engineer-thermal-design?utm_source=github&utm_medium=cleared-list) | Acton, MA | $90,500–$155,375/yr | Dec 27 |
 | **General Atomics** | [Electrical Engineer Space Payload Development](https://spacejobs.now/jobs/general-atomics/electrical-engineer-space-payload-development?utm_source=github&utm_medium=cleared-list) | Acton, MA | $99,500–$170,750/yr | Dec 27 |
 | **General Atomics** | [Spacecraft Payload Harness Design Engineer](https://spacejobs.now/jobs/general-atomics/spacecraft-payload-harness-design-engineer?utm_source=github&utm_medium=cleared-list) | Acton, MA | $118,500–$207,750/yr | Dec 27 |
+| **General Atomics** | [Mechanical Engineer, Thermal Design](https://spacejobs.now/jobs/general-atomics/mechanical-engineer-thermal-design?utm_source=github&utm_medium=cleared-list) | Acton, MA | $90,500–$155,375/yr | Dec 27 |
 | **MIT Lincoln Laboratory** | [Associate Staff - Space Systems Engineer](https://spacejobs.now/jobs/mit-lincoln-laboratory/associate-staff-space-systems-engineer?utm_source=github&utm_medium=cleared-list) | Lexington, MA | $116,400–$140,000/yr | Dec 23 |
 | **MIT Lincoln Laboratory** | [Associate Staff - Systems Engineer](https://spacejobs.now/jobs/mit-lincoln-laboratory/associate-staff-systems-engineer?utm_source=github&utm_medium=cleared-list) | Lexington, MA | $114,000–$148,000/yr | Dec 23 |
 | **MIT Lincoln Laboratory** | [Technical Staff 5/6 - Lead Systems Engineer - Advanced Space Technologies](https://spacejobs.now/jobs/mit-lincoln-laboratory/technical-staff-5-6-lead-systems-engineer-advanced-space-technologies?utm_source=github&utm_medium=cleared-list) | Lexington, MA | $140,000–$187,000/yr | Dec 23 |
+| **MIT Lincoln Laboratory** | [Technical Staff 6 - Space Electronics Lead Engineer](https://spacejobs.now/jobs/mit-lincoln-laboratory/technical-staff-6-space-electronics-lead-engineer?utm_source=github&utm_medium=cleared-list) | Lexington, MA | $155,000–$207,000/yr | Dec 23 |
 | **MIT Lincoln Laboratory** | [Electronics for Contested Space IT Co-Op (Spring 2027) - Group 09-94](https://spacejobs.now/jobs/mit-lincoln-laboratory/electronics-for-contested-space-it-co-op-spring-2027-group-09-94?utm_source=github&utm_medium=cleared-list) | Lexington, MA | $25–$32/hr | Dec 23 |
-| **MIT Lincoln Laboratory** | [Technical Staff - Thermal-Fluids and Space Thermal Engineer](https://spacejobs.now/jobs/mit-lincoln-laboratory/technical-staff-thermal-fluids-and-space-thermal-engineer?utm_source=github&utm_medium=cleared-list) | Lexington, MA | $140,000–$187,000/yr | Dec 23 |
 | **MIT Lincoln Laboratory** | [Assistant Staff 1/2 - Electronics, Circuits & Test Engineer](https://spacejobs.now/jobs/mit-lincoln-laboratory/assistant-staff-1-2-electronics-circuits-test-engineer?utm_source=github&utm_medium=cleared-list) | Lexington, MA | $92,000–$110,000/yr | Dec 23 |
 | **MIT Lincoln Laboratory** | [Associate Staff 3/4 - Electronics, Circuits & Test Engineer](https://spacejobs.now/jobs/mit-lincoln-laboratory/associate-staff-3-4-electronics-circuits-test-engineer?utm_source=github&utm_medium=cleared-list) | Lexington, MA | $114,000–$148,000/yr | Dec 23 |
-| **MIT Lincoln Laboratory** | [Multi-Level: Associate Staff 3/4](https://spacejobs.now/jobs/mit-lincoln-laboratory/multi-level-associate-staff-3-4?utm_source=github&utm_medium=cleared-list) | Lexington, MA | $114,000–$148,000/yr | Dec 23 |
+| **MIT Lincoln Laboratory** | [Associate Staff 3/4 - Electronics Engineer](https://spacejobs.now/jobs/mit-lincoln-laboratory/associate-staff-3-4-electronics-engineer?utm_source=github&utm_medium=cleared-list) | Lexington, MA | $114,000–$148,000/yr | Dec 23 |
+| **MIT Lincoln Laboratory** | [Technical Staff - Thermal-Fluids and Space Thermal Engineer](https://spacejobs.now/jobs/mit-lincoln-laboratory/technical-staff-thermal-fluids-and-space-thermal-engineer?utm_source=github&utm_medium=cleared-list) | Lexington, MA | $140,000–$187,000/yr | Dec 23 |
 | **MIT Lincoln Laboratory** | [G94 Technician A (Electronic)](https://spacejobs.now/jobs/mit-lincoln-laboratory/g94-technician-a-electronic?utm_source=github&utm_medium=cleared-list) | Lexington, MA |  | Dec 23 |
 | **MIT Lincoln Laboratory** | [Technician A (Electronics)](https://spacejobs.now/jobs/mit-lincoln-laboratory/technician-a-electronics?utm_source=github&utm_medium=cleared-list) | Westford, MA | $39.47–$43.97/hr | Dec 23 |
 | **MIT Lincoln Laboratory** | [Associate Staff - RF System Design and Electromagnetic Spectrum Operations](https://spacejobs.now/jobs/mit-lincoln-laboratory/associate-staff-rf-system-design-and-electromagnetic-spectrum-operations?utm_source=github&utm_medium=cleared-list) | Lexington, MA | $116,400–$150,000/yr | Dec 23 |
 | **MIT Lincoln Laboratory** | [Technical Staff - RF System Design and Electromagnetic Spectrum Operations](https://spacejobs.now/jobs/mit-lincoln-laboratory/technical-staff-rf-system-design-and-electromagnetic-spectrum-operations?utm_source=github&utm_medium=cleared-list) | Lexington, MA | $145,200–$170,000/yr | Dec 23 |
 | **MIT Lincoln Laboratory** | [Technical Staff - Optical Engineering (Lens Design and Straylight Analysis)](https://spacejobs.now/jobs/mit-lincoln-laboratory/technical-staff-optical-engineering-lens-design-and-straylight-analysis?utm_source=github&utm_medium=cleared-list) | Lexington, MA | $140,000–$187,000/yr | Dec 23 |
-| **MIT Lincoln Laboratory** | [Technical Staff 6 - Space Electronics Lead Engineer](https://spacejobs.now/jobs/mit-lincoln-laboratory/technical-staff-6-space-electronics-lead-engineer?utm_source=github&utm_medium=cleared-list) | Lexington, MA | $155,000–$207,000/yr | Dec 23 |
 | **MIT Lincoln Laboratory** | [Technical Staff - Systems Engineer](https://spacejobs.now/jobs/mit-lincoln-laboratory/technical-staff-systems-engineer?utm_source=github&utm_medium=cleared-list) | Lexington, MA | $140,000–$187,000/yr | Dec 23 |
 | **Shield AI** | [Staff Software Engineer, Autonomy Capabilities – Space](https://spacejobs.now/jobs/shield-ai/staff-software-engineer-autonomy-capabilities-space?utm_source=github&utm_medium=cleared-list) | Arlington, VA and 2 more | $200,000–$300,000/yr • Offers Equity • Offers Bonus | Dec 17 |
 | **Shield AI** | [Senior Staff Engineer, Autonomy Capabilities – Space](https://spacejobs.now/jobs/shield-ai/senior-staff-engineer-autonomy-capabilities-space?utm_source=github&utm_medium=cleared-list) | Arlington, VA and 1 more | $234,880–$352,320/yr • Offers Equity • Offers Bonus | Dec 17 |

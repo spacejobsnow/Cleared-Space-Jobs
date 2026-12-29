@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Texas"
-description: "33 open space roles in Texas (Lockheed Martin, York Space Systems, Firefly Aerospace, X-Bow Systems, SpaceX), that name a security clearance, updated daily."
+description: "32 open space roles in Texas (Lockheed Martin, Firefly Aerospace, SpaceX, X-Bow Systems, York Space Systems), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Texas
 
-**33 open at 13 companies, most at Lockheed Martin, York Space Systems, Firefly Aerospace, X-Bow Systems, SpaceX. Updated 29 Dec 2026.**
+**32 open at 13 companies, most at Lockheed Martin, Firefly Aerospace, SpaceX, X-Bow Systems, York Space Systems. Updated 29 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/texas?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -40,7 +40,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Firefly Aerospace** | [Chief Engineer, Launch Vehicles](https://spacejobs.now/jobs/firefly-aerospace/chief-engineer-launch-vehicles?utm_source=github&utm_medium=cleared-list) | Cedar Park, TX |  | Oct 20 |
 | **Northrop Grumman** | [Manager Subcontract Programs 3](https://spacejobs.now/jobs/northrop-grumman/manager-subcontract-programs-3?utm_source=github&utm_medium=cleared-list) | Bertram, TX | $175,400–$263,200/yr | Oct 14 |
 | **York Space Systems** | [Software Engineering Manager - Simulation](https://spacejobs.now/jobs/york-space-systems/software-engineering-manager-simulation?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO and 1 more | $175,000–$245,000/yr | Oct 8 |
-| **York Space Systems** | [Junior Software Test Automation Engineer](https://spacejobs.now/jobs/york-space-systems/junior-software-test-automation-engineer?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO and 1 more | $100,000–$128,000/yr | Oct 6 |
 | **Shield AI** | [Chief Engineer, Autonomy — Space Domain (R5150)](https://spacejobs.now/jobs/shield-ai/chief-engineer-autonomy-space-domain-r5150?utm_source=github&utm_medium=cleared-list) | Arlington, VA and 3 more | $210,880–$316,320/yr | Oct 2 |
 | **SpaceX** | [Intelligence Analyst](https://spacejobs.now/jobs/spacex/intelligence-analyst?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more |  | Sep 29 |
 | **CesiumAstro** | [Senior Software Engineer - Fullstack](https://spacejobs.now/jobs/cesiumastro/senior-software-engineer-fullstack?utm_source=github&utm_medium=cleared-list) | Westminster, CO and 1 more |  | Sep 21 |
