@@ -5,7 +5,7 @@ description: "1,056 open space roles in California (SpaceX, Northrop Grumman, Lo
 
 # Security clearance space jobs in California
 
-**1,056 open at 59 companies, most at SpaceX, Northrop Grumman, Lockheed Martin, Rocket Lab, True Anomaly. Updated 29 Dec 2026.**
+**1,056 open at 59 companies, most at SpaceX, Northrop Grumman, Lockheed Martin, Rocket Lab, True Anomaly. Updated 30 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/california?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 

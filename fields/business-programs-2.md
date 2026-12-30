@@ -1,6 +1,6 @@
 ---
 title: "Cleared business and programs jobs in space, part 2"
-description: "478 open business and programs roles at US space companies (Lockheed Martin, Northrop Grumman, L3Harris, Viasat, Booz Allen Hamilton), that name a security clearance, updated daily."
+description: "478 open business and programs roles at US space companies (Lockheed Martin, Northrop Grumman, L3Harris, Booz Allen Hamilton, Viasat), that name a security clearance, updated daily."
 ---
 
 # Cleared business and programs jobs in space, part 2

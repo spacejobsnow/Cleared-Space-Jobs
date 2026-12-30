@@ -5,7 +5,7 @@ description: "864 open space roles in Colorado (Lockheed Martin, BAE Systems, No
 
 # Security clearance space jobs in Colorado
 
-**864 open at 44 companies, most at Lockheed Martin, BAE Systems, Northrop Grumman, True Anomaly, York Space Systems. Updated 29 Dec 2026.**
+**864 open at 44 companies, most at Lockheed Martin, BAE Systems, Northrop Grumman, True Anomaly, York Space Systems. Updated 30 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/colorado?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 

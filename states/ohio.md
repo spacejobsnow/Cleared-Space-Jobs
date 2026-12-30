@@ -5,7 +5,7 @@ description: "20 open space roles in Ohio (SciTec, Northrop Grumman, Booz Allen 
 
 # Security clearance space jobs in Ohio
 
-**20 open at 5 companies, most at SciTec, Northrop Grumman, Booz Allen Hamilton, Rocketdyne, ASRC Federal. Updated 29 Dec 2026.**
+**20 open at 5 companies, most at SciTec, Northrop Grumman, Booz Allen Hamilton, Rocketdyne, ASRC Federal. Updated 30 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/ohio?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
