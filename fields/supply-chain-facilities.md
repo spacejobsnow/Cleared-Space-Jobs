@@ -1,11 +1,11 @@
 ---
 title: "Cleared supply chain and facilities jobs in space"
-description: "109 open supply chain and facilities roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, L3Harris, Millennium Space Systems), that name a security clearance, updated daily."
+description: "108 open supply chain and facilities roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, L3Harris, Millennium Space Systems), that name a security clearance, updated daily."
 ---
 
 # Cleared supply chain and facilities jobs in space
 
-**109 open at 32 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, L3Harris, Millennium Space Systems. Updated 30 Dec 2026.**
+**108 open at 32 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, L3Harris, Millennium Space Systems. Updated 30 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/supply-chain-facilities?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,13 +13,14 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Booz Allen Hamilton** | [Logistics Technical Order Management Specialist](https://spacejobs.now/jobs/booz-allen/logistics-technical-order-management-specialist?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $77,600–$176,000/yr | Dec 30 |
+| **L3Harris** | [Senior Specialist, Material Planner](https://spacejobs.now/jobs/l3harris/senior-specialist-material-planner?utm_source=github&utm_medium=cleared-list) | MS |  | Dec 29 |
 | **Northrop Grumman** | [Logistics Support Level 4](https://spacejobs.now/jobs/northrop-grumman/logistics-support-level-4?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $54,300–$90,600/yr | Dec 23 |
 | **L3Harris** | [Principal, Supply Chain Program Management](https://spacejobs.now/jobs/l3harris/principal-supply-chain-program-management?utm_source=github&utm_medium=cleared-list) | Fort Wayne, IN |  | Dec 23 |
 | **EnduroSat** | [Head of Security](https://spacejobs.now/jobs/endurosat/head-of-security?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $185,000–$220,000/yr | Dec 23 |
 | **Lockheed Martin** | [Program Security Manager](https://spacejobs.now/jobs/lockheed-martin/program-security-manager?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $123,400–$229,200/yr | Dec 22 |
 | **Rocket Lab** | [Senior Global Supply Manager I](https://spacejobs.now/jobs/rocket-lab/senior-global-supply-manager-i?utm_source=github&utm_medium=cleared-list) | Phoenix, AZ and 2 more |  | Dec 21 |
 | **Rocket Lab** | [Global Supply Manager II](https://spacejobs.now/jobs/rocket-lab/global-supply-manager-ii?utm_source=github&utm_medium=cleared-list) | Phoenix, AZ |  | Dec 21 |
-| **US Space Force** | [Logistics Analyst](https://spacejobs.now/jobs/us-space-force/logistics-analyst?utm_source=github&utm_medium=cleared-list) | Camp Springs, MD | $102,415–$158,322/yr | Dec 18 |
 | **Space Dynamics Laboratory** | [Industrial Security Analyst](https://spacejobs.now/jobs/space-dynamics-laboratory/industrial-security-analyst?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $79,000–$140,000/yr | Dec 18 |
 | **L3Harris** | [Specialist, Facilities Engineering](https://spacejobs.now/jobs/l3harris/specialist-facilities-engineering?utm_source=github&utm_medium=cleared-list) | MS |  | Dec 18 |
 | **Lockheed Martin** | [Material Planner](https://spacejobs.now/jobs/lockheed-martin/material-planner?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA | $27.01–$49.89/hr | Dec 17 |
@@ -101,7 +102,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **SpaceX** | [Insider Threat Analyst](https://spacejobs.now/jobs/spacex/insider-threat-analyst?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $85,000–$110,000/yr | Oct 14 |
 | **SpaceX** | [Insider Risk Analyst](https://spacejobs.now/jobs/spacex/insider-risk-analyst?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $85,000–$110,000/yr | Oct 14 |
 | **SpaceX** | [Insider Threat Program Analyst](https://spacejobs.now/jobs/spacex/insider-threat-program-analyst?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $85,000–$110,000/yr | Oct 14 |
-| **L3Harris** | [Sr. Specialist, Production Planning](https://spacejobs.now/jobs/l3harris/sr-specialist-production-planning?utm_source=github&utm_medium=cleared-list) | MS |  | Oct 9 |
 | **Muon Space** | [Industrial Security Specialist / Assistant Facility Security Officer (AFSO)](https://spacejobs.now/jobs/muon-space/industrial-security-specialist-assistant-facility-security-officer-afso?utm_source=github&utm_medium=cleared-list) | Woodbridge, Virginia | $105,000–$110,000/yr | Oct 8 |
 | **SpaceX** | [Lead Physical Security Technology Specialist](https://spacejobs.now/jobs/spacex/lead-physical-security-technology-specialist?utm_source=github&utm_medium=cleared-list) | Memphis, TN |  | Oct 7 |
 | **Northrop Grumman** | [Sr/Principal Energetics Civil/Structural Engineer (Level 3 OR 4)](https://spacejobs.now/jobs/northrop-grumman/sr-principal-energetics-civil-structural-engineer-level-3-or-4?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $98,400–$147,600/yr | Oct 7 |
@@ -117,7 +117,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Voyager Technologies** | [Hazardous Materials Packaging Specialist](https://spacejobs.now/jobs/voyager/hazardous-materials-packaging-specialist?utm_source=github&utm_medium=cleared-list) | Pueblo, CO | $80,000–$115,000/yr | Sep 23 |
 | **Lockheed Martin** | [Logistics Engineer - E2 Technical Writer](https://spacejobs.now/jobs/lockheed-martin/logistics-engineer-e2-technical-writer?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $59,900–$111,300/yr | Sep 18 |
 | **Star Catcher** | [Facility Security Officer](https://spacejobs.now/jobs/star-catcher/facility-security-officer?utm_source=github&utm_medium=cleared-list) | Jacksonville, Florida |  | Sep 16 |
-| **Lockheed Martin** | [Asset Specialist, Associate](https://spacejobs.now/jobs/lockheed-martin/asset-specialist-associate?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $24.34–$40.68/hr | Sep 15 |
 | **SpaceX** | [Sourcing Manager, Mechanical (Starshield)](https://spacejobs.now/jobs/spacex/sourcing-manager-mechanical-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $120,000–$170,000/yr | Aug 18 |
 | **SpaceX** | [Sr. Supplier Development Engineer (Starshield)](https://spacejobs.now/jobs/spacex/sr-supplier-development-engineer-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $135,000–$190,000/yr | Jun 22 |
 | **Loft Federal** | [Facility Security Officer/CSSO](https://spacejobs.now/jobs/loft-federal/facility-security-officer-csso?utm_source=github&utm_medium=cleared-list) | Arvada, Colorado | $145,000–$205,000/yr | Jun 18 |

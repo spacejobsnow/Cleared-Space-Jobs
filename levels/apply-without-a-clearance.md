@@ -1,21 +1,27 @@
 ---
 title: "Apply-without-a-clearance space jobs"
-description: "637 open apply-without-a-clearance roles at US space companies (Lockheed Martin, L3Harris, Northrop Grumman, Inversion Space, Amazon Leo), updated daily."
+description: "634 open apply-without-a-clearance roles at US space companies (Lockheed Martin, L3Harris, Northrop Grumman, Inversion Space, Amazon Leo), updated daily."
 ---
 
 # Apply-without-a-clearance space jobs
 
-**637 open at 52 companies, most at Lockheed Martin, L3Harris, Northrop Grumman, Inversion Space, Amazon Leo. Updated 30 Dec 2026.**
+**634 open at 52 companies, most at Lockheed Martin, L3Harris, Northrop Grumman, Inversion Space, Amazon Leo. Updated 30 Dec 2026.**
 
 Cleared roles whose posting asks only that you can obtain the clearance and names no active one: the employer starts the investigation after it hires you (US citizenship still required). The same list with pay and filters: [apply-without-a-clearance space jobs on SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/apply-without-a-clearance?utm_source=github&utm_medium=cleared-list).
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 1 to 360 of 637. Part 1, [2](apply-without-a-clearance-2.md)
+Jobs 1 to 360 of 634. Part 1, [2](apply-without-a-clearance-2.md)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Booz Allen Hamilton** | [Test & Integration Engineer](https://spacejobs.now/jobs/booz-allen/test-integration-engineer?utm_source=github&utm_medium=cleared-list) | Houston, TX | $61,900–$141,000/yr | Dec 30 |
+| **True Anomaly** | [Financial Analyst, Program Finance](https://spacejobs.now/jobs/true-anomaly/financial-analyst-program-finance?utm_source=github&utm_medium=cleared-list) | Denver, CO | $80,000–$125,000/yr | Dec 30 |
+| **L3Harris** | [Senior Associate, Test Engineer - Instrumentation](https://spacejobs.now/jobs/l3harris/senior-associate-test-engineer-instrumentation?utm_source=github&utm_medium=cleared-list) | MS |  | Dec 30 |
+| **L3Harris** | [Senior Associate, Test Engineer](https://spacejobs.now/jobs/l3harris/senior-associate-test-engineer?utm_source=github&utm_medium=cleared-list) | MS |  | Dec 30 |
 | **US Space Force** | [Program Analyst](https://spacejobs.now/jobs/us-space-force/program-analyst?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $93,216–$144,102/yr | Dec 29 |
+| **L3Harris** | [Senior Specialist, Material Planner](https://spacejobs.now/jobs/l3harris/senior-specialist-material-planner?utm_source=github&utm_medium=cleared-list) | MS |  | Dec 29 |
+| **CACI** | [CNC Machinist](https://spacejobs.now/jobs/caci/cnc-machinist?utm_source=github&utm_medium=cleared-list) | Danbury, CT | $41,400–$82,600/yr | Dec 29 |
 | **Shield AI** | [Senior Software Engineer, Autonomy Capabilities - Space](https://spacejobs.now/jobs/shield-ai/senior-software-engineer-autonomy-capabilities-space?utm_source=github&utm_medium=cleared-list) | Arlington, VA and 2 more | $167,680–$251,520/yr • Offers Equity • Offers Bonus | Dec 28 |
 | **US Space Force** | [Orbital Analyst](https://spacejobs.now/jobs/us-space-force/orbital-analyst?utm_source=github&utm_medium=cleared-list) | Schriever AFB, CO | $91,870–$142,022/yr | Dec 28 |
 | **Boeing** | [Satellite Electrical Power and Harness Systems Engineer (Associate)](https://spacejobs.now/jobs/boeing/satellite-electrical-power-and-harness-systems-engineer-associate?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $98,600–$133,400/yr | Dec 28 |
@@ -30,7 +36,6 @@ Jobs 1 to 360 of 637. Part 1, [2](apply-without-a-clearance-2.md)
 | **General Atomics** | [Senior FPGA Engineer](https://spacejobs.now/jobs/general-atomics/senior-fpga-engineer?utm_source=github&utm_medium=cleared-list) | Herndon, VA | $118,500–$207,750/yr | Dec 27 |
 | **General Atomics** | [Space Electrical Chief Engineer](https://spacejobs.now/jobs/general-atomics/space-electrical-chief-engineer?utm_source=github&utm_medium=cleared-list) | Englewood, CO | $158,000–$276,500/yr | Dec 27 |
 | **General Atomics** | [Mechanical Engineer, Thermal Design](https://spacejobs.now/jobs/general-atomics/mechanical-engineer-thermal-design?utm_source=github&utm_medium=cleared-list) | Acton, MA | $90,500–$155,375/yr | Dec 27 |
-| **General Atomics** | [Space Mechanical Chief Engineer](https://spacejobs.now/jobs/general-atomics/space-mechanical-chief-engineer?utm_source=github&utm_medium=cleared-list) | Englewood, CO | $158,000–$276,500/yr | Dec 27 |
 | **General Atomics** | [AI&T Technician](https://spacejobs.now/jobs/general-atomics/ai-t-technician?utm_source=github&utm_medium=cleared-list) | Centennial, CO | $63,000–$105,375/yr | Dec 27 |
 | **General Atomics** | [Electrical Technician](https://spacejobs.now/jobs/general-atomics/electrical-technician?utm_source=github&utm_medium=cleared-list) | Herndon, VA | $63,000–$105,375/yr | Dec 27 |
 | **General Atomics** | [Spacecraft Manufacturng Engineer](https://spacejobs.now/jobs/general-atomics/spacecraft-manufacturng-engineer?utm_source=github&utm_medium=cleared-list) | Centennial, CO | $90,500–$155,375/yr | Dec 27 |
@@ -85,17 +90,16 @@ Jobs 1 to 360 of 637. Part 1, [2](apply-without-a-clearance-2.md)
 | **Republic Space** | [Sr. Mechanical Engineer (Thermal)](https://spacejobs.now/jobs/airbus-us-space-and-defense/sr-mechanical-engineer-thermal?utm_source=github&utm_medium=cleared-list) | Merritt Island, FL and 1 more |  | Dec 21 |
 | **Republic Space** | [Propulsion Engineer](https://spacejobs.now/jobs/airbus-us-space-and-defense/propulsion-engineer?utm_source=github&utm_medium=cleared-list) | Merritt Island, FL and 1 more |  | Dec 21 |
 | **Space Dynamics Laboratory** | [Sentinel Lead Engineer](https://spacejobs.now/jobs/space-dynamics-laboratory/sentinel-lead-engineer?utm_source=github&utm_medium=cleared-list) | Ogden, UT | $151,000–$240,000/yr | Dec 21 |
-| **Northrop Grumman** | [Software Engineer - Level 3/4](https://spacejobs.now/jobs/northrop-grumman/software-engineer-level-3-4?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA and 2 more | $114,000–$176,500/yr | Dec 21 |
-| **Northrop Grumman** | [Software Engineer - Level 5](https://spacejobs.now/jobs/northrop-grumman/software-engineer-level-5?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $183,500–$275,000/yr | Dec 21 |
 | **Northrop Grumman** | [Software Integration & Test Engineer - Level 3/4](https://spacejobs.now/jobs/northrop-grumman/software-integration-test-engineer-level-3-4?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $118,000–$176,500/yr | Dec 21 |
 | **Northrop Grumman** | [Software Integration & Test Engineer - Level 5](https://spacejobs.now/jobs/northrop-grumman/software-integration-test-engineer-level-5?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $183,500–$275,000/yr | Dec 21 |
+| **Northrop Grumman** | [Software Engineer - Level 3/4](https://spacejobs.now/jobs/northrop-grumman/software-engineer-level-3-4?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA and 2 more | $114,000–$176,500/yr | Dec 21 |
+| **Northrop Grumman** | [Software Engineer - Level 5](https://spacejobs.now/jobs/northrop-grumman/software-engineer-level-5?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $183,500–$275,000/yr | Dec 21 |
 | **Northrop Grumman** | [Program Planning and Scheduling Analyst - Level 3](https://spacejobs.now/jobs/northrop-grumman/program-planning-and-scheduling-analyst-level-3?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $89,400–$134,200/yr | Dec 21 |
 | **L3Harris** | [Specialist, Software Engineering - C2 NDPP](https://spacejobs.now/jobs/l3harris/specialist-software-engineering-c2-ndpp?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $84,500–$157,500/yr | Dec 21 |
 | **L3Harris** | [Lead, Manufacturing Engineering](https://spacejobs.now/jobs/l3harris/lead-manufacturing-engineering?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 19 |
 | **L3Harris** | [Specialist , Project Engineering](https://spacejobs.now/jobs/l3harris/specialist-project-engineering?utm_source=github&utm_medium=cleared-list) | Huntsville, AL |  | Dec 19 |
 | **Array Labs** | [HRR/ISAR Engineer](https://spacejobs.now/jobs/array-labs/hrr-isar-engineer?utm_source=github&utm_medium=cleared-list) | Redwood City, CA | $150,000–$300,000/yr | Dec 18 |
 | **Shield AI** | [Manager of Engineering - Autonomous Pilot Integration - Emerging Domains](https://spacejobs.now/jobs/shield-ai/manager-of-engineering-autonomous-pilot-integration-emerging-domains?utm_source=github&utm_medium=cleared-list) | Arlington, VA | $225,000–$335,000/yr • Offers Equity • Offers Bonus | Dec 18 |
-| **US Space Force** | [Logistics Analyst](https://spacejobs.now/jobs/us-space-force/logistics-analyst?utm_source=github&utm_medium=cleared-list) | Camp Springs, MD | $102,415–$158,322/yr | Dec 18 |
 | **Republic Space** | [Sr. Manager (Mechanical Engineering)](https://spacejobs.now/jobs/airbus-us-space-and-defense/sr-manager-mechanical-engineering?utm_source=github&utm_medium=cleared-list) | Merritt Island, FL and 1 more |  | Dec 18 |
 | **Republic Space** | [Sr. Manager (Platform Avionics)](https://spacejobs.now/jobs/airbus-us-space-and-defense/sr-manager-platform-avionics?utm_source=github&utm_medium=cleared-list) | Merritt Island, FL and 1 more |  | Dec 18 |
 | **Republic Space** | [Sr. Software Systems Engineer](https://spacejobs.now/jobs/airbus-us-space-and-defense/sr-software-systems-engineer?utm_source=github&utm_medium=cleared-list) | Merritt Island, FL and 1 more |  | Dec 18 |
@@ -154,11 +158,11 @@ Jobs 1 to 360 of 637. Part 1, [2](apply-without-a-clearance-2.md)
 | **Northrop Grumman** | [Media Production Analyst](https://spacejobs.now/jobs/northrop-grumman/media-production-analyst?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $78,000–$117,000/yr | Dec 15 |
 | **L3Harris** | [Engineering Technician C (2nd Shift - Palm Bay, FL - Secret Clearance)](https://spacejobs.now/jobs/l3harris/engineering-technician-c-2nd-shift-palm-bay-fl-secret-clearance?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 15 |
 | **L3Harris** | [Engineering Technician C (Palm Bay, FL - Secret Clearance)](https://spacejobs.now/jobs/l3harris/engineering-technician-c-palm-bay-fl-secret-clearance?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 15 |
-| **L3Harris** | [Lead, Software Engineering](https://spacejobs.now/jobs/l3harris/lead-software-engineering?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL and 2 more |  | Dec 15 |
 | **L3Harris** | [Specialist, Integration and Test Engineer (2nd Shift - Palm Bay, FL - Secret Clearance)](https://spacejobs.now/jobs/l3harris/specialist-integration-and-test-engineer-2nd-shift-palm-bay-fl-secret-clearance?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 15 |
 | **L3Harris** | [Specialist, Integration and Test Engineer (2nd Shift - Palm Bay, FL - Top Secret Clearance)](https://spacejobs.now/jobs/l3harris/specialist-integration-and-test-engineer-2nd-shift-palm-bay-fl-top-secret-clearance?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 15 |
 | **L3Harris** | [Specialist, Integration and Test Engineer (Palm Bay, FL - Secret Clearance)](https://spacejobs.now/jobs/l3harris/specialist-integration-and-test-engineer-palm-bay-fl-secret-clearance?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 15 |
 | **L3Harris** | [Specialist, Integration and Test Engineer (Palm Bay, FL - Top Secret Clearance)](https://spacejobs.now/jobs/l3harris/specialist-integration-and-test-engineer-palm-bay-fl-top-secret-clearance?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 15 |
+| **L3Harris** | [Lead, Software Engineering](https://spacejobs.now/jobs/l3harris/lead-software-engineering?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL and 2 more |  | Dec 15 |
 | **CACI** | [Application Developer Intern - Summer 2027](https://spacejobs.now/jobs/caci/application-developer-intern-summer-2027?utm_source=github&utm_medium=cleared-list) | King George, VA | $43,900–$87,900/yr | Dec 15 |
 | **Viasat** | [Full-Stack Software Engineer](https://spacejobs.now/jobs/viasat/full-stack-software-engineer?utm_source=github&utm_medium=cleared-list) | RI) and 1 more | $117,000–$221,500/yr | Dec 14 |
 | **Viasat** | [Software Engineer, Full Stack](https://spacejobs.now/jobs/viasat/software-engineer-full-stack?utm_source=github&utm_medium=cleared-list) | RI) and 1 more | $117,000–$185,000/yr | Dec 14 |
@@ -189,7 +193,6 @@ Jobs 1 to 360 of 637. Part 1, [2](apply-without-a-clearance-2.md)
 | **Lockheed Martin** | [Project Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/project-engineering-intern?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $22.66–$31.67/hr | Dec 10 |
 | **Lockheed Martin** | [Subcontract Program Management Sr Staff](https://spacejobs.now/jobs/lockheed-martin/subcontract-program-management-sr-staff?utm_source=github&utm_medium=cleared-list) | Chelmsford, MA | $145,100–$269,500/yr | Dec 10 |
 | **Lockheed Martin** | [Senior Mechanical Engineer (Stress Analysis Level 3)](https://spacejobs.now/jobs/lockheed-martin/senior-mechanical-engineer-stress-analysis-level-3?utm_source=github&utm_medium=cleared-list) | FL and 2 more | $85,300–$178,100/yr | Dec 10 |
-| **Lockheed Martin** | [Project Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/project-engineer-asc-early-career?utm_source=github&utm_medium=cleared-list) | Englewood, CO and 1 more | $65,500–$121,700/yr | Dec 10 |
 | **Millennium Space Systems** | [Integrated Product Team (IPT) Lead - Battery Design](https://spacejobs.now/jobs/millennium-space-systems/integrated-product-team-ipt-lead-battery-design?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $101,150–$186,250/yr | Dec 10 |
 | **Millennium Space Systems** | [Integrated Product Team (IPT) Lead - Structures](https://spacejobs.now/jobs/millennium-space-systems/integrated-product-team-ipt-lead-structures?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $101,150–$186,250/yr | Dec 10 |
 | **True Anomaly** | [VP, Information Security](https://spacejobs.now/jobs/true-anomaly/vp-information-security?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $290,000–$440,000/yr | Dec 10 |
@@ -227,11 +230,10 @@ Jobs 1 to 360 of 637. Part 1, [2](apply-without-a-clearance-2.md)
 | **L3Harris** | [Composite Technician B - Weekend Day Shift](https://spacejobs.now/jobs/l3harris/composite-technician-b-weekend-day-shift?utm_source=github&utm_medium=cleared-list) | Huntsville, AL |  | Dec 7 |
 | **L3Harris** | [Senior Automation Engineer](https://spacejobs.now/jobs/l3harris/senior-automation-engineer?utm_source=github&utm_medium=cleared-list) | Orange, VA | $84,000–$156,000/yr | Dec 7 |
 | **L3Harris** | [Specialist, Systems Engineer](https://spacejobs.now/jobs/l3harris/specialist-systems-engineer?utm_source=github&utm_medium=cleared-list) | Salt Lake City, UT and 1 more |  | Dec 7 |
-| **L3Harris** | [Specialist, Cyber Infrastructure Systems Engineer](https://spacejobs.now/jobs/l3harris/specialist-cyber-infrastructure-systems-engineer?utm_source=github&utm_medium=cleared-list) | Melbourne, FL |  | Dec 7 |
 | **L3Harris** | [Senior Specialist, Integration and Test Engineer (Palm Bay, FL - Top Secret Clearance)](https://spacejobs.now/jobs/l3harris/senior-specialist-integration-and-test-engineer-palm-bay-fl-top-secret-clearance?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 7 |
+| **L3Harris** | [Specialist, Cyber Infrastructure Systems Engineer](https://spacejobs.now/jobs/l3harris/specialist-cyber-infrastructure-systems-engineer?utm_source=github&utm_medium=cleared-list) | Melbourne, FL |  | Dec 7 |
 | **CACI** | [Software Engineering Intern - Summer 2027](https://spacejobs.now/jobs/caci/software-engineering-intern-summer-2027?utm_source=github&utm_medium=cleared-list) | Sarasota, FL | $39,400–$75,900/yr | Dec 7 |
 | **CACI** | [Electrical Engineering Intern - Summer 2027](https://spacejobs.now/jobs/caci/electrical-engineering-intern-summer-2027?utm_source=github&utm_medium=cleared-list) | Sarasota, FL | $45,900–$91,700/yr | Dec 7 |
-| **CACI** | [Embedded Software Engineering Co-op - Spring 2027](https://spacejobs.now/jobs/caci/embedded-software-engineering-co-op-spring-2027?utm_source=github&utm_medium=cleared-list) | Danbury, CT | $45,900–$91,900/yr | Dec 7 |
 | **Amazon Leo** | [Senior Structural Engineer, ALG](https://spacejobs.now/jobs/amazon-leo/senior-structural-engineer-alg?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $137,300–$185,700/yr | Dec 7 |
 | **Millennium Space Systems** | [IT Systems Engineer](https://spacejobs.now/jobs/millennium-space-systems/it-systems-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $146,200–$215,000/yr | Dec 6 |
 | **Millennium Space Systems** | [Teamcenter Administrator](https://spacejobs.now/jobs/millennium-space-systems/teamcenter-administrator?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $165,750–$243,750/yr | Dec 6 |
@@ -331,7 +333,6 @@ Jobs 1 to 360 of 637. Part 1, [2](apply-without-a-clearance-2.md)
 | **Lockheed Martin** | [Systems Integration/Test Engineer Asc](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-asc?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $65,500–$121,700/yr | Nov 18 |
 | **Lockheed Martin** | [ASIC & FPGA Design Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/asic-fpga-design-engineer-stf-e4?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 1 more | $135,700–$280,000/yr | Nov 18 |
 | **Lockheed Martin** | [Opto-Mechanical Engineer Senior Staff](https://spacejobs.now/jobs/lockheed-martin/opto-mechanical-engineer-senior-staff?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 1 more | $166,900–$344,400/yr | Nov 18 |
-| **ASRC Federal** | [Scheduler - NASA](https://spacejobs.now/jobs/asrc-federal/scheduler-nasa?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more |  | Nov 18 |
 | **Proteus Space** | [MBSE Integration Engineer](https://spacejobs.now/jobs/proteus-space/mbse-integration-engineer?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $130,000–$170,000/yr | Nov 18 |
 | **Proteus Space** | [Space System Research Engineer (R&D)](https://spacejobs.now/jobs/proteus-space/space-system-research-engineer-r-d?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $135,000–$170,000/yr | Nov 18 |
 | **Proteus Space** | [Spacecraft Subsystems Database Engineer](https://spacejobs.now/jobs/proteus-space/spacecraft-subsystems-database-engineer?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $130,000–$170,000/yr | Nov 18 |
@@ -374,4 +375,3 @@ Jobs 1 to 360 of 637. Part 1, [2](apply-without-a-clearance-2.md)
 | **L3Harris** | [Specialist, Manufacturing Engineer (Assembly/Welding/Machining)](https://spacejobs.now/jobs/l3harris/specialist-manufacturing-engineer-assembly-welding-machining?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $84,000–$156,000/yr | Nov 10 |
 | **Amazon Leo** | [Corporate Counsel, Lawful Intercept and Law Enforcement Response, Leo Legal](https://spacejobs.now/jobs/amazon-leo/corporate-counsel-lawful-intercept-and-law-enforcement-response-leo-legal?utm_source=github&utm_medium=cleared-list) | Arlington, Virginia | $153,900–$208,200/yr | Nov 10 |
 | **Lockheed Martin** | [Guidance Navigation & Control Engineer III (Senior)](https://spacejobs.now/jobs/lockheed-martin/guidance-navigation-control-engineer-iii-senior?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 1 more | $110,300–$227,600/yr | Nov 9 |
-| **Logos Space** | [Manager, Control Plane Software](https://spacejobs.now/jobs/logos-space/manager-control-plane-software?utm_source=github&utm_medium=cleared-list) | Mountain View, CA and 1 more | $220,000–$280,000/yr • Offers Equity | Nov 9 |

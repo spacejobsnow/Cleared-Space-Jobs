@@ -1,16 +1,23 @@
 ---
 title: "Security clearance space jobs in California, part 3"
-description: "1,056 open space roles in California (SpaceX, Northrop Grumman, Lockheed Martin, Rocket Lab, True Anomaly), that name a security clearance, updated daily."
+description: "1,062 open space roles in California (SpaceX, Northrop Grumman, Lockheed Martin, Rocket Lab, True Anomaly), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in California, part 3
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 704 to 1,056 of 1,056. Part [1](california.md), [2](california-2.md), 3
+Jobs 703 to 1,056 of 1,062. Part [1](california.md), [2](california-2.md), 3, [4](california-4.md)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Turion Space** | [Chief Engineer, Space Domain Awareness](https://spacejobs.now/jobs/turion-space/chief-engineer-space-domain-awareness?utm_source=github&utm_medium=cleared-list) | Irvine, CA | $200,000–$275,000/yr | Oct 15 |
+| **Viasat** | [Principal Systems Security Engineer](https://spacejobs.now/jobs/viasat/principal-systems-security-engineer?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $200,000–$315,500/yr | Oct 15 |
+| **Peraton** | [Senior Space Enterprise Coordinator](https://spacejobs.now/jobs/peraton/senior-space-enterprise-coordinator?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA |  | Oct 15 |
+| **RTX** | [Senior Platform Software Engineer (Onsite)](https://spacejobs.now/jobs/rtx/senior-platform-software-engineer-onsite?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $95,500–$181,700/yr | Oct 15 |
+| **Northrop Grumman** | [Operations Analysis Simulations Engineer LV 2/3 (CA or FL)](https://spacejobs.now/jobs/northrop-grumman/operations-analysis-simulations-engineer-lv-2-3-ca-or-fl?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $79,300–$137,600/yr | Oct 15 |
+| **SpaceX** | [FPGA Engineer (Starshield)](https://spacejobs.now/jobs/spacex/fpga-engineer-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $125,000–$160,000/yr | Oct 14 |
+| **Anduril** | [Mechanical Launch Integration Engineer, Space](https://spacejobs.now/jobs/anduril/mechanical-launch-integration-engineer-space?utm_source=github&utm_medium=cleared-list) | Costa Mesa, California | $132,000–$175,000/yr | Oct 14 |
 | **Anduril** | [Production Mechanical Engineer, Space](https://spacejobs.now/jobs/anduril/production-mechanical-engineer-space?utm_source=github&utm_medium=cleared-list) | Costa Mesa, California | $132,000–$175,000/yr | Oct 14 |
 | **Turion Space** | [Program Director](https://spacejobs.now/jobs/turion-space/program-director?utm_source=github&utm_medium=cleared-list) | Irvine, CA | $225,000–$250,000/yr | Oct 14 |
 | **Viasat** | [Senior Technical Project Engineer – Multidisciplinary Development Programs](https://spacejobs.now/jobs/viasat/senior-technical-project-engineer-multidisciplinary-development-programs?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $141,500–$224,000/yr | Oct 14 |
@@ -26,8 +33,8 @@ Jobs 704 to 1,056 of 1,056. Part [1](california.md), [2](california-2.md), 3
 | **Inversion Space** | [Senior Avionics Mechanical Engineer](https://spacejobs.now/jobs/inversion-space/senior-avionics-mechanical-engineer?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $137,000–$193,000/yr | Oct 13 |
 | **Varda Space Industries** | [Director of Business Development & Capture - Advanced Concepts](https://spacejobs.now/jobs/varda/director-of-business-development-capture-advanced-concepts?utm_source=github&utm_medium=cleared-list) | El Segundo, California and 1 more | $243,360–$310,960/yr | Oct 13 |
 | **SpaceX** | [Mission Integration Engineer, Mission and Ground Systems (Starshield)](https://spacejobs.now/jobs/spacex/mission-integration-engineer-mission-and-ground-systems-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $100,000–$130,000/yr | Oct 13 |
-| **Viasat** | [Cloud Specialist](https://spacejobs.now/jobs/viasat/cloud-specialist?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $120,500–$190,000/yr | Oct 13 |
 | **Viasat** | [Service Delivery Manager](https://spacejobs.now/jobs/viasat/service-delivery-manager?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $119,000–$188,500/yr | Oct 13 |
+| **Viasat** | [Cloud Specialist](https://spacejobs.now/jobs/viasat/cloud-specialist?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $120,500–$190,000/yr | Oct 13 |
 | **Antares** | [Senior Mission Engineer](https://spacejobs.now/jobs/antares/senior-mission-engineer?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $140,000–$190,000/yr | Oct 13 |
 | **Northrop Grumman** | [Infrastructure Systems Eng. Launch Equipment Manager 2 - 17128](https://spacejobs.now/jobs/northrop-grumman/infrastructure-systems-eng-launch-equipment-manager-2-17128?utm_source=github&utm_medium=cleared-list) | Manhattan Beach, CA | $161,100–$241,700/yr | Oct 13 |
 | **Northrop Grumman** | [Principal/Sr. Principal Structural Design Engineer (Active Secret)](https://spacejobs.now/jobs/northrop-grumman/principal-sr-principal-structural-design-engineer-active-secret?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $114,000–$171,000/yr | Oct 13 |
@@ -44,8 +51,8 @@ Jobs 704 to 1,056 of 1,056. Part [1](california.md), [2](california-2.md), 3
 | **Rocket Lab** | [Senior Systems Engineer II - Mission Architecture](https://spacejobs.now/jobs/rocket-lab/senior-systems-engineer-ii-mission-architecture?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $132,000–$198,000/yr | Oct 9 |
 | **Rocket Lab** | [Senior Systems Engineer I - Mission Architecture](https://spacejobs.now/jobs/rocket-lab/senior-systems-engineer-i-mission-architecture?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $124,000–$171,000/yr | Oct 9 |
 | **Viasat** | [Electro-Optical Systems Project Engineer](https://spacejobs.now/jobs/viasat/electro-optical-systems-project-engineer?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $141,500–$224,000/yr | Oct 9 |
-| **Trinzic** | [Satellite Command & Control Systems Engineer](https://spacejobs.now/jobs/trinzic/satellite-command-control-systems-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $157,000–$196,200/yr | Oct 9 |
 | **Trinzic** | [Spacecraft Subsystem SME](https://spacejobs.now/jobs/trinzic/spacecraft-subsystem-sme?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $150,000–$229,000/yr | Oct 9 |
+| **Trinzic** | [Satellite Command & Control Systems Engineer](https://spacejobs.now/jobs/trinzic/satellite-command-control-systems-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $157,000–$196,200/yr | Oct 9 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Guidance and Control Engineer IV - TS/SCI](https://spacejobs.now/jobs/jpl/guidance-and-control-engineer-iv-ts-sci?utm_source=github&utm_medium=cleared-list) | Pasadena, CA | $178,048–$223,288/yr | Oct 9 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Project Business Manager V - TS/SCI](https://spacejobs.now/jobs/jpl/project-business-manager-v-ts-sci?utm_source=github&utm_medium=cleared-list) | Pasadena, CA | $172,952–$224,432/yr | Oct 9 |
 | **SpaceX** | [AI Security Software Engineer (Starshield)](https://spacejobs.now/jobs/spacex/ai-security-software-engineer-starshield?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more | $130,000–$160,000/yr | Oct 8 |
@@ -358,9 +365,3 @@ Jobs 704 to 1,056 of 1,056. Part [1](california.md), [2](california-2.md), 3
 | **Inversion Space** | [Senior TPS Design Engineer](https://spacejobs.now/jobs/inversion-space/senior-tps-design-engineer?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $150,000–$210,000/yr | Oct 20 |
 | **Inversion Space** | [Staff Special Projects Engineer](https://spacejobs.now/jobs/inversion-space/staff-special-projects-engineer?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $161,000–$221,000/yr | Oct 10 |
 | **Anduril** | [Thermal Engineer, Space](https://spacejobs.now/jobs/anduril/thermal-engineer-space?utm_source=github&utm_medium=cleared-list) | Costa Mesa, California | $132,000–$175,000/yr | Sep 25 |
-| **Anduril** | [Senior Orbital Software Engineer, Space](https://spacejobs.now/jobs/anduril/senior-orbital-software-engineer-space?utm_source=github&utm_medium=cleared-list) | Costa Mesa, California | $191,000–$254,000/yr | Sep 12 |
-| **Anduril** | [Orbital Software Engineer, Space](https://spacejobs.now/jobs/anduril/orbital-software-engineer-space?utm_source=github&utm_medium=cleared-list) | Costa Mesa, California | $167,000–$222,000/yr | Sep 12 |
-| **K2 Space** | [Program Scheduler](https://spacejobs.now/jobs/k2-space/program-scheduler?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $110,000–$160,000/yr | Sep 12 |
-| **Anduril** | [GNC Engineer, Space](https://spacejobs.now/jobs/anduril/gnc-engineer-space?utm_source=github&utm_medium=cleared-list) | Washington, District of Columbia and 1 more | $167,000–$222,000/yr | Sep 11 |
-| **Astranis** | [Senior Director of Physical Security](https://spacejobs.now/jobs/astranis/senior-director-of-physical-security?utm_source=github&utm_medium=cleared-list) | San Francisco, CA | $165,000–$265,000/yr | Aug 29 |
-| **TRL11** | [Space Cadet](https://spacejobs.now/jobs/trl11/space-cadet?utm_source=github&utm_medium=cleared-list) | Irvine, California | $50,000–$120,000/yr | May 25 |

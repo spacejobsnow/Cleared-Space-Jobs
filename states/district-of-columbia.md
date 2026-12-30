@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Washington, DC"
-description: "112 open space roles in Washington, DC (SpaceX, True Anomaly, Anduril, Bluestaq, ASRC Federal), that name a security clearance, updated daily."
+description: "111 open space roles in Washington, DC (SpaceX, True Anomaly, Anduril, Bluestaq, Quindar), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Washington, DC
 
-**112 open at 23 companies, most at SpaceX, True Anomaly, Anduril, Bluestaq, ASRC Federal. Updated 30 Dec 2026.**
+**111 open at 23 companies, most at SpaceX, True Anomaly, Anduril, Bluestaq, Quindar. Updated 30 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/district-of-columbia?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -46,7 +46,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **SpaceX** | [Contracts Manager](https://spacejobs.now/jobs/spacex/contracts-manager?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more | $155,000–$200,000/yr | Nov 19 |
 | **Northwood Space** | [Forward Deployed Engineer](https://spacejobs.now/jobs/northwood-space/forward-deployed-engineer?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more | $170,000–$225,000/yr • Offers Equity | Nov 19 |
 | **SpaceX** | [Sr. Superintelligence (SI) Engineer, Special Programs](https://spacejobs.now/jobs/spacex/sr-superintelligence-si-engineer-special-programs?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more | $220,000–$350,000/yr | Nov 18 |
-| **ASRC Federal** | [Scheduler - NASA](https://spacejobs.now/jobs/asrc-federal/scheduler-nasa?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more |  | Nov 18 |
 | **Anduril** | [2027 Mission Operations Engineer Intern](https://spacejobs.now/jobs/anduril/2027-mission-operations-engineer-intern?utm_source=github&utm_medium=cleared-list) | Honolulu, Hawaii and 1 more | $28–$45/hr | Nov 16 |
 | **SpaceX** | [Principal Incident Response Engineer (Starshield)](https://spacejobs.now/jobs/spacex/principal-incident-response-engineer-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA and 1 more | $225,000–$340,000/yr | Nov 16 |
 | **SpaceX** | [Principal Adversarial Emulation Engineer (Starshield)](https://spacejobs.now/jobs/spacex/principal-adversarial-emulation-engineer-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA and 1 more | $225,000–$340,000/yr | Nov 16 |

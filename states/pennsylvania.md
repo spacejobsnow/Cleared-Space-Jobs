@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Pennsylvania"
-description: "156 open space roles in Pennsylvania (Lockheed Martin, Voyager Technologies, CACI, RTX, Mercury Systems), that name a security clearance, updated daily."
+description: "154 open space roles in Pennsylvania (Lockheed Martin, Voyager Technologies, CACI, Mercury Systems, RTX), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Pennsylvania
 
-**156 open at 6 companies, most at Lockheed Martin, Voyager Technologies, CACI, RTX, Mercury Systems. Updated 30 Dec 2026.**
+**154 open at 6 companies, most at Lockheed Martin, Voyager Technologies, CACI, Mercury Systems, RTX. Updated 30 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/pennsylvania?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -47,7 +47,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Manufacturing Project Engineer - Level 2](https://spacejobs.now/jobs/lockheed-martin/manufacturing-project-engineer-level-2?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $79,300–$147,300/yr | Dec 11 |
 | **Lockheed Martin** | [Systems Engineer](https://spacejobs.now/jobs/lockheed-martin/systems-engineer?utm_source=github&utm_medium=cleared-list) | Titusville, FL and 7 more | $70,500–$158,300/yr | Dec 10 |
 | **Lockheed Martin** | [Project Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/project-engineering-intern?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $22.66–$31.67/hr | Dec 10 |
-| **Lockheed Martin** | [Aeronautical Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/aeronautical-engineer-e2?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $79,300–$147,300/yr | Dec 9 |
 | **Lockheed Martin** | [Software Engineer - Lvl 2 Top Secret](https://spacejobs.now/jobs/lockheed-martin/software-engineer-lvl-2-top-secret?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $91,200–$169,400/yr | Dec 9 |
 | **Lockheed Martin** | [Systems Engineer Staff - E4](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-staff-e4?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO and 3 more | $104,900–$219,100/yr | Dec 9 |
 | **Lockheed Martin** | [Systems Engineer Senior - E3](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-senior-e3?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO and 3 more | $85,300–$178,100/yr | Dec 8 |
@@ -137,7 +136,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Agile Coach Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/agile-coach-sr-stf-e5?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $145,100–$269,500/yr | Oct 13 |
 | **Lockheed Martin** | [Strategic Operations Research Analyst - E2](https://spacejobs.now/jobs/lockheed-martin/strategic-operations-research-analyst-e2?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 1 more | $79,300–$147,300/yr | Oct 13 |
 | **Lockheed Martin** | [Agile Coach Stf - E4](https://spacejobs.now/jobs/lockheed-martin/agile-coach-stf-e4?utm_source=github&utm_medium=cleared-list) | Boulder, CO and 2 more | $118,000–$219,100/yr | Oct 12 |
-| **Lockheed Martin** | [Data Scientist Sr - E3](https://spacejobs.now/jobs/lockheed-martin/data-scientist-sr-e3?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $110,300–$204,900/yr | Oct 9 |
 | **Lockheed Martin** | [Systems Engineer Sr](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-sr?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $95,900–$178,100/yr | Oct 8 |
 | **Lockheed Martin** | [Software Configuration Analyst Sr - Level 3 (Secret)](https://spacejobs.now/jobs/lockheed-martin/software-configuration-analyst-sr-level-3-secret?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 2 more | $95,900–$178,100/yr | Oct 7 |
 | **Lockheed Martin** | [Systems Integration/Test Engineer Stf - Level 4 (Secret)](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-stf-level-4-secret?utm_source=github&utm_medium=cleared-list) | Bethesda, MD and 1 more | $118,000–$219,100/yr | Oct 7 |

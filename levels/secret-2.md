@@ -7,10 +7,14 @@ description: "916 open Secret clearance roles at US space companies (Lockheed Ma
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 360 to 713 of 916. Part [1](secret.md), 2, [3](secret-3.md)
+Jobs 361 to 714 of 916. Part [1](secret.md), 2, [3](secret-3.md)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Lockheed Martin** | [Integrated Program Planner Associate - Entry Level](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-associate-entry-level?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $55,700–$103,400/yr | Dec 3 |
+| **Lockheed Martin** | [Inspector Sr Spec - N4](https://spacejobs.now/jobs/lockheed-martin/inspector-sr-spec-n4?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $67,900–$126,100/yr | Dec 3 |
+| **Viasat** | [Frontend Software Engineer](https://spacejobs.now/jobs/viasat/frontend-software-engineer?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $117,000–$185,000/yr | Dec 3 |
+| **Lockheed Martin** | [Maintenance Trainer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/maintenance-trainer-sr-e3?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $72,500–$134,600/yr | Dec 3 |
 | **York Space Systems** | [Strategic Software Development Engineer](https://spacejobs.now/jobs/york-space-systems/strategic-software-development-engineer?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO and 1 more | $125,000–$235,000/yr | Dec 3 |
 | **York Space Systems** | [Strategic Software Development Engineer - Laurel](https://spacejobs.now/jobs/york-space-systems/strategic-software-development-engineer-laurel?utm_source=github&utm_medium=cleared-list) | Laurel, MD | $125,000–$235,000/yr | Dec 3 |
 | **Millennium Space Systems** | [Data Platform & Analytics Manager](https://spacejobs.now/jobs/millennium-space-systems/data-platform-analytics-manager?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $173,400–$255,000/yr | Dec 3 |
@@ -30,7 +34,6 @@ Jobs 360 to 713 of 916. Part [1](secret.md), 2, [3](secret-3.md)
 | **Northrop Grumman** | [2027 Aeronautical Integration and Test Engineer - Huntsville AL](https://spacejobs.now/jobs/northrop-grumman/2027-aeronautical-integration-and-test-engineer-huntsville-al?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $72,700–$109,100/yr | Dec 2 |
 | **Millennium Space Systems** | [Production Operations Specialist (ATLO) 2nd Shift](https://spacejobs.now/jobs/millennium-space-systems/production-operations-specialist-atlo-2nd-shift?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $80,000–$143,000/yr | Dec 2 |
 | **L3Harris** | [Specialist, Systems Engineering](https://spacejobs.now/jobs/l3harris/specialist-systems-engineering?utm_source=github&utm_medium=cleared-list) | Fort Wayne, IN and 1 more |  | Dec 2 |
-| **L3Harris** | [Project Engineer/Operations Program Manager](https://spacejobs.now/jobs/l3harris/project-engineer-operations-program-manager?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 2 |
 | **Lockheed Martin** | [Systems Engineer Asc - E1](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-asc-e1?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 2 more | $65,500–$135,200/yr | Dec 1 |
 | **Voyager Technologies** | [Systems Engineer – Project Engineer IV](https://spacejobs.now/jobs/voyager/systems-engineer-project-engineer-iv?utm_source=github&utm_medium=cleared-list) | Long Beach, CA and 4 more | $119,415–$187,596/yr | Dec 1 |
 | **BAE Systems** | [SPY Radar Technician](https://spacejobs.now/jobs/bae-systems-space/spy-radar-technician?utm_source=github&utm_medium=cleared-list) | Wallops Island, VA |  | Dec 1 |
@@ -127,7 +130,6 @@ Jobs 360 to 713 of 916. Part [1](secret.md), 2, [3](secret-3.md)
 | **Rocket Lab** | [Software Engineer II](https://spacejobs.now/jobs/rocket-lab/software-engineer-ii?utm_source=github&utm_medium=cleared-list) | Pasadena, CA | $102,400–$128,000/yr | Nov 18 |
 | **Karman Space & Defense** | [Chief Engineer - Composites & Nozzles Systems](https://spacejobs.now/jobs/karman-space-defense/chief-engineer-composites-nozzles-systems?utm_source=github&utm_medium=cleared-list) | Seattle, Washington | $185,000–$215,000/yr | Nov 18 |
 | **Lockheed Martin** | [Systems Engineer Senior Staff, Electrical Integration](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-senior-staff-electrical-integration?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA | $161,300–$299,500/yr | Nov 18 |
-| **ASRC Federal** | [Scheduler - NASA](https://spacejobs.now/jobs/asrc-federal/scheduler-nasa?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more |  | Nov 18 |
 | **RTX** | [Systems Engineering Intern (Summer 2027) - Onsite](https://spacejobs.now/jobs/rtx/systems-engineering-intern-summer-2027-onsite?utm_source=github&utm_medium=cleared-list) | Cedar Rapids, IA | $37,000–$82,000/yr | Nov 18 |
 | **Northrop Grumman** | [Staff Electrical Engineer (Level 5)](https://spacejobs.now/jobs/northrop-grumman/staff-electrical-engineer-level-5?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $183,500–$275,000/yr | Nov 18 |
 | **Northrop Grumman** | [(Skillbridge) Mechanical Technician (Level 2)](https://spacejobs.now/jobs/northrop-grumman/skillbridge-mechanical-technician-level-2?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $24.71–$41.15/hr | Nov 18 |
@@ -211,9 +213,9 @@ Jobs 360 to 713 of 916. Part [1](secret.md), 2, [3](secret-3.md)
 | **X-Bow Systems** | [Mechanical/Electrical Technician](https://spacejobs.now/jobs/x-bow-systems/mechanical-electrical-technician?utm_source=github&utm_medium=cleared-list) | Socorro, NM |  | Nov 9 |
 | **X-Bow Systems** | [Safety Specialist](https://spacejobs.now/jobs/x-bow-systems/safety-specialist?utm_source=github&utm_medium=cleared-list) | MS |  | Nov 9 |
 | **SciTec** | [Executive Director, Strategy & Growth](https://spacejobs.now/jobs/scitec/executive-director-strategy-growth?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $185,000–$275,000/yr | Nov 9 |
+| **SciTec** | [Staff / Sr Staff C++ Software Engineer](https://spacejobs.now/jobs/scitec/staff-sr-staff-c-software-engineer?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $102,000–$157,000/yr | Nov 9 |
 | **SciTec** | [Staff / Senior Staff Test Automation Engineer](https://spacejobs.now/jobs/scitec/staff-senior-staff-test-automation-engineer?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $102,000–$157,000/yr | Nov 9 |
 | **SciTec** | [Staff / Senior Staff Test Automation Engineer (Clearance Required)](https://spacejobs.now/jobs/scitec/staff-senior-staff-test-automation-engineer-clearance-required?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $102,000–$157,000/yr | Nov 9 |
-| **SciTec** | [Staff / Sr Staff C++ Software Engineer](https://spacejobs.now/jobs/scitec/staff-sr-staff-c-software-engineer?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $102,000–$157,000/yr | Nov 9 |
 | **Omitron** | [Orbital Analyst - Evergreen](https://spacejobs.now/jobs/omitron/orbital-analyst-evergreen?utm_source=github&utm_medium=cleared-list) | United States | $85,000–$180,000/yr | Nov 9 |
 | **Boeing** | [Satellite Payload Systems Engineer - Senior or Principal](https://spacejobs.now/jobs/boeing/satellite-payload-systems-engineer-senior-or-principal?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $176,800–$239,200/yr | Nov 9 |
 | **Vast** | [Associate General Counsel](https://spacejobs.now/jobs/vast/associate-general-counsel?utm_source=github&utm_medium=cleared-list) | Houston, Texas and 2 more | $196,000–$279,000/yr | Nov 7 |
@@ -248,6 +250,7 @@ Jobs 360 to 713 of 916. Part [1](secret.md), 2, [3](secret-3.md)
 | **Northrop Grumman** | [System Safety Engineer Level 3](https://spacejobs.now/jobs/northrop-grumman/system-safety-engineer-level-3?utm_source=github&utm_medium=cleared-list) | AL | $89,400–$134,200/yr | Nov 4 |
 | **L3Harris** | [Lead, Manufacturing Engineer](https://spacejobs.now/jobs/l3harris/lead-manufacturing-engineer?utm_source=github&utm_medium=cleared-list) | Rochester, NY | $101,500–$188,500/yr | Nov 4 |
 | **L3Harris** | [Senior Associate, Systems Engineer - Spacecraft Operator](https://spacejobs.now/jobs/l3harris/senior-associate-systems-engineer-spacecraft-operator?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Nov 4 |
+| **BAE Systems** | [Optical Engineer Senior](https://spacejobs.now/jobs/bae-systems-space/optical-engineer-senior?utm_source=github&utm_medium=cleared-list) | Westminster, CO | $97,008–$164,914/yr | Nov 3 |
 | **Peraton** | [Senior Software Engineering Manager](https://spacejobs.now/jobs/peraton/senior-software-engineering-manager?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM |  | Nov 3 |
 | **York Space Systems** | [Sr Software Engineer, Embedded Flight Software](https://spacejobs.now/jobs/york-space-systems/sr-software-engineer-embedded-flight-software?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO | $145,000–$245,000/yr | Nov 3 |
 | **Northrop Grumman** | [Business Management Manager 3](https://spacejobs.now/jobs/northrop-grumman/business-management-manager-3?utm_source=github&utm_medium=cleared-list) | Goleta, CA | $159,500–$239,300/yr | Nov 3 |
@@ -271,7 +274,7 @@ Jobs 360 to 713 of 916. Part [1](secret.md), 2, [3](secret-3.md)
 | **Lockheed Martin** | [Software Test Engineer](https://spacejobs.now/jobs/lockheed-martin/software-test-engineer?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $98,100–$182,100/yr | Oct 31 |
 | **Northrop Grumman** | [System Engineer 2 / 3](https://spacejobs.now/jobs/northrop-grumman/system-engineer-2-3?utm_source=github&utm_medium=cleared-list) | Corinne, UT and 1 more | $79,300–$118,900/yr | Oct 31 |
 | **Boeing** | [Systems Engineer (Experienced or Lead)](https://spacejobs.now/jobs/boeing/systems-engineer-experienced-or-lead?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO and 1 more | $112,200–$151,800/yr | Oct 31 |
-| **Lockheed Martin** | [Guidance/Navigation/Control Engineering Stf - E4](https://spacejobs.now/jobs/lockheed-martin/guidance-navigation-control-engineering-stf-e4?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 2 more | $135,700–$280,000/yr | Oct 30 |
+| **Lockheed Martin** | [Guidance/Navigation/Control Engineering Stf - E4](https://spacejobs.now/jobs/lockheed-martin/guidance-navigation-control-engineering-stf-e4?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 2 more | $150,800–$280,000/yr | Oct 30 |
 | **Lockheed Martin** | [Integrated Program Planning Manager - Level 5](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planning-manager-level-5?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $123,400–$229,200/yr | Oct 30 |
 | **Booz Allen Hamilton** | [Digital Engineer](https://spacejobs.now/jobs/booz-allen/digital-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $62,000–$141,000/yr | Oct 30 |
 | **Lockheed Martin** | [Electronics Engineering Manager](https://spacejobs.now/jobs/lockheed-martin/electronics-engineering-manager?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 1 more | $129,000–$239,600/yr | Oct 30 |
@@ -291,7 +294,6 @@ Jobs 360 to 713 of 916. Part [1](secret.md), 2, [3](secret-3.md)
 | **BAE Systems** | [Senior Program Quality Engineer](https://spacejobs.now/jobs/bae-systems-space/senior-program-quality-engineer?utm_source=github&utm_medium=cleared-list) | Westminster, CO | $97,008–$164,914/yr | Oct 30 |
 | **BAE Systems** | [Principal Systems Storage Administrator](https://spacejobs.now/jobs/bae-systems-space/principal-systems-storage-administrator?utm_source=github&utm_medium=cleared-list) | Westminster, CO | $118,095–$200,762/yr | Oct 30 |
 | **Booz Allen Hamilton** | [Program Integrator, Lead](https://spacejobs.now/jobs/booz-allen/program-integrator-lead?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $99,000–$225,000/yr | Oct 30 |
-| **Booz Allen Hamilton** | [Systems Test Engineer](https://spacejobs.now/jobs/booz-allen/systems-test-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $86,800–$198,000/yr | Oct 30 |
 | **Virginia Space** | [Security Specialist CI](https://spacejobs.now/jobs/virginia-space/security-specialist-ci?utm_source=github&utm_medium=cleared-list) | Norfolk, VA and 1 more | $80,721–$105,322/yr | Oct 30 |
 | **Booz Allen Hamilton** | [Environmental Analyst](https://spacejobs.now/jobs/booz-allen/environmental-analyst?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $77,600–$176,000/yr | Oct 30 |
 | **Booz Allen Hamilton** | [Civil Engineering Planning and Programming Specialist](https://spacejobs.now/jobs/booz-allen/civil-engineering-planning-and-programming-specialist?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $61,900–$141,000/yr | Oct 30 |
@@ -359,9 +361,7 @@ Jobs 360 to 713 of 916. Part [1](secret.md), 2, [3](secret-3.md)
 | **Lockheed Martin** | [Senior Embedded Software Test Engineer](https://spacejobs.now/jobs/lockheed-martin/senior-embedded-software-test-engineer?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 2 more | $98,100–$182,100/yr | Oct 23 |
 | **L3Harris** | [Senior Supervisor, Operations Management](https://spacejobs.now/jobs/l3harris/senior-supervisor-operations-management?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $76,500–$141,500/yr | Oct 23 |
 | **L3Harris** | [Specialist, Manufacturing Engineering](https://spacejobs.now/jobs/l3harris/specialist-manufacturing-engineering?utm_source=github&utm_medium=cleared-list) | Fort Wayne, IN |  | Oct 23 |
-| **L3Harris** | [Sr. Associate, Test Engineer - Instrumentation](https://spacejobs.now/jobs/l3harris/sr-associate-test-engineer-instrumentation?utm_source=github&utm_medium=cleared-list) | MS |  | Oct 23 |
 | **Lockheed Martin** | [Electrical Engineer III, Automated Test Equipment Design](https://spacejobs.now/jobs/lockheed-martin/electrical-engineer-iii-automated-test-equipment-design?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $85,300–$158,300/yr | Oct 22 |
 | **Peraton** | [Systems Engineer - Space Programs](https://spacejobs.now/jobs/peraton/systems-engineer-space-programs?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM |  | Oct 22 |
 | **Voyager Technologies** | [Sr. Manager, Material Program Management](https://spacejobs.now/jobs/voyager/sr-manager-material-program-management?utm_source=github&utm_medium=cleared-list) | Folsom, CA and 2 more | $185,000–$225,000/yr | Oct 22 |
 | **Northrop Grumman** | [(Skillbridge) Dimensional Calibration Technician 2](https://spacejobs.now/jobs/northrop-grumman/skillbridge-dimensional-calibration-technician-2?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $48,400–$80,600/yr | Oct 22 |
-| **Northrop Grumman** | [GNC Engineering Mgr 2 - Secret (Chandler)](https://spacejobs.now/jobs/northrop-grumman/gnc-engineering-mgr-2-secret-chandler?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $139,100–$208,700/yr | Oct 22 |

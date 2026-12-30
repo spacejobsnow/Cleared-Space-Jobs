@@ -1,11 +1,11 @@
 ---
 title: "Entry-level cleared space jobs"
-description: "118 open entry-level cleared roles at US space companies (Lockheed Martin, RTX, BAE Systems, CACI, Rocket Lab), updated daily."
+description: "115 open entry-level cleared roles at US space companies (Lockheed Martin, RTX, BAE Systems, Trinzic, CACI), updated daily."
 ---
 
 # Entry-level cleared space jobs
 
-**118 open at 22 companies, most at Lockheed Martin, RTX, BAE Systems, CACI, Rocket Lab. Updated 30 Dec 2026.**
+**115 open at 22 companies, most at Lockheed Martin, RTX, BAE Systems, Trinzic, CACI. Updated 30 Dec 2026.**
 
 Cleared roles whose posting takes people with no or little experience. The same list with pay and filters: [entry-level cleared space jobs on SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/entry-level?utm_source=github&utm_medium=cleared-list).
 
@@ -13,6 +13,7 @@ Cleared roles whose posting takes people with no or little experience. The same 
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **True Anomaly** | [Financial Analyst, Program Finance](https://spacejobs.now/jobs/true-anomaly/financial-analyst-program-finance?utm_source=github&utm_medium=cleared-list) | Denver, CO | $80,000–$125,000/yr | Dec 30 |
 | **BAE Systems** | [C4ISR - Software Engineering Intern, Summer 2027 (Onsite)](https://spacejobs.now/jobs/bae-systems-space/c4isr-software-engineering-intern-summer-2027-onsite?utm_source=github&utm_medium=cleared-list) | Wayne Township, NJ | $51,186–$69,088/yr | Dec 26 |
 | **BAE Systems** | [Research Engineering Intern IV, Summer 2027 (Onsite)](https://spacejobs.now/jobs/bae-systems-space/research-engineering-intern-iv-summer-2027-onsite?utm_source=github&utm_medium=cleared-list) | Merrimack, NH | $58,344–$81,128/yr | Dec 26 |
 | **BAE Systems** | [Software Engineering Intern II, (Summer 2027) Onsite](https://spacejobs.now/jobs/bae-systems-space/software-engineering-intern-ii-summer-2027-onsite?utm_source=github&utm_medium=cleared-list) | Nashua, NH | $45,553–$63,330/yr | Dec 26 |
@@ -27,13 +28,13 @@ Cleared roles whose posting takes people with no or little experience. The same 
 | **Lockheed Martin** | [Systems Safety Engineer Intern](https://spacejobs.now/jobs/lockheed-martin/systems-safety-engineer-intern?utm_source=github&utm_medium=cleared-list) | Grand Prairie, TX | $20.14–$28.15/hr | Dec 17 |
 | **Millennium Space Systems** | [Astrodynamics Engineer (Entry-Level)](https://spacejobs.now/jobs/millennium-space-systems/astrodynamics-engineer-entry-level?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $80,750–$118,750/yr | Dec 17 |
 | **Lockheed Martin** | [Mechanical Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-asc-early-career?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $65,500–$121,700/yr | Dec 16 |
-| **Lockheed Martin** | [Component Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/component-engineer-asc-early-career?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $65,500–$121,700/yr | Dec 16 |
+| **Lockheed Martin** | [Component Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/component-engineer-asc-early-career?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $65,500–$121,700/yr | Dec 16 |
 | **Lockheed Martin** | [Reliability Engineer Intern - N5](https://spacejobs.now/jobs/lockheed-martin/reliability-engineer-intern-n5?utm_source=github&utm_medium=cleared-list) | Orlando, FL | $23.19–$39.20/hr | Dec 16 |
 | **Lockheed Martin** | [Missile Electronic Tech Asc](https://spacejobs.now/jobs/lockheed-martin/missile-electronic-tech-asc?utm_source=github&utm_medium=cleared-list) | Silverdale, WA | $35.92–$49.35/hr | Dec 16 |
 | **Lockheed Martin** | [Missile Mechanic Asc](https://spacejobs.now/jobs/lockheed-martin/missile-mechanic-asc?utm_source=github&utm_medium=cleared-list) | Kings Bay Base, GA | $31.33–$40.97/hr | Dec 16 |
 | **United Launch Alliance** | [Systems Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/systems-engineer-1?utm_source=github&utm_medium=cleared-list) | Centennial, CO | $67,895–$113,159/yr | Dec 16 |
 | **Northrop Grumman** | [Systems Engineer - Level 1 or 2](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-level-1-or-2?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $78,500–$118,000/yr | Dec 16 |
-| **Lockheed Martin** | [Financial Management Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/financial-management-asc-early-career?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 1 more | $55,700–$114,900/yr | Dec 15 |
+| **Lockheed Martin** | [Financial Management Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/financial-management-asc-early-career?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA | $61,900–$114,900/yr | Dec 15 |
 | **Inversion Space** | [RF Engineer I (Entry-Level)](https://spacejobs.now/jobs/inversion-space/rf-engineer-i-entry-level?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $77,000–$116,000/yr | Dec 15 |
 | **Lockheed Martin** | [Mechanical Engineer Asc - E1](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-asc-e1?utm_source=github&utm_medium=cleared-list) | Englewood, CO and 1 more | $65,500–$121,700/yr | Dec 15 |
 | **Lockheed Martin** | [Integrated Program Planner Asc - E1](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-asc-e1?utm_source=github&utm_medium=cleared-list) | Longmont, CO and 2 more | $55,700–$103,400/yr | Dec 15 |
@@ -42,11 +43,10 @@ Cleared roles whose posting takes people with no or little experience. The same 
 | **CACI** | [Application Developer Intern - Summer 2027](https://spacejobs.now/jobs/caci/application-developer-intern-summer-2027?utm_source=github&utm_medium=cleared-list) | King George, VA | $43,900–$87,900/yr | Dec 15 |
 | **Lockheed Martin** | [Multifunctional IS Analyst - Intern](https://spacejobs.now/jobs/lockheed-martin/multifunctional-is-analyst-intern?utm_source=github&utm_medium=cleared-list) | Eielson AFB, AK | $20.14–$28.15/hr | Dec 14 |
 | **RTX** | [Chemical Analysis Intern (Summer 2027) (On-Site)](https://spacejobs.now/jobs/rtx/chemical-analysis-intern-summer-2027-on-site?utm_source=github&utm_medium=cleared-list) | Tucson, AZ | $37,000–$82,000/yr | Dec 14 |
-| **Lockheed Martin** | [Systems Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/systems-engineering-intern?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 1 more | $20.14–$35.19/hr | Dec 13 |
+| **Lockheed Martin** | [Systems Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/systems-engineering-intern?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA | $25.18–$35.19/hr | Dec 13 |
 | **SpaceX** | [New Graduate Software Engineer (Starshield)](https://spacejobs.now/jobs/spacex/new-graduate-software-engineer-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $125,000–$160,000/yr | Dec 11 |
 | **York Space Systems** | [AI&T Technician I](https://spacejobs.now/jobs/york-space-systems/ai-t-technician-i?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO | $27–$29/hr | Dec 11 |
 | **Lockheed Martin** | [Project Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/project-engineering-intern?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $22.66–$31.67/hr | Dec 10 |
-| **Lockheed Martin** | [Project Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/project-engineer-asc-early-career?utm_source=github&utm_medium=cleared-list) | Englewood, CO and 1 more | $65,500–$121,700/yr | Dec 10 |
 | **RTX** | [Electrical Components Engineer Intern (Summer 2027) (Onsite)](https://spacejobs.now/jobs/rtx/electrical-components-engineer-intern-summer-2027-onsite?utm_source=github&utm_medium=cleared-list) | Tucson, AZ | $37,000–$82,000/yr | Dec 10 |
 | **Omitron** | [SOLACE - Junior Software Test Engineer](https://spacejobs.now/jobs/omitron/solace-junior-software-test-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $90,000–$120,000/yr | Dec 10 |
 | **Karman Space & Defense** | [Material and Process Engineer I](https://spacejobs.now/jobs/karman-space-defense/material-and-process-engineer-i?utm_source=github&utm_medium=cleared-list) | Seattle, Washington | $93,000–$110,000/yr | Dec 9 |
@@ -60,7 +60,6 @@ Cleared roles whose posting takes people with no or little experience. The same 
 | **Rocket Lab** | [Flight Software Engineer I](https://spacejobs.now/jobs/rocket-lab/flight-software-engineer-i?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $81,000–$112,000/yr | Dec 8 |
 | **CACI** | [Software Engineering Intern - Summer 2027](https://spacejobs.now/jobs/caci/software-engineering-intern-summer-2027?utm_source=github&utm_medium=cleared-list) | Sarasota, FL | $39,400–$75,900/yr | Dec 7 |
 | **CACI** | [Electrical Engineering Intern - Summer 2027](https://spacejobs.now/jobs/caci/electrical-engineering-intern-summer-2027?utm_source=github&utm_medium=cleared-list) | Sarasota, FL | $45,900–$91,700/yr | Dec 7 |
-| **CACI** | [Embedded Software Engineering Co-op - Spring 2027](https://spacejobs.now/jobs/caci/embedded-software-engineering-co-op-spring-2027?utm_source=github&utm_medium=cleared-list) | Danbury, CT | $45,900–$91,900/yr | Dec 7 |
 | **Lockheed Martin** | [Early Career Model Based Test Engineer](https://spacejobs.now/jobs/lockheed-martin/early-career-model-based-test-engineer?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $79,300–$147,300/yr | Dec 3 |
 | **Lockheed Martin** | [Integrated Program Planner Associate - Entry Level](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-associate-entry-level?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $55,700–$103,400/yr | Dec 3 |
 | **Lockheed Martin** | [Engineering Design Checking Asc - E1](https://spacejobs.now/jobs/lockheed-martin/engineering-design-checking-asc-e1?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $55,700–$103,400/yr | Dec 2 |
@@ -119,8 +118,6 @@ Cleared roles whose posting takes people with no or little experience. The same 
 | **Trinzic** | [KBR Mission Technology Solutions (MTS) - Defense & Intel Internship Program](https://spacejobs.now/jobs/trinzic/kbr-mission-technology-solutions-mts-defense-intel-internship-program?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $18–$35/hr | Oct 8 |
 | **Lockheed Martin** | [Systems Engineer Junior - MBSE Top Secret](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-junior-mbse-top-secret?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $79,300–$147,300/yr | Oct 6 |
 | **Lockheed Martin** | [System Integration & Test Engineer 1](https://spacejobs.now/jobs/lockheed-martin/system-integration-test-engineer-1?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $65,500–$121,700/yr | Oct 1 |
-| **L3Harris** | [Specialist, Integration and Test Engineer 1](https://spacejobs.now/jobs/l3harris/specialist-integration-and-test-engineer-1?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Oct 1 |
-| **Rocket Lab** | [Flight Analysis Engineer I/II](https://spacejobs.now/jobs/rocket-lab/flight-analysis-engineer-i-ii?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $100,000–$125,000/yr | Sep 30 |
 | **RTX** | [2027 Network Engineering Intern](https://spacejobs.now/jobs/rtx/2027-network-engineering-intern?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $37,000–$82,000/yr | Sep 25 |
 | **Lockheed Martin** | [Data Scientist Asc - E1](https://spacejobs.now/jobs/lockheed-martin/data-scientist-asc-e1?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $75,400–$140,000/yr | Sep 18 |
 | **SpaceX** | [New Graduate Engineer, Security Software (Starshield)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-security-software-starshield?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more | $130,000–$160,000/yr | Sep 11 |

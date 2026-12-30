@@ -1,29 +1,32 @@
 ---
 title: "Cleared software and it jobs in space"
-description: "483 open software and it roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, True Anomaly, L3Harris), that name a security clearance, updated daily."
+description: "485 open software and it roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, True Anomaly, L3Harris), that name a security clearance, updated daily."
 ---
 
 # Cleared software and it jobs in space
 
-**483 open at 57 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, True Anomaly, L3Harris. Updated 30 Dec 2026.**
+**485 open at 57 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, True Anomaly, L3Harris. Updated 30 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/ground-software?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 1 to 347 of 483. Part 1, [2](ground-software-2.md)
+Jobs 1 to 347 of 485. Part 1, [2](ground-software-2.md)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Booz Allen Hamilton** | [Network Architect and Integration Lead](https://spacejobs.now/jobs/booz-allen/network-architect-and-integration-lead?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $99,000–$225,000/yr | Dec 30 |
+| **Booz Allen Hamilton** | [Software Lead and Integration Manager](https://spacejobs.now/jobs/booz-allen/software-lead-and-integration-manager?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $86,800–$198,000/yr | Dec 30 |
+| **Booz Allen Hamilton** | [Solution Architect, Lead](https://spacejobs.now/jobs/booz-allen/solution-architect-lead?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $99,000–$225,000/yr | Dec 30 |
+| **SciTec** | [Chief Platform Engineer](https://spacejobs.now/jobs/scitec/chief-platform-engineer?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado |  | Dec 29 |
 | **Booz Allen Hamilton** | [Cyber Engineering Lead](https://spacejobs.now/jobs/booz-allen/cyber-engineering-lead?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $99,000–$225,000/yr | Dec 28 |
 | **Parsons** | [Software Engineer](https://spacejobs.now/jobs/parsons/software-engineer?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM | $74,800–$130,900/yr | Dec 28 |
 | **Parsons** | [Network Engineer](https://spacejobs.now/jobs/parsons/network-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $103,500–$181,100/yr | Dec 27 |
 | **Parsons** | [Senior Systems Administrator/Technical Lead](https://spacejobs.now/jobs/parsons/senior-systems-administrator-technical-lead?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $125,100–$225,200/yr | Dec 27 |
 | **Parsons** | [Service Desk Technician](https://spacejobs.now/jobs/parsons/service-desk-technician?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $88,400–$154,700/yr | Dec 27 |
 | **Parsons** | [System Administrator](https://spacejobs.now/jobs/parsons/system-administrator?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $103,500–$181,100/yr | Dec 27 |
-| **Booz Allen Hamilton** | [DevSecOps Engineer](https://spacejobs.now/jobs/booz-allen/devsecops-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $99,000–$225,000/yr | Dec 27 |
 | **Booz Allen Hamilton** | [GPS Information Assurance Lead](https://spacejobs.now/jobs/booz-allen/gps-information-assurance-lead?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $99,000–$225,000/yr | Dec 27 |
-| **Booz Allen Hamilton** | [Satellite Communications Network Engineer](https://spacejobs.now/jobs/booz-allen/satellite-communications-network-engineer?utm_source=github&utm_medium=cleared-list) | Honolulu, HI | $77,600–$176,000/yr | Dec 27 |
+| **Booz Allen Hamilton** | [DevSecOps Engineer](https://spacejobs.now/jobs/booz-allen/devsecops-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $99,000–$225,000/yr | Dec 27 |
 | **Booz Allen Hamilton** | [Software Engineer](https://spacejobs.now/jobs/booz-allen/software-engineer?utm_source=github&utm_medium=cleared-list) | Chantilly, VA and 1 more | $69,400–$158,000/yr | Dec 27 |
 | **BAE Systems** | [C4ISR - Software Engineering Intern, Summer 2027 (Onsite)](https://spacejobs.now/jobs/bae-systems-space/c4isr-software-engineering-intern-summer-2027-onsite?utm_source=github&utm_medium=cleared-list) | Wayne Township, NJ | $51,186–$69,088/yr | Dec 26 |
 | **BAE Systems** | [Software Engineering Intern II, (Summer 2027) Onsite](https://spacejobs.now/jobs/bae-systems-space/software-engineering-intern-ii-summer-2027-onsite?utm_source=github&utm_medium=cleared-list) | Nashua, NH | $45,553–$63,330/yr | Dec 26 |
@@ -266,7 +269,6 @@ Jobs 1 to 347 of 483. Part 1, [2](ground-software-2.md)
 | **Logos Space** | [Manager, Control Plane Software](https://spacejobs.now/jobs/logos-space/manager-control-plane-software?utm_source=github&utm_medium=cleared-list) | Mountain View, CA and 1 more | $220,000–$280,000/yr • Offers Equity | Nov 9 |
 | **Stellar Solutions** | [Cyber Architect and Integration Lead (SDIN)](https://spacejobs.now/jobs/stellar-solutions/cyber-architect-and-integration-lead-sdin?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $135,000–$175,000/yr | Nov 9 |
 | **Stellar Solutions** | [Lead Ground Systems Engineer (ESS-SR)](https://spacejobs.now/jobs/stellar-solutions/lead-ground-systems-engineer-ess-sr?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $150,000–$175,000/yr | Nov 9 |
-| **SciTec** | [Infrastructure Architect](https://spacejobs.now/jobs/scitec/infrastructure-architect?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $157,000–$193,000/yr | Nov 9 |
 | **SciTec** | [PKI and Certificate Lifecycle Engineer (Clearance Required)](https://spacejobs.now/jobs/scitec/pki-and-certificate-lifecycle-engineer-clearance-required?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $98,000–$135,000/yr | Nov 9 |
 | **SciTec** | [Senior Staff / Senior Cybersecurity Engineer (Clearance Required)](https://spacejobs.now/jobs/scitec/senior-staff-senior-cybersecurity-engineer-clearance-required?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $125,000–$193,000/yr | Nov 9 |
 | **SciTec** | [Staff / Sr Staff C++ Software Engineer](https://spacejobs.now/jobs/scitec/staff-sr-staff-c-software-engineer?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $102,000–$157,000/yr | Nov 9 |
@@ -360,5 +362,3 @@ Jobs 1 to 347 of 483. Part 1, [2](ground-software-2.md)
 | **RTX** | [Senior Platform Software Engineer (Onsite)](https://spacejobs.now/jobs/rtx/senior-platform-software-engineer-onsite?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $95,500–$181,700/yr | Oct 15 |
 | **Peraton** | [Senior Dev/Sec/Ops Software Engineer - Space Programs](https://spacejobs.now/jobs/peraton/senior-dev-sec-ops-software-engineer-space-programs?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM |  | Oct 14 |
 | **Viasat** | [Cloud Engineer - M365](https://spacejobs.now/jobs/viasat/cloud-engineer-m365?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $121,000–$191,000/yr | Oct 14 |
-| **Viasat** | [Cloud Specialist](https://spacejobs.now/jobs/viasat/cloud-specialist?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $120,500–$190,000/yr | Oct 13 |
-| **Lockheed Martin** | [Cyber Systems Security Engineering Senior Level](https://spacejobs.now/jobs/lockheed-martin/cyber-systems-security-engineering-senior-level?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 1 more | $110,300–$204,900/yr | Oct 13 |

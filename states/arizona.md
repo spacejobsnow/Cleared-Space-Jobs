@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Arizona"
-description: "126 open space roles in Arizona (Northrop Grumman, General Dynamics Mission Systems, RTX, Rocket Lab, Viasat), that name a security clearance, updated daily."
+description: "125 open space roles in Arizona (Northrop Grumman, General Dynamics Mission Systems, RTX, Rocket Lab, Viasat), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Arizona
 
-**126 open at 8 companies, most at Northrop Grumman, General Dynamics Mission Systems, RTX, Rocket Lab, Viasat. Updated 30 Dec 2026.**
+**125 open at 8 companies, most at Northrop Grumman, General Dynamics Mission Systems, RTX, Rocket Lab, Viasat. Updated 30 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/arizona?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -44,7 +44,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [Industrial Security Analyst - Level 2](https://spacejobs.now/jobs/northrop-grumman/industrial-security-analyst-level-2?utm_source=github&utm_medium=cleared-list) | Dulles, VA and 1 more | $65,500–$117,000/yr | Dec 14 |
 | **Northrop Grumman** | [Sr Principal I&T Project Manager - Level 4](https://spacejobs.now/jobs/northrop-grumman/sr-principal-i-t-project-manager-level-4?utm_source=github&utm_medium=cleared-list) | Gilbert, AZ | $127,000–$191,000/yr | Dec 14 |
 | **Northrop Grumman** | [Staff Technical Services Project Management](https://spacejobs.now/jobs/northrop-grumman/staff-technical-services-project-management?utm_source=github&utm_medium=cleared-list) | Gilbert, AZ | $158,500–$237,500/yr | Dec 14 |
-| **Rocket Lab** | [Senior Integration & Test Engineer II](https://spacejobs.now/jobs/rocket-lab/senior-integration-test-engineer-ii?utm_source=github&utm_medium=cleared-list) | Tucson, AZ and 1 more |  | Dec 11 |
 | **RTX** | [Electrical Components Engineer Intern (Summer 2027) (Onsite)](https://spacejobs.now/jobs/rtx/electrical-components-engineer-intern-summer-2027-onsite?utm_source=github&utm_medium=cleared-list) | Tucson, AZ | $37,000–$82,000/yr | Dec 10 |
 | **Northrop Grumman** | [GNC Engineer: Aerodynamics (Secret) Level 3/4 Chandler](https://spacejobs.now/jobs/northrop-grumman/gnc-engineer-aerodynamics-secret-level-3-4-chandler?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $101,500–$152,500/yr | Dec 10 |
 | **Northrop Grumman** | [GNC Engineer: Actuators (Secret) - Level 3/4 (Chandler)](https://spacejobs.now/jobs/northrop-grumman/gnc-engineer-actuators-secret-level-3-4-chandler?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $101,500–$152,500/yr | Dec 10 |

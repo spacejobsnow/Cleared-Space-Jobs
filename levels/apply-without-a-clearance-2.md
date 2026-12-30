@@ -1,16 +1,17 @@
 ---
 title: "Apply-without-a-clearance space jobs, part 2"
-description: "637 open apply-without-a-clearance roles at US space companies (Lockheed Martin, L3Harris, Northrop Grumman, Inversion Space, Amazon Leo), updated daily."
+description: "634 open apply-without-a-clearance roles at US space companies (Lockheed Martin, L3Harris, Northrop Grumman, Inversion Space, Amazon Leo), updated daily."
 ---
 
 # Apply-without-a-clearance space jobs, part 2
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 361 to 637 of 637. Part [1](apply-without-a-clearance.md), 2
+Jobs 361 to 634 of 634. Part [1](apply-without-a-clearance.md), 2
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Logos Space** | [Manager, Control Plane Software](https://spacejobs.now/jobs/logos-space/manager-control-plane-software?utm_source=github&utm_medium=cleared-list) | Mountain View, CA and 1 more | $220,000–$280,000/yr • Offers Equity | Nov 9 |
 | **Lockheed Martin** | [Subcontract Administration Stf - E4](https://spacejobs.now/jobs/lockheed-martin/subcontract-administration-stf-e4?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 3 more | $89,100–$165,500/yr | Nov 9 |
 | **Johns Hopkins APL** | [RF & High-Frequency Hardware Engineer](https://spacejobs.now/jobs/johns-hopkins-apl/rf-high-frequency-hardware-engineer?utm_source=github&utm_medium=cleared-list) | Laurel, MD | $100,000/yr | Nov 9 |
 | **Sierra Lobo** | [Support Program Project Manager](https://spacejobs.now/jobs/sierra-lobo/support-program-project-manager?utm_source=github&utm_medium=cleared-list) | Edwards AFB, CA |  | Nov 9 |
@@ -104,13 +105,11 @@ Jobs 361 to 637 of 637. Part [1](apply-without-a-clearance.md), 2
 | **Northrop Grumman** | [Engineer Electrical Level 4 - Power Subsystems - Dulles](https://spacejobs.now/jobs/northrop-grumman/engineer-electrical-level-4-power-subsystems-dulles?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $142,200–$213,400/yr | Oct 26 |
 | **L3Harris** | [Senior Supervisor, Operations Management](https://spacejobs.now/jobs/l3harris/senior-supervisor-operations-management?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $76,500–$141,500/yr | Oct 23 |
 | **L3Harris** | [Specialist, Manufacturing Engineering](https://spacejobs.now/jobs/l3harris/specialist-manufacturing-engineering?utm_source=github&utm_medium=cleared-list) | Fort Wayne, IN |  | Oct 23 |
-| **L3Harris** | [Sr. Associate, Test Engineer - Instrumentation](https://spacejobs.now/jobs/l3harris/sr-associate-test-engineer-instrumentation?utm_source=github&utm_medium=cleared-list) | MS |  | Oct 23 |
 | **Proteus Space** | [Embedded Flight Software Engineer](https://spacejobs.now/jobs/proteus-space/embedded-flight-software-engineer?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $130,000–$180,000/yr | Oct 22 |
 | **Inversion Space** | [Hardware Test and Automation Engineer I](https://spacejobs.now/jobs/inversion-space/hardware-test-and-automation-engineer-i?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $77,000–$116,000/yr | Oct 22 |
 | **Lockheed Martin** | [Locksmith - N4](https://spacejobs.now/jobs/lockheed-martin/locksmith-n4?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $67,900–$126,100/yr | Oct 22 |
 | **Johns Hopkins APL** | [Spacecraft Power Electronics Engineer](https://spacejobs.now/jobs/johns-hopkins-apl/spacecraft-power-electronics-engineer?utm_source=github&utm_medium=cleared-list) | Laurel, MD | $100,000/yr | Oct 22 |
 | **Johns Hopkins APL** | [Spacecraft Power System Engineer](https://spacejobs.now/jobs/johns-hopkins-apl/spacecraft-power-system-engineer?utm_source=github&utm_medium=cleared-list) | Laurel, MD | $105,000/yr | Oct 22 |
-| **L3Harris** | [Sr. Associate, Test Engineer](https://spacejobs.now/jobs/l3harris/sr-associate-test-engineer?utm_source=github&utm_medium=cleared-list) | MS |  | Oct 22 |
 | **Amazon Leo** | [Network Development Engineer II , ALG Software and Network Integration and Test](https://spacejobs.now/jobs/amazon-leo/network-development-engineer-ii-alg-software-and-network-integration-and-test?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $136,000–$184,000/yr | Oct 22 |
 | **Inversion Space** | [Procurement Specialist II](https://spacejobs.now/jobs/inversion-space/procurement-specialist-ii?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $80,000–$125,000/yr | Oct 21 |
 | **Lockheed Martin** | [Technician - Process Specialist - Level 3](https://spacejobs.now/jobs/lockheed-martin/technician-process-specialist-level-3?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $56,600–$105,000/yr | Oct 21 |
@@ -145,14 +144,13 @@ Jobs 361 to 637 of 637. Part [1](apply-without-a-clearance.md), 2
 | **Millennium Space Systems** | [Environmental Test Technician B Second Shift](https://spacejobs.now/jobs/millennium-space-systems/environmental-test-technician-b-second-shift?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $22.58–$33.33/hr | Oct 13 |
 | **Millennium Space Systems** | [Environmental Test Technician Senior First Shift](https://spacejobs.now/jobs/millennium-space-systems/environmental-test-technician-senior-first-shift?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $29.42–$47.09/hr | Oct 13 |
 | **L3Harris** | [Senior Software Engineer (SMES) - Drivers/BSPs and Firmware](https://spacejobs.now/jobs/l3harris/senior-software-engineer-smes-drivers-bsps-and-firmware?utm_source=github&utm_medium=cleared-list) | Camden, NJ |  | Oct 13 |
-| **L3Harris** | [Sr. Specialist, Production Planning](https://spacejobs.now/jobs/l3harris/sr-specialist-production-planning?utm_source=github&utm_medium=cleared-list) | MS |  | Oct 9 |
 | **L3Harris** | [Specialist, Integration and Test Software Engineer (Palm Bay, FL - Top Secret Security Clearance)](https://spacejobs.now/jobs/l3harris/specialist-integration-and-test-software-engineer-palm-bay-fl-top-secret-security?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Oct 9 |
 | **Lockheed Martin** | [Industrial Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/industrial-engineer-e2?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $79,300–$147,300/yr | Oct 8 |
 | **Lockheed Martin** | [Laser Electro-Optical Eng Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/laser-electro-optical-eng-sr-stf-e5?utm_source=github&utm_medium=cleared-list) | Louisville, CO | $166,900–$309,900/yr | Oct 8 |
 | **Lockheed Martin** | [Industrial Engineer - Level 2](https://spacejobs.now/jobs/lockheed-martin/industrial-engineer-level-2?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $79,300–$147,300/yr | Oct 8 |
-| **Northrop Grumman** | [Algorithms Software Engineer - Level 2 or 3 - (AHT)](https://spacejobs.now/jobs/northrop-grumman/algorithms-software-engineer-level-2-or-3-aht?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $91,800–$137,600/yr | Oct 8 |
 | **Northrop Grumman** | [Software Engineering Lead - Level 3 or 4 (AHT)](https://spacejobs.now/jobs/northrop-grumman/software-engineering-lead-level-3-or-4-aht?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $114,000–$171,000/yr | Oct 8 |
 | **Northrop Grumman** | [Systems Engineer - Level 3 (Agile Release Train Engineer) - AHT](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-level-3-agile-release-train-engineer-aht?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $114,000–$171,000/yr | Oct 8 |
+| **Northrop Grumman** | [Algorithms Software Engineer - Level 2 or 3 - (AHT)](https://spacejobs.now/jobs/northrop-grumman/algorithms-software-engineer-level-2-or-3-aht?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $91,800–$137,600/yr | Oct 8 |
 | **K2 Space** | [Spacecraft Fluids & Pumps Engineering Technician](https://spacejobs.now/jobs/k2-space/spacecraft-fluids-pumps-engineering-technician?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $35–$45/hr | Oct 7 |
 | **Ursa Major** | [Systems Engineer](https://spacejobs.now/jobs/ursa-major/systems-engineer?utm_source=github&utm_medium=cleared-list) | Berthoud, Colorado | $81,000–$101,000/yr | Oct 7 |
 | **Frontgrade Technologies** | [Test Engineer III](https://spacejobs.now/jobs/frontgrade/test-engineer-iii?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $84,000–$125,000/yr | Oct 7 |
@@ -205,7 +203,6 @@ Jobs 361 to 637 of 637. Part [1](apply-without-a-clearance.md), 2
 | **Lockheed Martin** | [Electronics Engineer, Staff](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-staff?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $104,900–$194,700/yr | Sep 17 |
 | **York Space Systems** | [DoW Skillbridge (Active US Military) - Flight Software](https://spacejobs.now/jobs/york-space-systems/dow-skillbridge-active-us-military-flight-software?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO |  | Sep 17 |
 | **SpaceX** | [Integration Technician (Payloads) - Multiple Shifts](https://spacejobs.now/jobs/spacex/integration-technician-payloads-multiple-shifts?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $23.00–$29.75/hr | Sep 16 |
-| **Lockheed Martin** | [Asset Specialist, Associate](https://spacejobs.now/jobs/lockheed-martin/asset-specialist-associate?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $24.34–$40.68/hr | Sep 15 |
 | **Lockheed Martin** | [Dev Sec Engineering Sr - Level 3 (Top Secret)](https://spacejobs.now/jobs/lockheed-martin/dev-sec-engineering-sr-level-3-top-secret?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $110,300–$204,900/yr | Sep 14 |
 | **Inversion Space** | [Engineering Manager, Arc Vehicle Mechanical](https://spacejobs.now/jobs/inversion-space/engineering-manager-arc-vehicle-mechanical?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $148,000–$203,000/yr | Sep 12 |
 | **Inversion Space** | [Avionics Wire Harness Technician II](https://spacejobs.now/jobs/inversion-space/avionics-wire-harness-technician-ii?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $32–$47/hr | Sep 11 |

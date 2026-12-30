@@ -1,17 +1,16 @@
 ---
 title: "Cleared business and programs jobs in space, part 2"
-description: "478 open business and programs roles at US space companies (Lockheed Martin, Northrop Grumman, L3Harris, Booz Allen Hamilton, Viasat), that name a security clearance, updated daily."
+description: "477 open business and programs roles at US space companies (Lockheed Martin, Northrop Grumman, Booz Allen Hamilton, L3Harris, Viasat), that name a security clearance, updated daily."
 ---
 
 # Cleared business and programs jobs in space, part 2
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 357 to 478 of 478. Part [1](business-programs.md), 2
+Jobs 357 to 477 of 477. Part [1](business-programs.md), 2
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
-| **NASA Jet Propulsion Laboratory (JPL)** | [Program Area Manager IV/V TS/SCI ( National Programs Office – U.S. Space Force)](https://spacejobs.now/jobs/jpl/program-area-manager-iv-v-ts-sci-national-programs-office-u-s-space-force?utm_source=github&utm_medium=cleared-list) | Pasadena, CA | $217,152–$263,848/yr | Oct 20 |
 | **SciTec** | [Technical Program Manager (Radar)](https://spacejobs.now/jobs/scitec/technical-program-manager-radar?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $161,000–$232,000/yr | Oct 19 |
 | **Peraton** | [Direct-to-Earth (DTE) Project Manager / Space Programs](https://spacejobs.now/jobs/peraton/direct-to-earth-dte-project-manager-space-programs?utm_source=github&utm_medium=cleared-list) | Wallops Island, VA |  | Oct 16 |
 | **Planet** | [Senior Director, Product Management - Defense and Intelligence](https://spacejobs.now/jobs/planet/senior-director-product-management-defense-and-intelligence?utm_source=github&utm_medium=cleared-list) | Arlington, VA and 1 more | $228,700–$325,600/yr | Oct 16 |

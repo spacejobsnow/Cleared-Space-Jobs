@@ -1,16 +1,20 @@
 ---
 title: "Security clearance space jobs in Colorado, part 3"
-description: "864 open space roles in Colorado (Lockheed Martin, BAE Systems, Northrop Grumman, True Anomaly, York Space Systems), that name a security clearance, updated daily."
+description: "867 open space roles in Colorado (Lockheed Martin, BAE Systems, Northrop Grumman, True Anomaly, York Space Systems), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Colorado, part 3
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 697 to 864 of 864. Part [1](colorado.md), [2](colorado-2.md), 3
+Jobs 698 to 867 of 867. Part [1](colorado.md), [2](colorado-2.md), 3
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Northrop Grumman** | [Kinematic Modeling & Simulation Systems Engineer - Level 2 or 3 (AHT)](https://spacejobs.now/jobs/northrop-grumman/kinematic-modeling-simulation-systems-engineer-level-2-or-3-aht?utm_source=github&utm_medium=cleared-list) | Schriever AFB, CO | $83,400–$125,200/yr | Oct 6 |
+| **Northrop Grumman** | [Sr. Principal Systems Engineer – Ground-Based Radar](https://spacejobs.now/jobs/northrop-grumman/sr-principal-systems-engineer-ground-based-radar?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $122,800–$213,400/yr | Oct 6 |
+| **True Anomaly** | [Technical Program Manager, Payloads](https://spacejobs.now/jobs/true-anomaly/technical-program-manager-payloads?utm_source=github&utm_medium=cleared-list) | Denver, CO | $120,000–$175,000/yr | Oct 5 |
+| **True Anomaly** | [Senior Propulsion Development Engineer, Test Stand](https://spacejobs.now/jobs/true-anomaly/senior-propulsion-development-engineer-test-stand?utm_source=github&utm_medium=cleared-list) | Denver, CO | $165,000/yr | Oct 5 |
 | **True Anomaly** | [Senior Propulsion Engineer, Design (Combustion Devices)](https://spacejobs.now/jobs/true-anomaly/senior-propulsion-engineer-design-combustion-devices?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $165,000/yr | Oct 5 |
 | **Lockheed Martin** | [Systems Administration Stf - E4](https://spacejobs.now/jobs/lockheed-martin/systems-administration-stf-e4?utm_source=github&utm_medium=cleared-list) | Boulder, CO and 1 more | $118,000–$219,100/yr | Oct 5 |
 | **Lockheed Martin** | [Electronics Engineer Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-sr-stf-e5?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $145,100–$269,500/yr | Oct 5 |
@@ -31,7 +35,6 @@ Jobs 697 to 864 of 864. Part [1](colorado.md), [2](colorado-2.md), 3
 | **Lockheed Martin** | [System Integration & Test Engineer 1](https://spacejobs.now/jobs/lockheed-martin/system-integration-test-engineer-1?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $65,500–$121,700/yr | Oct 1 |
 | **Lockheed Martin** | [Subcontract Management Sr Stf](https://spacejobs.now/jobs/lockheed-martin/subcontract-management-sr-stf?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $123,400–$229,200/yr | Oct 1 |
 | **Lockheed Martin** | [Mechanical Engineer Stf](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-stf?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 1 more | $104,900–$194,700/yr | Oct 1 |
-| **Space Dynamics Laboratory** | [Enterprise Architecture Mission Engineer](https://spacejobs.now/jobs/space-dynamics-laboratory/enterprise-architecture-mission-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $128,000–$170,000/yr | Oct 1 |
 | **Lockheed Martin** | [Systems Engineer Senior Staff (Level 5)](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-senior-staff-level-5?utm_source=github&utm_medium=cleared-list) | Highlands Ranch, CO and 2 more | $129,000–$269,500/yr | Sep 30 |
 | **Lockheed Martin** | [Systems Engineer Senior Staff](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-senior-staff?utm_source=github&utm_medium=cleared-list) | Highlands Ranch, CO | $145,100–$269,500/yr | Sep 30 |
 | **Lockheed Martin** | [Staff Propulsion Engineer](https://spacejobs.now/jobs/lockheed-martin/staff-propulsion-engineer?utm_source=github&utm_medium=cleared-list) | Highlands Ranch, CO and 1 more | $118,000–$219,100/yr | Sep 30 |
@@ -46,13 +49,13 @@ Jobs 697 to 864 of 864. Part [1](colorado.md), [2](colorado-2.md), 3
 | **True Anomaly** | [Engineering Manager, Software (Modeling and Simulation)](https://spacejobs.now/jobs/true-anomaly/engineering-manager-software-modeling-and-simulation?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $160,000–$250,000/yr | Sep 30 |
 | **True Anomaly** | [Senior Software Engineer, Spacecraft Simulation](https://spacejobs.now/jobs/true-anomaly/senior-software-engineer-spacecraft-simulation?utm_source=github&utm_medium=cleared-list) | Denver, CO and 2 more | $140,000–$215,000/yr | Sep 30 |
 | **True Anomaly** | [Software Engineer II, Spacecraft Simulation](https://spacejobs.now/jobs/true-anomaly/software-engineer-ii-spacecraft-simulation?utm_source=github&utm_medium=cleared-list) | Denver, CO and 2 more | $90,000–$140,000/yr | Sep 30 |
-| **Rocket Lab** | [Flight Analysis Engineer I/II](https://spacejobs.now/jobs/rocket-lab/flight-analysis-engineer-i-ii?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $100,000–$125,000/yr | Sep 30 |
 | **Lockheed Martin** | [Electronics Engineer IV, Battery Design](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-iv-battery-design?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $135,700–$251,900/yr | Sep 30 |
 | **Lockheed Martin** | [Systems Integration/Test Engineer Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-sr-stf-e5?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $145,100–$269,500/yr | Sep 29 |
 | **Lockheed Martin** | [Physical Security Representative - E2](https://spacejobs.now/jobs/lockheed-martin/physical-security-representative-e2?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $67,400–$125,200/yr | Sep 29 |
 | **True Anomaly** | [Information Systems Security Officer (ISSO)](https://spacejobs.now/jobs/true-anomaly/information-systems-security-officer-isso?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $115,000–$160,000/yr | Sep 29 |
-| **York Space Systems** | [Systems Architect Engineer - New Business Proposals](https://spacejobs.now/jobs/york-space-systems/systems-architect-engineer-new-business-proposals?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO | $185,000–$225,000/yr | Sep 29 |
 | **York Space Systems** | [Solutions Architect Engineer – New Business Proposals](https://spacejobs.now/jobs/york-space-systems/solutions-architect-engineer-new-business-proposals?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO | $185,000–$225,000/yr | Sep 29 |
+| **York Space Systems** | [Systems Architect Engineer - New Business Proposals](https://spacejobs.now/jobs/york-space-systems/systems-architect-engineer-new-business-proposals?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO | $185,000–$225,000/yr | Sep 29 |
+| **Lockheed Martin** | [Satellite Systems Integration and Test Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/satellite-systems-integration-and-test-engineer-e2?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $91,200–$169,400/yr | Sep 28 |
 | **Lockheed Martin** | [Technician Sr Spec](https://spacejobs.now/jobs/lockheed-martin/technician-sr-spec?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $67,900–$126,100/yr | Sep 28 |
 | **Lockheed Martin** | [Technician Sr - Secret Clearance required to start](https://spacejobs.now/jobs/lockheed-martin/technician-sr-secret-clearance-required-to-start?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $47,100–$87,500/yr | Sep 28 |
 | **Lockheed Martin** | [Technician Sr Spec - MUST HAVE TS TSI W/ POLY CLEARANCE TO START](https://spacejobs.now/jobs/lockheed-martin/technician-sr-spec-must-have-ts-tsi-w-poly-clearance-to-start?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $67,900–$126,100/yr | Sep 28 |
@@ -85,7 +88,6 @@ Jobs 697 to 864 of 864. Part [1](colorado.md), [2](colorado-2.md), 3
 | **Lockheed Martin** | [A/AI Software & Systems Architect Sr](https://spacejobs.now/jobs/lockheed-martin/a-ai-software-systems-architect-sr?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 2 more | $110,300–$204,900/yr | Sep 17 |
 | **York Space Systems** | [DoW Skillbridge (Active US Military) - Flight Software](https://spacejobs.now/jobs/york-space-systems/dow-skillbridge-active-us-military-flight-software?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO |  | Sep 17 |
 | **RTX** | [Senior Manager, Program Management](https://spacejobs.now/jobs/rtx/senior-manager-program-management?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $132,400–$251,600/yr | Sep 16 |
-| **Lockheed Martin** | [Asset Specialist, Associate](https://spacejobs.now/jobs/lockheed-martin/asset-specialist-associate?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $24.34–$40.68/hr | Sep 15 |
 | **Lockheed Martin** | [Edge Processing and Electronics Sr. Program Manager](https://spacejobs.now/jobs/lockheed-martin/edge-processing-and-electronics-sr-program-manager?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 2 more | $205,300–$381,300/yr | Sep 15 |
 | **Lockheed Martin** | [Capture Manager - Business Development Analyst](https://spacejobs.now/jobs/lockheed-martin/capture-manager-business-development-analyst?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $145,100–$269,500/yr | Sep 15 |
 | **Ursa Major** | [Staff Design Engineer, Solid Rocket Motor Cases](https://spacejobs.now/jobs/ursa-major/staff-design-engineer-solid-rocket-motor-cases?utm_source=github&utm_medium=cleared-list) | Berthoud, Colorado | $143,360–$179,200/yr | Sep 14 |

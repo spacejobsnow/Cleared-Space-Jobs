@@ -1,11 +1,11 @@
 ---
 title: "Polygraph space jobs"
-description: "250 open polygraph roles at US space companies (BAE Systems, Lockheed Martin, Northrop Grumman, CACI, Booz Allen Hamilton), updated daily."
+description: "261 open polygraph roles at US space companies (BAE Systems, Lockheed Martin, Northrop Grumman, Booz Allen Hamilton, CACI), updated daily."
 ---
 
 # Polygraph space jobs
 
-**250 open at 35 companies, most at BAE Systems, Lockheed Martin, Northrop Grumman, CACI, Booz Allen Hamilton. Updated 30 Dec 2026.**
+**261 open at 35 companies, most at BAE Systems, Lockheed Martin, Northrop Grumman, Booz Allen Hamilton, CACI. Updated 30 Dec 2026.**
 
 Roles whose posting names a polygraph (CI or full-scope) beside the clearance. The same list with pay and filters: [polygraph space jobs on SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/polygraph?utm_source=github&utm_medium=cleared-list).
 
@@ -13,6 +13,16 @@ Roles whose posting names a polygraph (CI or full-scope) beside the clearance. T
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Booz Allen Hamilton** | [Solution Architect, Lead](https://spacejobs.now/jobs/booz-allen/solution-architect-lead?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $99,000–$225,000/yr | Dec 30 |
+| **Booz Allen Hamilton** | [Astrodynamics Aerospace Engineer, Lead](https://spacejobs.now/jobs/booz-allen/astrodynamics-aerospace-engineer-lead?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $112,800–$257,000/yr | Dec 30 |
+| **Booz Allen Hamilton** | [Real Time Operations Analyst](https://spacejobs.now/jobs/booz-allen/real-time-operations-analyst?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $61,900–$141,000/yr | Dec 30 |
+| **Booz Allen Hamilton** | [Analytic Methodologist](https://spacejobs.now/jobs/booz-allen/analytic-methodologist?utm_source=github&utm_medium=cleared-list) | Springfield, VA | $77,600–$176,000/yr | Dec 30 |
+| **Booz Allen Hamilton** | [Analytic Methodologist, Senior](https://spacejobs.now/jobs/booz-allen/analytic-methodologist-senior?utm_source=github&utm_medium=cleared-list) | Springfield, VA | $77,600–$176,000/yr | Dec 30 |
+| **Booz Allen Hamilton** | [Data Analyst, Lead](https://spacejobs.now/jobs/booz-allen/data-analyst-lead?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $99,000–$225,000/yr | Dec 30 |
+| **Booz Allen Hamilton** | [Data Scientist](https://spacejobs.now/jobs/booz-allen/data-scientist?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $77,600–$176,000/yr | Dec 30 |
+| **Booz Allen Hamilton** | [GEOINT Collection Manager, Mid](https://spacejobs.now/jobs/booz-allen/geoint-collection-manager-mid?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $61,900–$141,000/yr | Dec 30 |
+| **Booz Allen Hamilton** | [GEOINT Source Throughput Analyst](https://spacejobs.now/jobs/booz-allen/geoint-source-throughput-analyst?utm_source=github&utm_medium=cleared-list) | Springfield, VA | $77,600–$176,000/yr | Dec 30 |
+| **Booz Allen Hamilton** | [Intelligence Targeting Analyst, Senior](https://spacejobs.now/jobs/booz-allen/intelligence-targeting-analyst-senior?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $99,000–$225,000/yr | Dec 30 |
 | **Booz Allen Hamilton** | [MASINT Analyst, Senior](https://spacejobs.now/jobs/booz-allen/masint-analyst-senior?utm_source=github&utm_medium=cleared-list) | Dayton, OH | $77,500–$176,000/yr | Dec 28 |
 | **US Space Force** | [Orbital Analyst](https://spacejobs.now/jobs/us-space-force/orbital-analyst?utm_source=github&utm_medium=cleared-list) | Schriever AFB, CO | $91,870–$142,022/yr | Dec 28 |
 | **L3Harris** | [Lead, Systems Engineer - Flight Safety Test Coordinator](https://spacejobs.now/jobs/l3harris/lead-systems-engineer-flight-safety-test-coordinator?utm_source=github&utm_medium=cleared-list) | Springfield, VA | $127,500–$236,500/yr | Dec 28 |
@@ -59,7 +69,7 @@ Roles whose posting names a polygraph (CI or full-scope) beside the clearance. T
 | **L3Harris** | [Senior Manager, Systems Engineering (Technical Manager)](https://spacejobs.now/jobs/l3harris/senior-manager-systems-engineering-technical-manager?utm_source=github&utm_medium=cleared-list) | Springfield, VA | $153,000–$284,000/yr | Dec 10 |
 | **CACI** | [Junior Systems Engineer](https://spacejobs.now/jobs/caci/junior-systems-engineer?utm_source=github&utm_medium=cleared-list) | Sarasota, FL | $55,100–$134,400/yr | Dec 9 |
 | **Iridium** | [National Security Missions - Program Manager](https://spacejobs.now/jobs/iridium/national-security-missions-program-manager?utm_source=github&utm_medium=cleared-list) | Reston, VA | $175,000–$228,000/yr | Dec 9 |
-| **RTX** | [Sr Principal Systems Engineer – Technical Subcontracts Manager](https://spacejobs.now/jobs/rtx/sr-principal-systems-engineer-technical-subcontracts-manager?utm_source=github&utm_medium=cleared-list) | dulles, VA | $145,600–$276,800/yr | Dec 9 |
+| **RTX** | [Sr Principal Systems Engineer – Technical Subcontracts Manager](https://spacejobs.now/jobs/rtx/sr-principal-systems-engineer-technical-subcontracts-manager?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $145,600–$276,800/yr | Dec 9 |
 | **RTX** | [Sr Systems Test Engineer - Enterprise Test (Onsite)](https://spacejobs.now/jobs/rtx/sr-systems-test-engineer-enterprise-test-onsite?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $86,800–$165,200/yr | Dec 9 |
 | **Peraton** | [Satellite Ground Terminal Operator Engineer](https://spacejobs.now/jobs/peraton/satellite-ground-terminal-operator-engineer?utm_source=github&utm_medium=cleared-list) | Herndon, VA |  | Dec 8 |
 | **Lockheed Martin** | [Information Systems Security Officer Sr - E3 (Clearance Required)](https://spacejobs.now/jobs/lockheed-martin/information-systems-security-officer-sr-e3-clearance-required?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $85,300–$158,300/yr | Dec 8 |
@@ -151,6 +161,7 @@ Roles whose posting names a polygraph (CI or full-scope) beside the clearance. T
 | **Lockheed Martin** | [Software/IT Engineering Manager](https://spacejobs.now/jobs/lockheed-martin/software-it-engineering-manager?utm_source=github&utm_medium=cleared-list) | Springfield, VA | $166,900–$309,900/yr | Nov 4 |
 | **BAE Systems** | [Principal Engineer – Spacecraft System Test Engineer (AI&T)](https://spacejobs.now/jobs/bae-systems-space/principal-engineer-spacecraft-system-test-engineer-ai-t?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $118,095–$200,762/yr | Nov 4 |
 | **L3Harris** | [Lead, Manufacturing Engineer](https://spacejobs.now/jobs/l3harris/lead-manufacturing-engineer?utm_source=github&utm_medium=cleared-list) | Rochester, NY | $101,500–$188,500/yr | Nov 4 |
+| **BAE Systems** | [Optical Engineer Senior](https://spacejobs.now/jobs/bae-systems-space/optical-engineer-senior?utm_source=github&utm_medium=cleared-list) | Westminster, CO | $97,008–$164,914/yr | Nov 3 |
 | **BAE Systems** | [Engineer Senior – Spacecraft Optical Communications - $20K Sign On Bonus](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-spacecraft-optical-communications-20k-sign-on-bonus?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $97,008–$164,914/yr | Nov 3 |
 | **Peraton** | [Satellite Communications/Ground Systems Integration & Test Engineer](https://spacejobs.now/jobs/peraton/satellite-communications-ground-systems-integration-test-engineer?utm_source=github&utm_medium=cleared-list) | Greenbelt, MD |  | Nov 3 |
 | **BAE Systems** | [Engineer Senior – Spacecraft Mechanical Design](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-spacecraft-mechanical-design?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $97,008–$164,914/yr | Nov 3 |
@@ -188,11 +199,11 @@ Roles whose posting names a polygraph (CI or full-scope) beside the clearance. T
 | **BAE Systems** | [Engineer Senior Principal – GN&C - $15k Sign On Bonus](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-gn-c-15k-sign-on-bonus?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $132,962–$226,035/yr | Oct 30 |
 | **BAE Systems** | [Engineer Senior Principal II – EOIR Architect](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-ii-eoir-architect?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $149,603–$254,317/yr | Oct 30 |
 | **BAE Systems** | [Engineer Senior Principal II – RF Systems Analyst - $25K Sign-On Bonus](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-ii-rf-systems-analyst-25k-sign-on-bonus?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $149,603–$254,317/yr | Oct 30 |
+| **BAE Systems** | [Manager III - Capture Management Solutions Architect](https://spacejobs.now/jobs/bae-systems-space/manager-iii-capture-management-solutions-architect?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $153,377–$260,743/yr | Oct 30 |
 | **BAE Systems** | [Chief Systems Engineer – Sr Principal SE](https://spacejobs.now/jobs/bae-systems-space/chief-systems-engineer-sr-principal-se?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $132,962–$226,035/yr | Oct 30 |
 | **BAE Systems** | [Engineer II – Core Systems Engineering](https://spacejobs.now/jobs/bae-systems-space/engineer-ii-core-systems-engineering?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $79,365–$134,921/yr | Oct 30 |
 | **BAE Systems** | [Lead Systems Engineer - Principal SE](https://spacejobs.now/jobs/bae-systems-space/lead-systems-engineer-principal-se?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $118,095–$200,762/yr | Oct 30 |
 | **BAE Systems** | [Systems Engineer I – Core Systems Engineering - $5,000 Sign On Bonus](https://spacejobs.now/jobs/bae-systems-space/systems-engineer-i-core-systems-engineering-5-000-sign-on-bonus?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $64,926–$110,374/yr | Oct 30 |
-| **BAE Systems** | [Manager III - Capture Management Solutions Architect](https://spacejobs.now/jobs/bae-systems-space/manager-iii-capture-management-solutions-architect?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $153,377–$260,743/yr | Oct 30 |
 | **Virginia Space** | [Security Specialist CI](https://spacejobs.now/jobs/virginia-space/security-specialist-ci?utm_source=github&utm_medium=cleared-list) | Norfolk, VA and 1 more | $80,721–$105,322/yr | Oct 30 |
 | **Lockheed Martin** | [Logistics/Property Manager](https://spacejobs.now/jobs/lockheed-martin/logistics-property-manager?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $100,200–$186,200/yr | Oct 30 |
 | **Iridium** | [Senior Security Analyst / FSO](https://spacejobs.now/jobs/iridium/senior-security-analyst-fso?utm_source=github&utm_medium=cleared-list) | McLean, VA | $108,000–$140,000/yr | Oct 30 |

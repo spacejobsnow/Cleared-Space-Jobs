@@ -1,16 +1,35 @@
 ---
 title: "TS/SCI clearance space jobs, part 3"
-description: "975 open TS/SCI clearance roles at US space companies (Lockheed Martin, Northrop Grumman, True Anomaly, L3Harris, Rocket Lab), updated daily."
+description: "988 open TS/SCI clearance roles at US space companies (Lockheed Martin, Northrop Grumman, True Anomaly, L3Harris, Booz Allen Hamilton), updated daily."
 ---
 
 # TS/SCI clearance space jobs, part 3
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 708 to 975 of 975. Part [1](ts-sci.md), [2](ts-sci-2.md), 3
+Jobs 707 to 988 of 988. Part [1](ts-sci.md), [2](ts-sci-2.md), 3
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **True Anomaly** | [Mission Security Administrator II](https://spacejobs.now/jobs/true-anomaly/mission-security-administrator-ii?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $85,000–$120,000/yr | Oct 20 |
+| **L3Harris** | [Sr Specialist, Thermal Analyst Mechanical Engineer (Space Systems) : Sign-on bonus ($20K max)](https://spacejobs.now/jobs/l3harris/sr-specialist-thermal-analyst-mechanical-engineer-space-systems-sign-on-bonus-20k-max?utm_source=github&utm_medium=cleared-list) | Wilmington, MA |  | Oct 20 |
+| **Firefly Aerospace** | [Chief Engineer, Launch Vehicles](https://spacejobs.now/jobs/firefly-aerospace/chief-engineer-launch-vehicles?utm_source=github&utm_medium=cleared-list) | Cedar Park, TX |  | Oct 20 |
+| **Lockheed Martin** | [Facilities HVAC Engineer](https://spacejobs.now/jobs/lockheed-martin/facilities-hvac-engineer?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $85,300–$158,300/yr | Oct 19 |
+| **Turion Space** | [Staff Mission Operations Engineer](https://spacejobs.now/jobs/turion-space/staff-mission-operations-engineer?utm_source=github&utm_medium=cleared-list) | Irvine, CA | $175,000–$225,000/yr | Oct 19 |
+| **L3Harris** | [Lead, Software Engineer](https://spacejobs.now/jobs/l3harris/lead-software-engineer?utm_source=github&utm_medium=cleared-list) | Chantilly, VA and 4 more |  | Oct 19 |
+| **RTX** | [Intelligence Analyst](https://spacejobs.now/jobs/rtx/intelligence-analyst?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $57,200–$108,800/yr | Oct 16 |
+| **Turion Space** | [Chief Engineer, Space Domain Awareness](https://spacejobs.now/jobs/turion-space/chief-engineer-space-domain-awareness?utm_source=github&utm_medium=cleared-list) | Irvine, CA | $200,000–$275,000/yr | Oct 15 |
+| **Lockheed Martin** | [Electronics Engineer Sr Stf](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-sr-stf?utm_source=github&utm_medium=cleared-list) | Severn, MD | $145,100–$269,500/yr | Oct 15 |
+| **Peraton** | [Senior Space Enterprise Coordinator](https://spacejobs.now/jobs/peraton/senior-space-enterprise-coordinator?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA |  | Oct 15 |
+| **ASRC Federal** | [Network Engineer (supporting the Naval Research Lab - Blossom Point)](https://spacejobs.now/jobs/asrc-federal/network-engineer-supporting-the-naval-research-lab-blossom-point?utm_source=github&utm_medium=cleared-list) | Welcome, MD |  | Oct 15 |
+| **Rocket Lab** | [Principal Program Manager](https://spacejobs.now/jobs/rocket-lab/principal-program-manager?utm_source=github&utm_medium=cleared-list) | Tucson, AZ |  | Oct 14 |
+| **Rocket Lab** | [Principal Integration & Test Engineer](https://spacejobs.now/jobs/rocket-lab/principal-integration-test-engineer?utm_source=github&utm_medium=cleared-list) | Tucson, AZ |  | Oct 14 |
+| **Turion Space** | [Program Director](https://spacejobs.now/jobs/turion-space/program-director?utm_source=github&utm_medium=cleared-list) | Irvine, CA | $225,000–$250,000/yr | Oct 14 |
+| **Redwire** | [Autonomy Engineer, GNC (Aerospace Engineer) - Chantilly, VA](https://spacejobs.now/jobs/redwire/autonomy-engineer-gnc-aerospace-engineer-chantilly-va?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $96,000–$130,000/yr | Oct 14 |
+| **Lockheed Martin** | [Optical Engineer Staff](https://spacejobs.now/jobs/lockheed-martin/optical-engineer-staff?utm_source=github&utm_medium=cleared-list) | Louisville, CO | $135,700–$251,900/yr | Oct 14 |
+| **Lockheed Martin** | [Systems Engineer Stf](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-stf?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $118,000–$219,100/yr | Oct 14 |
+| **Lockheed Martin** | [Systems Engineer Prin - E6](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-prin-e6?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $158,700–$294,700/yr | Oct 14 |
+| **SpaceX** | [Insider Threat Analyst](https://spacejobs.now/jobs/spacex/insider-threat-analyst?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $85,000–$110,000/yr | Oct 14 |
 | **SpaceX** | [Insider Risk Analyst](https://spacejobs.now/jobs/spacex/insider-risk-analyst?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $85,000–$110,000/yr | Oct 14 |
 | **SpaceX** | [Insider Threat Program Analyst](https://spacejobs.now/jobs/spacex/insider-threat-program-analyst?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $85,000–$110,000/yr | Oct 14 |
 | **Space Dynamics Laboratory** | [GNC Controls Engineer](https://spacejobs.now/jobs/space-dynamics-laboratory/gnc-controls-engineer?utm_source=github&utm_medium=cleared-list) | North Logan, UT | $105,000–$180,000/yr | Oct 14 |
@@ -36,7 +55,6 @@ Jobs 708 to 975 of 975. Part [1](ts-sci.md), [2](ts-sci-2.md), 3
 | **Rocket Lab** | [Senior Systems Engineer I - Mission Architecture](https://spacejobs.now/jobs/rocket-lab/senior-systems-engineer-i-mission-architecture?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $124,000–$171,000/yr | Oct 9 |
 | **LeoLabs** | [Senior Site Reliability Engineer (SRE) Remote, California](https://spacejobs.now/jobs/leolabs/senior-site-reliability-engineer-sre-remote-california?utm_source=github&utm_medium=cleared-list) | Remote (United States) | $171,000–$192,000/yr | Oct 9 |
 | **Viasat** | [Electro-Optical Systems Project Engineer](https://spacejobs.now/jobs/viasat/electro-optical-systems-project-engineer?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $141,500–$224,000/yr | Oct 9 |
-| **Lockheed Martin** | [Data Scientist Sr - E3](https://spacejobs.now/jobs/lockheed-martin/data-scientist-sr-e3?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $110,300–$204,900/yr | Oct 9 |
 | **Viasat** | [Sustainment Program Manager](https://spacejobs.now/jobs/viasat/sustainment-program-manager?utm_source=github&utm_medium=cleared-list) | Duluth, GA | $120,500–$190,000/yr | Oct 9 |
 | **Trinzic** | [Spacecraft Subsystem SME](https://spacejobs.now/jobs/trinzic/spacecraft-subsystem-sme?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $150,000–$229,000/yr | Oct 9 |
 | **Omitron** | [Orbital Analyst Engineering Internship](https://spacejobs.now/jobs/omitron/orbital-analyst-engineering-internship?utm_source=github&utm_medium=cleared-list) | Remote (United States) | $28/hr | Oct 9 |
@@ -55,8 +73,8 @@ Jobs 708 to 975 of 975. Part [1](ts-sci.md), [2](ts-sci-2.md), 3
 | **Trinzic** | [KBR Mission Technology Solutions (MTS) - Defense & Intel Internship Program](https://spacejobs.now/jobs/trinzic/kbr-mission-technology-solutions-mts-defense-intel-internship-program?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $18–$35/hr | Oct 8 |
 | **RTX** | [Principal Systems Engineer (Contingent)- Onsite](https://spacejobs.now/jobs/rtx/principal-systems-engineer-contingent-onsite?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $107,500–$204,500/yr | Oct 8 |
 | **Northrop Grumman** | [Space TS/SCI Mission Operations Lead Systems Engineer (Level 5)](https://spacejobs.now/jobs/northrop-grumman/space-ts-sci-mission-operations-lead-systems-engineer-level-5?utm_source=github&utm_medium=cleared-list) | Rolling Meadows, IL | $169,000–$253,600/yr | Oct 8 |
-| **Northrop Grumman** | [Algorithms Software Engineer - Level 2 or 3 - (AHT)](https://spacejobs.now/jobs/northrop-grumman/algorithms-software-engineer-level-2-or-3-aht?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $91,800–$137,600/yr | Oct 8 |
 | **Northrop Grumman** | [Systems Engineer - Level 3 (Agile Release Train Engineer) - AHT](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-level-3-agile-release-train-engineer-aht?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $114,000–$171,000/yr | Oct 8 |
+| **Northrop Grumman** | [Algorithms Software Engineer - Level 2 or 3 - (AHT)](https://spacejobs.now/jobs/northrop-grumman/algorithms-software-engineer-level-2-or-3-aht?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $91,800–$137,600/yr | Oct 8 |
 | **SpaceX** | [Lead Physical Security Technology Specialist](https://spacejobs.now/jobs/spacex/lead-physical-security-technology-specialist?utm_source=github&utm_medium=cleared-list) | Memphis, TN |  | Oct 7 |
 | **Lockheed Martin** | [Senior Thermal Analyst](https://spacejobs.now/jobs/lockheed-martin/senior-thermal-analyst?utm_source=github&utm_medium=cleared-list) | Severn, MD | $118,000–$219,100/yr | Oct 7 |
 | **Bluestaq** | [Senior Staff Software Engineer](https://spacejobs.now/jobs/bluestaq/senior-staff-software-engineer?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more | $150,000–$260,000/yr | Oct 7 |
@@ -97,9 +115,7 @@ Jobs 708 to 975 of 975. Part [1](ts-sci.md), [2](ts-sci-2.md), 3
 | **Relativity Space** | [Director, Physical Security](https://spacejobs.now/jobs/relativity-space/director-physical-security?utm_source=github&utm_medium=cleared-list) | Long Beach, California | $163,000–$245,000/yr | Oct 1 |
 | **True Anomaly** | [Mission Systems Engineer](https://spacejobs.now/jobs/true-anomaly/mission-systems-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO and 3 more | $150,000–$225,000/yr | Oct 1 |
 | **True Anomaly** | [Mission Architect, Missile Defense](https://spacejobs.now/jobs/true-anomaly/mission-architect-missile-defense?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO and 3 more | $175,000–$270,000/yr | Oct 1 |
-| **Space Dynamics Laboratory** | [Enterprise Architecture Mission Engineer](https://spacejobs.now/jobs/space-dynamics-laboratory/enterprise-architecture-mission-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $128,000–$170,000/yr | Oct 1 |
 | **Northrop Grumman** | [Guidance Navigation Control (GNC) Engineer – Level 2 TS Cleared (AHT)](https://spacejobs.now/jobs/northrop-grumman/guidance-navigation-control-gnc-engineer-level-2-ts-cleared-aht?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $91,800–$137,600/yr | Oct 1 |
-| **L3Harris** | [Specialist, Integration and Test Engineer 1](https://spacejobs.now/jobs/l3harris/specialist-integration-and-test-engineer-1?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Oct 1 |
 | **Lockheed Martin** | [Systems Engineer Senior Staff](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-senior-staff?utm_source=github&utm_medium=cleared-list) | Highlands Ranch, CO | $145,100–$269,500/yr | Sep 30 |
 | **True Anomaly** | [Staff Enterprise Security Engineer](https://spacejobs.now/jobs/true-anomaly/staff-enterprise-security-engineer?utm_source=github&utm_medium=cleared-list) | Denver, CO and 2 more | $160,000–$235,000/yr | Sep 30 |
 | **True Anomaly** | [Principal Flight Software Engineer](https://spacejobs.now/jobs/true-anomaly/principal-flight-software-engineer?utm_source=github&utm_medium=cleared-list) | Denver, CO and 2 more | $180,000–$285,000/yr | Sep 30 |
@@ -110,7 +126,6 @@ Jobs 708 to 975 of 975. Part [1](ts-sci.md), [2](ts-sci-2.md), 3
 | **True Anomaly** | [Engineering Manager, Software (Modeling and Simulation)](https://spacejobs.now/jobs/true-anomaly/engineering-manager-software-modeling-and-simulation?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $160,000–$250,000/yr | Sep 30 |
 | **True Anomaly** | [Senior Software Engineer, Spacecraft Simulation](https://spacejobs.now/jobs/true-anomaly/senior-software-engineer-spacecraft-simulation?utm_source=github&utm_medium=cleared-list) | Denver, CO and 2 more | $140,000–$215,000/yr | Sep 30 |
 | **True Anomaly** | [Software Engineer II, Spacecraft Simulation](https://spacejobs.now/jobs/true-anomaly/software-engineer-ii-spacecraft-simulation?utm_source=github&utm_medium=cleared-list) | Denver, CO and 2 more | $90,000–$140,000/yr | Sep 30 |
-| **Rocket Lab** | [Flight Analysis Engineer I/II](https://spacejobs.now/jobs/rocket-lab/flight-analysis-engineer-i-ii?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $100,000–$125,000/yr | Sep 30 |
 | **Redwire** | [Modeling & Simulation Engineer - Digital Twins - Chantilly, VA](https://spacejobs.now/jobs/redwire/modeling-simulation-engineer-digital-twins-chantilly-va?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $85,000–$150,000/yr | Sep 30 |
 | **RTX** | [Lowband Software Support Engineer (Onsite)](https://spacejobs.now/jobs/rtx/lowband-software-support-engineer-onsite?utm_source=github&utm_medium=cleared-list) | ft george g meade, MD | $86,800–$165,200/yr | Sep 30 |
 | **Lockheed Martin** | [Systems Integration/Test Engineer Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-sr-stf-e5?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $145,100–$269,500/yr | Sep 29 |
@@ -118,8 +133,8 @@ Jobs 708 to 975 of 975. Part [1](ts-sci.md), [2](ts-sci-2.md), 3
 | **True Anomaly** | [Information Systems Security Officer (ISSO)](https://spacejobs.now/jobs/true-anomaly/information-systems-security-officer-isso?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $115,000–$160,000/yr | Sep 29 |
 | **SpaceX** | [Intelligence Analyst](https://spacejobs.now/jobs/spacex/intelligence-analyst?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more |  | Sep 29 |
 | **SpaceX** | [Investigations Analyst](https://spacejobs.now/jobs/spacex/investigations-analyst?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $85,000–$110,000/yr | Sep 29 |
-| **York Space Systems** | [Systems Architect Engineer - New Business Proposals](https://spacejobs.now/jobs/york-space-systems/systems-architect-engineer-new-business-proposals?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO | $185,000–$225,000/yr | Sep 29 |
 | **York Space Systems** | [Solutions Architect Engineer – New Business Proposals](https://spacejobs.now/jobs/york-space-systems/solutions-architect-engineer-new-business-proposals?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO | $185,000–$225,000/yr | Sep 29 |
+| **York Space Systems** | [Systems Architect Engineer - New Business Proposals](https://spacejobs.now/jobs/york-space-systems/systems-architect-engineer-new-business-proposals?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO | $185,000–$225,000/yr | Sep 29 |
 | **Lockheed Martin** | [Dev Sec Engineering Sr - Level 3](https://spacejobs.now/jobs/lockheed-martin/dev-sec-engineering-sr-level-3?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $110,300–$204,900/yr | Sep 28 |
 | **Lockheed Martin** | [Technician Sr Spec](https://spacejobs.now/jobs/lockheed-martin/technician-sr-spec?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $67,900–$126,100/yr | Sep 28 |
 | **Lockheed Martin** | [Technician Sr - Secret Clearance required to start](https://spacejobs.now/jobs/lockheed-martin/technician-sr-secret-clearance-required-to-start?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $47,100–$87,500/yr | Sep 28 |
@@ -228,7 +243,6 @@ Jobs 708 to 975 of 975. Part [1](ts-sci.md), [2](ts-sci-2.md), 3
 | **K2 Space** | [Cybersecurity Architect, (TS/SCI), CI Poly](https://spacejobs.now/jobs/k2-space/cybersecurity-architect-ts-sci-ci-poly?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $170,000–$230,000/yr | Jul 25 |
 | **Northwood Space** | [Corporate IT Security Engineer](https://spacejobs.now/jobs/northwood-space/corporate-it-security-engineer?utm_source=github&utm_medium=cleared-list) | Torrance, CA |  | Jul 24 |
 | **Northwood Space** | [Identity & Endpoint Security Engineer](https://spacejobs.now/jobs/northwood-space/identity-endpoint-security-engineer?utm_source=github&utm_medium=cleared-list) | Torrance, CA | $120,000–$190,000/yr | Jul 24 |
-| **Muon Space** | [Staff Mission Lead Systems Engineer - General](https://spacejobs.now/jobs/muon-space/staff-mission-lead-systems-engineer-general?utm_source=github&utm_medium=cleared-list) | Northern, VA | $177,000–$246,000/yr | Jul 24 |
 | **AST SpaceMobile** | [Sr. Capabilities Developer - Defense Programs](https://spacejobs.now/jobs/ast-spacemobile/sr-capabilities-developer-defense-programs?utm_source=github&utm_medium=cleared-list) | Lanham, Maryland |  | Jul 21 |
 | **AST SpaceMobile** | [Systems Engineer – Defense](https://spacejobs.now/jobs/ast-spacemobile/systems-engineer-defense?utm_source=github&utm_medium=cleared-list) | Lanham, Maryland |  | Jul 21 |
 | **True Anomaly** | [Lead Operations Engineer](https://spacejobs.now/jobs/true-anomaly/lead-operations-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $150,000–$250,000/yr | Jul 13 |

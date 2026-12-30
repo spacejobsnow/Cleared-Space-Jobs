@@ -1,16 +1,23 @@
 ---
 title: "Security clearance space jobs in California, part 2"
-description: "1,056 open space roles in California (SpaceX, Northrop Grumman, Lockheed Martin, Rocket Lab, True Anomaly), that name a security clearance, updated daily."
+description: "1,062 open space roles in California (SpaceX, Northrop Grumman, Lockheed Martin, Rocket Lab, True Anomaly), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in California, part 2
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 353 to 703 of 1,056. Part [1](california.md), 2, [3](california-3.md)
+Jobs 353 to 702 of 1,062. Part [1](california.md), 2, [3](california-3.md), [4](california-4.md)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Stellar Solutions** | [Senior Space Acquisition Advisor](https://spacejobs.now/jobs/stellar-solutions/senior-space-acquisition-advisor?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $180,000–$225,000/yr | Nov 24 |
+| **Stellar Solutions** | [Space Systems Acquisition & Integration Advisor](https://spacejobs.now/jobs/stellar-solutions/space-systems-acquisition-integration-advisor?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $146,000–$188,000/yr | Nov 24 |
+| **Millennium Space Systems** | [Spacecraft Thermal Engineer (Mid to Senior Career)](https://spacejobs.now/jobs/millennium-space-systems/spacecraft-thermal-engineer-mid-to-senior-career?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $102,000–$182,500/yr | Nov 24 |
+| **Millennium Space Systems** | [Mission Operations Engineer (Mid Level)](https://spacejobs.now/jobs/millennium-space-systems/mission-operations-engineer-mid-level?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $99,000–$215,000/yr | Nov 24 |
+| **Millennium Space Systems** | [Industrial Security Specialist](https://spacejobs.now/jobs/millennium-space-systems/industrial-security-specialist?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $77,350–$113,750/yr | Nov 24 |
+| **Umbra** | [Senior Site Reliability Engineer](https://spacejobs.now/jobs/umbra/senior-site-reliability-engineer?utm_source=github&utm_medium=cleared-list) | Santa Barbara, California | $160,000–$190,000/yr | Nov 24 |
+| **Northrop Grumman** | [Senior Principal Engineer Quality](https://spacejobs.now/jobs/northrop-grumman/senior-principal-engineer-quality?utm_source=github&utm_medium=cleared-list) | San Diego, CA | $134,000–$201,000/yr | Nov 24 |
 | **Northrop Grumman** | [Electrical/Hardware Systems Engineer – Level 2 or 3 (AHT)](https://spacejobs.now/jobs/northrop-grumman/electrical-hardware-systems-engineer-level-2-or-3-aht?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $94,000–$141,500/yr | Nov 24 |
 | **Lockheed Martin** | [Circuit Design Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-e2?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA | $101,400–$188,200/yr | Nov 23 |
 | **Viasat** | [Principal Cyber Security Engineer, Strategy and Architecture](https://spacejobs.now/jobs/viasat/principal-cyber-security-engineer-strategy-and-architecture?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $230,000–$363,000/yr | Nov 23 |
@@ -203,7 +210,7 @@ Jobs 353 to 703 of 1,056. Part [1](california.md), 2, [3](california-3.md)
 | **RTX** | [Vision Systems - Senior Systems Engineer](https://spacejobs.now/jobs/rtx/vision-systems-senior-systems-engineer?utm_source=github&utm_medium=cleared-list) | Goleta, CA | $95,500–$181,700/yr | Oct 31 |
 | **Northrop Grumman** | [Industrial Security Analyst - Level 4](https://spacejobs.now/jobs/northrop-grumman/industrial-security-analyst-level-4?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA and 1 more | $117,500–$219,500/yr | Oct 31 |
 | **Lockheed Martin** | [Dev Sec Engineering Sr - E3](https://spacejobs.now/jobs/lockheed-martin/dev-sec-engineering-sr-e3?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 6 more | $110,300–$227,600/yr | Oct 31 |
-| **Lockheed Martin** | [Guidance/Navigation/Control Engineering Stf - E4](https://spacejobs.now/jobs/lockheed-martin/guidance-navigation-control-engineering-stf-e4?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 2 more | $135,700–$280,000/yr | Oct 30 |
+| **Lockheed Martin** | [Guidance/Navigation/Control Engineering Stf - E4](https://spacejobs.now/jobs/lockheed-martin/guidance-navigation-control-engineering-stf-e4?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 2 more | $150,800–$280,000/yr | Oct 30 |
 | **Booz Allen Hamilton** | [Digital Engineer](https://spacejobs.now/jobs/booz-allen/digital-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $62,000–$141,000/yr | Oct 30 |
 | **Rocket Lab** | [Contractor Program Security Officer](https://spacejobs.now/jobs/rocket-lab/contractor-program-security-officer?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $88,000–$110,000/yr | Oct 30 |
 | **Lockheed Martin** | [Electronics Engineering Manager](https://spacejobs.now/jobs/lockheed-martin/electronics-engineering-manager?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 1 more | $129,000–$239,600/yr | Oct 30 |
@@ -221,14 +228,13 @@ Jobs 353 to 703 of 1,056. Part [1](california.md), 2, [3](california-3.md)
 | **Rocket Lab** | [Senior Cybersecurity Engineer II -Secret Clearance](https://spacejobs.now/jobs/rocket-lab/senior-cybersecurity-engineer-ii-secret-clearance?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $151,000–$227,000/yr | Oct 30 |
 | **Rocket Lab** | [Senior Cybersecurity Engineer I -Secret Clearance](https://spacejobs.now/jobs/rocket-lab/senior-cybersecurity-engineer-i-secret-clearance?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $132,000–$198,000/yr | Oct 30 |
 | **Turion Space** | [Spacecraft Integration Engineer](https://spacejobs.now/jobs/turion-space/spacecraft-integration-engineer?utm_source=github&utm_medium=cleared-list) | Irvine, CA | $100,000–$150,000/yr | Oct 30 |
-| **Booz Allen Hamilton** | [Network Architect](https://spacejobs.now/jobs/booz-allen/network-architect?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $77,600–$176,000/yr | Oct 30 |
 | **Booz Allen Hamilton** | [Technology Acquisition Specialist and Systems Engineer](https://spacejobs.now/jobs/booz-allen/technology-acquisition-specialist-and-systems-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $86,800–$198,000/yr | Oct 30 |
+| **Booz Allen Hamilton** | [Network Architect](https://spacejobs.now/jobs/booz-allen/network-architect?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $77,600–$176,000/yr | Oct 30 |
 | **Apex** | [Senior Director, Capture](https://spacejobs.now/jobs/apex/senior-director-capture?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA and 4 more | $200,000–$270,000/yr • Offers Equity | Oct 30 |
 | **Booz Allen Hamilton** | [PNT Chief Engineer](https://spacejobs.now/jobs/booz-allen/pnt-chief-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $86,800–$198,000/yr | Oct 30 |
-| **Booz Allen Hamilton** | [Software Systems Engineer](https://spacejobs.now/jobs/booz-allen/software-systems-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $86,800–$198,000/yr | Oct 30 |
 | **Booz Allen Hamilton** | [Program Integrator, Lead](https://spacejobs.now/jobs/booz-allen/program-integrator-lead?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $99,000–$225,000/yr | Oct 30 |
 | **Booz Allen Hamilton** | [Systems Engineer, Lead](https://spacejobs.now/jobs/booz-allen/systems-engineer-lead?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $99,000–$225,000/yr | Oct 30 |
-| **Booz Allen Hamilton** | [Systems Test Engineer](https://spacejobs.now/jobs/booz-allen/systems-test-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $86,800–$198,000/yr | Oct 30 |
+| **Booz Allen Hamilton** | [Software Systems Engineer](https://spacejobs.now/jobs/booz-allen/software-systems-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $86,800–$198,000/yr | Oct 30 |
 | **Booz Allen Hamilton** | [Environmental Analyst](https://spacejobs.now/jobs/booz-allen/environmental-analyst?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $77,600–$176,000/yr | Oct 30 |
 | **Booz Allen Hamilton** | [Civil Engineering Planning and Programming Specialist](https://spacejobs.now/jobs/booz-allen/civil-engineering-planning-and-programming-specialist?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $61,900–$141,000/yr | Oct 30 |
 | **Booz Allen Hamilton** | [Satellite Integration Engineer](https://spacejobs.now/jobs/booz-allen/satellite-integration-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $86,800–$198,000/yr | Oct 30 |
@@ -244,8 +250,8 @@ Jobs 353 to 703 of 1,056. Part [1](california.md), 2, [3](california-3.md)
 | **Impulse Space** | [Proposal Manager](https://spacejobs.now/jobs/impulse-space/proposal-manager?utm_source=github&utm_medium=cleared-list) | Redondo Beach, California | $100,000–$150,000/yr | Oct 30 |
 | **Impulse Space** | [Principal Guidance, Navigation, & Controls Engineer](https://spacejobs.now/jobs/impulse-space/principal-guidance-navigation-controls-engineer?utm_source=github&utm_medium=cleared-list) | Redondo Beach, California | $230,000–$270,000/yr | Oct 30 |
 | **Impulse Space** | [Senior Flight Reliability Engineer](https://spacejobs.now/jobs/impulse-space/senior-flight-reliability-engineer?utm_source=github&utm_medium=cleared-list) | Redondo Beach, California | $140,000–$200,000/yr | Oct 30 |
-| **Viasat** | [Cyber Security Engineer](https://spacejobs.now/jobs/viasat/cyber-security-engineer?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $140,500–$260,500/yr | Oct 30 |
 | **Viasat** | [Technical Product Manager - Viasat Government](https://spacejobs.now/jobs/viasat/technical-product-manager-viasat-government?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $120,500–$190,000/yr | Oct 30 |
+| **Viasat** | [Cyber Security Engineer](https://spacejobs.now/jobs/viasat/cyber-security-engineer?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $140,500–$260,500/yr | Oct 30 |
 | **Northrop Grumman** | [Configuration Analyst](https://spacejobs.now/jobs/northrop-grumman/configuration-analyst?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $75,800–$113,800/yr | Oct 30 |
 | **Northrop Grumman** | [Principal/Sr. Principal RF Microwave Design Engineer (Level 3 or 4)](https://spacejobs.now/jobs/northrop-grumman/principal-sr-principal-rf-microwave-design-engineer-level-3-or-4?utm_source=github&utm_medium=cleared-list) | Goleta, CA | $114,000–$171,000/yr | Oct 30 |
 | **Northrop Grumman** | [Staff Propulsion Engineer - Spacecraft Propulsion Subsystem](https://spacejobs.now/jobs/northrop-grumman/staff-propulsion-engineer-spacecraft-propulsion-subsystem?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $177,000–$265,600/yr | Oct 30 |
@@ -355,10 +361,3 @@ Jobs 353 to 703 of 1,056. Part [1](california.md), 2, [3](california-3.md)
 | **L3Harris** | [Senior Specialist, Electrical Engineer- Mixed-Signal DSP Hardware Engineer](https://spacejobs.now/jobs/l3harris/senior-specialist-electrical-engineer-mixed-signal-dsp-hardware-engineer?utm_source=github&utm_medium=cleared-list) | San Diego, CA | $106,500–$197,500/yr | Oct 19 |
 | **Planet** | [Senior Director, Product Management - Defense and Intelligence](https://spacejobs.now/jobs/planet/senior-director-product-management-defense-and-intelligence?utm_source=github&utm_medium=cleared-list) | Arlington, VA and 1 more | $228,700–$325,600/yr | Oct 16 |
 | **Inversion Space** | [Senior CNC Programmer](https://spacejobs.now/jobs/inversion-space/senior-cnc-programmer?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $40.00–$75.00/hr | Oct 16 |
-| **Turion Space** | [Chief Engineer, Space Domain Awareness](https://spacejobs.now/jobs/turion-space/chief-engineer-space-domain-awareness?utm_source=github&utm_medium=cleared-list) | Irvine, CA | $200,000–$275,000/yr | Oct 15 |
-| **Viasat** | [Principal Systems Security Engineer](https://spacejobs.now/jobs/viasat/principal-systems-security-engineer?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $200,000–$315,500/yr | Oct 15 |
-| **Peraton** | [Senior Space Enterprise Coordinator](https://spacejobs.now/jobs/peraton/senior-space-enterprise-coordinator?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA |  | Oct 15 |
-| **RTX** | [Senior Platform Software Engineer (Onsite)](https://spacejobs.now/jobs/rtx/senior-platform-software-engineer-onsite?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $95,500–$181,700/yr | Oct 15 |
-| **Northrop Grumman** | [Operations Analysis Simulations Engineer LV 2/3 (CA or FL)](https://spacejobs.now/jobs/northrop-grumman/operations-analysis-simulations-engineer-lv-2-3-ca-or-fl?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $79,300–$137,600/yr | Oct 15 |
-| **SpaceX** | [FPGA Engineer (Starshield)](https://spacejobs.now/jobs/spacex/fpga-engineer-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $125,000–$160,000/yr | Oct 14 |
-| **Anduril** | [Mechanical Launch Integration Engineer, Space](https://spacejobs.now/jobs/anduril/mechanical-launch-integration-engineer-space?utm_source=github&utm_medium=cleared-list) | Costa Mesa, California | $132,000–$175,000/yr | Oct 14 |

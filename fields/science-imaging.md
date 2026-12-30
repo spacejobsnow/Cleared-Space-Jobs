@@ -1,11 +1,11 @@
 ---
 title: "Cleared science, imaging and earth data jobs in space"
-description: "73 open science, imaging and earth data roles at US space companies (Lockheed Martin, L3Harris, Booz Allen Hamilton, Johns Hopkins APL, Northrop Grumman), that name a security clearance, updated daily."
+description: "79 open science, imaging and earth data roles at US space companies (Lockheed Martin, Booz Allen Hamilton, L3Harris, Northrop Grumman, Johns Hopkins APL), that name a security clearance, updated daily."
 ---
 
 # Cleared science, imaging and earth data jobs in space
 
-**73 open at 25 companies, most at Lockheed Martin, L3Harris, Booz Allen Hamilton, Johns Hopkins APL, Northrop Grumman. Updated 30 Dec 2026.**
+**79 open at 25 companies, most at Lockheed Martin, Booz Allen Hamilton, L3Harris, Northrop Grumman, Johns Hopkins APL. Updated 30 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/science-imaging?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,6 +13,13 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Booz Allen Hamilton** | [Analytic Methodologist](https://spacejobs.now/jobs/booz-allen/analytic-methodologist?utm_source=github&utm_medium=cleared-list) | Springfield, VA | $77,600–$176,000/yr | Dec 30 |
+| **Booz Allen Hamilton** | [Analytic Methodologist, Senior](https://spacejobs.now/jobs/booz-allen/analytic-methodologist-senior?utm_source=github&utm_medium=cleared-list) | Springfield, VA | $77,600–$176,000/yr | Dec 30 |
+| **Booz Allen Hamilton** | [Data Analyst, Lead](https://spacejobs.now/jobs/booz-allen/data-analyst-lead?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $99,000–$225,000/yr | Dec 30 |
+| **Booz Allen Hamilton** | [Data Scientist](https://spacejobs.now/jobs/booz-allen/data-scientist?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $77,600–$176,000/yr | Dec 30 |
+| **Booz Allen Hamilton** | [GEOINT Collection Manager, Mid](https://spacejobs.now/jobs/booz-allen/geoint-collection-manager-mid?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $61,900–$141,000/yr | Dec 30 |
+| **Booz Allen Hamilton** | [GEOINT Source Throughput Analyst](https://spacejobs.now/jobs/booz-allen/geoint-source-throughput-analyst?utm_source=github&utm_medium=cleared-list) | Springfield, VA | $77,600–$176,000/yr | Dec 30 |
+| **Booz Allen Hamilton** | [Intelligence Targeting Analyst, Senior](https://spacejobs.now/jobs/booz-allen/intelligence-targeting-analyst-senior?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $99,000–$225,000/yr | Dec 30 |
 | **Booz Allen Hamilton** | [MASINT Analyst, Senior](https://spacejobs.now/jobs/booz-allen/masint-analyst-senior?utm_source=github&utm_medium=cleared-list) | Dayton, OH | $77,500–$176,000/yr | Dec 28 |
 | **Booz Allen Hamilton** | [Space and Counter-Space Intelligence Analyst, Senior](https://spacejobs.now/jobs/booz-allen/space-and-counter-space-intelligence-analyst-senior?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $77,500–$176,000/yr | Dec 27 |
 | **Booz Allen Hamilton** | [Space Counter-Space Intelligence Analyst, Senior](https://spacejobs.now/jobs/booz-allen/space-counter-space-intelligence-analyst-senior?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $77,500–$176,000/yr | Dec 27 |
@@ -71,7 +78,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Rocket Lab** | [Scientist (EO/IR Image Analysis)](https://spacejobs.now/jobs/rocket-lab/scientist-eo-ir-image-analysis?utm_source=github&utm_medium=cleared-list) | Tucson, AZ |  | Oct 11 |
 | **Rocket Lab** | [Principal Algorithm Engineer (EO/IR Image Analysis)](https://spacejobs.now/jobs/rocket-lab/principal-algorithm-engineer-eo-ir-image-analysis?utm_source=github&utm_medium=cleared-list) | Tucson, AZ and 2 more |  | Oct 11 |
 | **Rocket Lab** | [Senior Algorithm Engineer II (EO/IR Image Analysis)](https://spacejobs.now/jobs/rocket-lab/senior-algorithm-engineer-ii-eo-ir-image-analysis?utm_source=github&utm_medium=cleared-list) | Tucson, AZ and 2 more |  | Oct 11 |
-| **Lockheed Martin** | [Data Scientist Sr - E3](https://spacejobs.now/jobs/lockheed-martin/data-scientist-sr-e3?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $110,300–$204,900/yr | Oct 9 |
 | **Lockheed Martin** | [Laser Electro-Optical Eng Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/laser-electro-optical-eng-sr-stf-e5?utm_source=github&utm_medium=cleared-list) | Louisville, CO | $166,900–$309,900/yr | Oct 8 |
 | **Johns Hopkins APL** | [Space All-Source Intelligence Analyst](https://spacejobs.now/jobs/johns-hopkins-apl/space-all-source-intelligence-analyst?utm_source=github&utm_medium=cleared-list) | Laurel, MD | $100,000/yr | Oct 8 |
 | **Lockheed Martin** | [Data Scientist - E2](https://spacejobs.now/jobs/lockheed-martin/data-scientist-e2?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $91,200–$169,400/yr | Oct 6 |

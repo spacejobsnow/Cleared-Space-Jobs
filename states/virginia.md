@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Virginia"
-description: "303 open space roles in Virginia (Northrop Grumman, Lockheed Martin, CACI, L3Harris, Iridium), that name a security clearance, updated daily."
+description: "307 open space roles in Virginia (Northrop Grumman, Lockheed Martin, CACI, Booz Allen Hamilton, L3Harris), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Virginia
 
-**303 open at 37 companies, most at Northrop Grumman, Lockheed Martin, CACI, L3Harris, Iridium. Updated 30 Dec 2026.**
+**307 open at 37 companies, most at Northrop Grumman, Lockheed Martin, CACI, Booz Allen Hamilton, L3Harris. Updated 30 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/virginia?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,6 +13,12 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Booz Allen Hamilton** | [Overhead Systems Integration SME](https://spacejobs.now/jobs/booz-allen/overhead-systems-integration-sme?utm_source=github&utm_medium=cleared-list) | McLean, VA | $86,800–$198,000/yr | Dec 30 |
+| **Booz Allen Hamilton** | [Astrodynamics Aerospace Engineer, Lead](https://spacejobs.now/jobs/booz-allen/astrodynamics-aerospace-engineer-lead?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $112,800–$257,000/yr | Dec 30 |
+| **Booz Allen Hamilton** | [Analytic Methodologist](https://spacejobs.now/jobs/booz-allen/analytic-methodologist?utm_source=github&utm_medium=cleared-list) | Springfield, VA | $77,600–$176,000/yr | Dec 30 |
+| **Booz Allen Hamilton** | [Analytic Methodologist, Senior](https://spacejobs.now/jobs/booz-allen/analytic-methodologist-senior?utm_source=github&utm_medium=cleared-list) | Springfield, VA | $77,600–$176,000/yr | Dec 30 |
+| **Booz Allen Hamilton** | [Data Scientist](https://spacejobs.now/jobs/booz-allen/data-scientist?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $77,600–$176,000/yr | Dec 30 |
+| **Booz Allen Hamilton** | [GEOINT Source Throughput Analyst](https://spacejobs.now/jobs/booz-allen/geoint-source-throughput-analyst?utm_source=github&utm_medium=cleared-list) | Springfield, VA | $77,600–$176,000/yr | Dec 30 |
 | **Shield AI** | [Senior Software Engineer, Autonomy Capabilities - Space](https://spacejobs.now/jobs/shield-ai/senior-software-engineer-autonomy-capabilities-space?utm_source=github&utm_medium=cleared-list) | Arlington, VA and 2 more | $167,680–$251,520/yr • Offers Equity • Offers Bonus | Dec 28 |
 | **L3Harris** | [Lead, Systems Engineer - Flight Safety Test Coordinator](https://spacejobs.now/jobs/l3harris/lead-systems-engineer-flight-safety-test-coordinator?utm_source=github&utm_medium=cleared-list) | Springfield, VA | $127,500–$236,500/yr | Dec 28 |
 | **General Atomics** | [Electrical Integration and Test Engineer](https://spacejobs.now/jobs/general-atomics/electrical-integration-and-test-engineer?utm_source=github&utm_medium=cleared-list) | Herndon, VA | $99,500–$170,750/yr | Dec 27 |
@@ -38,9 +44,9 @@ US roles whose posting names a security clearance, read each night from each com
 | **Leidos** | [Satellite Communications Engineer](https://spacejobs.now/jobs/leidos/satellite-communications-engineer?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $135,250–$244,400/yr | Dec 22 |
 | **Omitron** | [Director of Intelligence Community (IC) Business](https://spacejobs.now/jobs/omitron/director-of-intelligence-community-ic-business?utm_source=github&utm_medium=cleared-list) | VA | $160,000–$225,000/yr | Dec 22 |
 | **Northrop Grumman** | [Mechanical Design Engineer - Level 4 - Northern Virginia](https://spacejobs.now/jobs/northrop-grumman/mechanical-design-engineer-level-4-northern-virginia?utm_source=github&utm_medium=cleared-list) | Dulles, VA and 1 more | $147,500–$221,000/yr | Dec 21 |
-| **Northrop Grumman** | [Software Engineer - Level 3/4](https://spacejobs.now/jobs/northrop-grumman/software-engineer-level-3-4?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA and 2 more | $114,000–$176,500/yr | Dec 21 |
 | **Northrop Grumman** | [Senior Capture Manager 3 ( TS/SCI)](https://spacejobs.now/jobs/northrop-grumman/senior-capture-manager-3-ts-sci?utm_source=github&utm_medium=cleared-list) | Dulles, VA and 3 more | $200,000–$295,000/yr | Dec 21 |
 | **Northrop Grumman** | [Lead R&V Systems Engineer - Level 5](https://spacejobs.now/jobs/northrop-grumman/lead-r-v-systems-engineer-level-5?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA and 1 more | $183,500–$275,000/yr | Dec 21 |
+| **Northrop Grumman** | [Software Engineer - Level 3/4](https://spacejobs.now/jobs/northrop-grumman/software-engineer-level-3-4?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA and 2 more | $114,000–$176,500/yr | Dec 21 |
 | **Shield AI** | [Manager of Engineering - Autonomous Pilot Integration - Emerging Domains](https://spacejobs.now/jobs/shield-ai/manager-of-engineering-autonomous-pilot-integration-emerging-domains?utm_source=github&utm_medium=cleared-list) | Arlington, VA | $225,000–$335,000/yr • Offers Equity • Offers Bonus | Dec 18 |
 | **Planet** | [USG Program Manager](https://spacejobs.now/jobs/planet/usg-program-manager?utm_source=github&utm_medium=cleared-list) | Arlington, VA | $118,170–$147,690/yr | Dec 18 |
 | **Vantor** | [DevOps Engineer (TS/SCI)](https://spacejobs.now/jobs/vantor/devops-engineer-ts-sci?utm_source=github&utm_medium=cleared-list) | Herndon, VA |  | Dec 18 |
@@ -105,7 +111,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [Manager Contract Administration 3](https://spacejobs.now/jobs/northrop-grumman/manager-contract-administration-3?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $165,000–$247,500/yr | Dec 10 |
 | **L3Harris** | [Senior Manager, Systems Engineering (Technical Manager)](https://spacejobs.now/jobs/l3harris/senior-manager-systems-engineering-technical-manager?utm_source=github&utm_medium=cleared-list) | Springfield, VA | $153,000–$284,000/yr | Dec 10 |
 | **Iridium** | [National Security Missions - Program Manager](https://spacejobs.now/jobs/iridium/national-security-missions-program-manager?utm_source=github&utm_medium=cleared-list) | Reston, VA | $175,000–$228,000/yr | Dec 9 |
-| **RTX** | [Sr Principal Systems Engineer – Technical Subcontracts Manager](https://spacejobs.now/jobs/rtx/sr-principal-systems-engineer-technical-subcontracts-manager?utm_source=github&utm_medium=cleared-list) | dulles, VA | $145,600–$276,800/yr | Dec 9 |
+| **RTX** | [Sr Principal Systems Engineer – Technical Subcontracts Manager](https://spacejobs.now/jobs/rtx/sr-principal-systems-engineer-technical-subcontracts-manager?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $145,600–$276,800/yr | Dec 9 |
 | **Northrop Grumman** | [Digital Hardware Design Engineer – Level 3/4 - Northern Virginia](https://spacejobs.now/jobs/northrop-grumman/digital-hardware-design-engineer-level-3-4-northern-virginia?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $114,000–$171,000/yr | Dec 9 |
 | **Northrop Grumman** | [Engineer Electrical Level 2 - Command & Data Handling - Dulles](https://spacejobs.now/jobs/northrop-grumman/engineer-electrical-level-2-command-data-handling-dulles?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $94,000–$141,500/yr | Dec 9 |
 | **Northrop Grumman** | [Embedded Software Engineer – Level 3 or 4](https://spacejobs.now/jobs/northrop-grumman/embedded-software-engineer-level-3-or-4?utm_source=github&utm_medium=cleared-list) | McLean, VA and 1 more | $114,000–$176,500/yr | Dec 9 |
@@ -199,7 +205,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Dev Sec Engineering Sr - E3](https://spacejobs.now/jobs/lockheed-martin/dev-sec-engineering-sr-e3?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 6 more | $110,300–$227,600/yr | Oct 31 |
 | **Northrop Grumman** | [Industrial Security Analyst/Project Manager - Level 3 or 4](https://spacejobs.now/jobs/northrop-grumman/industrial-security-analyst-project-manager-level-3-or-4?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $94,200–$141,200/yr | Oct 31 |
 | **L3Harris** | [Director, Program Management](https://spacejobs.now/jobs/l3harris/director-program-management?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $184,000–$341,500/yr | Oct 31 |
-| **CACI** | [Sr. Program Manager](https://spacejobs.now/jobs/caci/sr-program-manager?utm_source=github&utm_medium=cleared-list) | Sterling, VA | $131,800–$290,000/yr | Oct 30 |
 | **Iridium** | [Senior Government Sales Engineer](https://spacejobs.now/jobs/iridium/senior-government-sales-engineer?utm_source=github&utm_medium=cleared-list) | McLean, VA and 1 more | $108,000–$140,000/yr | Oct 30 |
 | **Booz Allen Hamilton** | [Analytic Facilitator and Trainer](https://spacejobs.now/jobs/booz-allen/analytic-facilitator-and-trainer?utm_source=github&utm_medium=cleared-list) | Springfield, VA | $77,600–$176,000/yr | Oct 30 |
 | **Northrop Grumman** | [Agile Product Owner Level 4 (AHT)](https://spacejobs.now/jobs/northrop-grumman/agile-product-owner-level-4-aht?utm_source=github&utm_medium=cleared-list) | Aurora, CO and 2 more | $135,800–$213,400/yr | Oct 30 |
@@ -306,7 +311,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Anduril** | [Ground Software Engineer, Space](https://spacejobs.now/jobs/anduril/ground-software-engineer-space?utm_source=github&utm_medium=cleared-list) | Chantilly, Virginia and 3 more | $144,000–$222,000/yr | Jul 30 |
 | **Anduril** | [Senior Ground Software Engineer, Space](https://spacejobs.now/jobs/anduril/senior-ground-software-engineer-space?utm_source=github&utm_medium=cleared-list) | Chantilly, Virginia and 3 more | $165,000–$254,000/yr | Jul 30 |
 | **Sedaro** | [Capture Lead](https://spacejobs.now/jobs/sedaro/capture-lead?utm_source=github&utm_medium=cleared-list) | Arlington, VA | $135/hr | Jul 29 |
-| **Muon Space** | [Staff Mission Lead Systems Engineer - General](https://spacejobs.now/jobs/muon-space/staff-mission-lead-systems-engineer-general?utm_source=github&utm_medium=cleared-list) | Northern, VA | $177,000–$246,000/yr | Jul 24 |
 | **Sedaro** | [Contracts & Program Operations Manager](https://spacejobs.now/jobs/sedaro/contracts-program-operations-manager?utm_source=github&utm_medium=cleared-list) | Arlington, VA | $115/hr | Jul 24 |
 | **HawkEye 360** | [Account Executive, Space Force](https://spacejobs.now/jobs/hawkeye-360/account-executive-space-force?utm_source=github&utm_medium=cleared-list) | Herndon, VA | $185,000–$230,000/yr | Jun 16 |
 | **Scout Space** | [Director of Engineering](https://spacejobs.now/jobs/scout-space/director-of-engineering?utm_source=github&utm_medium=cleared-list) | Reston, VA | $175,000–$230,000/yr | May 5 |

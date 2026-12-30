@@ -7,12 +7,12 @@ description: "916 open Secret clearance roles at US space companies (Lockheed Ma
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 714 to 916 of 916. Part [1](secret.md), [2](secret-2.md), 3
+Jobs 715 to 916 of 916. Part [1](secret.md), [2](secret-2.md), 3
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Northrop Grumman** | [GNC Engineering Mgr 2 - Secret (Chandler)](https://spacejobs.now/jobs/northrop-grumman/gnc-engineering-mgr-2-secret-chandler?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $139,100–$208,700/yr | Oct 22 |
 | **Northrop Grumman** | [Flight Systems Sr Principal Mechanical Engineer (Secret Clearance) - 19027](https://spacejobs.now/jobs/northrop-grumman/flight-systems-sr-principal-mechanical-engineer-secret-clearance-19027?utm_source=github&utm_medium=cleared-list) | Roy, UT | $111,700–$167,500/yr | Oct 22 |
-| **L3Harris** | [Sr. Associate, Test Engineer](https://spacejobs.now/jobs/l3harris/sr-associate-test-engineer?utm_source=github&utm_medium=cleared-list) | MS |  | Oct 22 |
 | **Boeing** | [Space Communications Payload Systems Engineer (Associate, Experienced, or Lead)](https://spacejobs.now/jobs/boeing/space-communications-payload-systems-engineer-associate-experienced-or-lead?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $98,600–$133,400/yr | Oct 22 |
 | **Lockheed Martin** | [Technician - Process Specialist - Level 3](https://spacejobs.now/jobs/lockheed-martin/technician-process-specialist-level-3?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $56,600–$105,000/yr | Oct 21 |
 | **Lockheed Martin** | [Network Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/network-engineer-stf-e4?utm_source=github&utm_medium=cleared-list) | Bethesda, MD and 1 more | $118,000–$219,100/yr | Oct 21 |
@@ -59,7 +59,6 @@ Jobs 714 to 916 of 916. Part [1](secret.md), [2](secret-2.md), 3
 | **Viasat** | [Sustainment Project Manager](https://spacejobs.now/jobs/viasat/sustainment-project-manager?utm_source=github&utm_medium=cleared-list) | Duluth, GA | $94,500–$149,000/yr | Oct 9 |
 | **SciTec** | [Principal Software Engineer - Data Storage Lead](https://spacejobs.now/jobs/scitec/principal-software-engineer-data-storage-lead?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado and 1 more | $151,000–$218,000/yr | Oct 9 |
 | **SciTec** | [Principal Software Engineer - Workload Communications Domain Lead](https://spacejobs.now/jobs/scitec/principal-software-engineer-workload-communications-domain-lead?utm_source=github&utm_medium=cleared-list) | Huntsville, Ohio and 1 more | $151,000–$218,000/yr | Oct 9 |
-| **L3Harris** | [Sr. Specialist, Production Planning](https://spacejobs.now/jobs/l3harris/sr-specialist-production-planning?utm_source=github&utm_medium=cleared-list) | MS |  | Oct 9 |
 | **Lockheed Martin** | [Industrial Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/industrial-engineer-e2?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $79,300–$147,300/yr | Oct 8 |
 | **York Space Systems** | [Information Systems Security Manager - Security](https://spacejobs.now/jobs/york-space-systems/information-systems-security-manager-security?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO | $130,000–$165,000/yr | Oct 8 |
 | **RTX** | [Principal Systems Engineer – Chief Engineer (Onsite)](https://spacejobs.now/jobs/rtx/principal-systems-engineer-chief-engineer-onsite?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $118,300–$224,900/yr | Oct 8 |
@@ -112,6 +111,7 @@ Jobs 714 to 916 of 916. Part [1](secret.md), [2](secret-2.md), 3
 | **Northrop Grumman** | [Milling Machine Machinist 2/3](https://spacejobs.now/jobs/northrop-grumman/milling-machine-machinist-2-3?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $52,700–$87,900/yr | Sep 30 |
 | **Viasat** | [Antenna Engineer](https://spacejobs.now/jobs/viasat/antenna-engineer?utm_source=github&utm_medium=cleared-list) | Duluth, GA | $120,500–$190,000/yr | Sep 29 |
 | **Lockheed Martin** | [Senior Security Representative](https://spacejobs.now/jobs/lockheed-martin/senior-security-representative?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA | $90,600–$168,200/yr | Sep 28 |
+| **Lockheed Martin** | [Satellite Systems Integration and Test Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/satellite-systems-integration-and-test-engineer-e2?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $91,200–$169,400/yr | Sep 28 |
 | **RTX** | [2027 Network Engineering Intern](https://spacejobs.now/jobs/rtx/2027-network-engineering-intern?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $37,000–$82,000/yr | Sep 25 |
 | **Anduril** | [Senior Network Security Engineer, Space](https://spacejobs.now/jobs/anduril/senior-network-security-engineer-space?utm_source=github&utm_medium=cleared-list) | Costa Mesa, California | $147,000–$196,000/yr | Sep 24 |
 | **Viasat** | [Electrical Design Engineer - RF/Antenna Systems](https://spacejobs.now/jobs/viasat/electrical-design-engineer-rf-antenna-systems?utm_source=github&utm_medium=cleared-list) | Duluth, GA | $120,500–$190,000/yr | Sep 24 |
@@ -137,7 +137,6 @@ Jobs 714 to 916 of 916. Part [1](secret.md), [2](secret-2.md), 3
 | **York Space Systems** | [DoW Skillbridge (Active US Military) - Flight Software](https://spacejobs.now/jobs/york-space-systems/dow-skillbridge-active-us-military-flight-software?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO |  | Sep 17 |
 | **Viasat** | [Product Development Program Manager, Ground Encryptor](https://spacejobs.now/jobs/viasat/product-development-program-manager-ground-encryptor?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $141,500–$224,000/yr | Sep 17 |
 | **Lockheed Martin** | [Staff Mass Properties Engineer](https://spacejobs.now/jobs/lockheed-martin/staff-mass-properties-engineer?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $118,000–$219,100/yr | Sep 16 |
-| **Lockheed Martin** | [Asset Specialist, Associate](https://spacejobs.now/jobs/lockheed-martin/asset-specialist-associate?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $24.34–$40.68/hr | Sep 15 |
 | **RTX** | [Vision Systems - Principal Systems Engineer](https://spacejobs.now/jobs/rtx/vision-systems-principal-systems-engineer?utm_source=github&utm_medium=cleared-list) | Goleta, CA | $118,300–$224,900/yr | Sep 15 |
 | **Ursa Major** | [Staff Design Engineer, Solid Rocket Motor Cases](https://spacejobs.now/jobs/ursa-major/staff-design-engineer-solid-rocket-motor-cases?utm_source=github&utm_medium=cleared-list) | Berthoud, Colorado | $143,360–$179,200/yr | Sep 14 |
 | **Vaya Space** | [Laboratory Lead: Propellant Chemistry](https://spacejobs.now/jobs/vaya-space/laboratory-lead-propellant-chemistry?utm_source=github&utm_medium=cleared-list) | Cocoa, FL | $115,000–$120,000/yr | Sep 11 |

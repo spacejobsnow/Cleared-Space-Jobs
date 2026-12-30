@@ -1,16 +1,18 @@
 ---
 title: "Cleared software and it jobs in space, part 2"
-description: "483 open software and it roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, True Anomaly, L3Harris), that name a security clearance, updated daily."
+description: "485 open software and it roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, True Anomaly, L3Harris), that name a security clearance, updated daily."
 ---
 
 # Cleared software and it jobs in space, part 2
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 348 to 483 of 483. Part [1](ground-software.md), 2
+Jobs 348 to 485 of 485. Part [1](ground-software.md), 2
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Viasat** | [Cloud Specialist](https://spacejobs.now/jobs/viasat/cloud-specialist?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $120,500–$190,000/yr | Oct 13 |
+| **Lockheed Martin** | [Cyber Systems Security Engineering Senior Level](https://spacejobs.now/jobs/lockheed-martin/cyber-systems-security-engineering-senior-level?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 1 more | $110,300–$204,900/yr | Oct 13 |
 | **Northrop Grumman** | [AI/DevOps Engineer - Level 4 (AHT)](https://spacejobs.now/jobs/northrop-grumman/ai-devops-engineer-level-4-aht?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $172,100–$258,100/yr | Oct 12 |
 | **Trinzic** | [Senior Satellite Command & Control Systems Engineer](https://spacejobs.now/jobs/trinzic/senior-satellite-command-control-systems-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $191,100–$239,800/yr | Oct 10 |
 | **LeoLabs** | [Senior Site Reliability Engineer (SRE) Remote, California](https://spacejobs.now/jobs/leolabs/senior-site-reliability-engineer-sre-remote-california?utm_source=github&utm_medium=cleared-list) | Remote (United States) | $171,000–$192,000/yr | Oct 9 |

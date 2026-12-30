@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Texas"
-description: "30 open space roles in Texas (Lockheed Martin, Firefly Aerospace, SpaceX, York Space Systems, CesiumAstro), that name a security clearance, updated daily."
+description: "31 open space roles in Texas (Lockheed Martin, Firefly Aerospace, SpaceX, York Space Systems, CesiumAstro), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Texas
 
-**30 open at 13 companies, most at Lockheed Martin, Firefly Aerospace, SpaceX, York Space Systems, CesiumAstro. Updated 30 Dec 2026.**
+**31 open at 14 companies, most at Lockheed Martin, Firefly Aerospace, SpaceX, York Space Systems, CesiumAstro. Updated 30 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/texas?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,6 +13,7 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Booz Allen Hamilton** | [Test & Integration Engineer](https://spacejobs.now/jobs/booz-allen/test-integration-engineer?utm_source=github&utm_medium=cleared-list) | Houston, TX | $61,900–$141,000/yr | Dec 30 |
 | **Firefly Aerospace** | [Chief Engineer, Spacecraft](https://spacejobs.now/jobs/firefly-aerospace/chief-engineer-spacecraft?utm_source=github&utm_medium=cleared-list) | Cedar Park, TX |  | Dec 27 |
 | **Lockheed Martin** | [Systems Integration/Test Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-e2?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 4 more | $70,500–$147,300/yr | Dec 23 |
 | **Lockheed Martin** | [Software Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/software-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 14 more | $95,900–$227,600/yr | Dec 23 |

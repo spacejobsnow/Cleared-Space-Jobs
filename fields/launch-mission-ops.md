@@ -1,11 +1,11 @@
 ---
 title: "Cleared launch and mission operations jobs in space"
-description: "108 open launch and mission operations roles at US space companies (Northrop Grumman, L3Harris, BAE Systems, Peraton, SpaceX), that name a security clearance, updated daily."
+description: "108 open launch and mission operations roles at US space companies (Northrop Grumman, L3Harris, Peraton, Booz Allen Hamilton, BAE Systems), that name a security clearance, updated daily."
 ---
 
 # Cleared launch and mission operations jobs in space
 
-**108 open at 34 companies, most at Northrop Grumman, L3Harris, BAE Systems, Peraton, SpaceX. Updated 30 Dec 2026.**
+**108 open at 34 companies, most at Northrop Grumman, L3Harris, Peraton, Booz Allen Hamilton, BAE Systems. Updated 30 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/launch-mission-ops?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,6 +13,7 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Booz Allen Hamilton** | [Real Time Operations Analyst](https://spacejobs.now/jobs/booz-allen/real-time-operations-analyst?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $61,900–$141,000/yr | Dec 30 |
 | **Trinzic** | [Orbital Analyst, Operator, and Trainer](https://spacejobs.now/jobs/trinzic/orbital-analyst-operator-and-trainer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $130,000–$200,000/yr | Dec 28 |
 | **Parsons** | [Aerospace Spacecraft Operations Controller](https://spacejobs.now/jobs/parsons/aerospace-spacecraft-operations-controller?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM | $88,400–$154,700/yr | Dec 27 |
 | **Parsons** | [Launch Operations Engineer](https://spacejobs.now/jobs/parsons/launch-operations-engineer?utm_source=github&utm_medium=cleared-list) | Torrance, CA | $88,400–$154,700/yr | Dec 27 |
@@ -103,7 +104,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [Mission Operations Development Engineer - Level 2 - Chantilly](https://spacejobs.now/jobs/northrop-grumman/mission-operations-development-engineer-level-2-chantilly?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $91,800–$137,600/yr | Oct 2 |
 | **Northrop Grumman** | [Systems Engineer Level 2 - Mission Operations Factory Support](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-level-2-mission-operations-factory-support?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $91,800–$137,600/yr | Oct 2 |
 | **Rocket Lab** | [Senior Spacecraft Operations Engineer I](https://spacejobs.now/jobs/rocket-lab/senior-spacecraft-operations-engineer-i?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $115,200–$158,400/yr | Oct 1 |
-| **Rocket Lab** | [Flight Analysis Engineer I/II](https://spacejobs.now/jobs/rocket-lab/flight-analysis-engineer-i-ii?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $100,000–$125,000/yr | Sep 30 |
 | **York Space Systems** | [Mission Operations Lead](https://spacejobs.now/jobs/york-space-systems/mission-operations-lead?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO | $155,000–$205,000/yr | Sep 28 |
 | **Viasat** | [Satellite Ground Station Engineer](https://spacejobs.now/jobs/viasat/satellite-ground-station-engineer?utm_source=github&utm_medium=cleared-list) | Duluth, GA | $82,000–$129,500/yr | Sep 25 |
 | **Peraton** | [Aerospace Spacecraft Operations Controller (LCRD) / Active TS / Space Programs](https://spacejobs.now/jobs/peraton/aerospace-spacecraft-operations-controller-lcrd-active-ts-space-programs?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM |  | Sep 24 |

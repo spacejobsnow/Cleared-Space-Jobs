@@ -1,11 +1,11 @@
 ---
 title: "Cleared avionics and electrical jobs in space"
-description: "207 open avionics and electrical roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, General Atomics, L3Harris), that name a security clearance, updated daily."
+description: "208 open avionics and electrical roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, General Atomics, L3Harris), that name a security clearance, updated daily."
 ---
 
 # Cleared avionics and electrical jobs in space
 
-**207 open at 32 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, General Atomics, L3Harris. Updated 30 Dec 2026.**
+**208 open at 32 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, General Atomics, L3Harris. Updated 30 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/avionics-electrical?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,6 +13,7 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Millennium Space Systems** | [Senior Spacecraft Avionics Security Engineer](https://spacejobs.now/jobs/millennium-space-systems/senior-spacecraft-avionics-security-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $146,200–$215,000/yr | Dec 29 |
 | **Boeing** | [Satellite Electrical Power and Harness Systems Engineer (Associate)](https://spacejobs.now/jobs/boeing/satellite-electrical-power-and-harness-systems-engineer-associate?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $98,600–$133,400/yr | Dec 28 |
 | **General Atomics** | [Electrical Engineer](https://spacejobs.now/jobs/general-atomics/electrical-engineer?utm_source=github&utm_medium=cleared-list) | Herndon, VA | $76,000–$170,750/yr | Dec 27 |
 | **General Atomics** | [Electrical Engineer PCB Design](https://spacejobs.now/jobs/general-atomics/electrical-engineer-pcb-design?utm_source=github&utm_medium=cleared-list) | Englewood, CO | $109,500–$187,875/yr | Dec 27 |
@@ -44,7 +45,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Republic Space** | [Sr. Electrical Engineer (Power)](https://spacejobs.now/jobs/airbus-us-space-and-defense/sr-electrical-engineer-power?utm_source=github&utm_medium=cleared-list) | Merritt Island, FL and 1 more |  | Dec 18 |
 | **K2 Space** | [Senior Crypto Engineer (TS/SCI)](https://spacejobs.now/jobs/k2-space/senior-crypto-engineer-ts-sci?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $160,000–$200,000/yr | Dec 18 |
 | **Lockheed Martin** | [Electronics Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-e2?utm_source=github&utm_medium=cleared-list) | Courtland, AL and 3 more | $70,500–$147,300/yr | Dec 17 |
-| **Lockheed Martin** | [Component Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/component-engineer-asc-early-career?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $65,500–$121,700/yr | Dec 16 |
+| **Lockheed Martin** | [Component Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/component-engineer-asc-early-career?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $65,500–$121,700/yr | Dec 16 |
 | **Lockheed Martin** | [Circuit Design Engineer II](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-ii?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $91,200–$169,400/yr | Dec 16 |
 | **Lockheed Martin** | [Electrical Engineer Associate - Early Career](https://spacejobs.now/jobs/lockheed-martin/electrical-engineer-associate-early-career?utm_source=github&utm_medium=cleared-list) | Kings Bay Base, GA | $58,200–$108,200/yr | Dec 15 |
 | **Lockheed Martin** | [Circuit Design Engineer V](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-v?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $166,900–$309,900/yr | Dec 15 |

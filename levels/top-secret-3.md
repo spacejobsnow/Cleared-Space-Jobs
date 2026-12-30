@@ -1,19 +1,16 @@
 ---
 title: "Top Secret clearance space jobs, part 3"
-description: "967 open Top Secret clearance roles at US space companies (Northrop Grumman, Lockheed Martin, SpaceX, BAE Systems, Inversion Space), updated daily."
+description: "963 open Top Secret clearance roles at US space companies (Northrop Grumman, Lockheed Martin, SpaceX, BAE Systems, Inversion Space), updated daily."
 ---
 
 # Top Secret clearance space jobs, part 3
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 686 to 967 of 967. Part [1](top-secret.md), [2](top-secret-2.md), 3
+Jobs 686 to 963 of 963. Part [1](top-secret.md), [2](top-secret-2.md), 3
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
-| **Inversion Space** | [Senior CNC Programmer](https://spacejobs.now/jobs/inversion-space/senior-cnc-programmer?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $40.00–$75.00/hr | Oct 16 |
-| **Northrop Grumman** | [Machine Perception (MP) Optical Engineer – Level 2 or 3](https://spacejobs.now/jobs/northrop-grumman/machine-perception-mp-optical-engineer-level-2-or-3?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $79,300–$137,600/yr | Oct 16 |
-| **Northrop Grumman** | [Machine Perception (MP) Optical Engineer – Level 4](https://spacejobs.now/jobs/northrop-grumman/machine-perception-mp-optical-engineer-level-4?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $122,800–$213,400/yr | Oct 16 |
 | **Northrop Grumman** | [Deputy Program Manager 2- ESPASat Product Line (Active Top Secret required)](https://spacejobs.now/jobs/northrop-grumman/deputy-program-manager-2-espasat-product-line-active-top-secret-required?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $161,100–$241,700/yr | Oct 16 |
 | **Lockheed Martin** | [Material Control Clerk TB](https://spacejobs.now/jobs/lockheed-martin/material-control-clerk-tb?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $20.90–$36.70/hr | Oct 15 |
 | **Viasat** | [Principal Systems Security Engineer](https://spacejobs.now/jobs/viasat/principal-systems-security-engineer?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $200,000–$315,500/yr | Oct 15 |
@@ -65,7 +62,6 @@ Jobs 686 to 967 of 967. Part [1](top-secret.md), [2](top-secret-2.md), 3
 | **Northrop Grumman** | [Software Engineer - Level 3 or 4 - Space AHT](https://spacejobs.now/jobs/northrop-grumman/software-engineer-level-3-or-4-space-aht?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $108,800–$163,200/yr | Oct 7 |
 | **Northrop Grumman** | [Space Vehicle Systems Engineer](https://spacejobs.now/jobs/northrop-grumman/space-vehicle-systems-engineer?utm_source=github&utm_medium=cleared-list) | Gilbert, AZ | $79,300–$118,900/yr | Oct 7 |
 | **Northrop Grumman** | [Space Vehicle Systems Engineer - Level 3](https://spacejobs.now/jobs/northrop-grumman/space-vehicle-systems-engineer-level-3?utm_source=github&utm_medium=cleared-list) | Gilbert, AZ | $98,400–$147,600/yr | Oct 7 |
-| **Lockheed Martin** | [Development Engineering Lead V](https://spacejobs.now/jobs/lockheed-martin/development-engineering-lead-v?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $145,100–$269,500/yr | Oct 6 |
 | **SpaceX** | [Sr. Industrial Security Analyst (MDSO)](https://spacejobs.now/jobs/spacex/sr-industrial-security-analyst-mdso?utm_source=github&utm_medium=cleared-list) | Washington, DC | $130,000–$195,000/yr | Oct 6 |
 | **Lockheed Martin** | [Subcontract Program Management Stf - E4](https://spacejobs.now/jobs/lockheed-martin/subcontract-program-management-stf-e4?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $118,000–$219,100/yr | Oct 6 |
 | **SciTec** | [Aerospace Systems Engineer](https://spacejobs.now/jobs/scitec/aerospace-systems-engineer?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $102,000–$157,000/yr | Oct 6 |

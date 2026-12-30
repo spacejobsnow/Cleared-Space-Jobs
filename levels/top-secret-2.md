@@ -1,19 +1,17 @@
 ---
 title: "Top Secret clearance space jobs, part 2"
-description: "967 open Top Secret clearance roles at US space companies (Northrop Grumman, Lockheed Martin, SpaceX, BAE Systems, Inversion Space), updated daily."
+description: "963 open Top Secret clearance roles at US space companies (Northrop Grumman, Lockheed Martin, SpaceX, BAE Systems, Inversion Space), updated daily."
 ---
 
 # Top Secret clearance space jobs, part 2
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 345 to 685 of 967. Part [1](top-secret.md), 2, [3](top-secret-3.md)
+Jobs 345 to 685 of 963. Part [1](top-secret.md), 2, [3](top-secret-3.md)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
-| **L3Harris** | [Business Development Operations Lead](https://spacejobs.now/jobs/l3harris/business-development-operations-lead?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL | $106,000–$197,000/yr | Nov 29 |
 | **Lockheed Martin** | [Electro-Optical Engineer Senior Staff](https://spacejobs.now/jobs/lockheed-martin/electro-optical-engineer-senior-staff?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA | $185,400–$344,400/yr | Nov 27 |
-| **Lockheed Martin** | [Mechanical Engineer Staff](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-staff?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 1 more | $104,900–$219,100/yr | Nov 27 |
 | **Northrop Grumman** | [Principal Engineer Level 3/4](https://spacejobs.now/jobs/northrop-grumman/principal-engineer-level-3-4?utm_source=github&utm_medium=cleared-list) | McLean, VA | $102,000–$153,500/yr | Nov 27 |
 | **Viasat** | [Business Unit Director - Encryption Products](https://spacejobs.now/jobs/viasat/business-unit-director-encryption-products?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $225,500–$356,500/yr | Nov 25 |
 | **Viasat** | [Encryption Business CTO](https://spacejobs.now/jobs/viasat/encryption-business-cto?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $225,500–$356,500/yr | Nov 25 |
@@ -175,7 +173,6 @@ Jobs 345 to 685 of 967. Part [1](top-secret.md), 2, [3](top-secret-3.md)
 | **SciTec** | [Senior Staff / Senior Systems Integration Engineer (Clearance Required)](https://spacejobs.now/jobs/scitec/senior-staff-senior-systems-integration-engineer-clearance-required?utm_source=github&utm_medium=cleared-list) | Aurora, Colorado | $127,000–$193,000/yr | Nov 9 |
 | **SciTec** | [Staff / Senior Staff Systems Engineer](https://spacejobs.now/jobs/scitec/staff-senior-staff-systems-engineer?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $102,000–$157,000/yr | Nov 9 |
 | **SciTec** | [Systems Engineering Lead](https://spacejobs.now/jobs/scitec/systems-engineering-lead?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $156,000–$235,000/yr | Nov 9 |
-| **SciTec** | [Infrastructure Architect](https://spacejobs.now/jobs/scitec/infrastructure-architect?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $157,000–$193,000/yr | Nov 9 |
 | **Omitron** | [Flight Safety Analyst](https://spacejobs.now/jobs/omitron/flight-safety-analyst?utm_source=github&utm_medium=cleared-list) | Alexandria, VA | $90,000–$113,000/yr | Nov 9 |
 | **Omitron** | [Technical Lead](https://spacejobs.now/jobs/omitron/technical-lead?utm_source=github&utm_medium=cleared-list) | Alexandria, VA | $128,000–$136,000/yr | Nov 9 |
 | **Northrop Grumman** | [Satellite Systems Engineer-Spacecraft Operations (Level 4)](https://spacejobs.now/jobs/northrop-grumman/satellite-systems-engineer-spacecraft-operations-level-4?utm_source=github&utm_medium=cleared-list) | Grand Forks, ND | $122,800–$184,200/yr | Nov 9 |
@@ -252,8 +249,8 @@ Jobs 345 to 685 of 967. Part [1](top-secret.md), 2, [3](top-secret-3.md)
 | **Boeing** | [Software Engineer / Vehicle Management Systems (Associate or Experienced)](https://spacejobs.now/jobs/boeing/software-engineer-vehicle-management-systems-associate-or-experienced?utm_source=github&utm_medium=cleared-list) | Seal Beach, CA | $106,250–$143,750/yr | Oct 30 |
 | **Lockheed Martin** | [Systems Engineer - Survivability](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-survivability?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $79,300–$147,300/yr | Oct 30 |
 | **Apex** | [Senior Director, Capture](https://spacejobs.now/jobs/apex/senior-director-capture?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA and 4 more | $200,000–$270,000/yr • Offers Equity | Oct 30 |
-| **BAE Systems** | [Systems Engineer Senior – Core Systems Engineering](https://spacejobs.now/jobs/bae-systems-space/systems-engineer-senior-core-systems-engineering?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $97,008–$164,914/yr | Oct 30 |
 | **BAE Systems** | [Capture Manager II - Ground Systems](https://spacejobs.now/jobs/bae-systems-space/capture-manager-ii-ground-systems?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $149,603–$254,317/yr | Oct 30 |
+| **BAE Systems** | [Systems Engineer Senior – Core Systems Engineering](https://spacejobs.now/jobs/bae-systems-space/systems-engineer-senior-core-systems-engineering?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $97,008–$164,914/yr | Oct 30 |
 | **BAE Systems** | [Engineer Senior Principal - Mechanical Harnessing - $40K Sign-On Bonus](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-mechanical-harnessing-40k-sign-on-bonus?utm_source=github&utm_medium=cleared-list) | Westminster, CO | $132,962–$226,035/yr | Oct 30 |
 | **BAE Systems** | [Engineer Principal - RF Systems Analyst - $25K Sign-On Bonus](https://spacejobs.now/jobs/bae-systems-space/engineer-principal-rf-systems-analyst-25k-sign-on-bonus?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $118,095–$200,762/yr | Oct 30 |
 | **BAE Systems** | [Inspector II](https://spacejobs.now/jobs/bae-systems-space/inspector-ii?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $47,614–$76,181/yr | Oct 30 |
@@ -352,3 +349,6 @@ Jobs 345 to 685 of 967. Part [1](top-secret.md), 2, [3](top-secret-3.md)
 | **L3Harris** | [Senior Specialist, Software Engineer](https://spacejobs.now/jobs/l3harris/senior-specialist-software-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO and 1 more |  | Oct 19 |
 | **Lockheed Martin** | [Systems Engineering Ground Test - Pre-Production & Deployment System Test Manager](https://spacejobs.now/jobs/lockheed-martin/systems-engineering-ground-test-pre-production-deployment-system-test-manager?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $145,100–$269,500/yr | Oct 16 |
 | **Lockheed Martin** | [Materials Engineer Senior](https://spacejobs.now/jobs/lockheed-martin/materials-engineer-senior?utm_source=github&utm_medium=cleared-list) | Englewood, CO | $95,900–$178,100/yr | Oct 16 |
+| **Inversion Space** | [Senior CNC Programmer](https://spacejobs.now/jobs/inversion-space/senior-cnc-programmer?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $40.00–$75.00/hr | Oct 16 |
+| **Northrop Grumman** | [Machine Perception (MP) Optical Engineer – Level 2 or 3](https://spacejobs.now/jobs/northrop-grumman/machine-perception-mp-optical-engineer-level-2-or-3?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $79,300–$137,600/yr | Oct 16 |
+| **Northrop Grumman** | [Machine Perception (MP) Optical Engineer – Level 4](https://spacejobs.now/jobs/northrop-grumman/machine-perception-mp-optical-engineer-level-4?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $122,800–$213,400/yr | Oct 16 |
