@@ -1,16 +1,20 @@
 ---
 title: "Top Secret clearance space jobs, part 3"
-description: "963 open Top Secret clearance roles at US space companies (Northrop Grumman, Lockheed Martin, SpaceX, BAE Systems, Inversion Space), updated daily."
+description: "967 open Top Secret clearance roles at US space companies (Northrop Grumman, Lockheed Martin, SpaceX, BAE Systems, Inversion Space), updated daily."
 ---
 
 # Top Secret clearance space jobs, part 3
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 686 to 963 of 963. Part [1](top-secret.md), [2](top-secret-2.md), 3
+Jobs 686 to 967 of 967. Part [1](top-secret.md), [2](top-secret-2.md), 3
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Lockheed Martin** | [Materials Engineer Senior](https://spacejobs.now/jobs/lockheed-martin/materials-engineer-senior?utm_source=github&utm_medium=cleared-list) | Englewood, CO | $95,900–$178,100/yr | Oct 16 |
+| **Inversion Space** | [Senior CNC Programmer](https://spacejobs.now/jobs/inversion-space/senior-cnc-programmer?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $40.00–$75.00/hr | Oct 16 |
+| **Northrop Grumman** | [Machine Perception (MP) Optical Engineer – Level 2 or 3](https://spacejobs.now/jobs/northrop-grumman/machine-perception-mp-optical-engineer-level-2-or-3?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $79,300–$137,600/yr | Oct 16 |
+| **Northrop Grumman** | [Machine Perception (MP) Optical Engineer – Level 4](https://spacejobs.now/jobs/northrop-grumman/machine-perception-mp-optical-engineer-level-4?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $122,800–$213,400/yr | Oct 16 |
 | **Northrop Grumman** | [Deputy Program Manager 2- ESPASat Product Line (Active Top Secret required)](https://spacejobs.now/jobs/northrop-grumman/deputy-program-manager-2-espasat-product-line-active-top-secret-required?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $161,100–$241,700/yr | Oct 16 |
 | **Lockheed Martin** | [Material Control Clerk TB](https://spacejobs.now/jobs/lockheed-martin/material-control-clerk-tb?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $20.90–$36.70/hr | Oct 15 |
 | **Viasat** | [Principal Systems Security Engineer](https://spacejobs.now/jobs/viasat/principal-systems-security-engineer?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $200,000–$315,500/yr | Oct 15 |

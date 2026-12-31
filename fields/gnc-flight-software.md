@@ -1,11 +1,11 @@
 ---
 title: "Cleared flight software and gnc jobs in space"
-description: "174 open flight software and gnc roles at US space companies (Northrop Grumman, SpaceX, Rocket Lab, True Anomaly, Lockheed Martin), that name a security clearance, updated daily."
+description: "173 open flight software and gnc roles at US space companies (Northrop Grumman, SpaceX, True Anomaly, Lockheed Martin, Rocket Lab), that name a security clearance, updated daily."
 ---
 
 # Cleared flight software and gnc jobs in space
 
-**174 open at 35 companies, most at Northrop Grumman, SpaceX, Rocket Lab, True Anomaly, Lockheed Martin. Updated 31 Dec 2026.**
+**173 open at 35 companies, most at Northrop Grumman, SpaceX, True Anomaly, Lockheed Martin, Rocket Lab. Updated 31 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/gnc-flight-software?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -61,7 +61,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Rocket Lab** | [Spacecraft GNC Engineer II](https://spacejobs.now/jobs/rocket-lab/spacecraft-gnc-engineer-ii?utm_source=github&utm_medium=cleared-list) | Long Beach, CA and 1 more | $100,000–$155,000/yr | Dec 9 |
 | **Northrop Grumman** | [Embedded Software Engineer – Level 3 or 4](https://spacejobs.now/jobs/northrop-grumman/embedded-software-engineer-level-3-or-4?utm_source=github&utm_medium=cleared-list) | McLean, VA and 1 more | $114,000–$176,500/yr | Dec 9 |
 | **Millennium Space Systems** | [Astrodynamics Engineer (Lead/Senior)](https://spacejobs.now/jobs/millennium-space-systems/astrodynamics-engineer-lead-senior?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $123,000–$183,000/yr | Dec 9 |
-| **Rocket Lab** | [Flight Software Engineer I](https://spacejobs.now/jobs/rocket-lab/flight-software-engineer-i?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $81,000–$112,000/yr | Dec 8 |
 | **Lockheed Martin** | [Software Engineer Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/software-engineer-sr-stf-e5?utm_source=github&utm_medium=cleared-list) | Louisville, CO and 6 more | $166,900–$344,400/yr | Dec 7 |
 | **Millennium Space Systems** | [Guidance, Navigation & Controls Engineer (mid-level or lead)](https://spacejobs.now/jobs/millennium-space-systems/guidance-navigation-controls-engineer-mid-level-or-lead?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $123,000–$183,000/yr | Dec 6 |
 | **Lockheed Martin** | [Guidance, Navigation & Control Engineering Manager](https://spacejobs.now/jobs/lockheed-martin/guidance-navigation-control-engineering-manager?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $166,900–$309,900/yr | Dec 3 |

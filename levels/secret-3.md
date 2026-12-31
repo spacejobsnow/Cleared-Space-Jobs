@@ -1,18 +1,16 @@
 ---
 title: "Secret clearance space jobs, part 3"
-description: "916 open Secret clearance roles at US space companies (Lockheed Martin, Northrop Grumman, L3Harris, Viasat, RTX), updated daily."
+description: "913 open Secret clearance roles at US space companies (Lockheed Martin, Northrop Grumman, L3Harris, Viasat, RTX), updated daily."
 ---
 
 # Secret clearance space jobs, part 3
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 715 to 916 of 916. Part [1](secret.md), [2](secret-2.md), 3
+Jobs 715 to 913 of 913. Part [1](secret.md), [2](secret-2.md), 3
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
-| **Northrop Grumman** | [GNC Engineering Mgr 2 - Secret (Chandler)](https://spacejobs.now/jobs/northrop-grumman/gnc-engineering-mgr-2-secret-chandler?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $139,100–$208,700/yr | Oct 22 |
-| **Northrop Grumman** | [Flight Systems Sr Principal Mechanical Engineer (Secret Clearance) - 19027](https://spacejobs.now/jobs/northrop-grumman/flight-systems-sr-principal-mechanical-engineer-secret-clearance-19027?utm_source=github&utm_medium=cleared-list) | Roy, UT | $111,700–$167,500/yr | Oct 22 |
 | **Boeing** | [Space Communications Payload Systems Engineer (Associate, Experienced, or Lead)](https://spacejobs.now/jobs/boeing/space-communications-payload-systems-engineer-associate-experienced-or-lead?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $98,600–$133,400/yr | Oct 22 |
 | **Lockheed Martin** | [Technician - Process Specialist - Level 3](https://spacejobs.now/jobs/lockheed-martin/technician-process-specialist-level-3?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $56,600–$105,000/yr | Oct 21 |
 | **Lockheed Martin** | [Network Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/network-engineer-stf-e4?utm_source=github&utm_medium=cleared-list) | Bethesda, MD and 1 more | $118,000–$219,100/yr | Oct 21 |
@@ -101,7 +99,6 @@ Jobs 715 to 916 of 916. Part [1](secret.md), [2](secret-2.md), 3
 | **York Space Systems** | [RF Engineer](https://spacejobs.now/jobs/york-space-systems/rf-engineer?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO | $95,000–$135,000/yr | Oct 2 |
 | **York Space Systems** | [RF Engineer Senior](https://spacejobs.now/jobs/york-space-systems/rf-engineer-senior?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO | $130,000–$180,000/yr | Oct 2 |
 | **Northrop Grumman** | [Systems Requirements & Development Engineer 3 or 4 (AHT)](https://spacejobs.now/jobs/northrop-grumman/systems-requirements-development-engineer-3-or-4-aht?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $114,000–$171,000/yr | Oct 2 |
-| **CACI** | [Program Manager-Space](https://spacejobs.now/jobs/caci/program-manager-space?utm_source=github&utm_medium=cleared-list) | Danbury, CT | $113,200–$237,800/yr | Oct 2 |
 | **Lockheed Martin** | [Electronics Engineer III, Responsible Engineer](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-iii-responsible-engineer?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $95,900–$178,100/yr | Oct 1 |
 | **Lockheed Martin** | [Subcontract Program Management Mgr - L5](https://spacejobs.now/jobs/lockheed-martin/subcontract-program-management-mgr-l5?utm_source=github&utm_medium=cleared-list) | Englewood, CO | $145,100–$269,500/yr | Oct 1 |
 | **True Anomaly** | [Engineering Manager, Propulsion Vehicle Subsystem](https://spacejobs.now/jobs/true-anomaly/engineering-manager-propulsion-vehicle-subsystem?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $165,000/yr | Sep 30 |

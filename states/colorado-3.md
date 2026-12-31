@@ -1,16 +1,22 @@
 ---
 title: "Security clearance space jobs in Colorado, part 3"
-description: "867 open space roles in Colorado (Lockheed Martin, BAE Systems, Northrop Grumman, True Anomaly, York Space Systems), that name a security clearance, updated daily."
+description: "872 open space roles in Colorado (Lockheed Martin, BAE Systems, Northrop Grumman, True Anomaly, York Space Systems), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Colorado, part 3
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 698 to 867 of 867. Part [1](colorado.md), [2](colorado-2.md), 3
+Jobs 698 to 872 of 872. Part [1](colorado.md), [2](colorado-2.md), 3
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Lockheed Martin** | [Hardware and Payload Architect](https://spacejobs.now/jobs/lockheed-martin/hardware-and-payload-architect?utm_source=github&utm_medium=cleared-list) | Highlands Ranch, CO | $166,900–$309,900/yr | Oct 6 |
+| **Lockheed Martin** | [Software Systems Architect Manager - Space Protection Programs](https://spacejobs.now/jobs/lockheed-martin/software-systems-architect-manager-space-protection-programs?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $166,900–$309,900/yr | Oct 6 |
+| **SciTec** | [Aerospace Systems Engineer](https://spacejobs.now/jobs/scitec/aerospace-systems-engineer?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $102,000–$157,000/yr | Oct 6 |
+| **Northrop Grumman** | [Electrical Engineer 3/4 (AHT)](https://spacejobs.now/jobs/northrop-grumman/electrical-engineer-3-4-aht?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $103,600–$155,400/yr | Oct 6 |
+| **Northrop Grumman** | [Electrical Engineer - Level 6](https://spacejobs.now/jobs/northrop-grumman/electrical-engineer-level-6?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $175,300–$262,900/yr | Oct 6 |
+| **Northrop Grumman** | [Sr. Principal Software Signal Processing Engineer](https://spacejobs.now/jobs/northrop-grumman/sr-principal-software-signal-processing-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $129,300–$193,900/yr | Oct 6 |
 | **Northrop Grumman** | [Kinematic Modeling & Simulation Systems Engineer - Level 2 or 3 (AHT)](https://spacejobs.now/jobs/northrop-grumman/kinematic-modeling-simulation-systems-engineer-level-2-or-3-aht?utm_source=github&utm_medium=cleared-list) | Schriever AFB, CO | $83,400–$125,200/yr | Oct 6 |
 | **Northrop Grumman** | [Sr. Principal Systems Engineer – Ground-Based Radar](https://spacejobs.now/jobs/northrop-grumman/sr-principal-systems-engineer-ground-based-radar?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $122,800–$213,400/yr | Oct 6 |
 | **True Anomaly** | [Technical Program Manager, Payloads](https://spacejobs.now/jobs/true-anomaly/technical-program-manager-payloads?utm_source=github&utm_medium=cleared-list) | Denver, CO | $120,000–$175,000/yr | Oct 5 |
@@ -170,7 +176,6 @@ Jobs 698 to 867 of 867. Part [1](colorado.md), [2](colorado-2.md), 3
 | **True Anomaly** | [Software Integration Engineer](https://spacejobs.now/jobs/true-anomaly/software-integration-engineer?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $90,000–$225,000/yr | May 22 |
 | **True Anomaly** | [Engineering Manager, Ground Software](https://spacejobs.now/jobs/true-anomaly/engineering-manager-ground-software?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $160,000/yr | May 20 |
 | **Bluestaq** | [Delivery Engineer - Cloud & Automation](https://spacejobs.now/jobs/bluestaq/delivery-engineer-cloud-automation?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $110,000–$200,000/yr | May 8 |
-| **True Anomaly** | [Mechanical Engineer, Missile Defense (Senior - Staff)](https://spacejobs.now/jobs/true-anomaly/mechanical-engineer-missile-defense-senior-staff?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $135,000–$250,000/yr | Apr 16 |
 | **True Anomaly** | [Senior Embedded Security Engineer](https://spacejobs.now/jobs/true-anomaly/senior-embedded-security-engineer?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $170,000–$255,000/yr | Apr 14 |
 | **True Anomaly** | [GNC Engineer, Missile Defense](https://spacejobs.now/jobs/true-anomaly/gnc-engineer-missile-defense?utm_source=github&utm_medium=cleared-list) | Denver, CO and 2 more | $115,000–$300,000/yr | Apr 8 |
 | **True Anomaly** | [Senior Manager, Infrastructure Engineering](https://spacejobs.now/jobs/true-anomaly/senior-manager-infrastructure-engineering?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $220,000–$320,000/yr | Apr 4 |

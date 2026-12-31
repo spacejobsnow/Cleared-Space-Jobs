@@ -1,16 +1,30 @@
 ---
 title: "TS/SCI clearance space jobs, part 3"
-description: "988 open TS/SCI clearance roles at US space companies (Lockheed Martin, Northrop Grumman, True Anomaly, L3Harris, Booz Allen Hamilton), updated daily."
+description: "998 open TS/SCI clearance roles at US space companies (Lockheed Martin, Northrop Grumman, Booz Allen Hamilton, True Anomaly, L3Harris), updated daily."
 ---
 
 # TS/SCI clearance space jobs, part 3
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 707 to 988 of 988. Part [1](ts-sci.md), [2](ts-sci-2.md), 3
+Jobs 707 to 998 of 998. Part [1](ts-sci.md), [2](ts-sci-2.md), 3
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Johns Hopkins APL** | [Spacecraft Power Electronics Engineer](https://spacejobs.now/jobs/johns-hopkins-apl/spacecraft-power-electronics-engineer?utm_source=github&utm_medium=cleared-list) | Laurel, MD | $100,000/yr | Oct 22 |
+| **Johns Hopkins APL** | [Spacecraft Power System Engineer](https://spacejobs.now/jobs/johns-hopkins-apl/spacecraft-power-system-engineer?utm_source=github&utm_medium=cleared-list) | Laurel, MD | $105,000/yr | Oct 22 |
+| **True Anomaly** | [Network Engineer](https://spacejobs.now/jobs/true-anomaly/network-engineer?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $105,000–$140,000/yr | Oct 22 |
+| **Omitron** | [Senior Multi-Cloud Network Engineer](https://spacejobs.now/jobs/omitron/senior-multi-cloud-network-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $150,000–$180,000/yr | Oct 22 |
+| **Northrop Grumman** | [Power Electronics Engineer Level 3/4 - Rolling Meadows](https://spacejobs.now/jobs/northrop-grumman/power-electronics-engineer-level-3-4-rolling-meadows?utm_source=github&utm_medium=cleared-list) | Rolling Meadows, IL | $108,800–$163,200/yr | Oct 22 |
+| **Northrop Grumman** | [Space Systems Embedded Software Engineers - Level 3 or 4 (TS/SCI)](https://spacejobs.now/jobs/northrop-grumman/space-systems-embedded-software-engineers-level-3-or-4-ts-sci?utm_source=github&utm_medium=cleared-list) | Rolling Meadows, IL | $108,800–$163,200/yr | Oct 22 |
+| **MITRE** | [Principal SATCOM Test & Evaluation Engineer](https://spacejobs.now/jobs/mitre/principal-satcom-test-evaluation-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $203,000–$243,600/yr | Oct 22 |
+| **Amazon Leo** | [Network Development Engineer II , ALG Software and Network Integration and Test](https://spacejobs.now/jobs/amazon-leo/network-development-engineer-ii-alg-software-and-network-integration-and-test?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $136,000–$184,000/yr | Oct 22 |
+| **Amazon Leo** | [Technical Product Manager III, Amazon Leo Government](https://spacejobs.now/jobs/amazon-leo/technical-product-manager-iii-amazon-leo-government?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $151,200–$204,600/yr | Oct 22 |
+| **True Anomaly** | [Software Engineer (II-III), Full Stack](https://spacejobs.now/jobs/true-anomaly/software-engineer-ii-iii-full-stack?utm_source=github&utm_medium=cleared-list) | Denver, CO and 2 more | $115,000–$165,000/yr | Oct 21 |
+| **Lockheed Martin** | [Project Engineer IV (Staff) - Secret Clearance](https://spacejobs.now/jobs/lockheed-martin/project-engineer-iv-staff-secret-clearance?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 1 more | $131,100–$243,500/yr | Oct 21 |
+| **Peraton** | [Satellite Ground Terminal Operator](https://spacejobs.now/jobs/peraton/satellite-ground-terminal-operator?utm_source=github&utm_medium=cleared-list) | Aurora, CO |  | Oct 21 |
+| **Lockheed Martin** | [Database Administration Sr - E3](https://spacejobs.now/jobs/lockheed-martin/database-administration-sr-e3?utm_source=github&utm_medium=cleared-list) | Herndon, VA and 2 more | $95,900–$178,100/yr | Oct 21 |
+| **Trinzic** | [Space Vehicle Systems Engineer](https://spacejobs.now/jobs/trinzic/space-vehicle-systems-engineer?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $176,000–$215,000/yr | Oct 21 |
 | **True Anomaly** | [Mission Security Administrator II](https://spacejobs.now/jobs/true-anomaly/mission-security-administrator-ii?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $85,000–$120,000/yr | Oct 20 |
 | **L3Harris** | [Sr Specialist, Thermal Analyst Mechanical Engineer (Space Systems) : Sign-on bonus ($20K max)](https://spacejobs.now/jobs/l3harris/sr-specialist-thermal-analyst-mechanical-engineer-space-systems-sign-on-bonus-20k-max?utm_source=github&utm_medium=cleared-list) | Wilmington, MA |  | Oct 20 |
 | **Firefly Aerospace** | [Chief Engineer, Launch Vehicles](https://spacejobs.now/jobs/firefly-aerospace/chief-engineer-launch-vehicles?utm_source=github&utm_medium=cleared-list) | Cedar Park, TX |  | Oct 20 |
@@ -60,7 +74,6 @@ Jobs 707 to 988 of 988. Part [1](ts-sci.md), [2](ts-sci-2.md), 3
 | **Omitron** | [Orbital Analyst Engineering Internship](https://spacejobs.now/jobs/omitron/orbital-analyst-engineering-internship?utm_source=github&utm_medium=cleared-list) | Remote (United States) | $28/hr | Oct 9 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Guidance and Control Engineer IV - TS/SCI](https://spacejobs.now/jobs/jpl/guidance-and-control-engineer-iv-ts-sci?utm_source=github&utm_medium=cleared-list) | Pasadena, CA | $178,048–$223,288/yr | Oct 9 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Project Business Manager V - TS/SCI](https://spacejobs.now/jobs/jpl/project-business-manager-v-ts-sci?utm_source=github&utm_medium=cleared-list) | Pasadena, CA | $172,952–$224,432/yr | Oct 9 |
-| **L3Harris** | [Specialist, Integration and Test Software Engineer (Palm Bay, FL - Top Secret Security Clearance)](https://spacejobs.now/jobs/l3harris/specialist-integration-and-test-software-engineer-palm-bay-fl-top-secret-security?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Oct 9 |
 | **True Anomaly** | [Project Engineer - Data Analysis](https://spacejobs.now/jobs/true-anomaly/project-engineer-data-analysis?utm_source=github&utm_medium=cleared-list) | Denver, CO | $130,000–$180,000/yr | Oct 8 |
 | **Viasat** | [Senior Signal Processing Engineer](https://spacejobs.now/jobs/viasat/senior-signal-processing-engineer?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $156,000–$246,000/yr | Oct 8 |
 | **Lockheed Martin** | [Laser Electro-Optical Eng Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/laser-electro-optical-eng-sr-stf-e5?utm_source=github&utm_medium=cleared-list) | Louisville, CO | $166,900–$309,900/yr | Oct 8 |
@@ -82,7 +95,6 @@ Jobs 707 to 988 of 988. Part [1](ts-sci.md), [2](ts-sci-2.md), 3
 | **True Anomaly** | [Software Engineer, Missile Defense Simulation (II - Principal)](https://spacejobs.now/jobs/true-anomaly/software-engineer-missile-defense-simulation-ii-principal?utm_source=github&utm_medium=cleared-list) | Denver, CO and 2 more |  | Oct 7 |
 | **Lockheed Martin** | [Space Test Software Engineer TS/SCI Required](https://spacejobs.now/jobs/lockheed-martin/space-test-software-engineer-ts-sci-required?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA | $150,800–$280,000/yr | Oct 7 |
 | **Lockheed Martin** | [Systems Architect Prin - E6](https://spacejobs.now/jobs/lockheed-martin/systems-architect-prin-e6?utm_source=github&utm_medium=cleared-list) | Highlands Ranch, CO and 3 more | $205,300–$381,300/yr | Oct 7 |
-| **L3Harris** | [Senior Specialist, Systems Engineer (Palm Bay, FL - TS/SCI Clearance)](https://spacejobs.now/jobs/l3harris/senior-specialist-systems-engineer-palm-bay-fl-ts-sci-clearance?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Oct 7 |
 | **CACI** | [Infrastructure/Network Lead](https://spacejobs.now/jobs/caci/infrastructure-network-lead?utm_source=github&utm_medium=cleared-list) | Sterling, VA | $120,800–$265,800/yr | Oct 7 |
 | **CACI** | [Network Engineer](https://spacejobs.now/jobs/caci/network-engineer?utm_source=github&utm_medium=cleared-list) | Sterling, VA | $120,800–$265,800/yr | Oct 7 |
 | **Lockheed Martin** | [Systems Engineer Junior - MBSE Top Secret](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-junior-mbse-top-secret?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $79,300–$147,300/yr | Oct 6 |
@@ -93,7 +105,6 @@ Jobs 707 to 988 of 988. Part [1](ts-sci.md), [2](ts-sci-2.md), 3
 | **True Anomaly** | [Staff Mission Security Engineer, Build](https://spacejobs.now/jobs/true-anomaly/staff-mission-security-engineer-build?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO and 2 more | $170,000–$250,000/yr | Oct 6 |
 | **Lockheed Martin** | [Hardware and Payload Architect](https://spacejobs.now/jobs/lockheed-martin/hardware-and-payload-architect?utm_source=github&utm_medium=cleared-list) | Highlands Ranch, CO | $166,900–$309,900/yr | Oct 6 |
 | **Lockheed Martin** | [Software Systems Architect Manager - Space Protection Programs](https://spacejobs.now/jobs/lockheed-martin/software-systems-architect-manager-space-protection-programs?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $166,900–$309,900/yr | Oct 6 |
-| **L3Harris** | [Lead, Software Engineer - Backend /Integration - TS Clearance](https://spacejobs.now/jobs/l3harris/lead-software-engineer-backend-integration-ts-clearance?utm_source=github&utm_medium=cleared-list) | Patrick AFB, FL |  | Oct 6 |
 | **True Anomaly** | [Technical Program Manager, Payloads](https://spacejobs.now/jobs/true-anomaly/technical-program-manager-payloads?utm_source=github&utm_medium=cleared-list) | Denver, CO | $120,000–$175,000/yr | Oct 5 |
 | **True Anomaly** | [Senior Propulsion Engineer, Design (Combustion Devices)](https://spacejobs.now/jobs/true-anomaly/senior-propulsion-engineer-design-combustion-devices?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $165,000/yr | Oct 5 |
 | **Lockheed Martin** | [Systems Administration Stf - E4](https://spacejobs.now/jobs/lockheed-martin/systems-administration-stf-e4?utm_source=github&utm_medium=cleared-list) | Boulder, CO and 1 more | $118,000–$219,100/yr | Oct 5 |
@@ -269,7 +280,6 @@ Jobs 707 to 988 of 988. Part [1](ts-sci.md), [2](ts-sci-2.md), 3
 | **Scout Space** | [Technical Program Manager](https://spacejobs.now/jobs/scout-space/technical-program-manager?utm_source=github&utm_medium=cleared-list) | Remote (United States) | $140,000–$200,000/yr | Apr 21 |
 | **Amazon Leo** | [Signal Integrity Engineer, Amazon Leo Government](https://spacejobs.now/jobs/amazon-leo/signal-integrity-engineer-amazon-leo-government?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $126,300–$164,800/yr | Apr 21 |
 | **K2 Space** | [Information Systems Security Manager (TS//SCI)](https://spacejobs.now/jobs/k2-space/information-systems-security-manager-ts-sci?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $160,000–$200,000/yr | Apr 20 |
-| **True Anomaly** | [Mechanical Engineer, Missile Defense (Senior - Staff)](https://spacejobs.now/jobs/true-anomaly/mechanical-engineer-missile-defense-senior-staff?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $135,000–$250,000/yr | Apr 16 |
 | **True Anomaly** | [Senior Embedded Security Engineer](https://spacejobs.now/jobs/true-anomaly/senior-embedded-security-engineer?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $170,000–$255,000/yr | Apr 14 |
 | **True Anomaly** | [GNC Engineer, Missile Defense](https://spacejobs.now/jobs/true-anomaly/gnc-engineer-missile-defense?utm_source=github&utm_medium=cleared-list) | Denver, CO and 2 more | $115,000–$300,000/yr | Apr 8 |
 | **Sedaro** | [Senior Modeling & Simulation Engineer](https://spacejobs.now/jobs/sedaro/senior-modeling-simulation-engineer?utm_source=github&utm_medium=cleared-list) | Arlington, VA | $135/hr | Apr 6 |

@@ -11,6 +11,8 @@ Jobs 348 to 600 of 600. Part [1](systems-test.md), 2
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **BAE Systems** | [Senior System Test Engineer - Mechanisms and Test Scripts - $10K Sign on Bonus](https://spacejobs.now/jobs/bae-systems-space/senior-system-test-engineer-mechanisms-and-test-scripts-10k-sign-on-bonus?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $97,008–$164,914/yr | Nov 6 |
+| **Viasat** | [Senior Systems Engineer - RF Sensing and Mission Systems](https://spacejobs.now/jobs/viasat/senior-systems-engineer-rf-sensing-and-mission-systems?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $180,500–$285,000/yr | Nov 6 |
 | **Iridium** | [Systems Engineer III](https://spacejobs.now/jobs/iridium/systems-engineer-iii?utm_source=github&utm_medium=cleared-list) | Reston, VA and 1 more | $95,000–$125,000/yr | Nov 6 |
 | **Lockheed Martin** | [Systems Engineer Senior (Level 3)](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-senior-level-3?utm_source=github&utm_medium=cleared-list) | Highlands Ranch, CO and 2 more | $95,900–$178,100/yr | Nov 6 |
 | **BAE Systems** | [Engineer Senior Principal II - Mission Chief Engineer](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-ii-mission-chief-engineer?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $149,603–$254,317/yr | Nov 6 |
@@ -166,7 +168,6 @@ Jobs 348 to 600 of 600. Part [1](systems-test.md), 2
 | **Rocket Lab** | [Senior Systems Engineer II - Mission Architecture](https://spacejobs.now/jobs/rocket-lab/senior-systems-engineer-ii-mission-architecture?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $132,000–$198,000/yr | Oct 9 |
 | **Rocket Lab** | [Senior Systems Engineer I - Mission Architecture](https://spacejobs.now/jobs/rocket-lab/senior-systems-engineer-i-mission-architecture?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $124,000–$171,000/yr | Oct 9 |
 | **Trinzic** | [Spacecraft Subsystem SME](https://spacejobs.now/jobs/trinzic/spacecraft-subsystem-sme?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $150,000–$229,000/yr | Oct 9 |
-| **L3Harris** | [Specialist, Integration and Test Software Engineer (Palm Bay, FL - Top Secret Security Clearance)](https://spacejobs.now/jobs/l3harris/specialist-integration-and-test-software-engineer-palm-bay-fl-top-secret-security?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Oct 9 |
 | **Lockheed Martin** | [Systems Engineer Sr](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-sr?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $95,900–$178,100/yr | Oct 8 |
 | **RTX** | [Principal Systems Engineer – Chief Engineer (Onsite)](https://spacejobs.now/jobs/rtx/principal-systems-engineer-chief-engineer-onsite?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $118,300–$224,900/yr | Oct 8 |
 | **RTX** | [Principal Systems Engineer (Contingent)- Onsite](https://spacejobs.now/jobs/rtx/principal-systems-engineer-contingent-onsite?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $107,500–$204,500/yr | Oct 8 |
@@ -183,7 +184,6 @@ Jobs 348 to 600 of 600. Part [1](systems-test.md), 2
 | **York Space Systems** | [Software Test Developer II](https://spacejobs.now/jobs/york-space-systems/software-test-developer-ii?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO | $125,000–$175,000/yr | Oct 7 |
 | **Northrop Grumman** | [Space Vehicle Systems Engineer](https://spacejobs.now/jobs/northrop-grumman/space-vehicle-systems-engineer?utm_source=github&utm_medium=cleared-list) | Gilbert, AZ | $79,300–$118,900/yr | Oct 7 |
 | **Northrop Grumman** | [Space Vehicle Systems Engineer - Level 3](https://spacejobs.now/jobs/northrop-grumman/space-vehicle-systems-engineer-level-3?utm_source=github&utm_medium=cleared-list) | Gilbert, AZ | $98,400–$147,600/yr | Oct 7 |
-| **L3Harris** | [Senior Specialist, Systems Engineer (Palm Bay, FL - TS/SCI Clearance)](https://spacejobs.now/jobs/l3harris/senior-specialist-systems-engineer-palm-bay-fl-ts-sci-clearance?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Oct 7 |
 | **Lockheed Martin** | [Systems Engineer Junior - MBSE Top Secret](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-junior-mbse-top-secret?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $79,300–$147,300/yr | Oct 6 |
 | **SciTec** | [Aerospace Systems Engineer](https://spacejobs.now/jobs/scitec/aerospace-systems-engineer?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $102,000–$157,000/yr | Oct 6 |
 | **RTX** | [Next Gen GEO OPIR Deputy Chief Engineer (DCE)](https://spacejobs.now/jobs/rtx/next-gen-geo-opir-deputy-chief-engineer-dce?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $145,600–$276,800/yr | Oct 6 |

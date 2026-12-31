@@ -5,7 +5,7 @@ description: "600 open systems, integration and test roles at US space companies
 
 # Cleared systems, integration and test jobs in space
 
-**600 open at 64 companies, most at Northrop Grumman, Lockheed Martin, L3Harris, BAE Systems, RTX. Updated 31 Dec 2026.**
+**600 open at 63 companies, most at Northrop Grumman, Lockheed Martin, L3Harris, BAE Systems, RTX. Updated 31 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/systems-test?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -15,14 +15,17 @@ Jobs 1 to 347 of 600. Part 1, [2](systems-test-2.md)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Booz Allen Hamilton** | [Integration and Risk Engineer](https://spacejobs.now/jobs/booz-allen/integration-and-risk-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $86,800–$198,000/yr | Dec 31 |
+| **Booz Allen Hamilton** | [Systems Engineer](https://spacejobs.now/jobs/booz-allen/systems-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $62,000–$198,000/yr | Dec 31 |
 | **Booz Allen Hamilton** | [Overhead Systems Integration SME](https://spacejobs.now/jobs/booz-allen/overhead-systems-integration-sme?utm_source=github&utm_medium=cleared-list) | McLean, VA | $86,800–$198,000/yr | Dec 30 |
-| **Booz Allen Hamilton** | [Systems Engineer](https://spacejobs.now/jobs/booz-allen/systems-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $62,000–$198,000/yr | Dec 30 |
 | **Booz Allen Hamilton** | [Systems Integration Engineer, Lead](https://spacejobs.now/jobs/booz-allen/systems-integration-engineer-lead?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $99,000–$225,000/yr | Dec 30 |
 | **Booz Allen Hamilton** | [Systems Test Engineer](https://spacejobs.now/jobs/booz-allen/systems-test-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $86,800–$198,000/yr | Dec 30 |
 | **Booz Allen Hamilton** | [Technical Baseline Systems Engineer](https://spacejobs.now/jobs/booz-allen/technical-baseline-systems-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $86,800–$198,000/yr | Dec 30 |
 | **Booz Allen Hamilton** | [Test & Integration Engineer](https://spacejobs.now/jobs/booz-allen/test-integration-engineer?utm_source=github&utm_medium=cleared-list) | Houston, TX | $61,900–$141,000/yr | Dec 30 |
 | **L3Harris** | [Senior Associate, Test Engineer - Instrumentation](https://spacejobs.now/jobs/l3harris/senior-associate-test-engineer-instrumentation?utm_source=github&utm_medium=cleared-list) | MS |  | Dec 30 |
 | **L3Harris** | [Specialist, Integration and Test Engineer (Palm Bay, FL - TS/SCI Clearance)](https://spacejobs.now/jobs/l3harris/specialist-integration-and-test-engineer-palm-bay-fl-ts-sci-clearance?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 30 |
+| **L3Harris** | [Specialist, Integration and Test Software Engineer (Palm Bay, FL - Top Secret Security Clearance)](https://spacejobs.now/jobs/l3harris/specialist-integration-and-test-software-engineer-palm-bay-fl-top-secret-security?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 30 |
+| **Boeing** | [Satellite Systems Engineer (Senior)](https://spacejobs.now/jobs/boeing/satellite-systems-engineer-senior?utm_source=github&utm_medium=cleared-list) | Schriever SFB, CO | $164,900–$223,100/yr | Dec 30 |
 | **BAE Systems** | [Senior Principal Engineer – Fault Management Lead - $10K Sign on Bonus](https://spacejobs.now/jobs/bae-systems-space/senior-principal-engineer-fault-management-lead-10k-sign-on-bonus?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $130,355–$221,603/yr | Dec 28 |
 | **Booz Allen Hamilton** | [Missile Tracking & Missile Warning Mission Engineer](https://spacejobs.now/jobs/booz-allen/missile-tracking-missile-warning-mission-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $86,800–$198,000/yr | Dec 28 |
 | **Booz Allen Hamilton** | [Mission Engineer](https://spacejobs.now/jobs/booz-allen/mission-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $86,800–$198,000/yr | Dec 28 |
@@ -319,7 +322,6 @@ Jobs 1 to 347 of 600. Part 1, [2](systems-test-2.md)
 | **Karman Space & Defense** | [Systems Engineer III](https://spacejobs.now/jobs/karman-space-defense/systems-engineer-iii?utm_source=github&utm_medium=cleared-list) | Seattle, Washington and 1 more | $110,000–$155,000/yr | Nov 16 |
 | **Logos Space** | [Senior Software Engineer, Flight Software Test Infrastructure](https://spacejobs.now/jobs/logos-space/senior-software-engineer-flight-software-test-infrastructure?utm_source=github&utm_medium=cleared-list) | Mountain View, CA and 1 more | $190,000–$250,000/yr • Offers Equity | Nov 16 |
 | **Karman Space & Defense** | [Test Development Engineer III](https://spacejobs.now/jobs/karman-space-defense/test-development-engineer-iii?utm_source=github&utm_medium=cleared-list) | Seattle, Washington | $130,000–$150,000/yr | Nov 16 |
-| **Qwaltec** | [Solutions Architect](https://spacejobs.now/jobs/qwaltec/solutions-architect?utm_source=github&utm_medium=cleared-list) | Tempe, AZ and 1 more |  | Nov 16 |
 | **BAE Systems** | [Engineer Senior Principal II - Systems - New Business Space Vehicle Architect](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-ii-systems-new-business-space-vehicle-architect?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $149,603–$254,317/yr | Nov 13 |
 | **General Dynamics Mission Systems** | [Space Force - Enterprise Services System Engineer](https://spacejobs.now/jobs/general-dynamics-mission-systems/space-force-enterprise-services-system-engineer?utm_source=github&utm_medium=cleared-list) | Scottsdale, AZ | $124,397–$166,298/yr | Nov 13 |
 | **Space Dynamics Laboratory** | [Senior-Level Multidisciplinary Systems Engineer](https://spacejobs.now/jobs/space-dynamics-laboratory/senior-level-multidisciplinary-systems-engineer?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM | $115,000–$180,000/yr | Nov 13 |
@@ -360,5 +362,3 @@ Jobs 1 to 347 of 600. Part 1, [2](systems-test-2.md)
 | **SciTec** | [Systems Engineering Lead](https://spacejobs.now/jobs/scitec/systems-engineering-lead?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $156,000–$235,000/yr | Nov 9 |
 | **Northrop Grumman** | [Mechanical Engineer - Level 5 - Space Vehicle SE/AI&T Lead - Linthicum](https://spacejobs.now/jobs/northrop-grumman/mechanical-engineer-level-5-space-vehicle-se-ai-t-lead-linthicum?utm_source=github&utm_medium=cleared-list) | Linthicum, MD | $169,000–$253,600/yr | Nov 9 |
 | **L3Harris** | [Scientist, Systems Engineering (Chief Systems Engineer)](https://spacejobs.now/jobs/l3harris/scientist-systems-engineering-chief-systems-engineer?utm_source=github&utm_medium=cleared-list) | Fort Wayne, IN |  | Nov 7 |
-| **BAE Systems** | [Senior System Test Engineer - Mechanisms and Test Scripts - $10K Sign on Bonus](https://spacejobs.now/jobs/bae-systems-space/senior-system-test-engineer-mechanisms-and-test-scripts-10k-sign-on-bonus?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $97,008–$164,914/yr | Nov 6 |
-| **Viasat** | [Senior Systems Engineer - RF Sensing and Mission Systems](https://spacejobs.now/jobs/viasat/senior-systems-engineer-rf-sensing-and-mission-systems?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $180,500–$285,000/yr | Nov 6 |

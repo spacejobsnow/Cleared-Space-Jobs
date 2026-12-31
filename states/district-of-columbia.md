@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Washington, DC"
-description: "111 open space roles in Washington, DC (SpaceX, True Anomaly, Anduril, Bluestaq, ASRC Federal), that name a security clearance, updated daily."
+description: "112 open space roles in Washington, DC (SpaceX, True Anomaly, Anduril, Bluestaq, Quindar), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Washington, DC
 
-**111 open at 23 companies, most at SpaceX, True Anomaly, Anduril, Bluestaq, ASRC Federal. Updated 31 Dec 2026.**
+**112 open at 24 companies, most at SpaceX, True Anomaly, Anduril, Bluestaq, Quindar. Updated 31 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/district-of-columbia?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,6 +13,7 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Booz Allen Hamilton** | [Cartographer](https://spacejobs.now/jobs/booz-allen/cartographer?utm_source=github&utm_medium=cleared-list) | Washington, DC | $77,600–$176,000/yr | Dec 31 |
 | **Quindar** | [Proposal Manager](https://spacejobs.now/jobs/quindar/proposal-manager?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $100,000–$140,000/yr • Offers Equity | Dec 22 |
 | **ASRC Federal** | [Senior Program Resources Analyst](https://spacejobs.now/jobs/asrc-federal/senior-program-resources-analyst?utm_source=github&utm_medium=cleared-list) | Washington, DC and 2 more |  | Dec 22 |
 | **ASRC Federal** | [Senior Risk Management Analyst](https://spacejobs.now/jobs/asrc-federal/senior-risk-management-analyst?utm_source=github&utm_medium=cleared-list) | Washington, DC |  | Dec 18 |

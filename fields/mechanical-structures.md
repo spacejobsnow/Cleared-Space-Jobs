@@ -1,11 +1,11 @@
 ---
 title: "Cleared mechanical, structures and thermal jobs in space"
-description: "203 open mechanical, structures and thermal roles at US space companies (Lockheed Martin, Northrop Grumman, Inversion Space, L3Harris, True Anomaly), that name a security clearance, updated daily."
+description: "204 open mechanical, structures and thermal roles at US space companies (Lockheed Martin, Northrop Grumman, Inversion Space, L3Harris, True Anomaly), that name a security clearance, updated daily."
 ---
 
 # Cleared mechanical, structures and thermal jobs in space
 
-**203 open at 30 companies, most at Lockheed Martin, Northrop Grumman, Inversion Space, L3Harris, True Anomaly. Updated 31 Dec 2026.**
+**204 open at 30 companies, most at Lockheed Martin, Northrop Grumman, Inversion Space, L3Harris, True Anomaly. Updated 31 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/mechanical-structures?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,6 +13,10 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **True Anomaly** | [Mechanical Engineer, Missile Defense (Senior - Staff)](https://spacejobs.now/jobs/true-anomaly/mechanical-engineer-missile-defense-senior-staff?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $135,000–$250,000/yr | Dec 30 |
+| **Lockheed Martin** | [Mechanical Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-e2?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 8 more | $70,500–$163,700/yr | Dec 30 |
+| **L3Harris** | [Specialist, Mechanical Engineer (Structural Analyst)](https://spacejobs.now/jobs/l3harris/specialist-mechanical-engineer-structural-analyst?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 30 |
+| **Millennium Space Systems** | [Spacecraft Mechanical Engineer (Experienced)](https://spacejobs.now/jobs/millennium-space-systems/spacecraft-mechanical-engineer-experienced?utm_source=github&utm_medium=cleared-list) | El Segundo, CA |  | Dec 29 |
 | **General Atomics** | [Mechanical Engineer, Thermal Design](https://spacejobs.now/jobs/general-atomics/mechanical-engineer-thermal-design?utm_source=github&utm_medium=cleared-list) | Acton, MA | $90,500–$155,375/yr | Dec 27 |
 | **General Atomics** | [Spacecraft Mechanical Design Engineer](https://spacejobs.now/jobs/general-atomics/spacecraft-mechanical-design-engineer?utm_source=github&utm_medium=cleared-list) | Englewood, CO | $118,500–$207,750/yr | Dec 27 |
 | **MIT Lincoln Laboratory** | [Technical Staff - Thermal-Fluids and Space Thermal Engineer](https://spacejobs.now/jobs/mit-lincoln-laboratory/technical-staff-thermal-fluids-and-space-thermal-engineer?utm_source=github&utm_medium=cleared-list) | Lexington, MA | $140,000–$187,000/yr | Dec 23 |
@@ -91,7 +95,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [Design Engineer - 2](https://spacejobs.now/jobs/northrop-grumman/design-engineer-2?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $74,000–$111,000/yr | Dec 2 |
 | **L3Harris** | [Lead, Mechanical Engineer (Tool Design)](https://spacejobs.now/jobs/l3harris/lead-mechanical-engineer-tool-design?utm_source=github&utm_medium=cleared-list) | Huntsville, AL |  | Dec 1 |
 | **Amazon Leo** | [Senior Thermal Design Engineer, Hardware Development Engineer III](https://spacejobs.now/jobs/amazon-leo/senior-thermal-design-engineer-hardware-development-engineer-iii?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $137,300–$185,700/yr | Dec 1 |
-| **Millennium Space Systems** | [Spacecraft Thermal Engineer (Early Career)](https://spacejobs.now/jobs/millennium-space-systems/spacecraft-thermal-engineer-early-career?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $63,000–$113,000/yr | Nov 30 |
 | **L3Harris** | [Scientist, Mechanical Engineer (Space Mechanisms) : Sign-on bonus ($50K max)](https://spacejobs.now/jobs/l3harris/scientist-mechanical-engineer-space-mechanisms-sign-on-bonus-50k-max?utm_source=github&utm_medium=cleared-list) | Wilmington, MA | $146,000–$271,000/yr | Nov 30 |
 | **Lockheed Martin** | [Mechanical Engineer Staff](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-staff?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 1 more | $104,900–$219,100/yr | Nov 27 |
 | **Lockheed Martin** | [Senior Electronics Packaging Structural Analyst](https://spacejobs.now/jobs/lockheed-martin/senior-electronics-packaging-structural-analyst?utm_source=github&utm_medium=cleared-list) | Severn, MD | $118,000–$219,100/yr | Nov 25 |
@@ -119,7 +122,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [Aeronautical Engineer (Level 3 or 4)](https://spacejobs.now/jobs/northrop-grumman/aeronautical-engineer-level-3-or-4?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $114,000–$171,000/yr | Nov 13 |
 | **Lockheed Martin** | [Stress Analyst](https://spacejobs.now/jobs/lockheed-martin/stress-analyst?utm_source=github&utm_medium=cleared-list) | Englewood, CO | $79,300–$147,300/yr | Nov 12 |
 | **Karman Space & Defense** | [Composites Chief Engineer](https://spacejobs.now/jobs/karman-space-defense/composites-chief-engineer?utm_source=github&utm_medium=cleared-list) | Seattle, Washington | $165,000–$220,000/yr | Nov 12 |
-| **Karman Space & Defense** | [Design Engineer II](https://spacejobs.now/jobs/karman-space-defense/design-engineer-ii?utm_source=github&utm_medium=cleared-list) | Seattle, Washington | $110,000–$135,000/yr | Nov 12 |
 | **Karman Space & Defense** | [Design Engineer III](https://spacejobs.now/jobs/karman-space-defense/design-engineer-iii?utm_source=github&utm_medium=cleared-list) | Seattle, Washington | $120,000–$150,000/yr | Nov 12 |
 | **Lockheed Martin** | [Aeronautical Engineer III (Aero-Thermal Analysis)](https://spacejobs.now/jobs/lockheed-martin/aeronautical-engineer-iii-aero-thermal-analysis?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 1 more | $95,900–$178,100/yr | Nov 9 |
 | **Lockheed Martin** | [Mechanical Engineer II (Thermal Analysis)](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-ii-thermal-analysis?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA | $88,100–$163,700/yr | Nov 9 |
@@ -208,7 +210,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Inversion Space** | [Senior Mechanical Engineer](https://spacejobs.now/jobs/inversion-space/senior-mechanical-engineer?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $137,000–$193,000/yr | May 19 |
 | **Inversion Space** | [Mechanical Engineer II](https://spacejobs.now/jobs/inversion-space/mechanical-engineer-ii?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $106,000–$150,000/yr | May 14 |
 | **Inversion Space** | [Staff Aerothermal CFD Engineer](https://spacejobs.now/jobs/inversion-space/staff-aerothermal-cfd-engineer?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $161,000–$221,000/yr | May 5 |
-| **True Anomaly** | [Mechanical Engineer, Missile Defense (Senior - Staff)](https://spacejobs.now/jobs/true-anomaly/mechanical-engineer-missile-defense-senior-staff?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $135,000–$250,000/yr | Apr 16 |
 | **Anduril** | [Senior Mechanical Engineer: Optical Payloads, Space](https://spacejobs.now/jobs/anduril/senior-mechanical-engineer-optical-payloads-space?utm_source=github&utm_medium=cleared-list) | Costa Mesa, California | $183,000–$243,000/yr | Mar 11 |
 | **Anduril** | [Staff Thermal Engineer, Space](https://spacejobs.now/jobs/anduril/staff-thermal-engineer-space?utm_source=github&utm_medium=cleared-list) | Costa Mesa, California | $191,000–$254,000/yr | Nov 22 |
 | **Anduril** | [Senior Thermal Engineer, Space](https://spacejobs.now/jobs/anduril/senior-thermal-engineer-space?utm_source=github&utm_medium=cleared-list) | Costa Mesa, California | $161,000–$212,000/yr | Nov 22 |

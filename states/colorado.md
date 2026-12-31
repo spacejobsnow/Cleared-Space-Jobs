@@ -1,20 +1,25 @@
 ---
 title: "Security clearance space jobs in Colorado"
-description: "867 open space roles in Colorado (Lockheed Martin, BAE Systems, Northrop Grumman, True Anomaly, York Space Systems), that name a security clearance, updated daily."
+description: "872 open space roles in Colorado (Lockheed Martin, BAE Systems, Northrop Grumman, True Anomaly, York Space Systems), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Colorado
 
-**867 open at 44 companies, most at Lockheed Martin, BAE Systems, Northrop Grumman, True Anomaly, York Space Systems. Updated 31 Dec 2026.**
+**872 open at 44 companies, most at Lockheed Martin, BAE Systems, Northrop Grumman, True Anomaly, York Space Systems. Updated 31 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/colorado?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 1 to 354 of 867. Part 1, [2](colorado-2.md), [3](colorado-3.md)
+Jobs 1 to 353 of 872. Part 1, [2](colorado-2.md), [3](colorado-3.md)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Booz Allen Hamilton** | [Full Stack Developer, Mid](https://spacejobs.now/jobs/booz-allen/full-stack-developer-mid?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $69,400–$158,000/yr | Dec 31 |
+| **Booz Allen Hamilton** | [Remote Sensing Software Engineer, Mid](https://spacejobs.now/jobs/booz-allen/remote-sensing-software-engineer-mid?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $69,400–$158,000/yr | Dec 31 |
+| **True Anomaly** | [Mechanical Engineer, Missile Defense (Senior - Staff)](https://spacejobs.now/jobs/true-anomaly/mechanical-engineer-missile-defense-senior-staff?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $135,000–$250,000/yr | Dec 30 |
+| **Lockheed Martin** | [Mechanical Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-e2?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 8 more | $70,500–$163,700/yr | Dec 30 |
+| **BAE Systems** | [Administrative Assistant IV - Cleared](https://spacejobs.now/jobs/bae-systems-space/administrative-assistant-iv-cleared?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $55,304–$88,487/yr | Dec 30 |
 | **Booz Allen Hamilton** | [Network Architect and Integration Lead](https://spacejobs.now/jobs/booz-allen/network-architect-and-integration-lead?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $99,000–$225,000/yr | Dec 30 |
 | **Booz Allen Hamilton** | [Software Lead and Integration Manager](https://spacejobs.now/jobs/booz-allen/software-lead-and-integration-manager?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $86,800–$198,000/yr | Dec 30 |
 | **Booz Allen Hamilton** | [Solution Architect, Lead](https://spacejobs.now/jobs/booz-allen/solution-architect-lead?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $99,000–$225,000/yr | Dec 30 |
@@ -23,10 +28,12 @@ Jobs 1 to 354 of 867. Part 1, [2](colorado-2.md), [3](colorado-3.md)
 | **Booz Allen Hamilton** | [GEOINT Collection Manager, Mid](https://spacejobs.now/jobs/booz-allen/geoint-collection-manager-mid?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $61,900–$141,000/yr | Dec 30 |
 | **Booz Allen Hamilton** | [Intelligence Targeting Analyst, Senior](https://spacejobs.now/jobs/booz-allen/intelligence-targeting-analyst-senior?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $99,000–$225,000/yr | Dec 30 |
 | **True Anomaly** | [Financial Analyst, Program Finance](https://spacejobs.now/jobs/true-anomaly/financial-analyst-program-finance?utm_source=github&utm_medium=cleared-list) | Denver, CO | $80,000–$125,000/yr | Dec 30 |
-| **SciTec** | [Chief Platform Engineer](https://spacejobs.now/jobs/scitec/chief-platform-engineer?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado |  | Dec 29 |
+| **SciTec** | [OPIR Space Crew Instructor](https://spacejobs.now/jobs/scitec/opir-space-crew-instructor?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $110,000–$157,000/yr | Dec 30 |
+| **Boeing** | [Satellite Systems Engineer (Senior)](https://spacejobs.now/jobs/boeing/satellite-systems-engineer-senior?utm_source=github&utm_medium=cleared-list) | Schriever SFB, CO | $164,900–$223,100/yr | Dec 30 |
+| **SciTec** | [Chief Platform Engineer](https://spacejobs.now/jobs/scitec/chief-platform-engineer?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $164,000–$200,000/yr | Dec 29 |
+| **Millennium Space Systems** | [Mission Assurance Engineer, OPS](https://spacejobs.now/jobs/millennium-space-systems/mission-assurance-engineer-ops?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO |  | Dec 29 |
 | **BAE Systems** | [Senior Principal Engineer – Fault Management Lead - $10K Sign on Bonus](https://spacejobs.now/jobs/bae-systems-space/senior-principal-engineer-fault-management-lead-10k-sign-on-bonus?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $130,355–$221,603/yr | Dec 28 |
 | **US Space Force** | [Orbital Analyst](https://spacejobs.now/jobs/us-space-force/orbital-analyst?utm_source=github&utm_medium=cleared-list) | Schriever AFB, CO | $91,870–$142,022/yr | Dec 28 |
-| **Trinzic** | [Orbital Analyst, Operator, and Trainer](https://spacejobs.now/jobs/trinzic/orbital-analyst-operator-and-trainer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $130,000–$200,000/yr | Dec 28 |
 | **SciTec** | [Staff Integration & Test Engineer](https://spacejobs.now/jobs/scitec/staff-integration-test-engineer?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $102,000–$124,000/yr | Dec 28 |
 | **General Atomics** | [Space Mission Design Systems Engineer](https://spacejobs.now/jobs/general-atomics/space-mission-design-systems-engineer?utm_source=github&utm_medium=cleared-list) | Englewood, CO | $118,500–$207,750/yr | Dec 27 |
 | **General Atomics** | [Electrical Engineer PCB Design](https://spacejobs.now/jobs/general-atomics/electrical-engineer-pcb-design?utm_source=github&utm_medium=cleared-list) | Englewood, CO | $109,500–$187,875/yr | Dec 27 |
@@ -258,7 +265,6 @@ Jobs 1 to 354 of 867. Part 1, [2](colorado-2.md), [3](colorado-3.md)
 | **Lockheed Martin** | [Systems Engineer Sr Stf (Level V)](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-sr-stf-level-v?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $145,100–$269,500/yr | Dec 8 |
 | **Lockheed Martin** | [Project Engineer Asc - E1](https://spacejobs.now/jobs/lockheed-martin/project-engineer-asc-e1?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $65,500–$121,700/yr | Dec 8 |
 | **Lockheed Martin** | [Systems Engineer Senior - E3](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-senior-e3?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO and 3 more | $85,300–$178,100/yr | Dec 8 |
-| **Rocket Lab** | [Flight Software Engineer I](https://spacejobs.now/jobs/rocket-lab/flight-software-engineer-i?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $81,000–$112,000/yr | Dec 8 |
 | **Lockheed Martin** | [Project Management & Planning Operations Rep Sr - E3](https://spacejobs.now/jobs/lockheed-martin/project-management-planning-operations-rep-sr-e3?utm_source=github&utm_medium=cleared-list) | Titusville, FL and 2 more | $85,300–$178,100/yr | Dec 8 |
 | **York Space Systems** | [Senior Software Systems Engineer](https://spacejobs.now/jobs/york-space-systems/senior-software-systems-engineer?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO | $175,000–$235,000/yr | Dec 8 |
 | **York Space Systems** | [Software Systems Engineer](https://spacejobs.now/jobs/york-space-systems/software-systems-engineer?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO | $125,000–$175,000/yr | Dec 8 |
@@ -362,10 +368,3 @@ Jobs 1 to 354 of 867. Part 1, [2](colorado-2.md), [3](colorado-3.md)
 | **True Anomaly** | [Physical Security Manager](https://spacejobs.now/jobs/true-anomaly/physical-security-manager?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $120,000–$175,000/yr | Nov 24 |
 | **Lockheed Martin** | [Dev Sec Engineering Stf - E4](https://spacejobs.now/jobs/lockheed-martin/dev-sec-engineering-stf-e4?utm_source=github&utm_medium=cleared-list) | Boulder, CO and 2 more | $120,600–$251,900/yr | Nov 24 |
 | **Redwire** | [Sr Principal Spacecraft Architect - Centennial, CO](https://spacejobs.now/jobs/redwire/sr-principal-spacecraft-architect-centennial-co?utm_source=github&utm_medium=cleared-list) | Centennial, CO | $170,000–$250,000/yr | Nov 24 |
-| **Lockheed Martin** | [Program Quality Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/program-quality-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $95,900–$178,100/yr | Nov 24 |
-| **Peraton** | [Software Architect- Space Systems](https://spacejobs.now/jobs/peraton/software-architect-space-systems?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO |  | Nov 24 |
-| **True Anomaly** | [Operations Engineer](https://spacejobs.now/jobs/true-anomaly/operations-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $70,000–$100,000/yr | Nov 24 |
-| **Rocket Lab** | [Spacecraft GNC Engineer I](https://spacejobs.now/jobs/rocket-lab/spacecraft-gnc-engineer-i?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $81,000–$112,000/yr | Nov 24 |
-| **Northrop Grumman** | [Principal Engineer Software (26-513) AHT](https://spacejobs.now/jobs/northrop-grumman/principal-engineer-software-26-513-aht?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $107,000–$160,500/yr | Nov 24 |
-| **Northrop Grumman** | [Principal / Sr Principal Systems Administrator (AHT)](https://spacejobs.now/jobs/northrop-grumman/principal-sr-principal-systems-administrator-aht?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $114,000–$171,000/yr | Nov 24 |
-| **Northrop Grumman** | [Staff Systems Administrator (AHT)](https://spacejobs.now/jobs/northrop-grumman/staff-systems-administrator-aht?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $183,500–$275,000/yr | Nov 24 |

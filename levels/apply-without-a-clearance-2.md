@@ -1,16 +1,18 @@
 ---
 title: "Apply-without-a-clearance space jobs, part 2"
-description: "634 open apply-without-a-clearance roles at US space companies (Lockheed Martin, L3Harris, Northrop Grumman, Inversion Space, Amazon Leo), updated daily."
+description: "637 open apply-without-a-clearance roles at US space companies (Lockheed Martin, L3Harris, Northrop Grumman, Inversion Space, Amazon Leo), updated daily."
 ---
 
 # Apply-without-a-clearance space jobs, part 2
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 361 to 634 of 634. Part [1](apply-without-a-clearance.md), 2
+Jobs 362 to 637 of 637. Part [1](apply-without-a-clearance.md), 2
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Amazon Leo** | [Corporate Counsel, Lawful Intercept and Law Enforcement Response, Leo Legal](https://spacejobs.now/jobs/amazon-leo/corporate-counsel-lawful-intercept-and-law-enforcement-response-leo-legal?utm_source=github&utm_medium=cleared-list) | Arlington, Virginia | $153,900–$208,200/yr | Nov 10 |
+| **Lockheed Martin** | [Guidance Navigation & Control Engineer III (Senior)](https://spacejobs.now/jobs/lockheed-martin/guidance-navigation-control-engineer-iii-senior?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 1 more | $110,300–$227,600/yr | Nov 9 |
 | **Logos Space** | [Manager, Control Plane Software](https://spacejobs.now/jobs/logos-space/manager-control-plane-software?utm_source=github&utm_medium=cleared-list) | Mountain View, CA and 1 more | $220,000–$280,000/yr • Offers Equity | Nov 9 |
 | **Lockheed Martin** | [Subcontract Administration Stf - E4](https://spacejobs.now/jobs/lockheed-martin/subcontract-administration-stf-e4?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 3 more | $89,100–$165,500/yr | Nov 9 |
 | **Johns Hopkins APL** | [RF & High-Frequency Hardware Engineer](https://spacejobs.now/jobs/johns-hopkins-apl/rf-high-frequency-hardware-engineer?utm_source=github&utm_medium=cleared-list) | Laurel, MD | $100,000/yr | Nov 9 |
@@ -79,6 +81,8 @@ Jobs 361 to 634 of 634. Part [1](apply-without-a-clearance.md), 2
 | **L3Harris** | [Lead Program Financial Analyst](https://spacejobs.now/jobs/l3harris/lead-program-financial-analyst?utm_source=github&utm_medium=cleared-list) | Rochester, NY | $91,500–$170,500/yr | Oct 29 |
 | **Rocket Lab** | [Senior RF Digital Payload Engineer I Pipeline](https://spacejobs.now/jobs/rocket-lab/senior-rf-digital-payload-engineer-i-pipeline?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $132,000–$198,000/yr | Oct 28 |
 | **Rocket Lab** | [Senior RF Digital Payload Engineer II Pipeline](https://spacejobs.now/jobs/rocket-lab/senior-rf-digital-payload-engineer-ii-pipeline?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $151,500–$252,500/yr | Oct 28 |
+| **Rocket Lab** | [Senior Program Manager II(TS/SCI)](https://spacejobs.now/jobs/rocket-lab/senior-program-manager-ii-ts-sci?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $153,000–$229,500/yr | Oct 28 |
+| **Rocket Lab** | [Principal Program Manager (TS/SCI)](https://spacejobs.now/jobs/rocket-lab/principal-program-manager-ts-sci?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $175,500–$263,250/yr | Oct 28 |
 | **Rocket Lab** | [Radar Systems Engineer I](https://spacejobs.now/jobs/rocket-lab/radar-systems-engineer-i?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $88,000–$132,000/yr | Oct 28 |
 | **Lockheed Martin** | [Electronics Techician II](https://spacejobs.now/jobs/lockheed-martin/electronics-techician-ii?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $32.92/hr | Oct 28 |
 | **Lockheed Martin** | [Electronics Technician](https://spacejobs.now/jobs/lockheed-martin/electronics-technician?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $31.92/hr | Oct 28 |
@@ -144,7 +148,6 @@ Jobs 361 to 634 of 634. Part [1](apply-without-a-clearance.md), 2
 | **Millennium Space Systems** | [Environmental Test Technician B Second Shift](https://spacejobs.now/jobs/millennium-space-systems/environmental-test-technician-b-second-shift?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $22.58–$33.33/hr | Oct 13 |
 | **Millennium Space Systems** | [Environmental Test Technician Senior First Shift](https://spacejobs.now/jobs/millennium-space-systems/environmental-test-technician-senior-first-shift?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $29.42–$47.09/hr | Oct 13 |
 | **L3Harris** | [Senior Software Engineer (SMES) - Drivers/BSPs and Firmware](https://spacejobs.now/jobs/l3harris/senior-software-engineer-smes-drivers-bsps-and-firmware?utm_source=github&utm_medium=cleared-list) | Camden, NJ |  | Oct 13 |
-| **L3Harris** | [Specialist, Integration and Test Software Engineer (Palm Bay, FL - Top Secret Security Clearance)](https://spacejobs.now/jobs/l3harris/specialist-integration-and-test-software-engineer-palm-bay-fl-top-secret-security?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Oct 9 |
 | **Lockheed Martin** | [Industrial Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/industrial-engineer-e2?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $79,300–$147,300/yr | Oct 8 |
 | **Lockheed Martin** | [Laser Electro-Optical Eng Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/laser-electro-optical-eng-sr-stf-e5?utm_source=github&utm_medium=cleared-list) | Louisville, CO | $166,900–$309,900/yr | Oct 8 |
 | **Lockheed Martin** | [Industrial Engineer - Level 2](https://spacejobs.now/jobs/lockheed-martin/industrial-engineer-level-2?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $79,300–$147,300/yr | Oct 8 |
@@ -158,7 +161,6 @@ Jobs 361 to 634 of 634. Part [1](apply-without-a-clearance.md), 2
 | **York Space Systems** | [Flight Software Platform Engineer](https://spacejobs.now/jobs/york-space-systems/flight-software-platform-engineer?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO | $100,000–$150,000/yr | Oct 7 |
 | **Northrop Grumman** | [Sr/Principal Energetics Civil/Structural Engineer (Level 3 OR 4)](https://spacejobs.now/jobs/northrop-grumman/sr-principal-energetics-civil-structural-engineer-level-3-or-4?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $98,400–$147,600/yr | Oct 7 |
 | **Northrop Grumman** | [Sr Principal Control Account Project Management (AHT)](https://spacejobs.now/jobs/northrop-grumman/sr-principal-control-account-project-management-aht?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $106,800–$160,200/yr | Oct 7 |
-| **L3Harris** | [Senior Specialist, Systems Engineer (Palm Bay, FL - TS/SCI Clearance)](https://spacejobs.now/jobs/l3harris/senior-specialist-systems-engineer-palm-bay-fl-ts-sci-clearance?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Oct 7 |
 | **Lockheed Martin** | [Senior RF Engineer Sr (Level III) - Top Secret clearance](https://spacejobs.now/jobs/lockheed-martin/senior-rf-engineer-sr-level-iii-top-secret-clearance?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $110,300–$204,900/yr | Oct 6 |
 | **Lockheed Martin** | [Senior RF Engineer (Level III) - Top Secret clearance](https://spacejobs.now/jobs/lockheed-martin/senior-rf-engineer-level-iii-top-secret-clearance?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $110,300–$204,900/yr | Oct 6 |
 | **Lockheed Martin** | [Subcontract Program Management Stf - E4](https://spacejobs.now/jobs/lockheed-martin/subcontract-program-management-stf-e4?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $118,000–$219,100/yr | Oct 6 |

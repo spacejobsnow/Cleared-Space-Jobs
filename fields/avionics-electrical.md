@@ -1,11 +1,11 @@
 ---
 title: "Cleared avionics and electrical jobs in space"
-description: "208 open avionics and electrical roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, General Atomics, L3Harris), that name a security clearance, updated daily."
+description: "209 open avionics and electrical roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, General Atomics, L3Harris), that name a security clearance, updated daily."
 ---
 
 # Cleared avionics and electrical jobs in space
 
-**208 open at 32 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, General Atomics, L3Harris. Updated 31 Dec 2026.**
+**209 open at 33 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, General Atomics, L3Harris. Updated 31 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/avionics-electrical?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,6 +13,7 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Booz Allen Hamilton** | [Cryptography Engineer](https://spacejobs.now/jobs/booz-allen/cryptography-engineer?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $112,800–$257,000/yr | Dec 31 |
 | **Millennium Space Systems** | [Senior Spacecraft Avionics Security Engineer](https://spacejobs.now/jobs/millennium-space-systems/senior-spacecraft-avionics-security-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $146,200–$215,000/yr | Dec 29 |
 | **Boeing** | [Satellite Electrical Power and Harness Systems Engineer (Associate)](https://spacejobs.now/jobs/boeing/satellite-electrical-power-and-harness-systems-engineer-associate?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $98,600–$133,400/yr | Dec 28 |
 | **General Atomics** | [Electrical Engineer](https://spacejobs.now/jobs/general-atomics/electrical-engineer?utm_source=github&utm_medium=cleared-list) | Herndon, VA | $76,000–$170,750/yr | Dec 27 |

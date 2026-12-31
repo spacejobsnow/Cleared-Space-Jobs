@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Texas"
-description: "31 open space roles in Texas (Lockheed Martin, Firefly Aerospace, SpaceX, York Space Systems, CesiumAstro), that name a security clearance, updated daily."
+description: "31 open space roles in Texas (Lockheed Martin, Firefly Aerospace, York Space Systems, SpaceX, CesiumAstro), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Texas
 
-**31 open at 14 companies, most at Lockheed Martin, Firefly Aerospace, SpaceX, York Space Systems, CesiumAstro. Updated 31 Dec 2026.**
+**31 open at 14 companies, most at Lockheed Martin, Firefly Aerospace, York Space Systems, SpaceX, CesiumAstro. Updated 31 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/texas?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 

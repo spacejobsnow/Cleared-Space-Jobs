@@ -1,11 +1,11 @@
 ---
 title: "Cleared quality and mission assurance jobs in space"
-description: "98 open quality and mission assurance roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, K2 Space, L3Harris), that name a security clearance, updated daily."
+description: "101 open quality and mission assurance roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, Millennium Space Systems, NASA Jet Propulsion Laboratory (JPL)), that name a security clearance, updated daily."
 ---
 
 # Cleared quality and mission assurance jobs in space
 
-**98 open at 21 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, K2 Space, L3Harris. Updated 31 Dec 2026.**
+**101 open at 21 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, Millennium Space Systems, NASA Jet Propulsion Laboratory (JPL). Updated 31 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/quality-safety?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,6 +13,8 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Millennium Space Systems** | [Mission Assurance Engineer, OPS](https://spacejobs.now/jobs/millennium-space-systems/mission-assurance-engineer-ops?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO |  | Dec 29 |
+| **Millennium Space Systems** | [Mission Assurance Engineer, PMP](https://spacejobs.now/jobs/millennium-space-systems/mission-assurance-engineer-pmp?utm_source=github&utm_medium=cleared-list) | El Segundo, CA |  | Dec 29 |
 | **Booz Allen Hamilton** | [Cyber Warfare Engineer](https://spacejobs.now/jobs/booz-allen/cyber-warfare-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $86,800–$198,000/yr | Dec 27 |
 | **Booz Allen Hamilton** | [Quality Management Analyst](https://spacejobs.now/jobs/booz-allen/quality-management-analyst?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $55,200–$126,000/yr | Dec 27 |
 | **Lockheed Martin** | [Program Quality Engineer Asc - E1](https://spacejobs.now/jobs/lockheed-martin/program-quality-engineer-asc-e1?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $65,500–$121,700/yr | Dec 22 |
@@ -58,6 +60,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **NASA Jet Propulsion Laboratory (JPL)** | [System Safety Engineer IV](https://spacejobs.now/jobs/jpl/system-safety-engineer-iv?utm_source=github&utm_medium=cleared-list) | Pasadena, CA | $166,296–$197,704/yr | Dec 1 |
 | **Millennium Space Systems** | [Mechanical and Propulsion Engineer, Second Shift](https://spacejobs.now/jobs/millennium-space-systems/mechanical-and-propulsion-engineer-second-shift?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $119,850–$176,250/yr | Nov 27 |
 | **Millennium Space Systems** | [Spacecraft Systems Engineer (Mid-Career), Second shift](https://spacejobs.now/jobs/millennium-space-systems/spacecraft-systems-engineer-mid-career-second-shift?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $119,850–$176,250/yr | Nov 27 |
+| **Millennium Space Systems** | [Electrical & Avionics Engineer – Mission Assurance](https://spacejobs.now/jobs/millennium-space-systems/electrical-avionics-engineer-mission-assurance?utm_source=github&utm_medium=cleared-list) | El Segundo, CA |  | Nov 25 |
 | **Lockheed Martin** | [Program Quality Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/program-quality-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $95,900–$178,100/yr | Nov 24 |
 | **Northrop Grumman** | [Senior Principal Engineer Quality](https://spacejobs.now/jobs/northrop-grumman/senior-principal-engineer-quality?utm_source=github&utm_medium=cleared-list) | San Diego, CA | $134,000–$201,000/yr | Nov 24 |
 | **Lockheed Martin** | [Supplier Quality Field Rep Sr - E3](https://spacejobs.now/jobs/lockheed-martin/supplier-quality-field-rep-sr-e3?utm_source=github&utm_medium=cleared-list) | Joplin, MO | $76,700–$142,500/yr | Nov 23 |

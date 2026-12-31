@@ -1,13 +1,13 @@
 ---
 title: "Cleared business and programs jobs in space, part 2"
-description: "477 open business and programs roles at US space companies (Lockheed Martin, Northrop Grumman, Booz Allen Hamilton, L3Harris, Viasat), that name a security clearance, updated daily."
+description: "475 open business and programs roles at US space companies (Lockheed Martin, Northrop Grumman, Booz Allen Hamilton, L3Harris, Viasat), that name a security clearance, updated daily."
 ---
 
 # Cleared business and programs jobs in space, part 2
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 357 to 477 of 477. Part [1](business-programs.md), 2
+Jobs 356 to 475 of 475. Part [1](business-programs.md), 2
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
@@ -47,7 +47,6 @@ Jobs 357 to 477 of 477. Part [1](business-programs.md), 2
 | **Astranis** | [National Security Programs Development Manager](https://spacejobs.now/jobs/astranis/national-security-programs-development-manager?utm_source=github&utm_medium=cleared-list) | San Francisco, CA | $150,000–$225,000/yr | Oct 4 |
 | **Astranis** | [Director, National Security Programs Development](https://spacejobs.now/jobs/astranis/director-national-security-programs-development?utm_source=github&utm_medium=cleared-list) | San Francisco, CA | $150,000–$225,000/yr | Oct 4 |
 | **Northrop Grumman** | [Program Cost Control Analyst - Level 2](https://spacejobs.now/jobs/northrop-grumman/program-cost-control-analyst-level-2?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $75,800–$113,800/yr | Oct 4 |
-| **CACI** | [Program Manager-Space](https://spacejobs.now/jobs/caci/program-manager-space?utm_source=github&utm_medium=cleared-list) | Danbury, CT | $113,200–$237,800/yr | Oct 2 |
 | **Lockheed Martin** | [Subcontract Program Management Mgr - L5](https://spacejobs.now/jobs/lockheed-martin/subcontract-program-management-mgr-l5?utm_source=github&utm_medium=cleared-list) | Englewood, CO | $145,100–$269,500/yr | Oct 1 |
 | **Lockheed Martin** | [Subcontract Management Sr Stf](https://spacejobs.now/jobs/lockheed-martin/subcontract-management-sr-stf?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $123,400–$229,200/yr | Oct 1 |
 | **Inversion Space** | [Technical Program Manager II](https://spacejobs.now/jobs/inversion-space/technical-program-manager-ii?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $145,000–$205,000/yr | Sep 30 |

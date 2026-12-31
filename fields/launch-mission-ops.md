@@ -1,11 +1,11 @@
 ---
 title: "Cleared launch and mission operations jobs in space"
-description: "108 open launch and mission operations roles at US space companies (Northrop Grumman, L3Harris, BAE Systems, Booz Allen Hamilton, Peraton), that name a security clearance, updated daily."
+description: "109 open launch and mission operations roles at US space companies (Northrop Grumman, L3Harris, Peraton, BAE Systems, Booz Allen Hamilton), that name a security clearance, updated daily."
 ---
 
 # Cleared launch and mission operations jobs in space
 
-**108 open at 34 companies, most at Northrop Grumman, L3Harris, BAE Systems, Booz Allen Hamilton, Peraton. Updated 31 Dec 2026.**
+**109 open at 35 companies, most at Northrop Grumman, L3Harris, Peraton, BAE Systems, Booz Allen Hamilton. Updated 31 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/launch-mission-ops?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -14,7 +14,7 @@ US roles whose posting names a security clearance, read each night from each com
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
 | **Booz Allen Hamilton** | [Real Time Operations Analyst](https://spacejobs.now/jobs/booz-allen/real-time-operations-analyst?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $61,900–$141,000/yr | Dec 30 |
-| **Trinzic** | [Orbital Analyst, Operator, and Trainer](https://spacejobs.now/jobs/trinzic/orbital-analyst-operator-and-trainer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $130,000–$200,000/yr | Dec 28 |
+| **SciTec** | [OPIR Space Crew Instructor](https://spacejobs.now/jobs/scitec/opir-space-crew-instructor?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $110,000–$157,000/yr | Dec 30 |
 | **Parsons** | [Aerospace Spacecraft Operations Controller](https://spacejobs.now/jobs/parsons/aerospace-spacecraft-operations-controller?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM | $88,400–$154,700/yr | Dec 27 |
 | **Parsons** | [Launch Operations Engineer](https://spacejobs.now/jobs/parsons/launch-operations-engineer?utm_source=github&utm_medium=cleared-list) | Torrance, CA | $88,400–$154,700/yr | Dec 27 |
 | **Booz Allen Hamilton** | [Future Operations Planner](https://spacejobs.now/jobs/booz-allen/future-operations-planner?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $86,800–$198,000/yr | Dec 27 |
@@ -51,6 +51,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Software Engineer Sr - Mission Planning - Level 3 (Top Secret)](https://spacejobs.now/jobs/lockheed-martin/software-engineer-sr-mission-planning-level-3-top-secret?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $110,300–$204,900/yr | Nov 23 |
 | **Lockheed Martin** | [Software Engineer - Mission Planning - Level 2 (Top Secret)](https://spacejobs.now/jobs/lockheed-martin/software-engineer-mission-planning-level-2-top-secret?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $91,200–$169,400/yr | Nov 23 |
 | **SpaceX** | [Supervisor, Falcon Payloads (Falcon Operations West) - 3rd Shift](https://spacejobs.now/jobs/spacex/supervisor-falcon-payloads-falcon-operations-west-3rd-shift?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $115,000–$155,000/yr | Nov 23 |
+| **Boeing** | [Systems Engineer - Operations and Systems Analysis (Associate and Expert)](https://spacejobs.now/jobs/boeing/systems-engineer-operations-and-systems-analysis-associate-and-expert?utm_source=github&utm_medium=cleared-list) | Schriever SFB, CO | $91,800–$124,200/yr | Nov 23 |
 | **Millennium Space Systems** | [Ground Systems Engineer (Lead/Senior)](https://spacejobs.now/jobs/millennium-space-systems/ground-systems-engineer-lead-senior?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $111,000–$165,000/yr | Nov 22 |
 | **Northwood Space** | [Forward Deployed Engineer](https://spacejobs.now/jobs/northwood-space/forward-deployed-engineer?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more | $170,000–$225,000/yr • Offers Equity | Nov 19 |
 | **ASRC Federal** | [SOCC Operator (supporting the Air Force Research Lab)](https://spacejobs.now/jobs/asrc-federal/socc-operator-supporting-the-air-force-research-lab?utm_source=github&utm_medium=cleared-list) | Edwards Air Force Base, CA |  | Nov 19 |

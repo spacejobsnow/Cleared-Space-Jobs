@@ -1,16 +1,17 @@
 ---
 title: "Secret clearance space jobs, part 2"
-description: "916 open Secret clearance roles at US space companies (Lockheed Martin, Northrop Grumman, L3Harris, Viasat, RTX), updated daily."
+description: "913 open Secret clearance roles at US space companies (Lockheed Martin, Northrop Grumman, L3Harris, Viasat, RTX), updated daily."
 ---
 
 # Secret clearance space jobs, part 2
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 361 to 714 of 916. Part [1](secret.md), 2, [3](secret-3.md)
+Jobs 361 to 714 of 913. Part [1](secret.md), 2, [3](secret-3.md)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Lockheed Martin** | [Sustainment Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/sustainment-engineer-e2?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $70,500–$130,900/yr | Dec 3 |
 | **Lockheed Martin** | [Integrated Program Planner Associate - Entry Level](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-associate-entry-level?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $55,700–$103,400/yr | Dec 3 |
 | **Lockheed Martin** | [Inspector Sr Spec - N4](https://spacejobs.now/jobs/lockheed-martin/inspector-sr-spec-n4?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $67,900–$126,100/yr | Dec 3 |
 | **Viasat** | [Frontend Software Engineer](https://spacejobs.now/jobs/viasat/frontend-software-engineer?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $117,000–$185,000/yr | Dec 3 |
@@ -55,7 +56,6 @@ Jobs 361 to 714 of 916. Part [1](secret.md), 2, [3](secret-3.md)
 | **LeoLabs** | [Construction Manager - PIPELINE](https://spacejobs.now/jobs/leolabs/construction-manager-pipeline?utm_source=github&utm_medium=cleared-list) | Remote (United States) | up to $164,000/yr | Nov 30 |
 | **Northrop Grumman** | [Sr. Principal/Principal Controls Engineer - Level 3 or 4](https://spacejobs.now/jobs/northrop-grumman/sr-principal-principal-controls-engineer-level-3-or-4?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $110,700–$135,000/yr | Nov 30 |
 | **Northrop Grumman** | [Manager Business Management 2](https://spacejobs.now/jobs/northrop-grumman/manager-business-management-2?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $137,000–$205,000/yr | Nov 30 |
-| **Millennium Space Systems** | [Spacecraft Thermal Engineer (Early Career)](https://spacejobs.now/jobs/millennium-space-systems/spacecraft-thermal-engineer-early-career?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $63,000–$113,000/yr | Nov 30 |
 | **L3Harris** | [Lead, Project Engineer](https://spacejobs.now/jobs/l3harris/lead-project-engineer?utm_source=github&utm_medium=cleared-list) | San Diego, CA |  | Nov 30 |
 | **Voyager Technologies** | [Property Administrator III – Strategic Systems](https://spacejobs.now/jobs/voyager/property-administrator-iii-strategic-systems?utm_source=github&utm_medium=cleared-list) | Pueblo, CO and 2 more | $90,000–$130,000/yr | Nov 27 |
 | **Viasat** | [DevSecOps Lead](https://spacejobs.now/jobs/viasat/devsecops-lead?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $168,000–$265,000/yr | Nov 26 |
@@ -121,8 +121,8 @@ Jobs 361 to 714 of 916. Part [1](secret.md), 2, [3](secret-3.md)
 | **L3Harris** | [Associate, Systems Engineering (Colorado Springs, CO)](https://spacejobs.now/jobs/l3harris/associate-systems-engineering-colorado-springs-co?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $62,000–$115,000/yr | Nov 19 |
 | **L3Harris** | [Senior Specialist, Systems Engineer (Colorado Springs, CO)](https://spacejobs.now/jobs/l3harris/senior-specialist-systems-engineer-colorado-springs-co?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $93,500–$171,500/yr | Nov 19 |
 | **L3Harris** | [Sr. Associate, Systems Engineering](https://spacejobs.now/jobs/l3harris/sr-associate-systems-engineering?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $70,500–$130,500/yr | Nov 19 |
-| **Viasat** | [Technical Product Manager - Mobility Terminal](https://spacejobs.now/jobs/viasat/technical-product-manager-mobility-terminal?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $141,500–$224,000/yr | Nov 18 |
 | **Viasat** | [SATCOM Terminal Systems Engineer](https://spacejobs.now/jobs/viasat/satcom-terminal-systems-engineer?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $141,500–$224,000/yr | Nov 18 |
+| **Viasat** | [Technical Product Manager - Mobility Terminal](https://spacejobs.now/jobs/viasat/technical-product-manager-mobility-terminal?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $141,500–$224,000/yr | Nov 18 |
 | **Lockheed Martin** | [ASIC & FPGA Design Engineering Mgr - L5](https://spacejobs.now/jobs/lockheed-martin/asic-fpga-design-engineering-mgr-l5?utm_source=github&utm_medium=cleared-list) | Highlands Ranch, CO | $166,900–$309,900/yr | Nov 18 |
 | **Viasat** | [EMI / TEMPEST Test Technician](https://spacejobs.now/jobs/viasat/emi-tempest-test-technician?utm_source=github&utm_medium=cleared-list) | Tempe, AZ | $27.88–$44.23/hr | Nov 18 |
 | **Lockheed Martin** | [ASIC & FPGA Design Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/asic-fpga-design-engineer-stf-e4?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 1 more | $135,700–$280,000/yr | Nov 18 |
@@ -176,7 +176,6 @@ Jobs 361 to 714 of 916. Part [1](secret.md), 2, [3](secret-3.md)
 | **Karman Space & Defense** | [CNC Programmer](https://spacejobs.now/jobs/karman-space-defense/cnc-programmer?utm_source=github&utm_medium=cleared-list) | South El Monte, California and 1 more | $30–$50/hr | Nov 12 |
 | **Karman Space & Defense** | [Composites Chief Engineer](https://spacejobs.now/jobs/karman-space-defense/composites-chief-engineer?utm_source=github&utm_medium=cleared-list) | Seattle, Washington | $165,000–$220,000/yr | Nov 12 |
 | **Karman Space & Defense** | [Configuration Management Specialist](https://spacejobs.now/jobs/karman-space-defense/configuration-management-specialist?utm_source=github&utm_medium=cleared-list) | Seattle, Washington | $120,000–$150,000/yr | Nov 12 |
-| **Karman Space & Defense** | [Design Engineer II](https://spacejobs.now/jobs/karman-space-defense/design-engineer-ii?utm_source=github&utm_medium=cleared-list) | Seattle, Washington | $110,000–$135,000/yr | Nov 12 |
 | **Karman Space & Defense** | [Design Engineer III](https://spacejobs.now/jobs/karman-space-defense/design-engineer-iii?utm_source=github&utm_medium=cleared-list) | Seattle, Washington | $120,000–$150,000/yr | Nov 12 |
 | **Northrop Grumman** | [2027 Systems Engineering Intern - Graduate Level - Plymouth MN](https://spacejobs.now/jobs/northrop-grumman/2027-systems-engineering-intern-graduate-level-plymouth-mn?utm_source=github&utm_medium=cleared-list) | Plymouth, MN | $35.50–$44.75/hr | Nov 12 |
 | **Karman Space & Defense** | [Composites Manufacturing Engineer II](https://spacejobs.now/jobs/karman-space-defense/composites-manufacturing-engineer-ii?utm_source=github&utm_medium=cleared-list) | Huntington Beach, California | $110,000–$127,000/yr | Nov 11 |
@@ -212,7 +211,6 @@ Jobs 361 to 714 of 916. Part [1](secret.md), 2, [3](secret-3.md)
 | **X-Bow Systems** | [Mechanical Tooling/Equipment Development Engineer](https://spacejobs.now/jobs/x-bow-systems/mechanical-tooling-equipment-development-engineer?utm_source=github&utm_medium=cleared-list) | Luling, TX |  | Nov 9 |
 | **X-Bow Systems** | [Mechanical/Electrical Technician](https://spacejobs.now/jobs/x-bow-systems/mechanical-electrical-technician?utm_source=github&utm_medium=cleared-list) | Socorro, NM |  | Nov 9 |
 | **X-Bow Systems** | [Safety Specialist](https://spacejobs.now/jobs/x-bow-systems/safety-specialist?utm_source=github&utm_medium=cleared-list) | MS |  | Nov 9 |
-| **SciTec** | [Executive Director, Strategy & Growth](https://spacejobs.now/jobs/scitec/executive-director-strategy-growth?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $185,000–$275,000/yr | Nov 9 |
 | **SciTec** | [Staff / Sr Staff C++ Software Engineer](https://spacejobs.now/jobs/scitec/staff-sr-staff-c-software-engineer?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $102,000–$157,000/yr | Nov 9 |
 | **SciTec** | [Staff / Senior Staff Test Automation Engineer](https://spacejobs.now/jobs/scitec/staff-senior-staff-test-automation-engineer?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $102,000–$157,000/yr | Nov 9 |
 | **SciTec** | [Staff / Senior Staff Test Automation Engineer (Clearance Required)](https://spacejobs.now/jobs/scitec/staff-senior-staff-test-automation-engineer-clearance-required?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $102,000–$157,000/yr | Nov 9 |
@@ -365,3 +363,5 @@ Jobs 361 to 714 of 916. Part [1](secret.md), 2, [3](secret-3.md)
 | **Peraton** | [Systems Engineer - Space Programs](https://spacejobs.now/jobs/peraton/systems-engineer-space-programs?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM |  | Oct 22 |
 | **Voyager Technologies** | [Sr. Manager, Material Program Management](https://spacejobs.now/jobs/voyager/sr-manager-material-program-management?utm_source=github&utm_medium=cleared-list) | Folsom, CA and 2 more | $185,000–$225,000/yr | Oct 22 |
 | **Northrop Grumman** | [(Skillbridge) Dimensional Calibration Technician 2](https://spacejobs.now/jobs/northrop-grumman/skillbridge-dimensional-calibration-technician-2?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $48,400–$80,600/yr | Oct 22 |
+| **Northrop Grumman** | [GNC Engineering Mgr 2 - Secret (Chandler)](https://spacejobs.now/jobs/northrop-grumman/gnc-engineering-mgr-2-secret-chandler?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $139,100–$208,700/yr | Oct 22 |
+| **Northrop Grumman** | [Flight Systems Sr Principal Mechanical Engineer (Secret Clearance) - 19027](https://spacejobs.now/jobs/northrop-grumman/flight-systems-sr-principal-mechanical-engineer-secret-clearance-19027?utm_source=github&utm_medium=cleared-list) | Roy, UT | $111,700–$167,500/yr | Oct 22 |

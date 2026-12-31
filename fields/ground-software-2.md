@@ -1,16 +1,22 @@
 ---
 title: "Cleared software and it jobs in space, part 2"
-description: "485 open software and it roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, True Anomaly, L3Harris), that name a security clearance, updated daily."
+description: "490 open software and it roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, True Anomaly, L3Harris), that name a security clearance, updated daily."
 ---
 
 # Cleared software and it jobs in space, part 2
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 348 to 485 of 485. Part [1](ground-software.md), 2
+Jobs 348 to 490 of 490. Part [1](ground-software.md), 2
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **L3Harris** | [Lead, Software Engineer](https://spacejobs.now/jobs/l3harris/lead-software-engineer?utm_source=github&utm_medium=cleared-list) | Chantilly, VA and 4 more |  | Oct 19 |
+| **Viasat** | [Principal Systems Security Engineer](https://spacejobs.now/jobs/viasat/principal-systems-security-engineer?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $200,000–$315,500/yr | Oct 15 |
+| **ASRC Federal** | [Network Engineer (supporting the Naval Research Lab - Blossom Point)](https://spacejobs.now/jobs/asrc-federal/network-engineer-supporting-the-naval-research-lab-blossom-point?utm_source=github&utm_medium=cleared-list) | Welcome, MD |  | Oct 15 |
+| **RTX** | [Senior Platform Software Engineer (Onsite)](https://spacejobs.now/jobs/rtx/senior-platform-software-engineer-onsite?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $95,500–$181,700/yr | Oct 15 |
+| **Peraton** | [Senior Dev/Sec/Ops Software Engineer - Space Programs](https://spacejobs.now/jobs/peraton/senior-dev-sec-ops-software-engineer-space-programs?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM |  | Oct 14 |
+| **Viasat** | [Cloud Engineer - M365](https://spacejobs.now/jobs/viasat/cloud-engineer-m365?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $121,000–$191,000/yr | Oct 14 |
 | **Viasat** | [Cloud Specialist](https://spacejobs.now/jobs/viasat/cloud-specialist?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $120,500–$190,000/yr | Oct 13 |
 | **Lockheed Martin** | [Cyber Systems Security Engineering Senior Level](https://spacejobs.now/jobs/lockheed-martin/cyber-systems-security-engineering-senior-level?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 1 more | $110,300–$204,900/yr | Oct 13 |
 | **Northrop Grumman** | [AI/DevOps Engineer - Level 4 (AHT)](https://spacejobs.now/jobs/northrop-grumman/ai-devops-engineer-level-4-aht?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $172,100–$258,100/yr | Oct 12 |
@@ -41,7 +47,6 @@ Jobs 348 to 485 of 485. Part [1](ground-software.md), 2
 | **CACI** | [Network Engineer](https://spacejobs.now/jobs/caci/network-engineer?utm_source=github&utm_medium=cleared-list) | Sterling, VA | $120,800–$265,800/yr | Oct 7 |
 | **True Anomaly** | [Staff Mission Security Engineer, Build](https://spacejobs.now/jobs/true-anomaly/staff-mission-security-engineer-build?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO and 2 more | $170,000–$250,000/yr | Oct 6 |
 | **Lockheed Martin** | [Software Systems Architect Manager - Space Protection Programs](https://spacejobs.now/jobs/lockheed-martin/software-systems-architect-manager-space-protection-programs?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $166,900–$309,900/yr | Oct 6 |
-| **L3Harris** | [Lead, Software Engineer - Backend /Integration - TS Clearance](https://spacejobs.now/jobs/l3harris/lead-software-engineer-backend-integration-ts-clearance?utm_source=github&utm_medium=cleared-list) | Patrick AFB, FL |  | Oct 6 |
 | **Lockheed Martin** | [Systems Administration Stf - E4](https://spacejobs.now/jobs/lockheed-martin/systems-administration-stf-e4?utm_source=github&utm_medium=cleared-list) | Boulder, CO and 1 more | $118,000–$219,100/yr | Oct 5 |
 | **SpaceX** | [Sr. Cybersecurity Engineer (Starshield)](https://spacejobs.now/jobs/spacex/sr-cybersecurity-engineer-starshield?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more | $170,000–$265,000/yr | Oct 5 |
 | **Peraton** | [Mid-level Full Stack Software Engineer - SATCOM](https://spacejobs.now/jobs/peraton/mid-level-full-stack-software-engineer-satcom?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO |  | Oct 5 |

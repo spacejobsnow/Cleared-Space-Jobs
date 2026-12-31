@@ -1,17 +1,21 @@
 ---
 title: "Top Secret clearance space jobs, part 2"
-description: "963 open Top Secret clearance roles at US space companies (Northrop Grumman, Lockheed Martin, SpaceX, BAE Systems, Inversion Space), updated daily."
+description: "967 open Top Secret clearance roles at US space companies (Northrop Grumman, Lockheed Martin, SpaceX, BAE Systems, Inversion Space), updated daily."
 ---
 
 # Top Secret clearance space jobs, part 2
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 345 to 685 of 963. Part [1](top-secret.md), 2, [3](top-secret-3.md)
+Jobs 345 to 685 of 967. Part [1](top-secret.md), 2, [3](top-secret-3.md)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Northrop Grumman** | [Deputy Ground IPT Lead](https://spacejobs.now/jobs/northrop-grumman/deputy-ground-ipt-lead?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $217,500–$326,000/yr | Nov 30 |
+| **Boeing** | [Mid-Level, Lead or Senior Satellite Systems Ground Systems Engineer](https://spacejobs.now/jobs/boeing/mid-level-lead-or-senior-satellite-systems-ground-systems-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $119,850–$162,150/yr | Nov 30 |
+| **L3Harris** | [Business Development Operations Lead](https://spacejobs.now/jobs/l3harris/business-development-operations-lead?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL | $106,000–$197,000/yr | Nov 29 |
 | **Lockheed Martin** | [Electro-Optical Engineer Senior Staff](https://spacejobs.now/jobs/lockheed-martin/electro-optical-engineer-senior-staff?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA | $185,400–$344,400/yr | Nov 27 |
+| **Lockheed Martin** | [Mechanical Engineer Staff](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-staff?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 1 more | $104,900–$219,100/yr | Nov 27 |
 | **Northrop Grumman** | [Principal Engineer Level 3/4](https://spacejobs.now/jobs/northrop-grumman/principal-engineer-level-3-4?utm_source=github&utm_medium=cleared-list) | McLean, VA | $102,000–$153,500/yr | Nov 27 |
 | **Viasat** | [Business Unit Director - Encryption Products](https://spacejobs.now/jobs/viasat/business-unit-director-encryption-products?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $225,500–$356,500/yr | Nov 25 |
 | **Viasat** | [Encryption Business CTO](https://spacejobs.now/jobs/viasat/encryption-business-cto?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $225,500–$356,500/yr | Nov 25 |
@@ -288,9 +292,9 @@ Jobs 345 to 685 of 963. Part [1](top-secret.md), 2, [3](top-secret-3.md)
 | **Northrop Grumman** | [Systems Engineer Level 3 & Level 4 - Mission Operations Factory Support](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-level-3-level-4-mission-operations-factory-support?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $114,000–$171,000/yr | Oct 29 |
 | **Northrop Grumman** | [Vehicle Engineer Level 3/4 - Spacecraft Operations - Colorado Springs](https://spacejobs.now/jobs/northrop-grumman/vehicle-engineer-level-3-4-spacecraft-operations-colorado-springs?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $103,600–$155,400/yr | Oct 29 |
 | **Northrop Grumman** | [Principal Engineer Mechanical (AHT)](https://spacejobs.now/jobs/northrop-grumman/principal-engineer-mechanical-aht?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $103,600–$155,400/yr | Oct 29 |
+| **Northrop Grumman** | [Simulation Software Engineer Level 2 or 3](https://spacejobs.now/jobs/northrop-grumman/simulation-software-engineer-level-2-or-3?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $91,800–$137,600/yr | Oct 29 |
 | **Northrop Grumman** | [Program Control Finance Manager - Manager 1](https://spacejobs.now/jobs/northrop-grumman/program-control-finance-manager-manager-1?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $121,000–$181,600/yr | Oct 29 |
 | **Northrop Grumman** | [Program Control Finance Manager - Manager 2](https://spacejobs.now/jobs/northrop-grumman/program-control-finance-manager-manager-2?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $146,600–$219,800/yr | Oct 29 |
-| **Northrop Grumman** | [Simulation Software Engineer Level 2 or 3](https://spacejobs.now/jobs/northrop-grumman/simulation-software-engineer-level-2-or-3?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $91,800–$137,600/yr | Oct 29 |
 | **L3Harris** | [Specialist, Systems Engineering (Space Operations Astrodynamics)](https://spacejobs.now/jobs/l3harris/specialist-systems-engineering-space-operations-astrodynamics?utm_source=github&utm_medium=cleared-list) | Schriever AFB, CO | $80,500–$149,500/yr | Oct 29 |
 | **L3Harris** | [Lead Program Financial Analyst](https://spacejobs.now/jobs/l3harris/lead-program-financial-analyst?utm_source=github&utm_medium=cleared-list) | Rochester, NY | $91,500–$170,500/yr | Oct 29 |
 | **Lockheed Martin** | [Systems Engineering Asc Manager - L4](https://spacejobs.now/jobs/lockheed-martin/systems-engineering-asc-manager-l4?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $118,000–$219,100/yr | Oct 28 |
@@ -336,8 +340,8 @@ Jobs 345 to 685 of 963. Part [1](top-secret.md), 2, [3](top-secret-3.md)
 | **Rocketdyne** | [Senior Engineering Director](https://spacejobs.now/jobs/rocketdyne/senior-engineering-director?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA and 3 more | $165,000–$340,000/yr | Oct 20 |
 | **K2 Space** | [COMSEC Certification Lead (TS/SCI)](https://spacejobs.now/jobs/k2-space/comsec-certification-lead-ts-sci?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $140,000–$200,000/yr | Oct 20 |
 | **K2 Space** | [Principal Crypto Engineer (TS/SCI)](https://spacejobs.now/jobs/k2-space/principal-crypto-engineer-ts-sci?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $160,000–$245,000/yr | Oct 20 |
-| **Northrop Grumman** | [Configuration Analyst - Level 2 or 3 (AHT)](https://spacejobs.now/jobs/northrop-grumman/configuration-analyst-level-2-or-3-aht?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $75,800–$113,800/yr | Oct 20 |
 | **Northrop Grumman** | [Space Vehicle Systems Engineer – Level 5](https://spacejobs.now/jobs/northrop-grumman/space-vehicle-systems-engineer-level-5?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $177,000–$265,600/yr | Oct 20 |
+| **Northrop Grumman** | [Configuration Analyst - Level 2 or 3 (AHT)](https://spacejobs.now/jobs/northrop-grumman/configuration-analyst-level-2-or-3-aht?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $75,800–$113,800/yr | Oct 20 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Program Area Manager IV/V TS/SCI ( National Programs Office – U.S. Space Force)](https://spacejobs.now/jobs/jpl/program-area-manager-iv-v-ts-sci-national-programs-office-u-s-space-force?utm_source=github&utm_medium=cleared-list) | Pasadena, CA | $217,152–$263,848/yr | Oct 20 |
 | **Inversion Space** | [Head of Accurate Landing](https://spacejobs.now/jobs/inversion-space/head-of-accurate-landing?utm_source=github&utm_medium=cleared-list) | Los Angeles, California |  | Oct 19 |
 | **SpaceX** | [Mechanical Engineer (Starshield)](https://spacejobs.now/jobs/spacex/mechanical-engineer-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $100,000–$130,000/yr | Oct 19 |
@@ -348,7 +352,3 @@ Jobs 345 to 685 of 963. Part [1](top-secret.md), 2, [3](top-secret-3.md)
 | **NASA Jet Propulsion Laboratory (JPL)** | [Avionics Systems Engineer II TS/SCI](https://spacejobs.now/jobs/jpl/avionics-systems-engineer-ii-ts-sci?utm_source=github&utm_medium=cleared-list) | Pasadena, CA | $118,872–$143,000/yr | Oct 19 |
 | **L3Harris** | [Senior Specialist, Software Engineer](https://spacejobs.now/jobs/l3harris/senior-specialist-software-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO and 1 more |  | Oct 19 |
 | **Lockheed Martin** | [Systems Engineering Ground Test - Pre-Production & Deployment System Test Manager](https://spacejobs.now/jobs/lockheed-martin/systems-engineering-ground-test-pre-production-deployment-system-test-manager?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $145,100–$269,500/yr | Oct 16 |
-| **Lockheed Martin** | [Materials Engineer Senior](https://spacejobs.now/jobs/lockheed-martin/materials-engineer-senior?utm_source=github&utm_medium=cleared-list) | Englewood, CO | $95,900–$178,100/yr | Oct 16 |
-| **Inversion Space** | [Senior CNC Programmer](https://spacejobs.now/jobs/inversion-space/senior-cnc-programmer?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $40.00–$75.00/hr | Oct 16 |
-| **Northrop Grumman** | [Machine Perception (MP) Optical Engineer – Level 2 or 3](https://spacejobs.now/jobs/northrop-grumman/machine-perception-mp-optical-engineer-level-2-or-3?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $79,300–$137,600/yr | Oct 16 |
-| **Northrop Grumman** | [Machine Perception (MP) Optical Engineer – Level 4](https://spacejobs.now/jobs/northrop-grumman/machine-perception-mp-optical-engineer-level-4?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $122,800–$213,400/yr | Oct 16 |

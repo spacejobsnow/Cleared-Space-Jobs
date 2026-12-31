@@ -1,20 +1,21 @@
 ---
 title: "Cleared business and programs jobs in space"
-description: "477 open business and programs roles at US space companies (Lockheed Martin, Northrop Grumman, Booz Allen Hamilton, L3Harris, Viasat), that name a security clearance, updated daily."
+description: "475 open business and programs roles at US space companies (Lockheed Martin, Northrop Grumman, Booz Allen Hamilton, L3Harris, Viasat), that name a security clearance, updated daily."
 ---
 
 # Cleared business and programs jobs in space
 
-**477 open at 74 companies, most at Lockheed Martin, Northrop Grumman, Booz Allen Hamilton, L3Harris, Viasat. Updated 31 Dec 2026.**
+**475 open at 74 companies, most at Lockheed Martin, Northrop Grumman, Booz Allen Hamilton, L3Harris, Viasat. Updated 31 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/business-programs?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 1 to 356 of 477. Part 1, [2](business-programs-2.md)
+Jobs 1 to 355 of 475. Part 1, [2](business-programs-2.md)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **BAE Systems** | [Administrative Assistant IV - Cleared](https://spacejobs.now/jobs/bae-systems-space/administrative-assistant-iv-cleared?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $55,304–$88,487/yr | Dec 30 |
 | **Booz Allen Hamilton** | [Scheduler](https://spacejobs.now/jobs/booz-allen/scheduler?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $77,600–$176,000/yr | Dec 30 |
 | **Booz Allen Hamilton** | [Technical Program Management Specialist, Senior](https://spacejobs.now/jobs/booz-allen/technical-program-management-specialist-senior?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $77,600–$176,000/yr | Dec 30 |
 | **True Anomaly** | [Financial Analyst, Program Finance](https://spacejobs.now/jobs/true-anomaly/financial-analyst-program-finance?utm_source=github&utm_medium=cleared-list) | Denver, CO | $80,000–$125,000/yr | Dec 30 |
@@ -43,7 +44,7 @@ Jobs 1 to 356 of 477. Part 1, [2](business-programs-2.md)
 | **NASA Jet Propulsion Laboratory (JPL)** | [Schedule Analyst VI](https://spacejobs.now/jobs/jpl/schedule-analyst-vi?utm_source=github&utm_medium=cleared-list) | Pasadena, CA | $196,040–$243,152/yr | Dec 23 |
 | **L3Harris** | [Sr Specialist, Product Analyst](https://spacejobs.now/jobs/l3harris/sr-specialist-product-analyst?utm_source=github&utm_medium=cleared-list) | Rochester, NY | $76,500–$141,500/yr | Dec 23 |
 | **Qwaltec** | [Director of Operations – Spacecraft Operations & Mission Systems](https://spacejobs.now/jobs/qwaltec/director-of-operations-spacecraft-operations-mission-systems?utm_source=github&utm_medium=cleared-list) | Tempe, AZ | $150,000–$205,000/yr | Dec 22 |
-| **Rocket Lab** | [Senior Master Scheduler II](https://spacejobs.now/jobs/rocket-lab/senior-master-scheduler-ii?utm_source=github&utm_medium=cleared-list) | Phoenix, AZ and 1 more |  | Dec 22 |
+| **Rocket Lab** | [Senior Master Scheduler II](https://spacejobs.now/jobs/rocket-lab/senior-master-scheduler-ii?utm_source=github&utm_medium=cleared-list) | Tempe, AZ and 1 more |  | Dec 22 |
 | **Lockheed Martin** | [Contract Negotiation Mgr - L5 (Leader) (Top Secret Clearance Required)](https://spacejobs.now/jobs/lockheed-martin/contract-negotiation-mgr-l5-leader-top-secret-clearance-required?utm_source=github&utm_medium=cleared-list) | Herndon, VA | $123,400–$229,200/yr | Dec 22 |
 | **Qwaltec** | [Federal Director of Business Development](https://spacejobs.now/jobs/qwaltec/federal-director-of-business-development?utm_source=github&utm_medium=cleared-list) | Tempe, AZ | $165,000–$230,000/yr | Dec 22 |
 | **Quindar** | [Proposal Manager](https://spacejobs.now/jobs/quindar/proposal-manager?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $100,000–$140,000/yr • Offers Equity | Dec 22 |
@@ -169,7 +170,6 @@ Jobs 1 to 356 of 477. Part 1, [2](business-programs-2.md)
 | **Rocket Lab** | [Manager, Government Operations](https://spacejobs.now/jobs/rocket-lab/manager-government-operations?utm_source=github&utm_medium=cleared-list) | Washington, DC | $133,500–$178,000/yr | Dec 8 |
 | **US Space Force** | [Cost Analysis Branch Chief, SSDP](https://spacejobs.now/jobs/us-space-force/cost-analysis-branch-chief-ssdp?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $91,870–$142,022/yr | Dec 8 |
 | **Northrop Grumman** | [Engineering Project Manager (EPM) Dept Manager 2](https://spacejobs.now/jobs/northrop-grumman/engineering-project-manager-epm-dept-manager-2?utm_source=github&utm_medium=cleared-list) | Magna, UT and 1 more | $143,000–$214,500/yr | Dec 8 |
-| **CACI** | [Technical Program Manager](https://spacejobs.now/jobs/caci/technical-program-manager?utm_source=github&utm_medium=cleared-list) | MD and 2 more | $114,600–$252,100/yr | Dec 8 |
 | **SpaceX** | [Regional Director, AI Deployment, Public Sector](https://spacejobs.now/jobs/spacex/regional-director-ai-deployment-public-sector?utm_source=github&utm_medium=cleared-list) | Washington, DC | $245,000–$280,000/yr | Dec 7 |
 | **BAE Systems** | [Program Control Analyst Senior](https://spacejobs.now/jobs/bae-systems-space/program-control-analyst-senior?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $82,779–$140,723/yr | Dec 7 |
 | **Lockheed Martin** | [Integrated Program Planner Sr - E3](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-sr-e3?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 3 more | $72,500–$151,300/yr | Dec 7 |
@@ -289,7 +289,6 @@ Jobs 1 to 356 of 477. Part 1, [2](business-programs-2.md)
 | **Lockheed Martin** | [Project Engineer Sr](https://spacejobs.now/jobs/lockheed-martin/project-engineer-sr?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL and 1 more | $85,300–$178,100/yr | Nov 9 |
 | **Lockheed Martin** | [Subcontract Administration Stf - E4](https://spacejobs.now/jobs/lockheed-martin/subcontract-administration-stf-e4?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 3 more | $89,100–$165,500/yr | Nov 9 |
 | **Sierra Lobo** | [Support Program Project Manager](https://spacejobs.now/jobs/sierra-lobo/support-program-project-manager?utm_source=github&utm_medium=cleared-list) | Edwards AFB, CA |  | Nov 9 |
-| **SciTec** | [Executive Director, Strategy & Growth](https://spacejobs.now/jobs/scitec/executive-director-strategy-growth?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $185,000–$275,000/yr | Nov 9 |
 | **CACI** | [Technical Director, Business Development-Space](https://spacejobs.now/jobs/caci/technical-director-business-development-space?utm_source=github&utm_medium=cleared-list) | Danbury, CT and 4 more | $137,400–$302,300/yr | Nov 8 |
 | **Vast** | [Associate General Counsel](https://spacejobs.now/jobs/vast/associate-general-counsel?utm_source=github&utm_medium=cleared-list) | Houston, Texas and 2 more | $196,000–$279,000/yr | Nov 7 |
 | **Anduril** | [Senior Product Operations Engineer, Space](https://spacejobs.now/jobs/anduril/senior-product-operations-engineer-space?utm_source=github&utm_medium=cleared-list) | Costa Mesa, California | $183,000–$243,000/yr | Nov 6 |

@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Washington"
-description: "53 open space roles in Washington (Karman Space & Defense, SpaceX, Lockheed Martin, Kymeta, Apex), that name a security clearance, updated daily."
+description: "52 open space roles in Washington (Karman Space & Defense, SpaceX, Lockheed Martin, Rocketdyne, Apex), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Washington
 
-**53 open at 11 companies, most at Karman Space & Defense, SpaceX, Lockheed Martin, Kymeta, Apex. Updated 31 Dec 2026.**
+**52 open at 11 companies, most at Karman Space & Defense, SpaceX, Lockheed Martin, Rocketdyne, Apex. Updated 31 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/washington?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -42,7 +42,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Karman Space & Defense** | [Composites Project Engineer III](https://spacejobs.now/jobs/karman-space-defense/composites-project-engineer-iii?utm_source=github&utm_medium=cleared-list) | Seattle, Washington | $130,000–$145,000/yr | Nov 12 |
 | **Karman Space & Defense** | [Composites Chief Engineer](https://spacejobs.now/jobs/karman-space-defense/composites-chief-engineer?utm_source=github&utm_medium=cleared-list) | Seattle, Washington | $165,000–$220,000/yr | Nov 12 |
 | **Karman Space & Defense** | [Configuration Management Specialist](https://spacejobs.now/jobs/karman-space-defense/configuration-management-specialist?utm_source=github&utm_medium=cleared-list) | Seattle, Washington | $120,000–$150,000/yr | Nov 12 |
-| **Karman Space & Defense** | [Design Engineer II](https://spacejobs.now/jobs/karman-space-defense/design-engineer-ii?utm_source=github&utm_medium=cleared-list) | Seattle, Washington | $110,000–$135,000/yr | Nov 12 |
 | **Karman Space & Defense** | [Design Engineer III](https://spacejobs.now/jobs/karman-space-defense/design-engineer-iii?utm_source=github&utm_medium=cleared-list) | Seattle, Washington | $120,000–$150,000/yr | Nov 12 |
 | **Apex** | [Senior Software Engineer, Embedded (TS Cleared)](https://spacejobs.now/jobs/apex/senior-software-engineer-embedded-ts-cleared?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA and 1 more | $205,000–$300,000/yr • Offers Equity • Offers Bonus | Nov 8 |
 | **Apex** | [Senior Director, Capture](https://spacejobs.now/jobs/apex/senior-director-capture?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA and 4 more | $200,000–$270,000/yr • Offers Equity | Oct 30 |
