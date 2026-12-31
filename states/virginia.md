@@ -5,7 +5,7 @@ description: "307 open space roles in Virginia (Northrop Grumman, Lockheed Marti
 
 # Security clearance space jobs in Virginia
 
-**307 open at 37 companies, most at Northrop Grumman, Lockheed Martin, CACI, Booz Allen Hamilton, L3Harris. Updated 30 Dec 2026.**
+**307 open at 37 companies, most at Northrop Grumman, Lockheed Martin, CACI, Booz Allen Hamilton, L3Harris. Updated 31 Dec 2026.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/virginia?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
