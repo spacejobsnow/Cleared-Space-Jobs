@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Mississippi"
-description: "9 open space roles in Mississippi (L3Harris, Lockheed Martin, X-Bow Systems), that name a security clearance, updated daily."
+description: "10 open space roles in Mississippi (L3Harris, Lockheed Martin, Karman Space & Defense, X-Bow Systems), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Mississippi
 
-**9 open at 3 companies, most at L3Harris, Lockheed Martin, X-Bow Systems. Updated 1 Jan 2027.**
+**10 open at 4 companies, most at L3Harris, Lockheed Martin, Karman Space & Defense, X-Bow Systems. Updated 1 Jan 2027.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/mississippi?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,6 +13,7 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Karman Space & Defense** | [Director, Enterprise & Industrial Security](https://spacejobs.now/jobs/karman-space-defense/director-enterprise-industrial-security?utm_source=github&utm_medium=cleared-list) | Gulfport, Mississippi and 4 more | $150,000–$245,000/yr | Dec 31 |
 | **L3Harris** | [Senior Associate, Test Engineer - Instrumentation](https://spacejobs.now/jobs/l3harris/senior-associate-test-engineer-instrumentation?utm_source=github&utm_medium=cleared-list) | MS |  | Dec 30 |
 | **L3Harris** | [Senior Associate, Test Engineer](https://spacejobs.now/jobs/l3harris/senior-associate-test-engineer?utm_source=github&utm_medium=cleared-list) | MS |  | Dec 30 |
 | **L3Harris** | [Senior Specialist, Material Planner](https://spacejobs.now/jobs/l3harris/senior-specialist-material-planner?utm_source=github&utm_medium=cleared-list) | MS |  | Dec 29 |

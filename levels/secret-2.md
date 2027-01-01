@@ -1,13 +1,13 @@
 ---
 title: "Secret clearance space jobs, part 2"
-description: "913 open Secret clearance roles at US space companies (Lockheed Martin, Northrop Grumman, L3Harris, Viasat, RTX), updated daily."
+description: "905 open Secret clearance roles at US space companies (Lockheed Martin, Northrop Grumman, L3Harris, Viasat, RTX), updated daily."
 ---
 
 # Secret clearance space jobs, part 2
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 361 to 714 of 913. Part [1](secret.md), 2, [3](secret-3.md)
+Jobs 361 to 715 of 905. Part [1](secret.md), 2, [3](secret-3.md)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
@@ -121,8 +121,8 @@ Jobs 361 to 714 of 913. Part [1](secret.md), 2, [3](secret-3.md)
 | **L3Harris** | [Associate, Systems Engineering (Colorado Springs, CO)](https://spacejobs.now/jobs/l3harris/associate-systems-engineering-colorado-springs-co?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $62,000–$115,000/yr | Nov 19 |
 | **L3Harris** | [Senior Specialist, Systems Engineer (Colorado Springs, CO)](https://spacejobs.now/jobs/l3harris/senior-specialist-systems-engineer-colorado-springs-co?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $93,500–$171,500/yr | Nov 19 |
 | **L3Harris** | [Sr. Associate, Systems Engineering](https://spacejobs.now/jobs/l3harris/sr-associate-systems-engineering?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $70,500–$130,500/yr | Nov 19 |
-| **Viasat** | [SATCOM Terminal Systems Engineer](https://spacejobs.now/jobs/viasat/satcom-terminal-systems-engineer?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $141,500–$224,000/yr | Nov 18 |
 | **Viasat** | [Technical Product Manager - Mobility Terminal](https://spacejobs.now/jobs/viasat/technical-product-manager-mobility-terminal?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $141,500–$224,000/yr | Nov 18 |
+| **Viasat** | [SATCOM Terminal Systems Engineer](https://spacejobs.now/jobs/viasat/satcom-terminal-systems-engineer?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $141,500–$224,000/yr | Nov 18 |
 | **Lockheed Martin** | [ASIC & FPGA Design Engineering Mgr - L5](https://spacejobs.now/jobs/lockheed-martin/asic-fpga-design-engineering-mgr-l5?utm_source=github&utm_medium=cleared-list) | Highlands Ranch, CO | $166,900–$309,900/yr | Nov 18 |
 | **Viasat** | [EMI / TEMPEST Test Technician](https://spacejobs.now/jobs/viasat/emi-tempest-test-technician?utm_source=github&utm_medium=cleared-list) | Tempe, AZ | $27.88–$44.23/hr | Nov 18 |
 | **Lockheed Martin** | [ASIC & FPGA Design Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/asic-fpga-design-engineer-stf-e4?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 1 more | $135,700–$280,000/yr | Nov 18 |
@@ -173,7 +173,7 @@ Jobs 361 to 714 of 913. Part [1](secret.md), 2, [3](secret-3.md)
 | **Karman Space & Defense** | [Composites Project Engineer III](https://spacejobs.now/jobs/karman-space-defense/composites-project-engineer-iii?utm_source=github&utm_medium=cleared-list) | Seattle, Washington | $130,000–$145,000/yr | Nov 12 |
 | **Lockheed Martin** | [Stress Analyst](https://spacejobs.now/jobs/lockheed-martin/stress-analyst?utm_source=github&utm_medium=cleared-list) | Englewood, CO | $79,300–$147,300/yr | Nov 12 |
 | **Karman Space & Defense** | [Chief Engineer](https://spacejobs.now/jobs/karman-space-defense/chief-engineer?utm_source=github&utm_medium=cleared-list) | Brea, California | $150,000–$180,000/yr | Nov 12 |
-| **Karman Space & Defense** | [CNC Programmer](https://spacejobs.now/jobs/karman-space-defense/cnc-programmer?utm_source=github&utm_medium=cleared-list) | South El Monte, California and 1 more | $30–$50/hr | Nov 12 |
+| **Karman Space & Defense** | [CNC Programmer](https://spacejobs.now/jobs/karman-space-defense/cnc-programmer?utm_source=github&utm_medium=cleared-list) | Salt Lake City, Utah and 2 more |  | Nov 12 |
 | **Karman Space & Defense** | [Composites Chief Engineer](https://spacejobs.now/jobs/karman-space-defense/composites-chief-engineer?utm_source=github&utm_medium=cleared-list) | Seattle, Washington | $165,000–$220,000/yr | Nov 12 |
 | **Karman Space & Defense** | [Configuration Management Specialist](https://spacejobs.now/jobs/karman-space-defense/configuration-management-specialist?utm_source=github&utm_medium=cleared-list) | Seattle, Washington | $120,000–$150,000/yr | Nov 12 |
 | **Karman Space & Defense** | [Design Engineer III](https://spacejobs.now/jobs/karman-space-defense/design-engineer-iii?utm_source=github&utm_medium=cleared-list) | Seattle, Washington | $120,000–$150,000/yr | Nov 12 |
@@ -271,7 +271,6 @@ Jobs 361 to 714 of 913. Part [1](secret.md), 2, [3](secret-3.md)
 | **Lockheed Martin** | [Electronics Engineering Associate Manager](https://spacejobs.now/jobs/lockheed-martin/electronics-engineering-associate-manager?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $118,000–$219,100/yr | Oct 31 |
 | **Lockheed Martin** | [Software Test Engineer](https://spacejobs.now/jobs/lockheed-martin/software-test-engineer?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $98,100–$182,100/yr | Oct 31 |
 | **Northrop Grumman** | [System Engineer 2 / 3](https://spacejobs.now/jobs/northrop-grumman/system-engineer-2-3?utm_source=github&utm_medium=cleared-list) | Corinne, UT and 1 more | $79,300–$118,900/yr | Oct 31 |
-| **Boeing** | [Systems Engineer (Experienced or Lead)](https://spacejobs.now/jobs/boeing/systems-engineer-experienced-or-lead?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO and 1 more | $112,200–$151,800/yr | Oct 31 |
 | **Lockheed Martin** | [Guidance/Navigation/Control Engineering Stf - E4](https://spacejobs.now/jobs/lockheed-martin/guidance-navigation-control-engineering-stf-e4?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 2 more | $150,800–$280,000/yr | Oct 30 |
 | **Lockheed Martin** | [Integrated Program Planning Manager - Level 5](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planning-manager-level-5?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $123,400–$229,200/yr | Oct 30 |
 | **Booz Allen Hamilton** | [Digital Engineer](https://spacejobs.now/jobs/booz-allen/digital-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $62,000–$141,000/yr | Oct 30 |
@@ -320,8 +319,6 @@ Jobs 361 to 714 of 913. Part [1](secret.md), 2, [3](secret-3.md)
 | **Northrop Grumman** | [DevOps Engineer - Level 3 (AHT)](https://spacejobs.now/jobs/northrop-grumman/devops-engineer-level-3-aht?utm_source=github&utm_medium=cleared-list) | Schriever AFB, CO | $103,600–$155,400/yr | Oct 29 |
 | **Northrop Grumman** | [Engineer Electrical - Level 3 or 4 - Space AHT](https://spacejobs.now/jobs/northrop-grumman/engineer-electrical-level-3-or-4-space-aht?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $108,800–$163,200/yr | Oct 29 |
 | **Kymeta** | [Senior Software Engineer](https://spacejobs.now/jobs/kymeta/senior-software-engineer?utm_source=github&utm_medium=cleared-list) | Redmond, WA | $140,000–$190,000/yr | Oct 29 |
-| **Boeing** | [Space Payload RF Communications Analysis and Design Engineer (Experienced, Lead, or Senior)](https://spacejobs.now/jobs/boeing/space-payload-rf-communications-analysis-and-design-engineer-experienced-lead-or-senior?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $119,850–$162,150/yr | Oct 29 |
-| **Boeing** | [Space RF and Digital Payload Systems and Design Engineer (Associate, Experienced, or Lead)](https://spacejobs.now/jobs/boeing/space-rf-and-digital-payload-systems-and-design-engineer-associate-experienced-or-lead?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $98,600–$133,400/yr | Oct 29 |
 | **Voyager Technologies** | [Modeling & Simulation Systems Engineer V](https://spacejobs.now/jobs/voyager/modeling-simulation-systems-engineer-v?utm_source=github&utm_medium=cleared-list) | Folsom, CA and 1 more | $153,615–$215,352/yr | Oct 28 |
 | **Viasat** | [Systems Test Engineer](https://spacejobs.now/jobs/viasat/systems-test-engineer?utm_source=github&utm_medium=cleared-list) | Tempe, AZ and 1 more | $120,500–$190,000/yr | Oct 28 |
 | **Lockheed Martin** | [Mechanical/Packaging Engineer](https://spacejobs.now/jobs/lockheed-martin/mechanical-packaging-engineer?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $70,500–$130,900/yr | Oct 28 |
@@ -365,3 +362,7 @@ Jobs 361 to 714 of 913. Part [1](secret.md), 2, [3](secret-3.md)
 | **Northrop Grumman** | [(Skillbridge) Dimensional Calibration Technician 2](https://spacejobs.now/jobs/northrop-grumman/skillbridge-dimensional-calibration-technician-2?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $48,400–$80,600/yr | Oct 22 |
 | **Northrop Grumman** | [GNC Engineering Mgr 2 - Secret (Chandler)](https://spacejobs.now/jobs/northrop-grumman/gnc-engineering-mgr-2-secret-chandler?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $139,100–$208,700/yr | Oct 22 |
 | **Northrop Grumman** | [Flight Systems Sr Principal Mechanical Engineer (Secret Clearance) - 19027](https://spacejobs.now/jobs/northrop-grumman/flight-systems-sr-principal-mechanical-engineer-secret-clearance-19027?utm_source=github&utm_medium=cleared-list) | Roy, UT | $111,700–$167,500/yr | Oct 22 |
+| **Lockheed Martin** | [Technician - Process Specialist - Level 3](https://spacejobs.now/jobs/lockheed-martin/technician-process-specialist-level-3?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $56,600–$105,000/yr | Oct 21 |
+| **Lockheed Martin** | [Network Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/network-engineer-stf-e4?utm_source=github&utm_medium=cleared-list) | Bethesda, MD and 1 more | $118,000–$219,100/yr | Oct 21 |
+| **Lockheed Martin** | [Systems Engineer Level IV](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-level-iv?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $118,000–$219,100/yr | Oct 21 |
+| **Peraton** | [CAD Operator/Draftsman](https://spacejobs.now/jobs/peraton/cad-operator-draftsman?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM |  | Oct 21 |

@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Pennsylvania"
-description: "155 open space roles in Pennsylvania (Lockheed Martin, CACI, Voyager Technologies, General Dynamics Mission Systems, RTX), that name a security clearance, updated daily."
+description: "156 open space roles in Pennsylvania (Lockheed Martin, Voyager Technologies, CACI, General Dynamics Mission Systems, Mercury Systems), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Pennsylvania
 
-**155 open at 6 companies, most at Lockheed Martin, CACI, Voyager Technologies, General Dynamics Mission Systems, RTX. Updated 1 Jan 2027.**
+**156 open at 6 companies, most at Lockheed Martin, Voyager Technologies, CACI, General Dynamics Mission Systems, Mercury Systems. Updated 1 Jan 2027.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/pennsylvania?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,6 +13,7 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Lockheed Martin** | [Strategic Planning Sr Mgr - L6](https://spacejobs.now/jobs/lockheed-martin/strategic-planning-sr-mgr-l6?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 3 more | $178,500–$331,500/yr | Dec 31 |
 | **Lockheed Martin** | [Mechanical Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-e2?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 8 more | $70,500–$163,700/yr | Dec 30 |
 | **Lockheed Martin** | [Proposal Management Stf - E4](https://spacejobs.now/jobs/lockheed-martin/proposal-management-stf-e4?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $100,200–$186,200/yr | Dec 28 |
 | **Lockheed Martin** | [Senior Battery Engineer III](https://spacejobs.now/jobs/lockheed-martin/senior-battery-engineer-iii?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $95,900–$178,100/yr | Dec 23 |

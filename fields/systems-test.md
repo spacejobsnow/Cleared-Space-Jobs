@@ -1,17 +1,17 @@
 ---
 title: "Cleared systems, integration and test jobs in space"
-description: "600 open systems, integration and test roles at US space companies (Northrop Grumman, Lockheed Martin, L3Harris, BAE Systems, RTX), that name a security clearance, updated daily."
+description: "596 open systems, integration and test roles at US space companies (Northrop Grumman, Lockheed Martin, L3Harris, BAE Systems, RTX), that name a security clearance, updated daily."
 ---
 
 # Cleared systems, integration and test jobs in space
 
-**600 open at 63 companies, most at Northrop Grumman, Lockheed Martin, L3Harris, BAE Systems, RTX. Updated 1 Jan 2027.**
+**596 open at 63 companies, most at Northrop Grumman, Lockheed Martin, L3Harris, BAE Systems, RTX. Updated 1 Jan 2027.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/systems-test?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 1 to 347 of 600. Part 1, [2](systems-test-2.md)
+Jobs 1 to 347 of 596. Part 1, [2](systems-test-2.md)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
@@ -248,7 +248,6 @@ Jobs 1 to 347 of 600. Part 1, [2](systems-test-2.md)
 | **Voyager Technologies** | [Systems Engineer – Project Engineer III](https://spacejobs.now/jobs/voyager/systems-engineer-project-engineer-iii?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $111,348–$163,512/yr | Dec 2 |
 | **Northrop Grumman** | [2027 Aeronautical Integration and Test Engineer - Huntsville AL](https://spacejobs.now/jobs/northrop-grumman/2027-aeronautical-integration-and-test-engineer-huntsville-al?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $72,700–$109,100/yr | Dec 2 |
 | **L3Harris** | [Specialist, Systems Engineering](https://spacejobs.now/jobs/l3harris/specialist-systems-engineering?utm_source=github&utm_medium=cleared-list) | Fort Wayne, IN and 1 more |  | Dec 2 |
-| **L3Harris** | [Associate, Integration / Test Engineer 1](https://spacejobs.now/jobs/l3harris/associate-integration-test-engineer-1?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $59,000–$110,000/yr | Dec 2 |
 | **L3Harris** | [Lead, System Engineering (Space Optical Systems) 1](https://spacejobs.now/jobs/l3harris/lead-system-engineering-space-optical-systems-1?utm_source=github&utm_medium=cleared-list) | Rochester, NY | $110,500–$205,500/yr | Dec 2 |
 | **Lockheed Martin** | [Systems Engineer Asc - E1](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-asc-e1?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 2 more | $65,500–$135,200/yr | Dec 1 |
 | **Voyager Technologies** | [Systems Engineer – Project Engineer IV](https://spacejobs.now/jobs/voyager/systems-engineer-project-engineer-iv?utm_source=github&utm_medium=cleared-list) | Long Beach, CA and 4 more | $119,415–$187,596/yr | Dec 1 |
@@ -362,3 +361,4 @@ Jobs 1 to 347 of 600. Part 1, [2](systems-test-2.md)
 | **SciTec** | [Systems Engineering Lead](https://spacejobs.now/jobs/scitec/systems-engineering-lead?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $156,000–$235,000/yr | Nov 9 |
 | **Northrop Grumman** | [Mechanical Engineer - Level 5 - Space Vehicle SE/AI&T Lead - Linthicum](https://spacejobs.now/jobs/northrop-grumman/mechanical-engineer-level-5-space-vehicle-se-ai-t-lead-linthicum?utm_source=github&utm_medium=cleared-list) | Linthicum, MD | $169,000–$253,600/yr | Nov 9 |
 | **L3Harris** | [Scientist, Systems Engineering (Chief Systems Engineer)](https://spacejobs.now/jobs/l3harris/scientist-systems-engineering-chief-systems-engineer?utm_source=github&utm_medium=cleared-list) | Fort Wayne, IN |  | Nov 7 |
+| **BAE Systems** | [Senior System Test Engineer - Mechanisms and Test Scripts - $10K Sign on Bonus](https://spacejobs.now/jobs/bae-systems-space/senior-system-test-engineer-mechanisms-and-test-scripts-10k-sign-on-bonus?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $97,008–$164,914/yr | Nov 6 |

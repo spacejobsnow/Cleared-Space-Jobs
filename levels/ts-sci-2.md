@@ -1,16 +1,19 @@
 ---
 title: "TS/SCI clearance space jobs, part 2"
-description: "998 open TS/SCI clearance roles at US space companies (Lockheed Martin, Northrop Grumman, Booz Allen Hamilton, True Anomaly, L3Harris), updated daily."
+description: "992 open TS/SCI clearance roles at US space companies (Lockheed Martin, Northrop Grumman, Booz Allen Hamilton, True Anomaly, L3Harris), updated daily."
 ---
 
 # TS/SCI clearance space jobs, part 2
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 355 to 706 of 998. Part [1](ts-sci.md), 2, [3](ts-sci-3.md)
+Jobs 355 to 705 of 992. Part [1](ts-sci.md), 2, [3](ts-sci-3.md)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **L3Harris** | [Scientist, Thermal Analyst Mechanical Engineer (Space Systems) : Sign-on bonus ($50K max)](https://spacejobs.now/jobs/l3harris/scientist-thermal-analyst-mechanical-engineer-space-systems-sign-on-bonus-50k-max?utm_source=github&utm_medium=cleared-list) | Remote (United States) | $146,000–$271,000/yr | Nov 30 |
+| **CACI** | [RF Systems Engineering Intern - Summer 2027](https://spacejobs.now/jobs/caci/rf-systems-engineering-intern-summer-2027?utm_source=github&utm_medium=cleared-list) | Sarasota, FL | $39,400–$75,900/yr | Nov 30 |
+| **CACI** | [Cleared Software Engineer Intern - Summer 2027](https://spacejobs.now/jobs/caci/cleared-software-engineer-intern-summer-2027?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $39,900–$79,900/yr | Nov 30 |
 | **Amazon Leo** | [Sr. Solutions Architect, Defense System Integrators, Amazon Leo for Government](https://spacejobs.now/jobs/amazon-leo/sr-solutions-architect-defense-system-integrators-amazon-leo-for-government?utm_source=github&utm_medium=cleared-list) | Arlington, Virginia | $153,600–$207,800/yr | Nov 30 |
 | **Amazon Leo** | [Lead Research & Development Manufacturing Technician (L4), ALG](https://spacejobs.now/jobs/amazon-leo/lead-research-development-manufacturing-technician-l4-alg?utm_source=github&utm_medium=cleared-list) | Los Angeles, California and 1 more | $43.99–$58.75/hr | Nov 30 |
 | **Amazon Leo** | [Production Manufacturing Technician (L4), ALG, ALG](https://spacejobs.now/jobs/amazon-leo/production-manufacturing-technician-l4-alg-alg?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $43.99–$57.21/hr | Nov 30 |
@@ -51,7 +54,6 @@ Jobs 355 to 706 of 998. Part [1](ts-sci.md), 2, [3](ts-sci-3.md)
 | **Lockheed Martin** | [Focal Plane Product Lead](https://spacejobs.now/jobs/lockheed-martin/focal-plane-product-lead?utm_source=github&utm_medium=cleared-list) | Louisville, CO and 1 more | $166,900–$309,900/yr | Nov 23 |
 | **Lockheed Martin** | [Project Engineer Stf (Level IV)](https://spacejobs.now/jobs/lockheed-martin/project-engineer-stf-level-iv?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $118,000–$219,100/yr | Nov 23 |
 | **Boeing** | [Systems Engineer - Operations and Systems Analysis (Associate and Expert)](https://spacejobs.now/jobs/boeing/systems-engineer-operations-and-systems-analysis-associate-and-expert?utm_source=github&utm_medium=cleared-list) | Schriever SFB, CO | $91,800–$124,200/yr | Nov 23 |
-| **ASRC Federal** | [IBS-X Senior Systems Integrator](https://spacejobs.now/jobs/asrc-federal/ibs-x-senior-systems-integrator?utm_source=github&utm_medium=cleared-list) | Fort Belvoir, VA |  | Nov 23 |
 | **L3Harris** | [Lead, Software Engineer - Backend /Integration - Top Secret Clearance 1](https://spacejobs.now/jobs/l3harris/lead-software-engineer-backend-integration-top-secret-clearance-1?utm_source=github&utm_medium=cleared-list) | Patrick AFB, FL |  | Nov 23 |
 | **CACI** | [Senior Systems Engineer](https://spacejobs.now/jobs/caci/senior-systems-engineer?utm_source=github&utm_medium=cleared-list) | Danbury, CT | $94,400–$198,200/yr | Nov 23 |
 | **Amazon Leo** | [Hardware Dev Engineer](https://spacejobs.now/jobs/amazon-leo/hardware-dev-engineer?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $122,600–$160,000/yr | Nov 23 |
@@ -182,7 +184,6 @@ Jobs 355 to 706 of 998. Part [1](ts-sci.md), 2, [3](ts-sci-3.md)
 | **Lockheed Martin** | [Systems Integration/Test Engineering Mgr - L5](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineering-mgr-l5?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA | $161,300–$299,500/yr | Nov 5 |
 | **Lockheed Martin** | [Systems Integration/Test Engineer Senior](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-senior?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $95,900–$178,100/yr | Nov 5 |
 | **Booz Allen Hamilton** | [Systems Engineer, Senior](https://spacejobs.now/jobs/booz-allen/systems-engineer-senior?utm_source=github&utm_medium=cleared-list) | Herndon, VA | $86,800–$198,000/yr | Nov 5 |
-| **Booz Allen Hamilton** | [Remote Sensing Software Engineer](https://spacejobs.now/jobs/booz-allen/remote-sensing-software-engineer?utm_source=github&utm_medium=cleared-list) | Dayton, OH | $69,300–$158,000/yr | Nov 5 |
 | **Albedo** | [Mission Modeling Engineer](https://spacejobs.now/jobs/albedo/mission-modeling-engineer?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $155,643–$173,016/yr | Nov 5 |
 | **SpaceX** | [Software Engineer, Telemetry - Top Secret Clearance (Starlink)](https://spacejobs.now/jobs/spacex/software-engineer-telemetry-top-secret-clearance-starlink?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more | $125,000–$160,000/yr | Nov 5 |
 | **CACI** | [Contracts Administrator](https://spacejobs.now/jobs/caci/contracts-administrator?utm_source=github&utm_medium=cleared-list) | Sterling, VA | $66,100–$135,600/yr | Nov 5 |
@@ -243,9 +244,7 @@ Jobs 355 to 706 of 998. Part [1](ts-sci.md), 2, [3](ts-sci-3.md)
 | **BAE Systems** | [Senior Engineer - Advanced Test Software](https://spacejobs.now/jobs/bae-systems-space/senior-engineer-advanced-test-software?utm_source=github&utm_medium=cleared-list) | Westminster, CO | $97,008–$164,914/yr | Oct 30 |
 | **CACI** | [Embedded Software Engineer](https://spacejobs.now/jobs/caci/embedded-software-engineer?utm_source=github&utm_medium=cleared-list) | Florham Park, NJ and 1 more | $69,100–$198,200/yr | Oct 30 |
 | **CACI** | [Satellite Operations Engineer](https://spacejobs.now/jobs/caci/satellite-operations-engineer?utm_source=github&utm_medium=cleared-list) | Danbury, CT | $79,400–$198,200/yr | Oct 30 |
-| **CACI** | [Systems Tester](https://spacejobs.now/jobs/caci/systems-tester?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $86,600–$181,800/yr | Oct 30 |
 | **CACI** | [Director, Business Development-Space](https://spacejobs.now/jobs/caci/director-business-development-space?utm_source=github&utm_medium=cleared-list) | Sterling, VA | $158,000–$347,600/yr | Oct 30 |
-| **Booz Allen Hamilton** | [Astrodynamics Software Engineer](https://spacejobs.now/jobs/booz-allen/astrodynamics-software-engineer?utm_source=github&utm_medium=cleared-list) | Herndon, VA | $86,800–$198,000/yr | Oct 30 |
 | **Booz Allen Hamilton** | [Space Electronic Warfare and Counterspace Specialist](https://spacejobs.now/jobs/booz-allen/space-electronic-warfare-and-counterspace-specialist?utm_source=github&utm_medium=cleared-list) | Fort Belvoir, VA | $77,600–$176,000/yr | Oct 30 |
 | **Booz Allen Hamilton** | [Space Payload RF Engineer, Lead](https://spacejobs.now/jobs/booz-allen/space-payload-rf-engineer-lead?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $99,000–$225,000/yr | Oct 30 |
 | **Booz Allen Hamilton** | [Software Systems Engineer](https://spacejobs.now/jobs/booz-allen/software-systems-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $86,800–$198,000/yr | Oct 30 |
@@ -253,9 +252,9 @@ Jobs 355 to 706 of 998. Part [1](ts-sci.md), 2, [3](ts-sci-3.md)
 | **BAE Systems** | [Engineer Sr Principal - EMI/EMC - $40,000 Sign-On Bonus](https://spacejobs.now/jobs/bae-systems-space/engineer-sr-principal-emi-emc-40-000-sign-on-bonus?utm_source=github&utm_medium=cleared-list) | Westminster, CO | $132,962–$226,035/yr | Oct 30 |
 | **BAE Systems** | [Engineer Senior Principal – GN&C - $15k Sign On Bonus](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-gn-c-15k-sign-on-bonus?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $132,962–$226,035/yr | Oct 30 |
 | **BAE Systems** | [Engineer Senior Principal II – EOIR Architect](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-ii-eoir-architect?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $149,603–$254,317/yr | Oct 30 |
+| **BAE Systems** | [Manager III - Capture Management Solutions Architect](https://spacejobs.now/jobs/bae-systems-space/manager-iii-capture-management-solutions-architect?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $153,377–$260,743/yr | Oct 30 |
 | **BAE Systems** | [Principal Engineer – Ground/Application Software](https://spacejobs.now/jobs/bae-systems-space/principal-engineer-ground-application-software?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $118,095–$200,762/yr | Oct 30 |
 | **BAE Systems** | [Senior Principal Engineer – Ground/Application Software](https://spacejobs.now/jobs/bae-systems-space/senior-principal-engineer-ground-application-software?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $132,962–$226,035/yr | Oct 30 |
-| **BAE Systems** | [Manager III - Capture Management Solutions Architect](https://spacejobs.now/jobs/bae-systems-space/manager-iii-capture-management-solutions-architect?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $153,377–$260,743/yr | Oct 30 |
 | **BAE Systems** | [Chief Systems Engineer – Sr Principal SE](https://spacejobs.now/jobs/bae-systems-space/chief-systems-engineer-sr-principal-se?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $132,962–$226,035/yr | Oct 30 |
 | **BAE Systems** | [Engineer II – Core Systems Engineering](https://spacejobs.now/jobs/bae-systems-space/engineer-ii-core-systems-engineering?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $79,365–$134,921/yr | Oct 30 |
 | **BAE Systems** | [Lead Systems Engineer - Principal SE](https://spacejobs.now/jobs/bae-systems-space/lead-systems-engineer-principal-se?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $118,095–$200,762/yr | Oct 30 |
@@ -304,6 +303,7 @@ Jobs 355 to 706 of 998. Part [1](ts-sci.md), 2, [3](ts-sci-3.md)
 | **Turion Space** | [Guidance, Navigation, and Controls (GNC) Engineer](https://spacejobs.now/jobs/turion-space/guidance-navigation-and-controls-gnc-engineer?utm_source=github&utm_medium=cleared-list) | Irvine, CA | $125,000–$175,000/yr | Oct 29 |
 | **Apex** | [Director of Cybersecurity](https://spacejobs.now/jobs/apex/director-of-cybersecurity?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $195,000–$270,000/yr • Offers Equity • Offers Bonus | Oct 29 |
 | **Apex** | [Security Operations Center Analyst](https://spacejobs.now/jobs/apex/security-operations-center-analyst?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $88,000–$121,000/yr • Offers Equity • Offers Bonus | Oct 29 |
+| **Firefly Aerospace** | [Chief Engineer, Launch Vehicles](https://spacejobs.now/jobs/firefly-aerospace/chief-engineer-launch-vehicles?utm_source=github&utm_medium=cleared-list) | Cedar Park, TX |  | Oct 29 |
 | **Rocket Lab** | [Senior Spacecraft Propulsion Systems Engineer II - Secret Clearance](https://spacejobs.now/jobs/rocket-lab/senior-spacecraft-propulsion-systems-engineer-ii-secret-clearance?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $132,000–$220,000/yr | Oct 29 |
 | **RTX** | [Principal Systems Operations Engineer](https://spacejobs.now/jobs/rtx/principal-systems-operations-engineer?utm_source=github&utm_medium=cleared-list) | Springfield, VA | $107,500–$204,500/yr | Oct 29 |
 | **RTX** | [Sr. Systems Operations Engineer - Onsite](https://spacejobs.now/jobs/rtx/sr-systems-operations-engineer-onsite?utm_source=github&utm_medium=cleared-list) | Springfield, VA | $86,800–$165,200/yr | Oct 29 |
@@ -321,7 +321,6 @@ Jobs 355 to 706 of 998. Part [1](ts-sci.md), 2, [3](ts-sci-3.md)
 | **Rocket Lab** | [Senior Program Manager II(TS/SCI)](https://spacejobs.now/jobs/rocket-lab/senior-program-manager-ii-ts-sci?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $153,000–$229,500/yr | Oct 28 |
 | **Rocket Lab** | [Principal Program Manager (TS/SCI)](https://spacejobs.now/jobs/rocket-lab/principal-program-manager-ts-sci?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $175,500–$263,250/yr | Oct 28 |
 | **Rocket Lab** | [Senior Systems Engineer I - Secret Clearance](https://spacejobs.now/jobs/rocket-lab/senior-systems-engineer-i-secret-clearance?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $124,000–$170,500/yr | Oct 28 |
-| **Rocket Lab** | [Senior Systems Engineer II - Secret Clearance](https://spacejobs.now/jobs/rocket-lab/senior-systems-engineer-ii-secret-clearance?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $132,000–$198,000/yr | Oct 28 |
 | **Rocket Lab** | [Radar Systems Engineer I](https://spacejobs.now/jobs/rocket-lab/radar-systems-engineer-i?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $88,000–$132,000/yr | Oct 28 |
 | **Peraton** | [Spacecraft Operations Controller (LMOC) / Active TS / Space Programs](https://spacejobs.now/jobs/peraton/spacecraft-operations-controller-lmoc-active-ts-space-programs?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM |  | Oct 28 |
 | **Lockheed Martin** | [Optical Engineer Senior](https://spacejobs.now/jobs/lockheed-martin/optical-engineer-senior?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $110,300–$204,900/yr | Oct 28 |

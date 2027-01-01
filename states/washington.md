@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Washington"
-description: "52 open space roles in Washington (Karman Space & Defense, SpaceX, Lockheed Martin, Apex, Rocketdyne), that name a security clearance, updated daily."
+description: "53 open space roles in Washington (Karman Space & Defense, SpaceX, Lockheed Martin, Apex, Kymeta), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Washington
 
-**52 open at 11 companies, most at Karman Space & Defense, SpaceX, Lockheed Martin, Apex, Rocketdyne. Updated 1 Jan 2027.**
+**53 open at 11 companies, most at Karman Space & Defense, SpaceX, Lockheed Martin, Apex, Kymeta. Updated 1 Jan 2027.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/washington?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,6 +13,7 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Karman Space & Defense** | [Director, Enterprise & Industrial Security](https://spacejobs.now/jobs/karman-space-defense/director-enterprise-industrial-security?utm_source=github&utm_medium=cleared-list) | Gulfport, Mississippi and 4 more | $150,000–$245,000/yr | Dec 31 |
 | **Lockheed Martin** | [Project Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/project-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 16 more |  | Dec 23 |
 | **Kymeta** | [Senior NOC Support Engineer](https://spacejobs.now/jobs/kymeta/senior-noc-support-engineer?utm_source=github&utm_medium=cleared-list) | Woodinville, WA | $40.87–$67.31/hr | Dec 22 |
 | **Karman Space & Defense** | [Technical Designer](https://spacejobs.now/jobs/karman-space-defense/technical-designer?utm_source=github&utm_medium=cleared-list) | Seattle, Washington | $93,000–$110,000/yr | Dec 18 |

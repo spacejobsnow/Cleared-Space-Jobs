@@ -1,16 +1,17 @@
 ---
 title: "Apply-without-a-clearance space jobs, part 2"
-description: "637 open apply-without-a-clearance roles at US space companies (Lockheed Martin, L3Harris, Northrop Grumman, Inversion Space, Amazon Leo), updated daily."
+description: "635 open apply-without-a-clearance roles at US space companies (Lockheed Martin, L3Harris, Northrop Grumman, Inversion Space, Amazon Leo), updated daily."
 ---
 
 # Apply-without-a-clearance space jobs, part 2
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 362 to 637 of 637. Part [1](apply-without-a-clearance.md), 2
+Jobs 362 to 635 of 635. Part [1](apply-without-a-clearance.md), 2
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **L3Harris** | [Specialist, Manufacturing Engineer (Assembly/Welding/Machining)](https://spacejobs.now/jobs/l3harris/specialist-manufacturing-engineer-assembly-welding-machining?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $84,000–$156,000/yr | Nov 10 |
 | **Amazon Leo** | [Corporate Counsel, Lawful Intercept and Law Enforcement Response, Leo Legal](https://spacejobs.now/jobs/amazon-leo/corporate-counsel-lawful-intercept-and-law-enforcement-response-leo-legal?utm_source=github&utm_medium=cleared-list) | Arlington, Virginia | $153,900–$208,200/yr | Nov 10 |
 | **Lockheed Martin** | [Guidance Navigation & Control Engineer III (Senior)](https://spacejobs.now/jobs/lockheed-martin/guidance-navigation-control-engineer-iii-senior?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 1 more | $110,300–$227,600/yr | Nov 9 |
 | **Logos Space** | [Manager, Control Plane Software](https://spacejobs.now/jobs/logos-space/manager-control-plane-software?utm_source=github&utm_medium=cleared-list) | Mountain View, CA and 1 more | $220,000–$280,000/yr • Offers Equity | Nov 9 |
@@ -145,14 +146,12 @@ Jobs 362 to 637 of 637. Part [1](apply-without-a-clearance.md), 2
 | **Viasat** | [Cloud Specialist](https://spacejobs.now/jobs/viasat/cloud-specialist?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $120,500–$190,000/yr | Oct 13 |
 | **Lockheed Martin** | [Electrician A - Maint, Asc](https://spacejobs.now/jobs/lockheed-martin/electrician-a-maint-asc?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $32.24–$46.01/hr | Oct 13 |
 | **Antares** | [Senior Mission Engineer](https://spacejobs.now/jobs/antares/senior-mission-engineer?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $140,000–$190,000/yr | Oct 13 |
-| **Millennium Space Systems** | [Environmental Test Technician B Second Shift](https://spacejobs.now/jobs/millennium-space-systems/environmental-test-technician-b-second-shift?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $22.58–$33.33/hr | Oct 13 |
-| **Millennium Space Systems** | [Environmental Test Technician Senior First Shift](https://spacejobs.now/jobs/millennium-space-systems/environmental-test-technician-senior-first-shift?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $29.42–$47.09/hr | Oct 13 |
 | **L3Harris** | [Senior Software Engineer (SMES) - Drivers/BSPs and Firmware](https://spacejobs.now/jobs/l3harris/senior-software-engineer-smes-drivers-bsps-and-firmware?utm_source=github&utm_medium=cleared-list) | Camden, NJ |  | Oct 13 |
 | **Lockheed Martin** | [Industrial Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/industrial-engineer-e2?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $79,300–$147,300/yr | Oct 8 |
 | **Lockheed Martin** | [Laser Electro-Optical Eng Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/laser-electro-optical-eng-sr-stf-e5?utm_source=github&utm_medium=cleared-list) | Louisville, CO | $166,900–$309,900/yr | Oct 8 |
 | **Lockheed Martin** | [Industrial Engineer - Level 2](https://spacejobs.now/jobs/lockheed-martin/industrial-engineer-level-2?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $79,300–$147,300/yr | Oct 8 |
-| **Northrop Grumman** | [Software Engineering Lead - Level 3 or 4 (AHT)](https://spacejobs.now/jobs/northrop-grumman/software-engineering-lead-level-3-or-4-aht?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $114,000–$171,000/yr | Oct 8 |
 | **Northrop Grumman** | [Systems Engineer - Level 3 (Agile Release Train Engineer) - AHT](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-level-3-agile-release-train-engineer-aht?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $114,000–$171,000/yr | Oct 8 |
+| **Northrop Grumman** | [Software Engineering Lead - Level 3 or 4 (AHT)](https://spacejobs.now/jobs/northrop-grumman/software-engineering-lead-level-3-or-4-aht?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $114,000–$171,000/yr | Oct 8 |
 | **Northrop Grumman** | [Algorithms Software Engineer - Level 2 or 3 - (AHT)](https://spacejobs.now/jobs/northrop-grumman/algorithms-software-engineer-level-2-or-3-aht?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $91,800–$137,600/yr | Oct 8 |
 | **K2 Space** | [Spacecraft Fluids & Pumps Engineering Technician](https://spacejobs.now/jobs/k2-space/spacecraft-fluids-pumps-engineering-technician?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $35–$45/hr | Oct 7 |
 | **Ursa Major** | [Systems Engineer](https://spacejobs.now/jobs/ursa-major/systems-engineer?utm_source=github&utm_medium=cleared-list) | Berthoud, Colorado | $81,000–$101,000/yr | Oct 7 |
@@ -222,7 +221,6 @@ Jobs 362 to 637 of 637. Part [1](apply-without-a-clearance.md), 2
 | **Lockheed Martin** | [Subcontract Program Management Prin - E6](https://spacejobs.now/jobs/lockheed-martin/subcontract-program-management-prin-e6?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 2 more | $158,700–$294,700/yr | Sep 2 |
 | **E-Space** | [Project Manager, Government Contracts](https://spacejobs.now/jobs/e-space/project-manager-government-contracts?utm_source=github&utm_medium=cleared-list) | Santa Clara, CA | $120,000–$190,000/yr | Sep 2 |
 | **Lockheed Martin** | [ASIC & FPGA Design Engineer Sr](https://spacejobs.now/jobs/lockheed-martin/asic-fpga-design-engineer-sr?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $110,300–$204,900/yr | Sep 1 |
-| **Rocket Lab** | [Senior Systems Engineer II - RF Mission Solutions](https://spacejobs.now/jobs/rocket-lab/senior-systems-engineer-ii-rf-mission-solutions?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $132,000–$198,000/yr | Aug 31 |
 | **Lockheed Martin** | [Delivery & Sustainment Quality Rep - E2](https://spacejobs.now/jobs/lockheed-martin/delivery-sustainment-quality-rep-e2?utm_source=github&utm_medium=cleared-list) | Kings Bay Base, GA | $70,500–$130,900/yr | Aug 31 |
 | **Lockheed Martin** | [Electrical Engineer III - Ground Support Equipment](https://spacejobs.now/jobs/lockheed-martin/electrical-engineer-iii-ground-support-equipment?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $85,300–$158,300/yr | Aug 31 |
 | **Lockheed Martin** | [Software Engineer III](https://spacejobs.now/jobs/lockheed-martin/software-engineer-iii?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $110,300–$204,900/yr | Aug 31 |

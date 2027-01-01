@@ -1,21 +1,16 @@
 ---
 title: "Secret clearance space jobs, part 3"
-description: "913 open Secret clearance roles at US space companies (Lockheed Martin, Northrop Grumman, L3Harris, Viasat, RTX), updated daily."
+description: "905 open Secret clearance roles at US space companies (Lockheed Martin, Northrop Grumman, L3Harris, Viasat, RTX), updated daily."
 ---
 
 # Secret clearance space jobs, part 3
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 715 to 913 of 913. Part [1](secret.md), [2](secret-2.md), 3
+Jobs 716 to 905 of 905. Part [1](secret.md), [2](secret-2.md), 3
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
-| **Boeing** | [Space Communications Payload Systems Engineer (Associate, Experienced, or Lead)](https://spacejobs.now/jobs/boeing/space-communications-payload-systems-engineer-associate-experienced-or-lead?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $98,600–$133,400/yr | Oct 22 |
-| **Lockheed Martin** | [Technician - Process Specialist - Level 3](https://spacejobs.now/jobs/lockheed-martin/technician-process-specialist-level-3?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $56,600–$105,000/yr | Oct 21 |
-| **Lockheed Martin** | [Network Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/network-engineer-stf-e4?utm_source=github&utm_medium=cleared-list) | Bethesda, MD and 1 more | $118,000–$219,100/yr | Oct 21 |
-| **Lockheed Martin** | [Systems Engineer Level IV](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-level-iv?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $118,000–$219,100/yr | Oct 21 |
-| **Peraton** | [CAD Operator/Draftsman](https://spacejobs.now/jobs/peraton/cad-operator-draftsman?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM |  | Oct 21 |
 | **Northrop Grumman** | [Principal Field Engineer / Sr. Principal Field Engineer (AHT)](https://spacejobs.now/jobs/northrop-grumman/principal-field-engineer-sr-principal-field-engineer-aht?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $85,600–$128,400/yr | Oct 21 |
 | **Northrop Grumman** | [Propulsion Engineers / Design Engineer – 2 / 3](https://spacejobs.now/jobs/northrop-grumman/propulsion-engineers-design-engineer-2-3?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $79,300–$118,900/yr | Oct 21 |
 | **Northrop Grumman** | [Propulsion Engineers / Design Engineers – 4](https://spacejobs.now/jobs/northrop-grumman/propulsion-engineers-design-engineers-4?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $122,800–$184,200/yr | Oct 21 |
@@ -48,9 +43,6 @@ Jobs 715 to 913 of 913. Part [1](secret.md), [2](secret-2.md), 3
 | **Lockheed Martin** | [Cyber Systems Security Engineering Senior Level](https://spacejobs.now/jobs/lockheed-martin/cyber-systems-security-engineering-senior-level?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 1 more | $110,300–$204,900/yr | Oct 13 |
 | **Lockheed Martin** | [Environmental Health & Safety Engineer](https://spacejobs.now/jobs/lockheed-martin/environmental-health-safety-engineer?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $59,900–$111,300/yr | Oct 13 |
 | **ASRC Federal** | [Booster Sustainment Engineer](https://spacejobs.now/jobs/asrc-federal/booster-sustainment-engineer?utm_source=github&utm_medium=cleared-list) | Layton, UT |  | Oct 13 |
-| **Millennium Space Systems** | [Aerospace Vehicle Technician Senior 1st Shift](https://spacejobs.now/jobs/millennium-space-systems/aerospace-vehicle-technician-senior-1st-shift?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $29.42–$47.09/hr | Oct 13 |
-| **Millennium Space Systems** | [Aerospace Vehicle Technician Senior 2nd Shift](https://spacejobs.now/jobs/millennium-space-systems/aerospace-vehicle-technician-senior-2nd-shift?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $29.42–$47.09/hr | Oct 13 |
-| **Millennium Space Systems** | [Environmental Test Technician Senior First Shift](https://spacejobs.now/jobs/millennium-space-systems/environmental-test-technician-senior-first-shift?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $29.42–$47.09/hr | Oct 13 |
 | **L3Harris** | [Senior Software Engineer (SMES) - Drivers/BSPs and Firmware](https://spacejobs.now/jobs/l3harris/senior-software-engineer-smes-drivers-bsps-and-firmware?utm_source=github&utm_medium=cleared-list) | Camden, NJ |  | Oct 13 |
 | **Northrop Grumman** | [Principal Electronics Engineer/Senior Principal Electronics Engineer](https://spacejobs.now/jobs/northrop-grumman/principal-electronics-engineer-senior-principal-electronics-engineer?utm_source=github&utm_medium=cleared-list) | Baltimore, MD | $108,800–$163,200/yr | Oct 12 |
 | **Northrop Grumman** | [Sr Principal Engineer Systems - Ground-Based Radar (AHT)](https://spacejobs.now/jobs/northrop-grumman/sr-principal-engineer-systems-ground-based-radar-aht?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $129,300–$193,900/yr | Oct 12 |
@@ -197,7 +189,6 @@ Jobs 715 to 913 of 913. Part [1](secret.md), [2](secret-2.md), 3
 | **SpaceX** | [Software Engineer, Hardware Test & Automation (Starshield)](https://spacejobs.now/jobs/spacex/software-engineer-hardware-test-automation-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $125,000–$150,000/yr | Jun 1 |
 | **Anduril** | [Senior Signal Processing Engineer, Space](https://spacejobs.now/jobs/anduril/senior-signal-processing-engineer-space?utm_source=github&utm_medium=cleared-list) | Lake Forest, California | $167,000–$222,000/yr | May 4 |
 | **Anduril** | [Senior Tracking Software Engineer, Space](https://spacejobs.now/jobs/anduril/senior-tracking-software-engineer-space?utm_source=github&utm_medium=cleared-list) | Lake Forest, California | $191,000–$254,000/yr | Apr 27 |
-| **Comtech** | [Manager, Business Development - Electronic Space Components](https://spacejobs.now/jobs/comtech/manager-business-development-electronic-space-components?utm_source=github&utm_medium=cleared-list) | Cypress, CA | $116,400–$174,000/yr | Apr 23 |
 | **Anduril** | [Signal Processing Engineer, Space](https://spacejobs.now/jobs/anduril/signal-processing-engineer-space?utm_source=github&utm_medium=cleared-list) | Lake Forest, California | $147,000–$196,000/yr | Apr 21 |
 | **Anduril** | [Tracking Software Engineer, Space](https://spacejobs.now/jobs/anduril/tracking-software-engineer-space?utm_source=github&utm_medium=cleared-list) | Lake Forest, California | $167,000–$222,000/yr | Apr 20 |
 | **Anduril** | [Senior Propulsion Engineer, Space](https://spacejobs.now/jobs/anduril/senior-propulsion-engineer-space?utm_source=github&utm_medium=cleared-list) | Costa Mesa, California | $167,000–$222,000/yr | Mar 23 |

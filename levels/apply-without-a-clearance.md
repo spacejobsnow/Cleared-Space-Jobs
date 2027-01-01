@@ -1,20 +1,22 @@
 ---
 title: "Apply-without-a-clearance space jobs"
-description: "637 open apply-without-a-clearance roles at US space companies (Lockheed Martin, L3Harris, Northrop Grumman, Inversion Space, Amazon Leo), updated daily."
+description: "635 open apply-without-a-clearance roles at US space companies (Lockheed Martin, L3Harris, Northrop Grumman, Inversion Space, Amazon Leo), updated daily."
 ---
 
 # Apply-without-a-clearance space jobs
 
-**637 open at 52 companies, most at Lockheed Martin, L3Harris, Northrop Grumman, Inversion Space, Amazon Leo. Updated 1 Jan 2027.**
+**635 open at 52 companies, most at Lockheed Martin, L3Harris, Northrop Grumman, Inversion Space, Amazon Leo. Updated 1 Jan 2027.**
 
 Cleared roles whose posting asks only that you can obtain the clearance and names no active one: the employer starts the investigation after it hires you (US citizenship still required). The same list with pay and filters: [apply-without-a-clearance space jobs on SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/apply-without-a-clearance?utm_source=github&utm_medium=cleared-list).
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 1 to 361 of 637. Part 1, [2](apply-without-a-clearance-2.md)
+Jobs 1 to 361 of 635. Part 1, [2](apply-without-a-clearance-2.md)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Booz Allen Hamilton** | [Space System Security Engineer](https://spacejobs.now/jobs/booz-allen/space-system-security-engineer?utm_source=github&utm_medium=cleared-list) | Houston, TX | $86,900–$198,000/yr | Jan 1 |
+| **NASA Jet Propulsion Laboratory (JPL)** | [Property Administrator IV](https://spacejobs.now/jobs/jpl/property-administrator-iv?utm_source=github&utm_medium=cleared-list) | Pasadena, CA | $128,024–$143,208/yr | Dec 31 |
 | **Lockheed Martin** | [Mechanical Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-e2?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 8 more | $70,500–$163,700/yr | Dec 30 |
 | **Booz Allen Hamilton** | [Test & Integration Engineer](https://spacejobs.now/jobs/booz-allen/test-integration-engineer?utm_source=github&utm_medium=cleared-list) | Houston, TX | $61,900–$141,000/yr | Dec 30 |
 | **True Anomaly** | [Financial Analyst, Program Finance](https://spacejobs.now/jobs/true-anomaly/financial-analyst-program-finance?utm_source=github&utm_medium=cleared-list) | Denver, CO | $80,000–$125,000/yr | Dec 30 |
@@ -277,7 +279,6 @@ Jobs 1 to 361 of 637. Part 1, [2](apply-without-a-clearance-2.md)
 | **BAE Systems** | [Senior Mechanical Engineer – Space Systems](https://spacejobs.now/jobs/bae-systems-space/senior-mechanical-engineer-space-systems?utm_source=github&utm_medium=cleared-list) | Hudson, NH | $97,008–$164,914/yr | Dec 2 |
 | **Northrop Grumman** | [Electrical Engineer FPGA - Level 3/4 - Dulles](https://spacejobs.now/jobs/northrop-grumman/electrical-engineer-fpga-level-3-4-dulles?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $118,000–$176,500/yr | Dec 2 |
 | **L3Harris** | [Manager, Engineering Management (ECAD) : Sign-on bonus ($40K max)](https://spacejobs.now/jobs/l3harris/manager-engineering-management-ecad-sign-on-bonus-40k-max?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 2 |
-| **L3Harris** | [Associate, Integration / Test Engineer 1](https://spacejobs.now/jobs/l3harris/associate-integration-test-engineer-1?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $59,000–$110,000/yr | Dec 2 |
 | **Lockheed Martin** | [Systems Engineer Asc - E1](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-asc-e1?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 2 more | $65,500–$135,200/yr | Dec 1 |
 | **Lockheed Martin** | [Dev Sec Engineering Asc - E1](https://spacejobs.now/jobs/lockheed-martin/dev-sec-engineering-asc-e1?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $75,400–$140,000/yr | Dec 1 |
 | **BAE Systems** | [SPY Radar Technician](https://spacejobs.now/jobs/bae-systems-space/spy-radar-technician?utm_source=github&utm_medium=cleared-list) | Wallops Island, VA |  | Dec 1 |
@@ -375,4 +376,3 @@ Jobs 1 to 361 of 637. Part 1, [2](apply-without-a-clearance-2.md)
 | **Johns Hopkins APL** | [2027 PhD Graduate - Spacecraft Mission Design, Navigation, and Guidance and Control](https://spacejobs.now/jobs/johns-hopkins-apl/2027-phd-graduate-spacecraft-mission-design-navigation-and-guidance-and-control?utm_source=github&utm_medium=cleared-list) | Laurel, MD | $105,000/yr | Nov 10 |
 | **Lockheed Martin** | [Cyber Software Eng - E2](https://spacejobs.now/jobs/lockheed-martin/cyber-software-eng-e2?utm_source=github&utm_medium=cleared-list) | Louisville, CO | $91,200–$169,400/yr | Nov 10 |
 | **Lockheed Martin** | [Labor & Employee Relations Analyst Sr - E3](https://spacejobs.now/jobs/lockheed-martin/labor-employee-relations-analyst-sr-e3?utm_source=github&utm_medium=cleared-list) | Kings Bay Base, GA | $72,500–$134,600/yr | Nov 10 |
-| **L3Harris** | [Specialist, Manufacturing Engineer (Assembly/Welding/Machining)](https://spacejobs.now/jobs/l3harris/specialist-manufacturing-engineer-assembly-welding-machining?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $84,000–$156,000/yr | Nov 10 |

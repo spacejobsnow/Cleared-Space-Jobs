@@ -1,16 +1,17 @@
 ---
 title: "Cleared software and it jobs in space, part 2"
-description: "490 open software and it roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, True Anomaly, L3Harris), that name a security clearance, updated daily."
+description: "491 open software and it roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, True Anomaly, L3Harris), that name a security clearance, updated daily."
 ---
 
 # Cleared software and it jobs in space, part 2
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 348 to 490 of 490. Part [1](ground-software.md), 2
+Jobs 348 to 491 of 491. Part [1](ground-software.md), 2
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **L3Harris** | [Senior Specialist, Software Engineer](https://spacejobs.now/jobs/l3harris/senior-specialist-software-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO and 1 more |  | Oct 19 |
 | **L3Harris** | [Lead, Software Engineer](https://spacejobs.now/jobs/l3harris/lead-software-engineer?utm_source=github&utm_medium=cleared-list) | Chantilly, VA and 4 more |  | Oct 19 |
 | **Viasat** | [Principal Systems Security Engineer](https://spacejobs.now/jobs/viasat/principal-systems-security-engineer?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $200,000–$315,500/yr | Oct 15 |
 | **ASRC Federal** | [Network Engineer (supporting the Naval Research Lab - Blossom Point)](https://spacejobs.now/jobs/asrc-federal/network-engineer-supporting-the-naval-research-lab-blossom-point?utm_source=github&utm_medium=cleared-list) | Welcome, MD |  | Oct 15 |

@@ -1,11 +1,11 @@
 ---
 title: "Cleared launch and mission operations jobs in space"
-description: "109 open launch and mission operations roles at US space companies (Northrop Grumman, L3Harris, Booz Allen Hamilton, Peraton, BAE Systems), that name a security clearance, updated daily."
+description: "109 open launch and mission operations roles at US space companies (Northrop Grumman, L3Harris, BAE Systems, Booz Allen Hamilton, Peraton), that name a security clearance, updated daily."
 ---
 
 # Cleared launch and mission operations jobs in space
 
-**109 open at 35 companies, most at Northrop Grumman, L3Harris, Booz Allen Hamilton, Peraton, BAE Systems. Updated 1 Jan 2027.**
+**109 open at 35 companies, most at Northrop Grumman, L3Harris, BAE Systems, Booz Allen Hamilton, Peraton. Updated 1 Jan 2027.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/launch-mission-ops?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -52,6 +52,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Software Engineer - Mission Planning - Level 2 (Top Secret)](https://spacejobs.now/jobs/lockheed-martin/software-engineer-mission-planning-level-2-top-secret?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $91,200–$169,400/yr | Nov 23 |
 | **SpaceX** | [Supervisor, Falcon Payloads (Falcon Operations West) - 3rd Shift](https://spacejobs.now/jobs/spacex/supervisor-falcon-payloads-falcon-operations-west-3rd-shift?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $115,000–$155,000/yr | Nov 23 |
 | **Boeing** | [Systems Engineer - Operations and Systems Analysis (Associate and Expert)](https://spacejobs.now/jobs/boeing/systems-engineer-operations-and-systems-analysis-associate-and-expert?utm_source=github&utm_medium=cleared-list) | Schriever SFB, CO | $91,800–$124,200/yr | Nov 23 |
+| **ASRC Federal** | [Associate Research Analyst (supporting U.S. Space Force)](https://spacejobs.now/jobs/asrc-federal/associate-research-analyst-supporting-u-s-space-force?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO |  | Nov 23 |
 | **Millennium Space Systems** | [Ground Systems Engineer (Lead/Senior)](https://spacejobs.now/jobs/millennium-space-systems/ground-systems-engineer-lead-senior?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $111,000–$165,000/yr | Nov 22 |
 | **Northwood Space** | [Forward Deployed Engineer](https://spacejobs.now/jobs/northwood-space/forward-deployed-engineer?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more | $170,000–$225,000/yr • Offers Equity | Nov 19 |
 | **ASRC Federal** | [SOCC Operator (supporting the Air Force Research Lab)](https://spacejobs.now/jobs/asrc-federal/socc-operator-supporting-the-air-force-research-lab?utm_source=github&utm_medium=cleared-list) | Edwards Air Force Base, CA |  | Nov 19 |
@@ -104,7 +105,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [System Engineer Level 5 - Mission Operations SME](https://spacejobs.now/jobs/northrop-grumman/system-engineer-level-5-mission-operations-sme?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $177,000–$265,600/yr | Oct 7 |
 | **Northrop Grumman** | [Mission Operations Development Engineer - Level 2 - Chantilly](https://spacejobs.now/jobs/northrop-grumman/mission-operations-development-engineer-level-2-chantilly?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $91,800–$137,600/yr | Oct 2 |
 | **Northrop Grumman** | [Systems Engineer Level 2 - Mission Operations Factory Support](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-level-2-mission-operations-factory-support?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $91,800–$137,600/yr | Oct 2 |
-| **Rocket Lab** | [Senior Spacecraft Operations Engineer I](https://spacejobs.now/jobs/rocket-lab/senior-spacecraft-operations-engineer-i?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $115,200–$158,400/yr | Oct 1 |
 | **York Space Systems** | [Mission Operations Lead](https://spacejobs.now/jobs/york-space-systems/mission-operations-lead?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO | $155,000–$205,000/yr | Sep 28 |
 | **Viasat** | [Satellite Ground Station Engineer](https://spacejobs.now/jobs/viasat/satellite-ground-station-engineer?utm_source=github&utm_medium=cleared-list) | Duluth, GA | $82,000–$129,500/yr | Sep 25 |
 | **Peraton** | [Aerospace Spacecraft Operations Controller (LCRD) / Active TS / Space Programs](https://spacejobs.now/jobs/peraton/aerospace-spacecraft-operations-controller-lcrd-active-ts-space-programs?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM |  | Sep 24 |

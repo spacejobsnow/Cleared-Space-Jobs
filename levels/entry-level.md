@@ -1,11 +1,11 @@
 ---
 title: "Entry-level cleared space jobs"
-description: "114 open entry-level cleared roles at US space companies (Lockheed Martin, RTX, BAE Systems, Trinzic, CACI), updated daily."
+description: "113 open entry-level cleared roles at US space companies (Lockheed Martin, RTX, BAE Systems, Trinzic, CACI), updated daily."
 ---
 
 # Entry-level cleared space jobs
 
-**114 open at 22 companies, most at Lockheed Martin, RTX, BAE Systems, Trinzic, CACI. Updated 1 Jan 2027.**
+**113 open at 21 companies, most at Lockheed Martin, RTX, BAE Systems, Trinzic, CACI. Updated 1 Jan 2027.**
 
 Cleared roles whose posting takes people with no or little experience. The same list with pay and filters: [entry-level cleared space jobs on SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/entry-level?utm_source=github&utm_medium=cleared-list).
 
@@ -65,7 +65,6 @@ Cleared roles whose posting takes people with no or little experience. The same 
 | **Lockheed Martin** | [Engineering Design Checking Asc - E1](https://spacejobs.now/jobs/lockheed-martin/engineering-design-checking-asc-e1?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $55,700–$103,400/yr | Dec 2 |
 | **BAE Systems** | [ECAD Designer Internship (Winter/Spring 2027)](https://spacejobs.now/jobs/bae-systems-space/ecad-designer-internship-winter-spring-2027?utm_source=github&utm_medium=cleared-list) | Cedar Rapids, IA | $39,292–$53,055/yr | Dec 2 |
 | **BAE Systems** | [MCAD Designer Internship (Winter/Spring 2027)](https://spacejobs.now/jobs/bae-systems-space/mcad-designer-internship-winter-spring-2027?utm_source=github&utm_medium=cleared-list) | Cedar Rapids, IA | $39,292–$53,055/yr | Dec 2 |
-| **L3Harris** | [Associate, Integration / Test Engineer 1](https://spacejobs.now/jobs/l3harris/associate-integration-test-engineer-1?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $59,000–$110,000/yr | Dec 2 |
 | **Lockheed Martin** | [Systems Engineer Asc - E1](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-asc-e1?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 2 more | $65,500–$135,200/yr | Dec 1 |
 | **Lockheed Martin** | [Dev Sec Engineering Asc - E1](https://spacejobs.now/jobs/lockheed-martin/dev-sec-engineering-asc-e1?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $75,400–$140,000/yr | Dec 1 |
 | **Northrop Grumman** | [Vehicle Engineer Level 1/2 - Spacecraft Operations - Colorado Springs](https://spacejobs.now/jobs/northrop-grumman/vehicle-engineer-level-1-2-spacecraft-operations-colorado-springs?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $71,500–$107,000/yr | Dec 1 |

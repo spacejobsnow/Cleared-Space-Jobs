@@ -1,13 +1,13 @@
 ---
 title: "Security clearance space jobs in Colorado, part 2"
-description: "872 open space roles in Colorado (Lockheed Martin, BAE Systems, Northrop Grumman, True Anomaly, York Space Systems), that name a security clearance, updated daily."
+description: "873 open space roles in Colorado (Lockheed Martin, BAE Systems, Northrop Grumman, True Anomaly, York Space Systems), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Colorado, part 2
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 354 to 697 of 872. Part [1](colorado.md), 2, [3](colorado-3.md)
+Jobs 354 to 697 of 873. Part [1](colorado.md), 2, [3](colorado-3.md)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
@@ -27,6 +27,7 @@ Jobs 354 to 697 of 872. Part [1](colorado.md), 2, [3](colorado-3.md)
 | **Lockheed Martin** | [Mechanical Design Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/mechanical-design-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $95,900–$178,100/yr | Nov 23 |
 | **York Space Systems** | [Electro-Optical Engineer Senior](https://spacejobs.now/jobs/york-space-systems/electro-optical-engineer-senior?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO | $130,000–$205,000/yr | Nov 23 |
 | **Boeing** | [Systems Engineer - Operations and Systems Analysis (Associate and Expert)](https://spacejobs.now/jobs/boeing/systems-engineer-operations-and-systems-analysis-associate-and-expert?utm_source=github&utm_medium=cleared-list) | Schriever SFB, CO | $91,800–$124,200/yr | Nov 23 |
+| **ASRC Federal** | [Associate Research Analyst (supporting U.S. Space Force)](https://spacejobs.now/jobs/asrc-federal/associate-research-analyst-supporting-u-s-space-force?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO |  | Nov 23 |
 | **Northrop Grumman** | [Full Stack Software Engineer / Principal Software Engineer (AHT)](https://spacejobs.now/jobs/northrop-grumman/full-stack-software-engineer-principal-software-engineer-aht?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $94,000–$141,500/yr | Nov 23 |
 | **Millennium Space Systems** | [Ground Systems Engineer (Lead/Senior)](https://spacejobs.now/jobs/millennium-space-systems/ground-systems-engineer-lead-senior?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $111,000–$165,000/yr | Nov 22 |
 | **Northrop Grumman** | [Industrial Security Analyst - Level 3](https://spacejobs.now/jobs/northrop-grumman/industrial-security-analyst-level-3?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO and 3 more | $84,000–$141,200/yr | Nov 21 |
@@ -178,7 +179,6 @@ Jobs 354 to 697 of 872. Part [1](colorado.md), 2, [3](colorado-3.md)
 | **Lockheed Martin** | [Dev Sec Engineering Sr - E3](https://spacejobs.now/jobs/lockheed-martin/dev-sec-engineering-sr-e3?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 6 more | $110,300–$227,600/yr | Oct 31 |
 | **Lockheed Martin** | [Program Management Mgr - L5](https://spacejobs.now/jobs/lockheed-martin/program-management-mgr-l5?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 2 more | $166,900–$309,900/yr | Oct 31 |
 | **Northrop Grumman** | [Systems Software Integrator - Level 3 or 4 (AHT)](https://spacejobs.now/jobs/northrop-grumman/systems-software-integrator-level-3-or-4-aht?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $103,600–$155,400/yr | Oct 31 |
-| **Boeing** | [Systems Engineer (Experienced or Lead)](https://spacejobs.now/jobs/boeing/systems-engineer-experienced-or-lead?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO and 1 more | $112,200–$151,800/yr | Oct 31 |
 | **Lockheed Martin** | [Guidance/Navigation/Control Engineering Stf - E4](https://spacejobs.now/jobs/lockheed-martin/guidance-navigation-control-engineering-stf-e4?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 2 more | $150,800–$280,000/yr | Oct 30 |
 | **Lockheed Martin** | [Integrated Program Planning Manager - Level 5](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planning-manager-level-5?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $123,400–$229,200/yr | Oct 30 |
 | **Lockheed Martin** | [Quantum Opto-electronics Research Manager](https://spacejobs.now/jobs/lockheed-martin/quantum-opto-electronics-research-manager?utm_source=github&utm_medium=cleared-list) | Louisville, CO | $166,900–$309,900/yr | Oct 30 |
@@ -214,6 +214,7 @@ Jobs 354 to 697 of 872. Part [1](colorado.md), 2, [3](colorado-3.md)
 | **BAE Systems** | [Engineer Senior – Quality Program](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-quality-program?utm_source=github&utm_medium=cleared-list) | Westminster, CO | $97,008–$164,914/yr | Oct 30 |
 | **BAE Systems** | [Inspector II](https://spacejobs.now/jobs/bae-systems-space/inspector-ii?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $47,614–$76,181/yr | Oct 30 |
 | **BAE Systems** | [Senior Program Quality Engineer](https://spacejobs.now/jobs/bae-systems-space/senior-program-quality-engineer?utm_source=github&utm_medium=cleared-list) | Westminster, CO | $97,008–$164,914/yr | Oct 30 |
+| **BAE Systems** | [Manager I - Capture Management](https://spacejobs.now/jobs/bae-systems-space/manager-i-capture-management?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $132,962–$226,035/yr | Oct 30 |
 | **BAE Systems** | [Principal Systems Storage Administrator](https://spacejobs.now/jobs/bae-systems-space/principal-systems-storage-administrator?utm_source=github&utm_medium=cleared-list) | Westminster, CO | $118,095–$200,762/yr | Oct 30 |
 | **BAE Systems** | [Senior Engineer - Advanced Test Software](https://spacejobs.now/jobs/bae-systems-space/senior-engineer-advanced-test-software?utm_source=github&utm_medium=cleared-list) | Westminster, CO | $97,008–$164,914/yr | Oct 30 |
 | **Northrop Grumman** | [Python Software Engineer Level 2 or 3 (AHT)](https://spacejobs.now/jobs/northrop-grumman/python-software-engineer-level-2-or-3-aht?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $91,800–$137,600/yr | Oct 30 |
@@ -222,9 +223,9 @@ Jobs 354 to 697 of 872. Part [1](colorado.md), 2, [3](colorado-3.md)
 | **BAE Systems** | [Engineer Senior Principal – GN&C - $15k Sign On Bonus](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-gn-c-15k-sign-on-bonus?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $132,962–$226,035/yr | Oct 30 |
 | **BAE Systems** | [Engineer Senior Principal II – EOIR Architect](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-ii-eoir-architect?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $149,603–$254,317/yr | Oct 30 |
 | **BAE Systems** | [Engineer Senior Principal II – RF Systems Analyst - $25K Sign-On Bonus](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-ii-rf-systems-analyst-25k-sign-on-bonus?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $149,603–$254,317/yr | Oct 30 |
+| **BAE Systems** | [Manager III - Capture Management Solutions Architect](https://spacejobs.now/jobs/bae-systems-space/manager-iii-capture-management-solutions-architect?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $153,377–$260,743/yr | Oct 30 |
 | **BAE Systems** | [Principal Engineer – Ground/Application Software](https://spacejobs.now/jobs/bae-systems-space/principal-engineer-ground-application-software?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $118,095–$200,762/yr | Oct 30 |
 | **BAE Systems** | [Senior Principal Engineer – Ground/Application Software](https://spacejobs.now/jobs/bae-systems-space/senior-principal-engineer-ground-application-software?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $132,962–$226,035/yr | Oct 30 |
-| **BAE Systems** | [Manager III - Capture Management Solutions Architect](https://spacejobs.now/jobs/bae-systems-space/manager-iii-capture-management-solutions-architect?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $153,377–$260,743/yr | Oct 30 |
 | **BAE Systems** | [Chief Systems Engineer – Sr Principal SE](https://spacejobs.now/jobs/bae-systems-space/chief-systems-engineer-sr-principal-se?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $132,962–$226,035/yr | Oct 30 |
 | **BAE Systems** | [Engineer II – Core Systems Engineering](https://spacejobs.now/jobs/bae-systems-space/engineer-ii-core-systems-engineering?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $79,365–$134,921/yr | Oct 30 |
 | **BAE Systems** | [Engineer Senior - Mission Integration and Test Systems](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-mission-integration-and-test-systems?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $97,008–$164,914/yr | Oct 30 |
@@ -332,8 +333,8 @@ Jobs 354 to 697 of 872. Part [1](colorado.md), 2, [3](colorado-3.md)
 | **York Space Systems** | [Information Systems Security Manager - Security](https://spacejobs.now/jobs/york-space-systems/information-systems-security-manager-security?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO | $130,000–$165,000/yr | Oct 8 |
 | **York Space Systems** | [Software Engineering Manager - Simulation](https://spacejobs.now/jobs/york-space-systems/software-engineering-manager-simulation?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO and 1 more | $175,000–$245,000/yr | Oct 8 |
 | **RTX** | [Principal Systems Engineer (Contingent)- Onsite](https://spacejobs.now/jobs/rtx/principal-systems-engineer-contingent-onsite?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $107,500–$204,500/yr | Oct 8 |
-| **Northrop Grumman** | [Software Engineering Lead - Level 3 or 4 (AHT)](https://spacejobs.now/jobs/northrop-grumman/software-engineering-lead-level-3-or-4-aht?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $114,000–$171,000/yr | Oct 8 |
 | **Northrop Grumman** | [Systems Engineer - Level 3 (Agile Release Train Engineer) - AHT](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-level-3-agile-release-train-engineer-aht?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $114,000–$171,000/yr | Oct 8 |
+| **Northrop Grumman** | [Software Engineering Lead - Level 3 or 4 (AHT)](https://spacejobs.now/jobs/northrop-grumman/software-engineering-lead-level-3-or-4-aht?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $114,000–$171,000/yr | Oct 8 |
 | **Northrop Grumman** | [Algorithms Software Engineer - Level 2 or 3 - (AHT)](https://spacejobs.now/jobs/northrop-grumman/algorithms-software-engineer-level-2-or-3-aht?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $91,800–$137,600/yr | Oct 8 |
 | **Ursa Major** | [Ballistics Analyst II](https://spacejobs.now/jobs/ursa-major/ballistics-analyst-ii?utm_source=github&utm_medium=cleared-list) | Berthoud, Colorado | $82,000–$102,000/yr | Oct 7 |
 | **Ursa Major** | [Systems Engineer](https://spacejobs.now/jobs/ursa-major/systems-engineer?utm_source=github&utm_medium=cleared-list) | Berthoud, Colorado | $81,000–$101,000/yr | Oct 7 |
@@ -348,10 +349,9 @@ Jobs 354 to 697 of 872. Part [1](colorado.md), 2, [3](colorado-3.md)
 | **York Space Systems** | [Flight Software Platform Engineer](https://spacejobs.now/jobs/york-space-systems/flight-software-platform-engineer?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO | $100,000–$150,000/yr | Oct 7 |
 | **York Space Systems** | [Software Test Developer II](https://spacejobs.now/jobs/york-space-systems/software-test-developer-ii?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO | $125,000–$175,000/yr | Oct 7 |
 | **Lockheed Martin** | [Financial Management Stf - E4 (Top Secret SCI w/Poly Clearance Required)](https://spacejobs.now/jobs/lockheed-martin/financial-management-stf-e4-top-secret-sci-w-poly-clearance-required?utm_source=github&utm_medium=cleared-list) | Aurora, CO and 5 more | $100,200–$186,200/yr | Oct 7 |
-| **Northrop Grumman** | [Ground Systems Computer Hardware Engineer 3/4 (AHT)](https://spacejobs.now/jobs/northrop-grumman/ground-systems-computer-hardware-engineer-3-4-aht?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $94,200–$141,200/yr | Oct 7 |
 | **Northrop Grumman** | [Sr Principal Control Account Project Management (AHT)](https://spacejobs.now/jobs/northrop-grumman/sr-principal-control-account-project-management-aht?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $106,800–$160,200/yr | Oct 7 |
+| **Northrop Grumman** | [Ground Systems Computer Hardware Engineer 3/4 (AHT)](https://spacejobs.now/jobs/northrop-grumman/ground-systems-computer-hardware-engineer-3-4-aht?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $94,200–$141,200/yr | Oct 7 |
 | **Lockheed Martin** | [Systems Engineer Junior - MBSE Top Secret](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-junior-mbse-top-secret?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $79,300–$147,300/yr | Oct 6 |
 | **Lockheed Martin** | [Senior RF Engineer Sr (Level III) - Top Secret clearance](https://spacejobs.now/jobs/lockheed-martin/senior-rf-engineer-sr-level-iii-top-secret-clearance?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $110,300–$204,900/yr | Oct 6 |
 | **Lockheed Martin** | [Senior RF Engineer (Level III) - Top Secret clearance](https://spacejobs.now/jobs/lockheed-martin/senior-rf-engineer-level-iii-top-secret-clearance?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $110,300–$204,900/yr | Oct 6 |
 | **Lockheed Martin** | [Circuit Design Engineer 3](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-3?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $110,300–$204,900/yr | Oct 6 |
-| **True Anomaly** | [Staff Mission Security Engineer, Build](https://spacejobs.now/jobs/true-anomaly/staff-mission-security-engineer-build?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO and 2 more | $170,000–$250,000/yr | Oct 6 |

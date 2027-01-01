@@ -1,20 +1,21 @@
 ---
 title: "Cleared software and it jobs in space"
-description: "490 open software and it roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, True Anomaly, L3Harris), that name a security clearance, updated daily."
+description: "491 open software and it roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, True Anomaly, L3Harris), that name a security clearance, updated daily."
 ---
 
 # Cleared software and it jobs in space
 
-**490 open at 57 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, True Anomaly, L3Harris. Updated 1 Jan 2027.**
+**491 open at 57 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, True Anomaly, L3Harris. Updated 1 Jan 2027.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/ground-software?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 1 to 347 of 490. Part 1, [2](ground-software-2.md)
+Jobs 1 to 347 of 491. Part 1, [2](ground-software-2.md)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Booz Allen Hamilton** | [Space System Security Engineer](https://spacejobs.now/jobs/booz-allen/space-system-security-engineer?utm_source=github&utm_medium=cleared-list) | Houston, TX | $86,900–$198,000/yr | Jan 1 |
 | **Booz Allen Hamilton** | [Full Stack Developer, Mid](https://spacejobs.now/jobs/booz-allen/full-stack-developer-mid?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $69,400–$158,000/yr | Dec 31 |
 | **Booz Allen Hamilton** | [Network Architect and Integration Lead](https://spacejobs.now/jobs/booz-allen/network-architect-and-integration-lead?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $99,000–$225,000/yr | Dec 30 |
 | **Booz Allen Hamilton** | [Software Lead and Integration Manager](https://spacejobs.now/jobs/booz-allen/software-lead-and-integration-manager?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $86,800–$198,000/yr | Dec 30 |
@@ -361,4 +362,3 @@ Jobs 1 to 347 of 490. Part 1, [2](ground-software-2.md)
 | **SciTec** | [Software Security Engineer](https://spacejobs.now/jobs/scitec/software-security-engineer?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $102,000–$157,000/yr | Oct 20 |
 | **Firefly Aerospace** | [Application Security Engineer – Ground Software](https://spacejobs.now/jobs/firefly-aerospace/application-security-engineer-ground-software?utm_source=github&utm_medium=cleared-list) | Firefly |  | Oct 20 |
 | **Lockheed Martin** | [Senior Cyber Systems Administrator - TS/SCI with Poly Required](https://spacejobs.now/jobs/lockheed-martin/senior-cyber-systems-administrator-ts-sci-with-poly-required?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 1 more | $95,900–$178,100/yr | Oct 19 |
-| **L3Harris** | [Senior Specialist, Software Engineer](https://spacejobs.now/jobs/l3harris/senior-specialist-software-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO and 1 more |  | Oct 19 |

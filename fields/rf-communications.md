@@ -1,11 +1,11 @@
 ---
 title: "Cleared rf, communications and payloads jobs in space"
-description: "121 open rf, communications and payloads roles at US space companies (Lockheed Martin, BAE Systems, Rocket Lab, Northrop Grumman, SpaceX), that name a security clearance, updated daily."
+description: "116 open rf, communications and payloads roles at US space companies (Lockheed Martin, BAE Systems, Rocket Lab, Northrop Grumman, Viasat), that name a security clearance, updated daily."
 ---
 
 # Cleared rf, communications and payloads jobs in space
 
-**121 open at 31 companies, most at Lockheed Martin, BAE Systems, Rocket Lab, Northrop Grumman, SpaceX. Updated 1 Jan 2027.**
+**116 open at 31 companies, most at Lockheed Martin, BAE Systems, Rocket Lab, Northrop Grumman, Viasat. Updated 1 Jan 2027.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/rf-communications?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -86,8 +86,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **General Dynamics Mission Systems** | [Satellite Communications Software Engineer / Software Defined Radio Engineer](https://spacejobs.now/jobs/general-dynamics-mission-systems/satellite-communications-software-engineer-software-defined-radio-engineer?utm_source=github&utm_medium=cleared-list) | Scottsdale, AZ | $124,397–$138,003/yr | Oct 30 |
 | **Northrop Grumman** | [Principal/Sr. Principal RF Microwave Design Engineer (Level 3 or 4)](https://spacejobs.now/jobs/northrop-grumman/principal-sr-principal-rf-microwave-design-engineer-level-3-or-4?utm_source=github&utm_medium=cleared-list) | Goleta, CA | $114,000–$171,000/yr | Oct 30 |
 | **Northwood Space** | [Senior RF Electrical Engineer (Prism)](https://spacejobs.now/jobs/northwood-space/senior-rf-electrical-engineer-prism?utm_source=github&utm_medium=cleared-list) | Torrance, CA | $140,000–$226,000/yr • Offers Equity | Oct 29 |
-| **Boeing** | [Space Payload RF Communications Analysis and Design Engineer (Experienced, Lead, or Senior)](https://spacejobs.now/jobs/boeing/space-payload-rf-communications-analysis-and-design-engineer-experienced-lead-or-senior?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $119,850–$162,150/yr | Oct 29 |
-| **Boeing** | [Space RF and Digital Payload Systems and Design Engineer (Associate, Experienced, or Lead)](https://spacejobs.now/jobs/boeing/space-rf-and-digital-payload-systems-and-design-engineer-associate-experienced-or-lead?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $98,600–$133,400/yr | Oct 29 |
 | **Rocket Lab** | [Senior RF Digital Payload Engineer I Pipeline](https://spacejobs.now/jobs/rocket-lab/senior-rf-digital-payload-engineer-i-pipeline?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $132,000–$198,000/yr | Oct 28 |
 | **Rocket Lab** | [Senior RF Digital Payload Engineer II Pipeline](https://spacejobs.now/jobs/rocket-lab/senior-rf-digital-payload-engineer-ii-pipeline?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $151,500–$252,500/yr | Oct 28 |
 | **Rocket Lab** | [RF Phased Array Engineer II](https://spacejobs.now/jobs/rocket-lab/rf-phased-array-engineer-ii?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $108,000–$162,000/yr | Oct 28 |
@@ -96,7 +94,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **MITRE** | [Senior SATCOM Engineer](https://spacejobs.now/jobs/mitre/senior-satcom-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $147,500–$177,000/yr | Oct 28 |
 | **L3Harris** | [Lead, Software Engineering - Signal Processing](https://spacejobs.now/jobs/l3harris/lead-software-engineering-signal-processing?utm_source=github&utm_medium=cleared-list) | Yorba Linda, CA | $135,000–$250,500/yr | Oct 28 |
 | **Peraton** | [Systems Engineer - Space Programs](https://spacejobs.now/jobs/peraton/systems-engineer-space-programs?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM |  | Oct 22 |
-| **Boeing** | [Space Communications Payload Systems Engineer (Associate, Experienced, or Lead)](https://spacejobs.now/jobs/boeing/space-communications-payload-systems-engineer-associate-experienced-or-lead?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $98,600–$133,400/yr | Oct 22 |
 | **L3Harris** | [Senior Specialist, Electrical Engineer- Mixed-Signal DSP Hardware Engineer](https://spacejobs.now/jobs/l3harris/senior-specialist-electrical-engineer-mixed-signal-dsp-hardware-engineer?utm_source=github&utm_medium=cleared-list) | San Diego, CA | $106,500–$197,500/yr | Oct 19 |
 | **Northrop Grumman** | [Principal / Sr Principal Software Signal Processing Engineer](https://spacejobs.now/jobs/northrop-grumman/principal-sr-principal-software-signal-processing-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $103,600–$155,400/yr | Oct 15 |
 | **Northrop Grumman** | [Software Signal Processing Engineer](https://spacejobs.now/jobs/northrop-grumman/software-signal-processing-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $83,400–$125,200/yr | Oct 15 |
@@ -118,8 +115,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Rocket Lab** | [Senior RF Radar Engineer II](https://spacejobs.now/jobs/rocket-lab/senior-rf-radar-engineer-ii?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $151,500–$252,500/yr | Sep 3 |
 | **Rocket Lab** | [RF Engineer II - Radar](https://spacejobs.now/jobs/rocket-lab/rf-engineer-ii-radar?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $88,000–$132,000/yr | Sep 3 |
 | **Lockheed Martin** | [Software Defined Radio (SDR) RF Engineer (Level V) - Secret clearance](https://spacejobs.now/jobs/lockheed-martin/software-defined-radio-sdr-rf-engineer-level-v-secret-clearance?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $166,900–$309,900/yr | Aug 31 |
-| **Rocket Lab** | [Senior Systems Engineer I - RF Mission Solutions](https://spacejobs.now/jobs/rocket-lab/senior-systems-engineer-i-rf-mission-solutions?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $124,000–$171,000/yr | Aug 31 |
-| **Rocket Lab** | [Senior Systems Engineer II - RF Mission Solutions](https://spacejobs.now/jobs/rocket-lab/senior-systems-engineer-ii-rf-mission-solutions?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $132,000–$198,000/yr | Aug 31 |
 | **K2 Space** | [Principal Mission Payload Engineer](https://spacejobs.now/jobs/k2-space/principal-mission-payload-engineer?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $175,000–$230,000/yr | Aug 28 |
 | **Kapta Space** | [Principal Antenna Engineer](https://spacejobs.now/jobs/kapta-space/principal-antenna-engineer?utm_source=github&utm_medium=cleared-list) | Redmond, WA | $215,000–$275,000/yr | Aug 24 |
 | **Lockheed Martin** | [RF Engineering Associate Manager (Level IV)](https://spacejobs.now/jobs/lockheed-martin/rf-engineering-associate-manager-level-iv?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $135,700–$251,900/yr | Aug 17 |

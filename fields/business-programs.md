@@ -1,20 +1,22 @@
 ---
 title: "Cleared business and programs jobs in space"
-description: "475 open business and programs roles at US space companies (Lockheed Martin, Northrop Grumman, Booz Allen Hamilton, L3Harris, Viasat), that name a security clearance, updated daily."
+description: "472 open business and programs roles at US space companies (Lockheed Martin, Northrop Grumman, Booz Allen Hamilton, L3Harris, Viasat), that name a security clearance, updated daily."
 ---
 
 # Cleared business and programs jobs in space
 
-**475 open at 74 companies, most at Lockheed Martin, Northrop Grumman, Booz Allen Hamilton, L3Harris, Viasat. Updated 1 Jan 2027.**
+**472 open at 73 companies, most at Lockheed Martin, Northrop Grumman, Booz Allen Hamilton, L3Harris, Viasat. Updated 1 Jan 2027.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/business-programs?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 1 to 355 of 475. Part 1, [2](business-programs-2.md)
+Jobs 1 to 356 of 472. Part 1, [2](business-programs-2.md)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Lockheed Martin** | [Strategic Planning Sr Mgr - L6](https://spacejobs.now/jobs/lockheed-martin/strategic-planning-sr-mgr-l6?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 3 more | $178,500–$331,500/yr | Dec 31 |
+| **Umbra** | [Program Manager - Remote Sensing](https://spacejobs.now/jobs/umbra/program-manager-remote-sensing?utm_source=github&utm_medium=cleared-list) | Arlington, Virginia | $170,000–$220,000/yr | Dec 31 |
 | **BAE Systems** | [Administrative Assistant IV - Cleared](https://spacejobs.now/jobs/bae-systems-space/administrative-assistant-iv-cleared?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $55,304–$88,487/yr | Dec 30 |
 | **Booz Allen Hamilton** | [Scheduler](https://spacejobs.now/jobs/booz-allen/scheduler?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $77,600–$176,000/yr | Dec 30 |
 | **Booz Allen Hamilton** | [Technical Program Management Specialist, Senior](https://spacejobs.now/jobs/booz-allen/technical-program-management-specialist-senior?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $77,600–$176,000/yr | Dec 30 |
@@ -88,6 +90,7 @@ Jobs 1 to 355 of 475. Part 1, [2](business-programs-2.md)
 | **Lockheed Martin** | [Administrative Support Spec - N3](https://spacejobs.now/jobs/lockheed-martin/administrative-support-spec-n3?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $50,300–$93,300/yr | Dec 17 |
 | **Lockheed Martin** | [Program Management Stf - E4](https://spacejobs.now/jobs/lockheed-martin/program-management-stf-e4?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 4 more | $135,700–$280,000/yr | Dec 17 |
 | **Lockheed Martin** | [Project Engineer Stf](https://spacejobs.now/jobs/lockheed-martin/project-engineer-stf?utm_source=github&utm_medium=cleared-list) | Highlands Ranch, CO and 1 more | $118,000–$219,100/yr | Dec 17 |
+| **Firefly Aerospace** | [Senior Program Controls Specialist](https://spacejobs.now/jobs/firefly-aerospace/senior-program-controls-specialist?utm_source=github&utm_medium=cleared-list) | Cedar Park, TX |  | Dec 17 |
 | **Northrop Grumman** | [Program Planning and Scheduling Analyst - Level 3 or 4](https://spacejobs.now/jobs/northrop-grumman/program-planning-and-scheduling-analyst-level-3-or-4?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO and 2 more | $97,500–$155,400/yr | Dec 17 |
 | **Northrop Grumman** | [Program Control Manager - Manager Level 1](https://spacejobs.now/jobs/northrop-grumman/program-control-manager-manager-level-1?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $123,500–$185,000/yr | Dec 17 |
 | **Northrop Grumman** | [Program Cost and Schedule Control Financial Analyst Level 2 or 3](https://spacejobs.now/jobs/northrop-grumman/program-cost-and-schedule-control-financial-analyst-level-2-or-3?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $67,500–$101,000/yr | Dec 17 |
@@ -110,7 +113,6 @@ Jobs 1 to 355 of 475. Part 1, [2](business-programs-2.md)
 | **Northrop Grumman** | [Program Cost Control Analyst - Level 3 or 4](https://spacejobs.now/jobs/northrop-grumman/program-cost-control-analyst-level-3-or-4?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $97,500–$146,000/yr | Dec 16 |
 | **Northrop Grumman** | [Manager Contracts Administration 2](https://spacejobs.now/jobs/northrop-grumman/manager-contracts-administration-2?utm_source=github&utm_medium=cleared-list) | McLean, VA and 1 more |  | Dec 16 |
 | **L3Harris** | [Lead, Program Finance (Space Systems)](https://spacejobs.now/jobs/l3harris/lead-program-finance-space-systems?utm_source=github&utm_medium=cleared-list) | Wilmington, MA | $105,500–$196,500/yr | Dec 16 |
-| **Firefly Aerospace** | [Senior Program Controls Specialist](https://spacejobs.now/jobs/firefly-aerospace/senior-program-controls-specialist?utm_source=github&utm_medium=cleared-list) | Cedar Park, TX |  | Dec 16 |
 | **CACI** | [Sr. Manager, Business Development](https://spacejobs.now/jobs/caci/sr-manager-business-development?utm_source=github&utm_medium=cleared-list) | Florham Park, NJ and 3 more | $114,600–$252,100/yr | Dec 16 |
 | **Lockheed Martin** | [Financial Management Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/financial-management-asc-early-career?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA | $61,900–$114,900/yr | Dec 15 |
 | **Lockheed Martin** | [Integrated Program Planner Asc - E1](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-asc-e1?utm_source=github&utm_medium=cleared-list) | Longmont, CO and 2 more | $55,700–$103,400/yr | Dec 15 |
@@ -191,8 +193,6 @@ Jobs 1 to 355 of 475. Part 1, [2](business-programs-2.md)
 | **Lockheed Martin** | [CAM/ IPT Lead](https://spacejobs.now/jobs/lockheed-martin/cam-ipt-lead?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $85,300–$158,300/yr | Dec 3 |
 | **Lockheed Martin** | [Integrated Program Planner Associate - Entry Level](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-associate-entry-level?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $55,700–$103,400/yr | Dec 3 |
 | **RTX** | [Alternate Missions and Space Program Manager, Associate Director](https://spacejobs.now/jobs/rtx/alternate-missions-and-space-program-manager-associate-director?utm_source=github&utm_medium=cleared-list) | Tucson, AZ | $157,200–$298,800/yr | Dec 3 |
-| **RTX** | [Manager, Contracts – Alternate Missions and Space (Onsite)](https://spacejobs.now/jobs/rtx/manager-contracts-alternate-missions-and-space-onsite?utm_source=github&utm_medium=cleared-list) | Tucson, AZ | $107,500–$204,500/yr | Dec 3 |
-| **RTX** | [Principal Specialist, Contracts – Alternate Missions and Space (Onsite)](https://spacejobs.now/jobs/rtx/principal-specialist-contracts-alternate-missions-and-space-onsite?utm_source=github&utm_medium=cleared-list) | Tucson, AZ | $86,800–$165,200/yr | Dec 3 |
 | **Northrop Grumman** | [Contracts Administrator - Level 3 or Level 4](https://spacejobs.now/jobs/northrop-grumman/contracts-administrator-level-3-or-level-4?utm_source=github&utm_medium=cleared-list) | Aurora, CO and 1 more | $97,500–$146,000/yr | Dec 3 |
 | **Northrop Grumman** | [Program Cost and Schedule Control Finance Analyst - Level 2](https://spacejobs.now/jobs/northrop-grumman/program-cost-and-schedule-control-finance-analyst-level-2?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $71,000–$106,000/yr | Dec 3 |
 | **Northrop Grumman** | [Program Manager 3 - Strategic Programs](https://spacejobs.now/jobs/northrop-grumman/program-manager-3-strategic-programs?utm_source=github&utm_medium=cleared-list) | Magna, UT and 1 more | $172,500–$259,000/yr | Dec 3 |
@@ -238,7 +238,6 @@ Jobs 1 to 355 of 475. Part 1, [2](business-programs-2.md)
 | **SpaceX** | [Contracts Director](https://spacejobs.now/jobs/spacex/contracts-director?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA and 1 more | $185,000–$240,000/yr | Nov 23 |
 | **Lockheed Martin** | [Integrated Program Planner Stf - E4](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-stf-e4?utm_source=github&utm_medium=cleared-list) | Louisville, CO and 3 more | $100,200–$186,200/yr | Nov 23 |
 | **Lockheed Martin** | [Project Engineer Stf (Level IV)](https://spacejobs.now/jobs/lockheed-martin/project-engineer-stf-level-iv?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $118,000–$219,100/yr | Nov 23 |
-| **ASRC Federal** | [IBS-X Senior Systems Integrator](https://spacejobs.now/jobs/asrc-federal/ibs-x-senior-systems-integrator?utm_source=github&utm_medium=cleared-list) | Fort Belvoir, VA |  | Nov 23 |
 | **Amazon Leo** | [Sr. Solutions Architect, Distribution Partners, Amazon Leo for Government](https://spacejobs.now/jobs/amazon-leo/sr-solutions-architect-distribution-partners-amazon-leo-for-government?utm_source=github&utm_medium=cleared-list) | Arlington, Virginia | $153,600–$207,800/yr | Nov 23 |
 | **Stellar Solutions** | [Program Management & Acquisition Support - Space RCO](https://spacejobs.now/jobs/stellar-solutions/program-management-acquisition-support-space-rco?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM | $135,000–$165,000/yr | Nov 21 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Staff Assistant III TS/SCI](https://spacejobs.now/jobs/jpl/staff-assistant-iii-ts-sci?utm_source=github&utm_medium=cleared-list) | Pasadena, CA | $78,312–$102,024/yr | Nov 21 |
@@ -325,6 +324,7 @@ Jobs 1 to 355 of 475. Part 1, [2](business-programs-2.md)
 | **Booz Allen Hamilton** | [Project Control Analyst](https://spacejobs.now/jobs/booz-allen/project-control-analyst?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $69,400–$158,000/yr | Oct 30 |
 | **Apex** | [Senior Director, Capture](https://spacejobs.now/jobs/apex/senior-director-capture?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA and 4 more | $200,000–$270,000/yr • Offers Equity | Oct 30 |
 | **BAE Systems** | [Capture Manager II - Ground Systems](https://spacejobs.now/jobs/bae-systems-space/capture-manager-ii-ground-systems?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $149,603–$254,317/yr | Oct 30 |
+| **BAE Systems** | [Manager I - Capture Management](https://spacejobs.now/jobs/bae-systems-space/manager-i-capture-management?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $132,962–$226,035/yr | Oct 30 |
 | **CACI** | [Director, Business Development-Space](https://spacejobs.now/jobs/caci/director-business-development-space?utm_source=github&utm_medium=cleared-list) | Sterling, VA | $158,000–$347,600/yr | Oct 30 |
 | **Booz Allen Hamilton** | [Program Integrator, Lead](https://spacejobs.now/jobs/booz-allen/program-integrator-lead?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $99,000–$225,000/yr | Oct 30 |
 | **Booz Allen Hamilton** | [Space Management Specialist](https://spacejobs.now/jobs/booz-allen/space-management-specialist?utm_source=github&utm_medium=cleared-list) | McLean, VA | $62,000–$141,000/yr | Oct 30 |
@@ -361,7 +361,6 @@ Jobs 1 to 355 of 475. Part 1, [2](business-programs-2.md)
 | **Firefly Aerospace** | [Trade Compliance Manager](https://spacejobs.now/jobs/firefly-aerospace/trade-compliance-manager?utm_source=github&utm_medium=cleared-list) | Cedar Park, TX |  | Oct 26 |
 | **True Anomaly** | [VP, FP&A and Program Finance](https://spacejobs.now/jobs/true-anomaly/vp-fp-a-and-program-finance?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $300,000–$345,000/yr | Oct 23 |
 | **Lockheed Martin** | [Program Management Manager - TS/SCI Required](https://spacejobs.now/jobs/lockheed-martin/program-management-manager-ts-sci-required?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $166,900–$309,900/yr | Oct 22 |
-| **Millennium Space Systems** | [Senior Production Scheduler](https://spacejobs.now/jobs/millennium-space-systems/senior-production-scheduler?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $106,250–$143,750/yr | Oct 22 |
 | **Amazon Leo** | [Technical Product Manager III, Amazon Leo Government](https://spacejobs.now/jobs/amazon-leo/technical-product-manager-iii-amazon-leo-government?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $151,200–$204,600/yr | Oct 22 |
 | **Lockheed Martin** | [Project Engineer IV (Staff) - Secret Clearance](https://spacejobs.now/jobs/lockheed-martin/project-engineer-iv-staff-secret-clearance?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 1 more | $131,100–$243,500/yr | Oct 21 |
 | **Northrop Grumman** | [Proposal Analyst - Level 3](https://spacejobs.now/jobs/northrop-grumman/proposal-analyst-level-3?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $94,200–$141,200/yr | Oct 21 |
@@ -370,3 +369,5 @@ Jobs 1 to 355 of 475. Part 1, [2](business-programs-2.md)
 | **K2 Space** | [COMSEC Certification Lead (TS/SCI)](https://spacejobs.now/jobs/k2-space/comsec-certification-lead-ts-sci?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $140,000–$200,000/yr | Oct 20 |
 | **Northrop Grumman** | [Configuration Analyst - Level 2 or 3 (AHT)](https://spacejobs.now/jobs/northrop-grumman/configuration-analyst-level-2-or-3-aht?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $75,800–$113,800/yr | Oct 20 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Program Area Manager IV/V TS/SCI ( National Programs Office – U.S. Space Force)](https://spacejobs.now/jobs/jpl/program-area-manager-iv-v-ts-sci-national-programs-office-u-s-space-force?utm_source=github&utm_medium=cleared-list) | Pasadena, CA | $217,152–$263,848/yr | Oct 20 |
+| **SciTec** | [Technical Program Manager (Radar)](https://spacejobs.now/jobs/scitec/technical-program-manager-radar?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $161,000–$232,000/yr | Oct 19 |
+| **Peraton** | [Direct-to-Earth (DTE) Project Manager / Space Programs](https://spacejobs.now/jobs/peraton/direct-to-earth-dte-project-manager-space-programs?utm_source=github&utm_medium=cleared-list) | Wallops Island, VA |  | Oct 16 |

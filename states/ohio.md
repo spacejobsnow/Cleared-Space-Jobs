@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Ohio"
-description: "20 open space roles in Ohio (SciTec, Northrop Grumman, Booz Allen Hamilton, Rocketdyne, ASRC Federal), that name a security clearance, updated daily."
+description: "19 open space roles in Ohio (SciTec, Northrop Grumman, Booz Allen Hamilton, Rocketdyne, ASRC Federal), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Ohio
 
-**20 open at 5 companies, most at SciTec, Northrop Grumman, Booz Allen Hamilton, Rocketdyne, ASRC Federal. Updated 1 Jan 2027.**
+**19 open at 5 companies, most at SciTec, Northrop Grumman, Booz Allen Hamilton, Rocketdyne, ASRC Federal. Updated 1 Jan 2027.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/ohio?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -24,7 +24,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **SciTec** | [Senior Staff Software Engineer](https://spacejobs.now/jobs/scitec/senior-staff-software-engineer?utm_source=github&utm_medium=cleared-list) | Beavercreek, Ohio | $114,000–$142,000/yr | Nov 19 |
 | **SciTec** | [Remote Sensing OPIR Subject Matter Expert](https://spacejobs.now/jobs/scitec/remote-sensing-opir-subject-matter-expert?utm_source=github&utm_medium=cleared-list) | Dayton, Ohio | $141,000–$212,000/yr | Nov 11 |
 | **SciTec** | [Senior Software Engineer](https://spacejobs.now/jobs/scitec/senior-software-engineer?utm_source=github&utm_medium=cleared-list) | Dayton, Ohio | $142,000–$174,000/yr | Nov 9 |
-| **Booz Allen Hamilton** | [Remote Sensing Software Engineer](https://spacejobs.now/jobs/booz-allen/remote-sensing-software-engineer?utm_source=github&utm_medium=cleared-list) | Dayton, OH | $69,300–$158,000/yr | Nov 5 |
 | **Booz Allen Hamilton** | [Remote Sensing Software Engineer, Senior](https://spacejobs.now/jobs/booz-allen/remote-sensing-software-engineer-senior?utm_source=github&utm_medium=cleared-list) | Dayton, OH | $86,800–$198,000/yr | Oct 30 |
 | **SciTec** | [Senior Staff / Senior Algorithm Engineer](https://spacejobs.now/jobs/scitec/senior-staff-senior-algorithm-engineer?utm_source=github&utm_medium=cleared-list) | Dayton, Ohio | $114,000–$174,000/yr | Oct 26 |
 | **Rocketdyne** | [Senior Engineering Director](https://spacejobs.now/jobs/rocketdyne/senior-engineering-director?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA and 3 more | $165,000–$340,000/yr | Oct 20 |

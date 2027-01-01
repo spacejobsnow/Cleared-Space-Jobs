@@ -1,16 +1,17 @@
 ---
 title: "Security clearance space jobs in Colorado, part 3"
-description: "872 open space roles in Colorado (Lockheed Martin, BAE Systems, Northrop Grumman, True Anomaly, York Space Systems), that name a security clearance, updated daily."
+description: "873 open space roles in Colorado (Lockheed Martin, BAE Systems, Northrop Grumman, True Anomaly, York Space Systems), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Colorado, part 3
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 698 to 872 of 872. Part [1](colorado.md), [2](colorado-2.md), 3
+Jobs 698 to 873 of 873. Part [1](colorado.md), [2](colorado-2.md), 3
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **True Anomaly** | [Staff Mission Security Engineer, Build](https://spacejobs.now/jobs/true-anomaly/staff-mission-security-engineer-build?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO and 2 more | $170,000–$250,000/yr | Oct 6 |
 | **Lockheed Martin** | [Hardware and Payload Architect](https://spacejobs.now/jobs/lockheed-martin/hardware-and-payload-architect?utm_source=github&utm_medium=cleared-list) | Highlands Ranch, CO | $166,900–$309,900/yr | Oct 6 |
 | **Lockheed Martin** | [Software Systems Architect Manager - Space Protection Programs](https://spacejobs.now/jobs/lockheed-martin/software-systems-architect-manager-space-protection-programs?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $166,900–$309,900/yr | Oct 6 |
 | **SciTec** | [Aerospace Systems Engineer](https://spacejobs.now/jobs/scitec/aerospace-systems-engineer?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $102,000–$157,000/yr | Oct 6 |

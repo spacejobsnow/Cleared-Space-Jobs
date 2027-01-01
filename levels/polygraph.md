@@ -1,11 +1,11 @@
 ---
 title: "Polygraph space jobs"
-description: "268 open polygraph roles at US space companies (BAE Systems, Lockheed Martin, Booz Allen Hamilton, Northrop Grumman, CACI), updated daily."
+description: "265 open polygraph roles at US space companies (BAE Systems, Lockheed Martin, Booz Allen Hamilton, Northrop Grumman, CACI), updated daily."
 ---
 
 # Polygraph space jobs
 
-**268 open at 35 companies, most at BAE Systems, Lockheed Martin, Booz Allen Hamilton, Northrop Grumman, CACI. Updated 1 Jan 2027.**
+**265 open at 34 companies, most at BAE Systems, Lockheed Martin, Booz Allen Hamilton, Northrop Grumman, CACI. Updated 1 Jan 2027.**
 
 Roles whose posting names a polygraph (CI or full-scope) beside the clearance. The same list with pay and filters: [polygraph space jobs on SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/polygraph?utm_source=github&utm_medium=cleared-list).
 
@@ -13,6 +13,7 @@ Roles whose posting names a polygraph (CI or full-scope) beside the clearance. T
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **BAE Systems** | [Engineer II – Optical](https://spacejobs.now/jobs/bae-systems-space/engineer-ii-optical?utm_source=github&utm_medium=cleared-list) | Westminster, CO | $79,365–$134,921/yr | Dec 31 |
 | **Booz Allen Hamilton** | [Full Stack Developer, Mid](https://spacejobs.now/jobs/booz-allen/full-stack-developer-mid?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $69,400–$158,000/yr | Dec 31 |
 | **Booz Allen Hamilton** | [Cryptography Engineer](https://spacejobs.now/jobs/booz-allen/cryptography-engineer?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $112,800–$257,000/yr | Dec 31 |
 | **Booz Allen Hamilton** | [Analytic Methodologist](https://spacejobs.now/jobs/booz-allen/analytic-methodologist?utm_source=github&utm_medium=cleared-list) | Springfield, VA | $77,600–$176,000/yr | Dec 31 |
@@ -20,7 +21,6 @@ Roles whose posting names a polygraph (CI or full-scope) beside the clearance. T
 | **Booz Allen Hamilton** | [GEOINT Systems SME](https://spacejobs.now/jobs/booz-allen/geoint-systems-sme?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $77,600–$176,000/yr | Dec 31 |
 | **Booz Allen Hamilton** | [Remote Sensing Software Engineer, Mid](https://spacejobs.now/jobs/booz-allen/remote-sensing-software-engineer-mid?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $69,400–$158,000/yr | Dec 31 |
 | **BAE Systems** | [Administrative Assistant IV - Cleared](https://spacejobs.now/jobs/bae-systems-space/administrative-assistant-iv-cleared?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $55,304–$88,487/yr | Dec 30 |
-| **Booz Allen Hamilton** | [Solution Architect, Lead](https://spacejobs.now/jobs/booz-allen/solution-architect-lead?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $99,000–$225,000/yr | Dec 30 |
 | **Booz Allen Hamilton** | [Astrodynamics Aerospace Engineer, Lead](https://spacejobs.now/jobs/booz-allen/astrodynamics-aerospace-engineer-lead?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $112,800–$257,000/yr | Dec 30 |
 | **Booz Allen Hamilton** | [Real Time Operations Analyst](https://spacejobs.now/jobs/booz-allen/real-time-operations-analyst?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $61,900–$141,000/yr | Dec 30 |
 | **Booz Allen Hamilton** | [Analytic Methodologist, Senior](https://spacejobs.now/jobs/booz-allen/analytic-methodologist-senior?utm_source=github&utm_medium=cleared-list) | Springfield, VA | $77,600–$176,000/yr | Dec 30 |
@@ -29,6 +29,7 @@ Roles whose posting names a polygraph (CI or full-scope) beside the clearance. T
 | **Booz Allen Hamilton** | [GEOINT Collection Manager, Mid](https://spacejobs.now/jobs/booz-allen/geoint-collection-manager-mid?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $61,900–$141,000/yr | Dec 30 |
 | **Booz Allen Hamilton** | [GEOINT Source Throughput Analyst](https://spacejobs.now/jobs/booz-allen/geoint-source-throughput-analyst?utm_source=github&utm_medium=cleared-list) | Springfield, VA | $77,600–$176,000/yr | Dec 30 |
 | **Booz Allen Hamilton** | [Intelligence Targeting Analyst, Senior](https://spacejobs.now/jobs/booz-allen/intelligence-targeting-analyst-senior?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $99,000–$225,000/yr | Dec 30 |
+| **Booz Allen Hamilton** | [Solution Architect, Lead](https://spacejobs.now/jobs/booz-allen/solution-architect-lead?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $99,000–$225,000/yr | Dec 30 |
 | **Omitron** | [Junior BASH/PERL Scripter](https://spacejobs.now/jobs/omitron/junior-bash-perl-scripter?utm_source=github&utm_medium=cleared-list) | Alexandria, VA | $128,000–$158,000/yr | Dec 30 |
 | **Omitron** | [Linux and Windows System Administrator](https://spacejobs.now/jobs/omitron/linux-and-windows-system-administrator?utm_source=github&utm_medium=cleared-list) | Alexandria, VA | $119,000–$149,000/yr | Dec 30 |
 | **Booz Allen Hamilton** | [MASINT Analyst, Senior](https://spacejobs.now/jobs/booz-allen/masint-analyst-senior?utm_source=github&utm_medium=cleared-list) | Dayton, OH | $77,500–$176,000/yr | Dec 28 |
@@ -123,7 +124,6 @@ Roles whose posting names a polygraph (CI or full-scope) beside the clearance. T
 | **Northrop Grumman** | [Principal / Sr Principal Systems Administrator (AHT)](https://spacejobs.now/jobs/northrop-grumman/principal-sr-principal-systems-administrator-aht?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $114,000–$171,000/yr | Nov 24 |
 | **Northrop Grumman** | [Staff Systems Administrator (AHT)](https://spacejobs.now/jobs/northrop-grumman/staff-systems-administrator-aht?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $183,500–$275,000/yr | Nov 24 |
 | **Northrop Grumman** | [Systems Engineer / Principal Systems Engineer - Modeling & Simulation](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-principal-systems-engineer-modeling-simulation?utm_source=github&utm_medium=cleared-list) | Rolling Meadows, IL | $87,600–$131,400/yr | Nov 24 |
-| **ASRC Federal** | [IBS-X Senior Systems Integrator](https://spacejobs.now/jobs/asrc-federal/ibs-x-senior-systems-integrator?utm_source=github&utm_medium=cleared-list) | Fort Belvoir, VA |  | Nov 23 |
 | **Stellar Solutions** | [Program Management & Acquisition Support - Space RCO](https://spacejobs.now/jobs/stellar-solutions/program-management-acquisition-support-space-rco?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM | $135,000–$165,000/yr | Nov 21 |
 | **SpaceX** | [Superintelligence (SI) Engineer, Special Programs - Top Secret Clearance](https://spacejobs.now/jobs/spacex/superintelligence-si-engineer-special-programs-top-secret-clearance?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA and 2 more | $135,000–$190,000/yr | Nov 20 |
 | **K2 Space** | [Senior Industrial Security Analyst](https://spacejobs.now/jobs/k2-space/senior-industrial-security-analyst?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $130,000–$170,000/yr | Nov 20 |
@@ -156,7 +156,6 @@ Roles whose posting names a polygraph (CI or full-scope) beside the clearance. T
 | **BAE Systems** | [Space Operations Specialist I – Space Systems Ops & Sustainment](https://spacejobs.now/jobs/bae-systems-space/space-operations-specialist-i-space-systems-ops-sustainment?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM | $53,122–$90,306/yr | Nov 6 |
 | **Booz Allen Hamilton** | [Strategic Deterrence Advisor](https://spacejobs.now/jobs/booz-allen/strategic-deterrence-advisor?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $86,800–$198,000/yr | Nov 5 |
 | **Booz Allen Hamilton** | [Systems Engineer, Senior](https://spacejobs.now/jobs/booz-allen/systems-engineer-senior?utm_source=github&utm_medium=cleared-list) | Herndon, VA | $86,800–$198,000/yr | Nov 5 |
-| **Booz Allen Hamilton** | [Remote Sensing Software Engineer](https://spacejobs.now/jobs/booz-allen/remote-sensing-software-engineer?utm_source=github&utm_medium=cleared-list) | Dayton, OH | $69,300–$158,000/yr | Nov 5 |
 | **BAE Systems** | [Senior Engineer – Spacecraft System Test Engineer (AI&T)](https://spacejobs.now/jobs/bae-systems-space/senior-engineer-spacecraft-system-test-engineer-ai-t?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $97,008–$164,914/yr | Nov 5 |
 | **Northrop Grumman** | [Principal/Sr. Principal Structural Analysis Engineer (Active TS or SCI)](https://spacejobs.now/jobs/northrop-grumman/principal-sr-principal-structural-analysis-engineer-active-ts-or-sci?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $114,000–$171,000/yr | Nov 5 |
 | **Northrop Grumman** | [Sr. Principal Systems Engineer I&T Lead](https://spacejobs.now/jobs/northrop-grumman/sr-principal-systems-engineer-i-t-lead?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $142,200–$213,400/yr | Nov 5 |
@@ -199,8 +198,6 @@ Roles whose posting names a polygraph (CI or full-scope) beside the clearance. T
 | **BAE Systems** | [Senior Program Quality Engineer](https://spacejobs.now/jobs/bae-systems-space/senior-program-quality-engineer?utm_source=github&utm_medium=cleared-list) | Westminster, CO | $97,008–$164,914/yr | Oct 30 |
 | **BAE Systems** | [Senior Engineer - Advanced Test Software](https://spacejobs.now/jobs/bae-systems-space/senior-engineer-advanced-test-software?utm_source=github&utm_medium=cleared-list) | Westminster, CO | $97,008–$164,914/yr | Oct 30 |
 | **CACI** | [Satellite Operations Engineer](https://spacejobs.now/jobs/caci/satellite-operations-engineer?utm_source=github&utm_medium=cleared-list) | Danbury, CT | $79,400–$198,200/yr | Oct 30 |
-| **CACI** | [Systems Tester](https://spacejobs.now/jobs/caci/systems-tester?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $86,600–$181,800/yr | Oct 30 |
-| **Booz Allen Hamilton** | [Astrodynamics Software Engineer](https://spacejobs.now/jobs/booz-allen/astrodynamics-software-engineer?utm_source=github&utm_medium=cleared-list) | Herndon, VA | $86,800–$198,000/yr | Oct 30 |
 | **Booz Allen Hamilton** | [Space Electronic Warfare and Counterspace Specialist](https://spacejobs.now/jobs/booz-allen/space-electronic-warfare-and-counterspace-specialist?utm_source=github&utm_medium=cleared-list) | Fort Belvoir, VA | $77,600–$176,000/yr | Oct 30 |
 | **Booz Allen Hamilton** | [Space Management Specialist](https://spacejobs.now/jobs/booz-allen/space-management-specialist?utm_source=github&utm_medium=cleared-list) | McLean, VA | $62,000–$141,000/yr | Oct 30 |
 | **BAE Systems** | [Engineer Senior Principal – GN&C - $15k Sign On Bonus](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-gn-c-15k-sign-on-bonus?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $132,962–$226,035/yr | Oct 30 |

@@ -1,11 +1,11 @@
 ---
 title: "Cleared flight software and gnc jobs in space"
-description: "173 open flight software and gnc roles at US space companies (Northrop Grumman, SpaceX, True Anomaly, Lockheed Martin, Rocket Lab), that name a security clearance, updated daily."
+description: "172 open flight software and gnc roles at US space companies (Northrop Grumman, SpaceX, True Anomaly, Lockheed Martin, Rocket Lab), that name a security clearance, updated daily."
 ---
 
 # Cleared flight software and gnc jobs in space
 
-**173 open at 35 companies, most at Northrop Grumman, SpaceX, True Anomaly, Lockheed Martin, Rocket Lab. Updated 1 Jan 2027.**
+**172 open at 35 companies, most at Northrop Grumman, SpaceX, True Anomaly, Lockheed Martin, Rocket Lab. Updated 1 Jan 2027.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/gnc-flight-software?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -91,7 +91,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Rocket Lab** | [Senior Flight Software Engineer I - Secret Clearance](https://spacejobs.now/jobs/rocket-lab/senior-flight-software-engineer-i-secret-clearance?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $132,000–$198,000/yr | Oct 30 |
 | **Rocket Lab** | [Senior Flight Software Engineer II - Secret Clearance](https://spacejobs.now/jobs/rocket-lab/senior-flight-software-engineer-ii-secret-clearance?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $151,000–$227,000/yr | Oct 30 |
 | **CACI** | [Embedded Software Engineer](https://spacejobs.now/jobs/caci/embedded-software-engineer?utm_source=github&utm_medium=cleared-list) | Florham Park, NJ and 1 more | $69,100–$198,200/yr | Oct 30 |
-| **Booz Allen Hamilton** | [Astrodynamics Software Engineer](https://spacejobs.now/jobs/booz-allen/astrodynamics-software-engineer?utm_source=github&utm_medium=cleared-list) | Herndon, VA | $86,800–$198,000/yr | Oct 30 |
 | **Booz Allen Hamilton** | [PNT Chief Engineer](https://spacejobs.now/jobs/booz-allen/pnt-chief-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $86,800–$198,000/yr | Oct 30 |
 | **BAE Systems** | [Engineer Senior Principal – GN&C - $15k Sign On Bonus](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-gn-c-15k-sign-on-bonus?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $132,962–$226,035/yr | Oct 30 |
 | **Northrop Grumman** | [Systems Engineer - Fault Management and System Autonomy *](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-fault-management-and-system-autonomy?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $91,800–$137,600/yr | Oct 30 |

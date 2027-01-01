@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Texas"
-description: "31 open space roles in Texas (Lockheed Martin, Firefly Aerospace, SpaceX, York Space Systems, CesiumAstro), that name a security clearance, updated daily."
+description: "32 open space roles in Texas (Lockheed Martin, Firefly Aerospace, York Space Systems, SpaceX, Booz Allen Hamilton), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Texas
 
-**31 open at 14 companies, most at Lockheed Martin, Firefly Aerospace, SpaceX, York Space Systems, CesiumAstro. Updated 1 Jan 2027.**
+**32 open at 14 companies, most at Lockheed Martin, Firefly Aerospace, York Space Systems, SpaceX, Booz Allen Hamilton. Updated 1 Jan 2027.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/texas?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -13,14 +13,15 @@ US roles whose posting names a security clearance, read each night from each com
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Booz Allen Hamilton** | [Space System Security Engineer](https://spacejobs.now/jobs/booz-allen/space-system-security-engineer?utm_source=github&utm_medium=cleared-list) | Houston, TX | $86,900–$198,000/yr | Jan 1 |
 | **Booz Allen Hamilton** | [Test & Integration Engineer](https://spacejobs.now/jobs/booz-allen/test-integration-engineer?utm_source=github&utm_medium=cleared-list) | Houston, TX | $61,900–$141,000/yr | Dec 30 |
 | **Firefly Aerospace** | [Chief Engineer, Spacecraft](https://spacejobs.now/jobs/firefly-aerospace/chief-engineer-spacecraft?utm_source=github&utm_medium=cleared-list) | Cedar Park, TX |  | Dec 27 |
 | **Lockheed Martin** | [Systems Integration/Test Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-e2?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 4 more | $70,500–$147,300/yr | Dec 23 |
 | **Lockheed Martin** | [Software Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/software-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 14 more | $95,900–$227,600/yr | Dec 23 |
 | **Lockheed Martin** | [Systems Safety Engineer Intern](https://spacejobs.now/jobs/lockheed-martin/systems-safety-engineer-intern?utm_source=github&utm_medium=cleared-list) | Grand Prairie, TX | $20.14–$28.15/hr | Dec 17 |
+| **Firefly Aerospace** | [Senior Program Controls Specialist](https://spacejobs.now/jobs/firefly-aerospace/senior-program-controls-specialist?utm_source=github&utm_medium=cleared-list) | Cedar Park, TX |  | Dec 17 |
 | **Lockheed Martin** | [Software Engineer Staff](https://spacejobs.now/jobs/lockheed-martin/software-engineer-staff?utm_source=github&utm_medium=cleared-list) | Herndon, VA and 4 more | $135,700–$251,900/yr | Dec 16 |
 | **Lockheed Martin** | [Subcontract Administration - E2](https://spacejobs.now/jobs/lockheed-martin/subcontract-administration-e2?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 4 more | $59,900–$125,200/yr | Dec 16 |
-| **Firefly Aerospace** | [Senior Program Controls Specialist](https://spacejobs.now/jobs/firefly-aerospace/senior-program-controls-specialist?utm_source=github&utm_medium=cleared-list) | Cedar Park, TX |  | Dec 16 |
 | **Lockheed Martin** | [Software Engineering Asc Mgr - L4](https://spacejobs.now/jobs/lockheed-martin/software-engineering-asc-mgr-l4?utm_source=github&utm_medium=cleared-list) | Boulder, CO and 6 more | $120,600–$251,900/yr | Dec 15 |
 | **Lockheed Martin** | [Subcontract Management Stf - E4](https://spacejobs.now/jobs/lockheed-martin/subcontract-management-stf-e4?utm_source=github&utm_medium=cleared-list) | Highlands Ranch, CO and 4 more | $89,100–$186,200/yr | Dec 14 |
 | **Lockheed Martin** | [Systems Integration/Test Engineer Sr](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-sr?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 3 more | $85,300–$178,100/yr | Dec 10 |
@@ -35,8 +36,8 @@ US roles whose posting names a security clearance, read each night from each com
 | **X-Bow Systems** | [Mechanical Tooling/Equipment Development Engineer](https://spacejobs.now/jobs/x-bow-systems/mechanical-tooling-equipment-development-engineer?utm_source=github&utm_medium=cleared-list) | Luling, TX |  | Nov 9 |
 | **Vast** | [Associate General Counsel](https://spacejobs.now/jobs/vast/associate-general-counsel?utm_source=github&utm_medium=cleared-list) | Houston, Texas and 2 more | $196,000–$279,000/yr | Nov 7 |
 | **RTX** | [Systems Engineering Spring 2027 Co-op, Richardson, TX (Onsite)](https://spacejobs.now/jobs/rtx/systems-engineering-spring-2027-co-op-richardson-tx-onsite?utm_source=github&utm_medium=cleared-list) | Richardson, TX |  | Nov 5 |
+| **Firefly Aerospace** | [Chief Engineer, Launch Vehicles](https://spacejobs.now/jobs/firefly-aerospace/chief-engineer-launch-vehicles?utm_source=github&utm_medium=cleared-list) | Cedar Park, TX |  | Oct 29 |
 | **Firefly Aerospace** | [Trade Compliance Manager](https://spacejobs.now/jobs/firefly-aerospace/trade-compliance-manager?utm_source=github&utm_medium=cleared-list) | Cedar Park, TX |  | Oct 26 |
-| **Firefly Aerospace** | [Chief Engineer, Launch Vehicles](https://spacejobs.now/jobs/firefly-aerospace/chief-engineer-launch-vehicles?utm_source=github&utm_medium=cleared-list) | Cedar Park, TX |  | Oct 20 |
 | **Northrop Grumman** | [Manager Subcontract Programs 3](https://spacejobs.now/jobs/northrop-grumman/manager-subcontract-programs-3?utm_source=github&utm_medium=cleared-list) | Bertram, TX | $175,400–$263,200/yr | Oct 14 |
 | **York Space Systems** | [Software Engineering Manager - Simulation](https://spacejobs.now/jobs/york-space-systems/software-engineering-manager-simulation?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO and 1 more | $175,000–$245,000/yr | Oct 8 |
 | **Shield AI** | [Chief Engineer, Autonomy — Space Domain (R5150)](https://spacejobs.now/jobs/shield-ai/chief-engineer-autonomy-space-domain-r5150?utm_source=github&utm_medium=cleared-list) | Arlington, VA and 3 more | $210,880–$316,320/yr | Oct 2 |

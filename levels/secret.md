@@ -1,20 +1,21 @@
 ---
 title: "Secret clearance space jobs"
-description: "913 open Secret clearance roles at US space companies (Lockheed Martin, Northrop Grumman, L3Harris, Viasat, RTX), updated daily."
+description: "905 open Secret clearance roles at US space companies (Lockheed Martin, Northrop Grumman, L3Harris, Viasat, RTX), updated daily."
 ---
 
 # Secret clearance space jobs
 
-**913 open at 63 companies, most at Lockheed Martin, Northrop Grumman, L3Harris, Viasat, RTX. Updated 1 Jan 2027.**
+**905 open at 62 companies, most at Lockheed Martin, Northrop Grumman, L3Harris, Viasat, RTX. Updated 1 Jan 2027.**
 
 Roles whose posting names a Secret clearance. The same list with pay and filters: [Secret clearance space jobs on SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/secret?utm_source=github&utm_medium=cleared-list).
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 1 to 360 of 913. Part 1, [2](secret-2.md), [3](secret-3.md)
+Jobs 1 to 360 of 905. Part 1, [2](secret-2.md), [3](secret-3.md)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **BAE Systems** | [Engineer II – Optical](https://spacejobs.now/jobs/bae-systems-space/engineer-ii-optical?utm_source=github&utm_medium=cleared-list) | Westminster, CO | $79,365–$134,921/yr | Dec 31 |
 | **Lockheed Martin** | [Mechanical Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-e2?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 8 more | $70,500–$163,700/yr | Dec 30 |
 | **Booz Allen Hamilton** | [Network Architect and Integration Lead](https://spacejobs.now/jobs/booz-allen/network-architect-and-integration-lead?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $99,000–$225,000/yr | Dec 30 |
 | **Booz Allen Hamilton** | [Systems Test Engineer](https://spacejobs.now/jobs/booz-allen/systems-test-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $86,800–$198,000/yr | Dec 30 |
@@ -120,6 +121,7 @@ Jobs 1 to 360 of 913. Part 1, [2](secret-2.md), [3](secret-3.md)
 | **Northrop Grumman** | [Property and Asset Management Analyst - Level 2](https://spacejobs.now/jobs/northrop-grumman/property-and-asset-management-analyst-level-2?utm_source=github&utm_medium=cleared-list) | Magna, UT | $59,600–$89,400/yr | Dec 21 |
 | **L3Harris** | [Integration & Test Engineering Manager](https://spacejobs.now/jobs/l3harris/integration-test-engineering-manager?utm_source=github&utm_medium=cleared-list) | Yorba Linda, CA | $122,000–$227,000/yr | Dec 21 |
 | **Boeing** | [Spacecraft Autonomy Engineer (Experienced)](https://spacejobs.now/jobs/boeing/spacecraft-autonomy-engineer-experienced?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $124,100–$167,900/yr | Dec 21 |
+| **Northrop Grumman** | [Supply Chain Planning Specialist - Level 2](https://spacejobs.now/jobs/northrop-grumman/supply-chain-planning-specialist-level-2?utm_source=github&utm_medium=cleared-list) | Goleta, CA and 1 more | $78,000–$117,000/yr | Dec 20 |
 | **Boeing** | [GPS IIF Comm & Network Systems Engineer](https://spacejobs.now/jobs/boeing/gps-iif-comm-network-systems-engineer?utm_source=github&utm_medium=cleared-list) | Schriever SFB, CO | $112,200–$151,800/yr | Dec 20 |
 | **L3Harris** | [Specialist , Project Engineering](https://spacejobs.now/jobs/l3harris/specialist-project-engineering?utm_source=github&utm_medium=cleared-list) | Huntsville, AL |  | Dec 19 |
 | **L3Harris** | [Specialist, Cyber Intelligence (ISSO)](https://spacejobs.now/jobs/l3harris/specialist-cyber-intelligence-isso?utm_source=github&utm_medium=cleared-list) | Rochester, NY | $80,500–$149,500/yr | Dec 19 |
@@ -158,6 +160,7 @@ Jobs 1 to 360 of 913. Part 1, [2](secret-2.md), [3](secret-3.md)
 | **Lockheed Martin** | [Inspector - Final Assembly - N1](https://spacejobs.now/jobs/lockheed-martin/inspector-final-assembly-n1?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $41,900–$77,700/yr | Dec 17 |
 | **Lockheed Martin** | [Technician Spec - N3](https://spacejobs.now/jobs/lockheed-martin/technician-spec-n3?utm_source=github&utm_medium=cleared-list) | Courtland, AL and 3 more | $50,300–$105,000/yr | Dec 17 |
 | **Lockheed Martin** | [Technician Sr - N2](https://spacejobs.now/jobs/lockheed-martin/technician-sr-n2?utm_source=github&utm_medium=cleared-list) | Courtland, AL and 1 more | $41,900–$87,500/yr | Dec 17 |
+| **Firefly Aerospace** | [Senior Program Controls Specialist](https://spacejobs.now/jobs/firefly-aerospace/senior-program-controls-specialist?utm_source=github&utm_medium=cleared-list) | Cedar Park, TX |  | Dec 17 |
 | **ASRC Federal** | [Health & Safety Engineer](https://spacejobs.now/jobs/asrc-federal/health-safety-engineer?utm_source=github&utm_medium=cleared-list) | Cape Canaveral Space Force Station, FL |  | Dec 17 |
 | **RTX** | [Satellite Communications (SATCOM) Technician (onsite)](https://spacejobs.now/jobs/rtx/satellite-communications-satcom-technician-onsite?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $86,800–$165,200/yr | Dec 17 |
 | **Northrop Grumman** | [Principal Adhesives and Coatings Research Scientist - 3](https://spacejobs.now/jobs/northrop-grumman/principal-adhesives-and-coatings-research-scientist-3?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $101,500–$152,500/yr | Dec 17 |
@@ -190,11 +193,10 @@ Jobs 1 to 360 of 913. Part 1, [2](secret-2.md), [3](secret-3.md)
 | **GITAI** | [Head of Industrial Security](https://spacejobs.now/jobs/gitai/head-of-industrial-security?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $180,000–$250,000/yr | Dec 16 |
 | **SpaceWorks Enterprises** | [Senior GNC Engineer](https://spacejobs.now/jobs/spaceworks/senior-gnc-engineer?utm_source=github&utm_medium=cleared-list) | Atlanta, GA | $125–$170/hr | Dec 16 |
 | **Northrop Grumman** | [Principal Material Requirements Analyst](https://spacejobs.now/jobs/northrop-grumman/principal-material-requirements-analyst?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $59,600–$89,400/yr | Dec 16 |
-| **Northrop Grumman** | [Software System I&T Engineer - AHT (Level 3 or 4)](https://spacejobs.now/jobs/northrop-grumman/software-system-i-t-engineer-aht-level-3-or-4?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $118,000–$176,500/yr | Dec 16 |
 | **Northrop Grumman** | [International Trade Compliance Analyst - Level 4](https://spacejobs.now/jobs/northrop-grumman/international-trade-compliance-analyst-level-4?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA and 5 more | $116,000–$182,500/yr | Dec 16 |
+| **Northrop Grumman** | [Software System I&T Engineer - AHT (Level 3 or 4)](https://spacejobs.now/jobs/northrop-grumman/software-system-i-t-engineer-aht-level-3-or-4?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $118,000–$176,500/yr | Dec 16 |
 | **Northrop Grumman** | [Associate Software Engineer/Software Engineer - Manhattan Beach CA (AHT)](https://spacejobs.now/jobs/northrop-grumman/associate-software-engineer-software-engineer-manhattan-beach-ca-aht?utm_source=github&utm_medium=cleared-list) | Manhattan Beach, CA | $78,500–$118,000/yr | Dec 16 |
 | **Northrop Grumman** | [Principal Systems Engineer - Space AHT](https://spacejobs.now/jobs/northrop-grumman/principal-systems-engineer-space-aht?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $90,000–$135,000/yr | Dec 16 |
-| **Firefly Aerospace** | [Senior Program Controls Specialist](https://spacejobs.now/jobs/firefly-aerospace/senior-program-controls-specialist?utm_source=github&utm_medium=cleared-list) | Cedar Park, TX |  | Dec 16 |
 | **Lockheed Martin** | [Financial Management Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/financial-management-asc-early-career?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA | $61,900–$114,900/yr | Dec 15 |
 | **Viasat** | [Sr Manager, Systems Engineering](https://spacejobs.now/jobs/viasat/sr-manager-systems-engineering?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $177,500–$280,000/yr | Dec 15 |
 | **Lockheed Martin** | [Mechanical Engineer Asc - E1](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-asc-e1?utm_source=github&utm_medium=cleared-list) | Englewood, CO and 1 more | $65,500–$121,700/yr | Dec 15 |
@@ -218,9 +220,9 @@ Jobs 1 to 360 of 913. Part 1, [2](secret-2.md), [3](secret-3.md)
 | **Northrop Grumman** | [Supply Chain Technical Coordinator 2 or 3](https://spacejobs.now/jobs/northrop-grumman/supply-chain-technical-coordinator-2-or-3?utm_source=github&utm_medium=cleared-list) | Palmdale, CA | $23.37–$38.94/hr | Dec 15 |
 | **Northrop Grumman** | [Supply Chain Technical Coordinator 3 (Night Shift - Rotating Shift)](https://spacejobs.now/jobs/northrop-grumman/supply-chain-technical-coordinator-3-night-shift-rotating-shift?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $49,900–$83,100/yr | Dec 15 |
 | **Northrop Grumman** | [Principal Data Scientist/Sr. Principal Data Scientist](https://spacejobs.now/jobs/northrop-grumman/principal-data-scientist-sr-principal-data-scientist?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $129,500–$194,500/yr | Dec 15 |
+| **Northrop Grumman** | [Human Resources Business Partner - Level 3 or 4](https://spacejobs.now/jobs/northrop-grumman/human-resources-business-partner-level-3-or-4?utm_source=github&utm_medium=cleared-list) | Oxnard, CA | $97,500–$146,000/yr | Dec 15 |
 | **Northrop Grumman** | [Software Automated Test Developer - Level 3/4](https://spacejobs.now/jobs/northrop-grumman/software-automated-test-developer-level-3-4?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA and 1 more | $114,000–$142,500/yr | Dec 15 |
 | **Northrop Grumman** | [Test Engineer - Level 2](https://spacejobs.now/jobs/northrop-grumman/test-engineer-level-2?utm_source=github&utm_medium=cleared-list) | Azusa, CA | $85,500–$128,500/yr | Dec 15 |
-| **Northrop Grumman** | [Human Resources Business Partner - Level 3 or 4](https://spacejobs.now/jobs/northrop-grumman/human-resources-business-partner-level-3-or-4?utm_source=github&utm_medium=cleared-list) | Oxnard, CA | $97,500–$146,000/yr | Dec 15 |
 | **Northrop Grumman** | [Sr Principal Software Engineer Systems](https://spacejobs.now/jobs/northrop-grumman/sr-principal-software-engineer-systems?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA and 1 more | $142,200–$213,400/yr | Dec 15 |
 | **Northrop Grumman** | [Program Cost and Schedule Control Finance Analyst - Level 3](https://spacejobs.now/jobs/northrop-grumman/program-cost-and-schedule-control-finance-analyst-level-3?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $88,500–$133,000/yr | Dec 15 |
 | **Northrop Grumman** | [Contracts Administrator - Level 2 or 3](https://spacejobs.now/jobs/northrop-grumman/contracts-administrator-level-2-or-3?utm_source=github&utm_medium=cleared-list) | Chandler, AZ and 3 more | $67,500–$117,000/yr | Dec 15 |
@@ -255,7 +257,6 @@ Jobs 1 to 360 of 913. Part 1, [2](secret-2.md), [3](secret-3.md)
 | **RTX** | [Chemical Analysis Intern (Summer 2027) (On-Site)](https://spacejobs.now/jobs/rtx/chemical-analysis-intern-summer-2027-on-site?utm_source=github&utm_medium=cleared-list) | Tucson, AZ | $37,000–$82,000/yr | Dec 14 |
 | **Northrop Grumman** | [Energetics Safety Officer Level 3 or 4](https://spacejobs.now/jobs/northrop-grumman/energetics-safety-officer-level-3-or-4?utm_source=github&utm_medium=cleared-list) | Magna, UT | $92,500–$138,500/yr | Dec 14 |
 | **Northrop Grumman** | [Hazards Analysis Engineer Level 3](https://spacejobs.now/jobs/northrop-grumman/hazards-analysis-engineer-level-3?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $92,500–$138,500/yr | Dec 14 |
-| **Northrop Grumman** | [Mission Assurance Engineer - Level 7](https://spacejobs.now/jobs/northrop-grumman/mission-assurance-engineer-level-7?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $188,000–$282,000/yr | Dec 14 |
 | **Northrop Grumman** | [Program Cost Control Finance Analyst - Level 2 or 3](https://spacejobs.now/jobs/northrop-grumman/program-cost-control-finance-analyst-level-2-or-3?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $78,000–$117,000/yr | Dec 14 |
 | **L3Harris** | [Development Manual Machining Engineering Technician (Space Hardware) 1](https://spacejobs.now/jobs/l3harris/development-manual-machining-engineering-technician-space-hardware-1?utm_source=github&utm_medium=cleared-list) | Wilmington, MA | $62,500–$116,500/yr | Dec 14 |
 | **L3Harris** | [Engineering Technician C 1](https://spacejobs.now/jobs/l3harris/engineering-technician-c-1?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 14 |
@@ -279,6 +280,7 @@ Jobs 1 to 360 of 913. Part 1, [2](secret-2.md), [3](secret-3.md)
 | **Lockheed Martin** | [Materials Engineering Asc Mgr - L4](https://spacejobs.now/jobs/lockheed-martin/materials-engineering-asc-mgr-l4?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $104,900–$194,700/yr | Dec 11 |
 | **Lockheed Martin** | [Component Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/component-engineer-e2?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $79,300–$147,300/yr | Dec 11 |
 | **ASRC Federal** | [Space Systems Engineer](https://spacejobs.now/jobs/asrc-federal/space-systems-engineer?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more |  | Dec 11 |
+| **Northrop Grumman** | [Principal Supply Chain Planning Specialist](https://spacejobs.now/jobs/northrop-grumman/principal-supply-chain-planning-specialist?utm_source=github&utm_medium=cleared-list) | Oxnard, CA | $97,500–$146,000/yr | Dec 11 |
 | **ASRC Federal** | [Chief Architect - Space Operating Group](https://spacejobs.now/jobs/asrc-federal/chief-architect-space-operating-group?utm_source=github&utm_medium=cleared-list) | Reston, VA |  | Dec 11 |
 | **Northrop Grumman** | [EHS Energetic Safety Officer Level 2 or 3](https://spacejobs.now/jobs/northrop-grumman/ehs-energetic-safety-officer-level-2-or-3?utm_source=github&utm_medium=cleared-list) | Magna, UT | $74,000–$111,000/yr | Dec 11 |
 | **Lockheed Martin** | [Electronics Engineer (Level II)](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-level-ii?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $79,300–$147,300/yr | Dec 10 |
@@ -300,7 +302,6 @@ Jobs 1 to 360 of 913. Part 1, [2](secret-2.md), [3](secret-3.md)
 | **Northrop Grumman** | [Non Destructive Test Tech 2/3](https://spacejobs.now/jobs/northrop-grumman/non-destructive-test-tech-2-3?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA and 1 more | $57,700–$96,200/yr | Dec 10 |
 | **Northrop Grumman** | [Non Destructive Test Tech 3/4](https://spacejobs.now/jobs/northrop-grumman/non-destructive-test-tech-3-4?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA and 1 more | $68,600–$114,300/yr | Dec 10 |
 | **Northrop Grumman** | [Non-Destructive Testing (NDT) Engineer - Level 2/3](https://spacejobs.now/jobs/northrop-grumman/non-destructive-testing-ndt-engineer-level-2-3?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA and 1 more | $85,500–$128,500/yr | Dec 10 |
-| **Northrop Grumman** | [Quality Engineer Level 3 or 4](https://spacejobs.now/jobs/northrop-grumman/quality-engineer-level-3-or-4?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $97,500–$146,000/yr | Dec 10 |
 | **Northrop Grumman** | [Principal Engineer Propulsion](https://spacejobs.now/jobs/northrop-grumman/principal-engineer-propulsion?utm_source=github&utm_medium=cleared-list) | WV | $101,500–$152,500/yr | Dec 10 |
 | **Northrop Grumman** | [Sr Principal Engineer Propulsion](https://spacejobs.now/jobs/northrop-grumman/sr-principal-engineer-propulsion?utm_source=github&utm_medium=cleared-list) | WV | $127,000–$191,000/yr | Dec 10 |
 | **L3Harris** | [Program Financial Analyst](https://spacejobs.now/jobs/l3harris/program-financial-analyst?utm_source=github&utm_medium=cleared-list) | Melbourne, FL |  | Dec 10 |
@@ -318,7 +319,6 @@ Jobs 1 to 360 of 913. Part 1, [2](secret-2.md), [3](secret-3.md)
 | **RTX** | [Advanced Integrated Surface Sensors - Product Management Intern (Summer 2027)](https://spacejobs.now/jobs/rtx/advanced-integrated-surface-sensors-product-management-intern-summer-2027?utm_source=github&utm_medium=cleared-list) | Tewksbury, MA | $37,000–$82,000/yr | Dec 9 |
 | **RTX** | [Advanced Technology AISS Engineering Intern (Summer 2027) (Onsite)](https://spacejobs.now/jobs/rtx/advanced-technology-aiss-engineering-intern-summer-2027-onsite?utm_source=github&utm_medium=cleared-list) | Tewksbury, MA | $37,000–$82,000/yr | Dec 9 |
 | **Northrop Grumman** | [Calibration Technician Level 2](https://spacejobs.now/jobs/northrop-grumman/calibration-technician-level-2?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $49,900–$83,100/yr | Dec 9 |
-| **Northrop Grumman** | [Calibration Technician Level 2 or 3](https://spacejobs.now/jobs/northrop-grumman/calibration-technician-level-2-or-3?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $49,900–$83,100/yr | Dec 9 |
 | **Northrop Grumman** | [Principal/Engineer Aeronautical (Level 2 or 3)](https://spacejobs.now/jobs/northrop-grumman/principal-engineer-aeronautical-level-2-or-3?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $94,000–$141,500/yr | Dec 9 |
 | **Northrop Grumman** | [Sr. Principal Systems Engineer](https://spacejobs.now/jobs/northrop-grumman/sr-principal-systems-engineer?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $127,000–$191,000/yr | Dec 9 |
 | **Millennium Space Systems** | [Senior Avionics Systems Engineer](https://spacejobs.now/jobs/millennium-space-systems/senior-avionics-systems-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $146,200–$215,000/yr | Dec 9 |

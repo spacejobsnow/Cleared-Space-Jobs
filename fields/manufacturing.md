@@ -1,11 +1,11 @@
 ---
 title: "Cleared manufacturing jobs in space"
-description: "146 open manufacturing roles at US space companies (Lockheed Martin, L3Harris, Northrop Grumman, Millennium Space Systems, Inversion Space), that name a security clearance, updated daily."
+description: "140 open manufacturing roles at US space companies (Lockheed Martin, L3Harris, Northrop Grumman, Inversion Space, Millennium Space Systems), that name a security clearance, updated daily."
 ---
 
 # Cleared manufacturing jobs in space
 
-**146 open at 25 companies, most at Lockheed Martin, L3Harris, Northrop Grumman, Millennium Space Systems, Inversion Space. Updated 1 Jan 2027.**
+**140 open at 25 companies, most at Lockheed Martin, L3Harris, Northrop Grumman, Inversion Space, Millennium Space Systems. Updated 1 Jan 2027.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/manufacturing?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -55,7 +55,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [Engineering Technician Level 2 or Level 3 (2nd shift only)](https://spacejobs.now/jobs/northrop-grumman/engineering-technician-level-2-or-level-3-2nd-shift-only?utm_source=github&utm_medium=cleared-list) | Gilbert, AZ | $49,900–$83,100/yr | Dec 10 |
 | **Northrop Grumman** | [Manager Mechanical Engineering - Level 2](https://spacejobs.now/jobs/northrop-grumman/manager-mechanical-engineering-level-2?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA and 1 more | $146,600–$226,000/yr | Dec 10 |
 | **Northrop Grumman** | [Calibration Technician Level 2](https://spacejobs.now/jobs/northrop-grumman/calibration-technician-level-2?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $49,900–$83,100/yr | Dec 9 |
-| **Northrop Grumman** | [Calibration Technician Level 2 or 3](https://spacejobs.now/jobs/northrop-grumman/calibration-technician-level-2-or-3?utm_source=github&utm_medium=cleared-list) | Chandler, AZ | $49,900–$83,100/yr | Dec 9 |
 | **L3Harris** | [Specialist, Manufacturing Engineer](https://spacejobs.now/jobs/l3harris/specialist-manufacturing-engineer?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 2 more |  | Dec 9 |
 | **Lockheed Martin** | [SMT Technician](https://spacejobs.now/jobs/lockheed-martin/smt-technician?utm_source=github&utm_medium=cleared-list) | Severn, MD | $41,000–$76,100/yr | Dec 8 |
 | **Lockheed Martin** | [Manufacturing Engineer Sr - Level 3](https://spacejobs.now/jobs/lockheed-martin/manufacturing-engineer-sr-level-3?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $95,900–$178,100/yr | Dec 8 |
@@ -98,7 +97,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Manufacturing Engineering Mgr - Level 5](https://spacejobs.now/jobs/lockheed-martin/manufacturing-engineering-mgr-level-5?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $129,000–$239,600/yr | Nov 12 |
 | **Karman Space & Defense** | [Composites Project Engineer III](https://spacejobs.now/jobs/karman-space-defense/composites-project-engineer-iii?utm_source=github&utm_medium=cleared-list) | Seattle, Washington | $130,000–$145,000/yr | Nov 12 |
 | **Karman Space & Defense** | [Chief Engineer](https://spacejobs.now/jobs/karman-space-defense/chief-engineer?utm_source=github&utm_medium=cleared-list) | Brea, California | $150,000–$180,000/yr | Nov 12 |
-| **Karman Space & Defense** | [CNC Programmer](https://spacejobs.now/jobs/karman-space-defense/cnc-programmer?utm_source=github&utm_medium=cleared-list) | South El Monte, California and 1 more | $30–$50/hr | Nov 12 |
+| **Karman Space & Defense** | [CNC Programmer](https://spacejobs.now/jobs/karman-space-defense/cnc-programmer?utm_source=github&utm_medium=cleared-list) | Salt Lake City, Utah and 2 more |  | Nov 12 |
 | **Karman Space & Defense** | [Composites Manufacturing Engineer II](https://spacejobs.now/jobs/karman-space-defense/composites-manufacturing-engineer-ii?utm_source=github&utm_medium=cleared-list) | Huntington Beach, California | $110,000–$127,000/yr | Nov 11 |
 | **Viasat** | [RF Engineering Test Technician- Temp](https://spacejobs.now/jobs/viasat/rf-engineering-test-technician-temp?utm_source=github&utm_medium=cleared-list) | Germantown, MD | $32.21–$50.96/hr | Nov 11 |
 | **Lockheed Martin** | [Technician Senior](https://spacejobs.now/jobs/lockheed-martin/technician-senior?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $41,900–$77,700/yr | Nov 11 |
@@ -132,11 +131,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **York Space Systems** | [Industrial Engineer II](https://spacejobs.now/jobs/york-space-systems/industrial-engineer-ii?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO | $95,000–$136,000/yr | Oct 15 |
 | **Anduril** | [Production Mechanical Engineer, Space](https://spacejobs.now/jobs/anduril/production-mechanical-engineer-space?utm_source=github&utm_medium=cleared-list) | Costa Mesa, California | $132,000–$175,000/yr | Oct 14 |
 | **Lockheed Martin** | [Electrician A - Maint, Asc](https://spacejobs.now/jobs/lockheed-martin/electrician-a-maint-asc?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $32.24–$46.01/hr | Oct 13 |
-| **Millennium Space Systems** | [Aerospace Vehicle Technician Senior 1st Shift](https://spacejobs.now/jobs/millennium-space-systems/aerospace-vehicle-technician-senior-1st-shift?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $29.42–$47.09/hr | Oct 13 |
-| **Millennium Space Systems** | [Aerospace Vehicle Technician Senior 2nd Shift](https://spacejobs.now/jobs/millennium-space-systems/aerospace-vehicle-technician-senior-2nd-shift?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $29.42–$47.09/hr | Oct 13 |
-| **Millennium Space Systems** | [Environmental Test Technician B Second Shift](https://spacejobs.now/jobs/millennium-space-systems/environmental-test-technician-b-second-shift?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $22.58–$33.33/hr | Oct 13 |
-| **Millennium Space Systems** | [Environmental Test Technician Senior First Shift](https://spacejobs.now/jobs/millennium-space-systems/environmental-test-technician-senior-first-shift?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $29.42–$47.09/hr | Oct 13 |
-| **Millennium Space Systems** | [Environmental Test Technician Senior (Second Shift)](https://spacejobs.now/jobs/millennium-space-systems/environmental-test-technician-senior-second-shift?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $29.42–$47.09/hr | Oct 13 |
 | **Lockheed Martin** | [Industrial Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/industrial-engineer-e2?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $79,300–$147,300/yr | Oct 8 |
 | **Lockheed Martin** | [Industrial Engineer - Level 2](https://spacejobs.now/jobs/lockheed-martin/industrial-engineer-level-2?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $79,300–$147,300/yr | Oct 8 |
 | **K2 Space** | [Spacecraft Fluids & Pumps Engineering Technician](https://spacejobs.now/jobs/k2-space/spacecraft-fluids-pumps-engineering-technician?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $35–$45/hr | Oct 7 |

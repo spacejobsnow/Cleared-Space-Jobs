@@ -1,17 +1,16 @@
 ---
 title: "Cleared systems, integration and test jobs in space, part 2"
-description: "600 open systems, integration and test roles at US space companies (Northrop Grumman, Lockheed Martin, L3Harris, BAE Systems, RTX), that name a security clearance, updated daily."
+description: "596 open systems, integration and test roles at US space companies (Northrop Grumman, Lockheed Martin, L3Harris, BAE Systems, RTX), that name a security clearance, updated daily."
 ---
 
 # Cleared systems, integration and test jobs in space, part 2
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 348 to 600 of 600. Part [1](systems-test.md), 2
+Jobs 348 to 596 of 596. Part [1](systems-test.md), 2
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
-| **BAE Systems** | [Senior System Test Engineer - Mechanisms and Test Scripts - $10K Sign on Bonus](https://spacejobs.now/jobs/bae-systems-space/senior-system-test-engineer-mechanisms-and-test-scripts-10k-sign-on-bonus?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $97,008–$164,914/yr | Nov 6 |
 | **Viasat** | [Senior Systems Engineer - RF Sensing and Mission Systems](https://spacejobs.now/jobs/viasat/senior-systems-engineer-rf-sensing-and-mission-systems?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $180,500–$285,000/yr | Nov 6 |
 | **Iridium** | [Systems Engineer III](https://spacejobs.now/jobs/iridium/systems-engineer-iii?utm_source=github&utm_medium=cleared-list) | Reston, VA and 1 more | $95,000–$125,000/yr | Nov 6 |
 | **Lockheed Martin** | [Systems Engineer Senior (Level 3)](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-senior-level-3?utm_source=github&utm_medium=cleared-list) | Highlands Ranch, CO and 2 more | $95,900–$178,100/yr | Nov 6 |
@@ -57,7 +56,6 @@ Jobs 348 to 600 of 600. Part [1](systems-test.md), 2
 | **Lockheed Martin** | [Software Test Engineer](https://spacejobs.now/jobs/lockheed-martin/software-test-engineer?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $98,100–$182,100/yr | Oct 31 |
 | **Northrop Grumman** | [System Engineer 2 / 3](https://spacejobs.now/jobs/northrop-grumman/system-engineer-2-3?utm_source=github&utm_medium=cleared-list) | Corinne, UT and 1 more | $79,300–$118,900/yr | Oct 31 |
 | **Northrop Grumman** | [Systems Software Integrator - Level 3 or 4 (AHT)](https://spacejobs.now/jobs/northrop-grumman/systems-software-integrator-level-3-or-4-aht?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $103,600–$155,400/yr | Oct 31 |
-| **Boeing** | [Systems Engineer (Experienced or Lead)](https://spacejobs.now/jobs/boeing/systems-engineer-experienced-or-lead?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO and 1 more | $112,200–$151,800/yr | Oct 31 |
 | **Booz Allen Hamilton** | [Digital Engineer](https://spacejobs.now/jobs/booz-allen/digital-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $62,000–$141,000/yr | Oct 30 |
 | **Lockheed Martin** | [Systems Engineering Field Tech Support Sr - E3](https://spacejobs.now/jobs/lockheed-martin/systems-engineering-field-tech-support-sr-e3?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL and 1 more | $72,500–$134,600/yr | Oct 30 |
 | **General Dynamics Mission Systems** | [Advanced Space Systems Engineer (Sign-on Bonus Available)](https://spacejobs.now/jobs/general-dynamics-mission-systems/advanced-space-systems-engineer-sign-on-bonus-available?utm_source=github&utm_medium=cleared-list) | Scottsdale, AZ | $118,519–$131,482/yr | Oct 30 |
@@ -69,7 +67,6 @@ Jobs 348 to 600 of 600. Part [1](systems-test.md), 2
 | **BAE Systems** | [Engineer Senior Principal II – Systems - Mission Architect $15,000 SIGN-ON BONUS](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-ii-systems-mission-architect-15-000-sign-on-bonus?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $149,603–$254,317/yr | Oct 30 |
 | **Lockheed Martin** | [Systems Engineer - Survivability](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-survivability?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $79,300–$147,300/yr | Oct 30 |
 | **BAE Systems** | [Systems Engineer Senior – Core Systems Engineering](https://spacejobs.now/jobs/bae-systems-space/systems-engineer-senior-core-systems-engineering?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $97,008–$164,914/yr | Oct 30 |
-| **CACI** | [Systems Tester](https://spacejobs.now/jobs/caci/systems-tester?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $86,600–$181,800/yr | Oct 30 |
 | **Booz Allen Hamilton** | [Systems Engineer, Lead](https://spacejobs.now/jobs/booz-allen/systems-engineer-lead?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $99,000–$225,000/yr | Oct 30 |
 | **BAE Systems** | [Chief Systems Engineer – Sr Principal SE](https://spacejobs.now/jobs/bae-systems-space/chief-systems-engineer-sr-principal-se?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $132,962–$226,035/yr | Oct 30 |
 | **BAE Systems** | [Engineer II – Core Systems Engineering](https://spacejobs.now/jobs/bae-systems-space/engineer-ii-core-systems-engineering?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $79,365–$134,921/yr | Oct 30 |
@@ -116,9 +113,9 @@ Jobs 348 to 600 of 600. Part [1](systems-test.md), 2
 | **RTX** | [Senior Principal Spacecraft Concept & Mission Engineer/Sr Principal Systems Engineer Onsite](https://spacejobs.now/jobs/rtx/senior-principal-spacecraft-concept-mission-engineer-sr-principal-systems-engineer-onsite?utm_source=github&utm_medium=cleared-list) | Tucson, AZ | $145,600–$276,800/yr | Oct 29 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Configuration Management Engineer IV - TS/SCI](https://spacejobs.now/jobs/jpl/configuration-management-engineer-iv-ts-sci?utm_source=github&utm_medium=cleared-list) | Pasadena, CA | $142,272–$175,760/yr | Oct 29 |
 | **Boeing** | [Lead or Senior Satellite Systems Ground Systems Engineer](https://spacejobs.now/jobs/boeing/lead-or-senior-satellite-systems-ground-systems-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $146,200–$197,800/yr | Oct 29 |
+| **Firefly Aerospace** | [Chief Engineer, Launch Vehicles](https://spacejobs.now/jobs/firefly-aerospace/chief-engineer-launch-vehicles?utm_source=github&utm_medium=cleared-list) | Cedar Park, TX |  | Oct 29 |
 | **Northrop Grumman** | [Software Requirements & Verification Engineer - Level 4](https://spacejobs.now/jobs/northrop-grumman/software-requirements-verification-engineer-level-4?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $142,200–$213,400/yr | Oct 29 |
 | **Rocket Lab** | [Senior Systems Engineer I - Secret Clearance](https://spacejobs.now/jobs/rocket-lab/senior-systems-engineer-i-secret-clearance?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $124,000–$170,500/yr | Oct 28 |
-| **Rocket Lab** | [Senior Systems Engineer II - Secret Clearance](https://spacejobs.now/jobs/rocket-lab/senior-systems-engineer-ii-secret-clearance?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $132,000–$198,000/yr | Oct 28 |
 | **Lockheed Martin** | [Systems Engineering Asc Manager - L4](https://spacejobs.now/jobs/lockheed-martin/systems-engineering-asc-manager-l4?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $118,000–$219,100/yr | Oct 28 |
 | **Lockheed Martin** | [Systems Engineer Stf - Level 4](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-stf-level-4?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $118,000–$219,100/yr | Oct 28 |
 | **Viasat** | [Systems Test Engineer - Optical](https://spacejobs.now/jobs/viasat/systems-test-engineer-optical?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $141,500–$224,000/yr | Oct 28 |
@@ -152,7 +149,6 @@ Jobs 348 to 600 of 600. Part [1](systems-test.md), 2
 | **Lockheed Martin** | [Model-Based Systems Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/model-based-systems-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $95,900–$178,100/yr | Oct 20 |
 | **RTX** | [Senior Systems Engineer](https://spacejobs.now/jobs/rtx/senior-systems-engineer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $95,500–$181,700/yr | Oct 20 |
 | **Northrop Grumman** | [Space Vehicle Systems Engineer – Level 5](https://spacejobs.now/jobs/northrop-grumman/space-vehicle-systems-engineer-level-5?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $177,000–$265,600/yr | Oct 20 |
-| **Firefly Aerospace** | [Chief Engineer, Launch Vehicles](https://spacejobs.now/jobs/firefly-aerospace/chief-engineer-launch-vehicles?utm_source=github&utm_medium=cleared-list) | Cedar Park, TX |  | Oct 20 |
 | **Viasat** | [System Test Engineering Lead](https://spacejobs.now/jobs/viasat/system-test-engineering-lead?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $153,000–$242,000/yr | Oct 19 |
 | **SciTec** | [Integration Lead (Clearance Required)](https://spacejobs.now/jobs/scitec/integration-lead-clearance-required?utm_source=github&utm_medium=cleared-list) | Aurora, Colorado | $160,000–$200,000/yr | Oct 19 |
 | **Lockheed Martin** | [Systems Engineering Ground Test - Pre-Production & Deployment System Test Manager](https://spacejobs.now/jobs/lockheed-martin/systems-engineering-ground-test-pre-production-deployment-system-test-manager?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $145,100–$269,500/yr | Oct 16 |

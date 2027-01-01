@@ -1,18 +1,16 @@
 ---
 title: "Cleared business and programs jobs in space, part 2"
-description: "475 open business and programs roles at US space companies (Lockheed Martin, Northrop Grumman, Booz Allen Hamilton, L3Harris, Viasat), that name a security clearance, updated daily."
+description: "472 open business and programs roles at US space companies (Lockheed Martin, Northrop Grumman, Booz Allen Hamilton, L3Harris, Viasat), that name a security clearance, updated daily."
 ---
 
 # Cleared business and programs jobs in space, part 2
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 356 to 475 of 475. Part [1](business-programs.md), 2
+Jobs 357 to 472 of 472. Part [1](business-programs.md), 2
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
-| **SciTec** | [Technical Program Manager (Radar)](https://spacejobs.now/jobs/scitec/technical-program-manager-radar?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $161,000–$232,000/yr | Oct 19 |
-| **Peraton** | [Direct-to-Earth (DTE) Project Manager / Space Programs](https://spacejobs.now/jobs/peraton/direct-to-earth-dte-project-manager-space-programs?utm_source=github&utm_medium=cleared-list) | Wallops Island, VA |  | Oct 16 |
 | **Planet** | [Senior Director, Product Management - Defense and Intelligence](https://spacejobs.now/jobs/planet/senior-director-product-management-defense-and-intelligence?utm_source=github&utm_medium=cleared-list) | Arlington, VA and 1 more | $228,700–$325,600/yr | Oct 16 |
 | **Northrop Grumman** | [Deputy Program Manager 2- ESPASat Product Line (Active Top Secret required)](https://spacejobs.now/jobs/northrop-grumman/deputy-program-manager-2-espasat-product-line-active-top-secret-required?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $161,100–$241,700/yr | Oct 16 |
 | **Rocket Lab** | [Principal Program Manager](https://spacejobs.now/jobs/rocket-lab/principal-program-manager?utm_source=github&utm_medium=cleared-list) | Tucson, AZ |  | Oct 14 |
@@ -90,7 +88,6 @@ Jobs 356 to 475 of 475. Part [1](business-programs.md), 2
 | **Northrop Grumman** | [Director of Programs 1 - Launch Center](https://spacejobs.now/jobs/northrop-grumman/director-of-programs-1-launch-center?utm_source=github&utm_medium=cleared-list) | Roy, UT | $193,800–$290,600/yr | Aug 31 |
 | **Lockheed Martin** | [Project Engineering Asc Mgr - L4](https://spacejobs.now/jobs/lockheed-martin/project-engineering-asc-mgr-l4?utm_source=github&utm_medium=cleared-list) | Englewood, CO | $118,000–$219,100/yr | Aug 28 |
 | **Antares** | [Mission Engineer II](https://spacejobs.now/jobs/antares/mission-engineer-ii?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $112,000–$150,000/yr | Aug 28 |
-| **Umbra** | [(Senior) Program Manager - Remote Sensing](https://spacejobs.now/jobs/umbra/senior-program-manager-remote-sensing?utm_source=github&utm_medium=cleared-list) | Arlington, Virginia | $175,000–$215,000/yr | Aug 27 |
 | **Northrop Grumman** | [Program Cost Control Analyst 2 or 3 - Finance](https://spacejobs.now/jobs/northrop-grumman/program-cost-control-analyst-2-or-3-finance?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $75,800–$113,800/yr | Aug 27 |
 | **Northrop Grumman** | [Senior Principal Program Cost Control Analyst - Finance](https://spacejobs.now/jobs/northrop-grumman/senior-principal-program-cost-control-analyst-finance?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $117,500–$176,300/yr | Aug 27 |
 | **Northrop Grumman** | [Proposal Manager 1 ( TS/SCI)](https://spacejobs.now/jobs/northrop-grumman/proposal-manager-1-ts-sci?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $110,000–$165,000/yr | Aug 26 |
@@ -119,7 +116,6 @@ Jobs 356 to 475 of 475. Part [1](business-programs.md), 2
 | **RTX** | [Alternate Missions & Space Principal Financial Analyst](https://spacejobs.now/jobs/rtx/alternate-missions-space-principal-financial-analyst?utm_source=github&utm_medium=cleared-list) | Tucson, AZ | $86,800–$165,200/yr | Jun 12 |
 | **Anduril** | [Technical Program Manager, Space Systems](https://spacejobs.now/jobs/anduril/technical-program-manager-space-systems?utm_source=github&utm_medium=cleared-list) | Costa Mesa, California | $132,000–$175,000/yr | May 26 |
 | **True Anomaly** | [Proposal and Capture Strategist](https://spacejobs.now/jobs/true-anomaly/proposal-and-capture-strategist?utm_source=github&utm_medium=cleared-list) | Washington, DC | $115,000–$190,000/yr | May 26 |
-| **Comtech** | [Manager, Business Development - Electronic Space Components](https://spacejobs.now/jobs/comtech/manager-business-development-electronic-space-components?utm_source=github&utm_medium=cleared-list) | Cypress, CA | $116,400–$174,000/yr | Apr 23 |
 | **Scout Space** | [Technical Program Manager](https://spacejobs.now/jobs/scout-space/technical-program-manager?utm_source=github&utm_medium=cleared-list) | Remote (United States) | $140,000–$200,000/yr | Apr 21 |
 | **Inversion Space** | [Director of Business Development, Test and Targets](https://spacejobs.now/jobs/inversion-space/director-of-business-development-test-and-targets?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $220,000–$290,000/yr | Apr 17 |
 | **Planet** | [US Army Account Executive](https://spacejobs.now/jobs/planet/us-army-account-executive?utm_source=github&utm_medium=cleared-list) | Washington, DC | $105,150–$131,450/yr | Mar 16 |

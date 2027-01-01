@@ -1,18 +1,16 @@
 ---
 title: "Security clearance space jobs in California, part 3"
-description: "1,068 open space roles in California (SpaceX, Northrop Grumman, Lockheed Martin, Rocket Lab, True Anomaly), that name a security clearance, updated daily."
+description: "1,059 open space roles in California (SpaceX, Northrop Grumman, Lockheed Martin, True Anomaly, Rocket Lab), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in California, part 3
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 703 to 1,056 of 1,068. Part [1](california.md), [2](california-2.md), 3, [4](california-4.md)
+Jobs 705 to 1,059 of 1,059. Part [1](california.md), [2](california-2.md), 3
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
-| **Viasat** | [System Test Engineering Lead](https://spacejobs.now/jobs/viasat/system-test-engineering-lead?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $153,000–$242,000/yr | Oct 19 |
-| **Turion Space** | [Staff Mission Operations Engineer](https://spacejobs.now/jobs/turion-space/staff-mission-operations-engineer?utm_source=github&utm_medium=cleared-list) | Irvine, CA | $175,000–$225,000/yr | Oct 19 |
 | **Northrop Grumman** | [Mission Analyst Level 3 or 4](https://spacejobs.now/jobs/northrop-grumman/mission-analyst-level-3-or-4?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $114,000–$171,000/yr | Oct 19 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Avionics Systems Engineer II TS/SCI](https://spacejobs.now/jobs/jpl/avionics-systems-engineer-ii-ts-sci?utm_source=github&utm_medium=cleared-list) | Pasadena, CA | $118,872–$143,000/yr | Oct 19 |
 | **L3Harris** | [Senior Specialist, Electrical Engineer- Mixed-Signal DSP Hardware Engineer](https://spacejobs.now/jobs/l3harris/senior-specialist-electrical-engineer-mixed-signal-dsp-hardware-engineer?utm_source=github&utm_medium=cleared-list) | San Diego, CA | $106,500–$197,500/yr | Oct 19 |
@@ -45,11 +43,6 @@ Jobs 703 to 1,056 of 1,068. Part [1](california.md), [2](california-2.md), 3, [4
 | **Antares** | [Senior Mission Engineer](https://spacejobs.now/jobs/antares/senior-mission-engineer?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $140,000–$190,000/yr | Oct 13 |
 | **Northrop Grumman** | [Infrastructure Systems Eng. Launch Equipment Manager 2 - 17128](https://spacejobs.now/jobs/northrop-grumman/infrastructure-systems-eng-launch-equipment-manager-2-17128?utm_source=github&utm_medium=cleared-list) | Manhattan Beach, CA | $161,100–$241,700/yr | Oct 13 |
 | **Northrop Grumman** | [Principal/Sr. Principal Structural Design Engineer (Active Secret)](https://spacejobs.now/jobs/northrop-grumman/principal-sr-principal-structural-design-engineer-active-secret?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $114,000–$171,000/yr | Oct 13 |
-| **Millennium Space Systems** | [Aerospace Vehicle Technician Senior 1st Shift](https://spacejobs.now/jobs/millennium-space-systems/aerospace-vehicle-technician-senior-1st-shift?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $29.42–$47.09/hr | Oct 13 |
-| **Millennium Space Systems** | [Aerospace Vehicle Technician Senior 2nd Shift](https://spacejobs.now/jobs/millennium-space-systems/aerospace-vehicle-technician-senior-2nd-shift?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $29.42–$47.09/hr | Oct 13 |
-| **Millennium Space Systems** | [Environmental Test Technician B Second Shift](https://spacejobs.now/jobs/millennium-space-systems/environmental-test-technician-b-second-shift?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $22.58–$33.33/hr | Oct 13 |
-| **Millennium Space Systems** | [Environmental Test Technician Senior First Shift](https://spacejobs.now/jobs/millennium-space-systems/environmental-test-technician-senior-first-shift?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $29.42–$47.09/hr | Oct 13 |
-| **Millennium Space Systems** | [Environmental Test Technician Senior (Second Shift)](https://spacejobs.now/jobs/millennium-space-systems/environmental-test-technician-senior-second-shift?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $29.42–$47.09/hr | Oct 13 |
 | **Northrop Grumman** | [AI/DevOps Engineer - Level 4 (AHT)](https://spacejobs.now/jobs/northrop-grumman/ai-devops-engineer-level-4-aht?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $172,100–$258,100/yr | Oct 12 |
 | **Rocket Lab** | [Principal Algorithm Engineer (EO/IR Image Analysis)](https://spacejobs.now/jobs/rocket-lab/principal-algorithm-engineer-eo-ir-image-analysis?utm_source=github&utm_medium=cleared-list) | Tucson, AZ and 2 more |  | Oct 11 |
 | **Rocket Lab** | [Senior Algorithm Engineer II (EO/IR Image Analysis)](https://spacejobs.now/jobs/rocket-lab/senior-algorithm-engineer-ii-eo-ir-image-analysis?utm_source=github&utm_medium=cleared-list) | Tucson, AZ and 2 more |  | Oct 11 |
@@ -105,7 +98,6 @@ Jobs 703 to 1,056 of 1,068. Part [1](california.md), [2](california-2.md), 3, [4
 | **Northrop Grumman** | [Systems Requirements & Development Engineer 3 or 4 (AHT)](https://spacejobs.now/jobs/northrop-grumman/systems-requirements-development-engineer-3-or-4-aht?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $114,000–$171,000/yr | Oct 2 |
 | **SpaceX** | [Software Engineer, AI Infrastructure (Starshield)](https://spacejobs.now/jobs/spacex/software-engineer-ai-infrastructure-starshield?utm_source=github&utm_medium=cleared-list) | Palo Alto, CA and 3 more | $125,000–$165,000/yr | Oct 1 |
 | **SpaceX** | [Sr. Software Engineer, AI Infrastructure (Starshield)](https://spacejobs.now/jobs/spacex/sr-software-engineer-ai-infrastructure-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA and 3 more | $165,000–$270,000/yr | Oct 1 |
-| **Rocket Lab** | [Senior Spacecraft Operations Engineer I](https://spacejobs.now/jobs/rocket-lab/senior-spacecraft-operations-engineer-i?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $115,200–$158,400/yr | Oct 1 |
 | **Relativity Space** | [Director, Physical Security](https://spacejobs.now/jobs/relativity-space/director-physical-security?utm_source=github&utm_medium=cleared-list) | Long Beach, California | $163,000–$245,000/yr | Oct 1 |
 | **Lockheed Martin** | [Circuit Design Engineering Manager](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineering-manager?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $166,900–$309,900/yr | Oct 1 |
 | **True Anomaly** | [Mission Systems Engineer](https://spacejobs.now/jobs/true-anomaly/mission-systems-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO and 3 more | $150,000–$225,000/yr | Oct 1 |
@@ -189,8 +181,6 @@ Jobs 703 to 1,056 of 1,068. Part [1](california.md), [2](california-2.md), 3, [4
 | **Lockheed Martin** | [Subcontract Program Management Prin - E6](https://spacejobs.now/jobs/lockheed-martin/subcontract-program-management-prin-e6?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 2 more | $158,700–$294,700/yr | Sep 2 |
 | **SpaceX** | [Mission Integration Engineer (Starshield)](https://spacejobs.now/jobs/spacex/mission-integration-engineer-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $100,000–$130,000/yr | Sep 2 |
 | **E-Space** | [Project Manager, Government Contracts](https://spacejobs.now/jobs/e-space/project-manager-government-contracts?utm_source=github&utm_medium=cleared-list) | Santa Clara, CA | $120,000–$190,000/yr | Sep 2 |
-| **Rocket Lab** | [Senior Systems Engineer I - RF Mission Solutions](https://spacejobs.now/jobs/rocket-lab/senior-systems-engineer-i-rf-mission-solutions?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $124,000–$171,000/yr | Aug 31 |
-| **Rocket Lab** | [Senior Systems Engineer II - RF Mission Solutions](https://spacejobs.now/jobs/rocket-lab/senior-systems-engineer-ii-rf-mission-solutions?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $132,000–$198,000/yr | Aug 31 |
 | **Lockheed Martin** | [Guidance Navigation & Control Engineer IV (Staff) - Interim Top Secret](https://spacejobs.now/jobs/lockheed-martin/guidance-navigation-control-engineer-iv-staff-interim-top-secret?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $135,700–$251,900/yr | Aug 31 |
 | **SpaceX** | [GNC Engineer, ADCS (Starshield)](https://spacejobs.now/jobs/spacex/gnc-engineer-adcs-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $125,000–$160,000/yr | Aug 31 |
 | **SpaceX** | [GNC Engineer, Phased Array Devices (Starshield)](https://spacejobs.now/jobs/spacex/gnc-engineer-phased-array-devices-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $125,000–$160,000/yr | Aug 31 |
@@ -328,7 +318,6 @@ Jobs 703 to 1,056 of 1,068. Part [1](california.md), [2](california-2.md), 3, [4
 | **True Anomaly** | [Fluids and Propulsion Test Engineer (III-Senior)](https://spacejobs.now/jobs/true-anomaly/fluids-and-propulsion-test-engineer-iii-senior?utm_source=github&utm_medium=cleared-list) | Long Beach, CA | $120,000–$160,000/yr | May 1 |
 | **Anduril** | [Senior Tracking Software Engineer, Space](https://spacejobs.now/jobs/anduril/senior-tracking-software-engineer-space?utm_source=github&utm_medium=cleared-list) | Lake Forest, California | $191,000–$254,000/yr | Apr 27 |
 | **Logos Space** | [Platform Trust & Security Lead (Satellite / Firmware Security)](https://spacejobs.now/jobs/logos-space/platform-trust-security-lead-satellite-firmware-security?utm_source=github&utm_medium=cleared-list) | Mountain View and 1 more | $190,000–$270,000/yr | Apr 23 |
-| **Comtech** | [Manager, Business Development - Electronic Space Components](https://spacejobs.now/jobs/comtech/manager-business-development-electronic-space-components?utm_source=github&utm_medium=cleared-list) | Cypress, CA | $116,400–$174,000/yr | Apr 23 |
 | **Anduril** | [Signal Processing Engineer, Space](https://spacejobs.now/jobs/anduril/signal-processing-engineer-space?utm_source=github&utm_medium=cleared-list) | Lake Forest, California | $147,000–$196,000/yr | Apr 21 |
 | **Amazon Leo** | [Signal Integrity Engineer, Amazon Leo Government](https://spacejobs.now/jobs/amazon-leo/signal-integrity-engineer-amazon-leo-government?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $126,300–$164,800/yr | Apr 21 |
 | **K2 Space** | [Information Systems Security Manager (TS//SCI)](https://spacejobs.now/jobs/k2-space/information-systems-security-manager-ts-sci?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $160,000–$200,000/yr | Apr 20 |
@@ -365,3 +354,15 @@ Jobs 703 to 1,056 of 1,068. Part [1](california.md), [2](california-2.md), 3, [4
 | **Anduril** | [Staff Thermal Engineer, Space](https://spacejobs.now/jobs/anduril/staff-thermal-engineer-space?utm_source=github&utm_medium=cleared-list) | Costa Mesa, California | $191,000–$254,000/yr | Nov 22 |
 | **Anduril** | [Senior Thermal Engineer, Space](https://spacejobs.now/jobs/anduril/senior-thermal-engineer-space?utm_source=github&utm_medium=cleared-list) | Costa Mesa, California | $161,000–$212,000/yr | Nov 22 |
 | **True Anomaly** | [Structural Integrity Lead, Space Based Interceptor](https://spacejobs.now/jobs/true-anomaly/structural-integrity-lead-space-based-interceptor?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $190,000–$275,000/yr | Nov 18 |
+| **Anduril** | [Modeling and Simulation Engineer, Space Mission Design](https://spacejobs.now/jobs/anduril/modeling-and-simulation-engineer-space-mission-design?utm_source=github&utm_medium=cleared-list) | Costa Mesa, California | $167,000–$222,000/yr | Nov 17 |
+| **Anduril** | [Senior Modeling and Simulation Engineer, Space Mission Design](https://spacejobs.now/jobs/anduril/senior-modeling-and-simulation-engineer-space-mission-design?utm_source=github&utm_medium=cleared-list) | Costa Mesa, California | $191,000–$254,000/yr | Nov 17 |
+| **Anduril** | [Senior FPGA Engineer, Space](https://spacejobs.now/jobs/anduril/senior-fpga-engineer-space?utm_source=github&utm_medium=cleared-list) | Costa Mesa, California | $167,000–$222,000/yr | Nov 12 |
+| **Inversion Space** | [Senior TPS Design Engineer](https://spacejobs.now/jobs/inversion-space/senior-tps-design-engineer?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $150,000–$210,000/yr | Oct 20 |
+| **Inversion Space** | [Staff Special Projects Engineer](https://spacejobs.now/jobs/inversion-space/staff-special-projects-engineer?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $161,000–$221,000/yr | Oct 10 |
+| **Anduril** | [Thermal Engineer, Space](https://spacejobs.now/jobs/anduril/thermal-engineer-space?utm_source=github&utm_medium=cleared-list) | Costa Mesa, California | $132,000–$175,000/yr | Sep 25 |
+| **Anduril** | [Senior Orbital Software Engineer, Space](https://spacejobs.now/jobs/anduril/senior-orbital-software-engineer-space?utm_source=github&utm_medium=cleared-list) | Costa Mesa, California | $191,000–$254,000/yr | Sep 12 |
+| **Anduril** | [Orbital Software Engineer, Space](https://spacejobs.now/jobs/anduril/orbital-software-engineer-space?utm_source=github&utm_medium=cleared-list) | Costa Mesa, California | $167,000–$222,000/yr | Sep 12 |
+| **K2 Space** | [Program Scheduler](https://spacejobs.now/jobs/k2-space/program-scheduler?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $110,000–$160,000/yr | Sep 12 |
+| **Anduril** | [GNC Engineer, Space](https://spacejobs.now/jobs/anduril/gnc-engineer-space?utm_source=github&utm_medium=cleared-list) | Washington, District of Columbia and 1 more | $167,000–$222,000/yr | Sep 11 |
+| **Astranis** | [Senior Director of Physical Security](https://spacejobs.now/jobs/astranis/senior-director-of-physical-security?utm_source=github&utm_medium=cleared-list) | San Francisco, CA | $165,000–$265,000/yr | Aug 29 |
+| **TRL11** | [Space Cadet](https://spacejobs.now/jobs/trl11/space-cadet?utm_source=github&utm_medium=cleared-list) | Irvine, California | $50,000–$120,000/yr | May 25 |
