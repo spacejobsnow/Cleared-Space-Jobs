@@ -5,7 +5,7 @@ description: "204 open mechanical, structures and thermal roles at US space comp
 
 # Cleared mechanical, structures and thermal jobs in space
 
-**204 open at 30 companies, most at Lockheed Martin, Northrop Grumman, Inversion Space, L3Harris, True Anomaly. Updated 31 Dec 2026.**
+**204 open at 30 companies, most at Lockheed Martin, Northrop Grumman, Inversion Space, L3Harris, True Anomaly. Updated 1 Jan 2027.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/mechanical-structures?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 

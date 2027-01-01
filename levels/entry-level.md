@@ -1,11 +1,11 @@
 ---
 title: "Entry-level cleared space jobs"
-description: "114 open entry-level cleared roles at US space companies (Lockheed Martin, RTX, BAE Systems, CACI, Trinzic), updated daily."
+description: "114 open entry-level cleared roles at US space companies (Lockheed Martin, RTX, BAE Systems, Trinzic, CACI), updated daily."
 ---
 
 # Entry-level cleared space jobs
 
-**114 open at 22 companies, most at Lockheed Martin, RTX, BAE Systems, CACI, Trinzic. Updated 31 Dec 2026.**
+**114 open at 22 companies, most at Lockheed Martin, RTX, BAE Systems, Trinzic, CACI. Updated 1 Jan 2027.**
 
 Cleared roles whose posting takes people with no or little experience. The same list with pay and filters: [entry-level cleared space jobs on SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/entry-level?utm_source=github&utm_medium=cleared-list).
 

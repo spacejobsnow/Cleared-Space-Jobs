@@ -1,11 +1,11 @@
 ---
 title: "Cleared rf, communications and payloads jobs in space"
-description: "121 open rf, communications and payloads roles at US space companies (Lockheed Martin, BAE Systems, Rocket Lab, Northrop Grumman, Viasat), that name a security clearance, updated daily."
+description: "121 open rf, communications and payloads roles at US space companies (Lockheed Martin, BAE Systems, Rocket Lab, Northrop Grumman, SpaceX), that name a security clearance, updated daily."
 ---
 
 # Cleared rf, communications and payloads jobs in space
 
-**121 open at 31 companies, most at Lockheed Martin, BAE Systems, Rocket Lab, Northrop Grumman, Viasat. Updated 31 Dec 2026.**
+**121 open at 31 companies, most at Lockheed Martin, BAE Systems, Rocket Lab, Northrop Grumman, SpaceX. Updated 1 Jan 2027.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/rf-communications?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 

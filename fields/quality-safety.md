@@ -5,7 +5,7 @@ description: "101 open quality and mission assurance roles at US space companies
 
 # Cleared quality and mission assurance jobs in space
 
-**101 open at 21 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, Millennium Space Systems, NASA Jet Propulsion Laboratory (JPL). Updated 31 Dec 2026.**
+**101 open at 21 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, Millennium Space Systems, NASA Jet Propulsion Laboratory (JPL). Updated 1 Jan 2027.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/quality-safety?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
