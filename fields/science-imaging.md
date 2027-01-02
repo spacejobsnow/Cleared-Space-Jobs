@@ -1,11 +1,11 @@
 ---
 title: "Cleared science, imaging and earth data jobs in space"
-description: "82 open science, imaging and earth data roles at US space companies (Lockheed Martin, Booz Allen Hamilton, L3Harris, Johns Hopkins APL, SciTec), that name a security clearance, updated daily."
+description: "81 open science, imaging and earth data roles at US space companies (Lockheed Martin, Booz Allen Hamilton, L3Harris, Johns Hopkins APL, Northrop Grumman), that name a security clearance, updated daily."
 ---
 
 # Cleared science, imaging and earth data jobs in space
 
-**82 open at 25 companies, most at Lockheed Martin, Booz Allen Hamilton, L3Harris, Johns Hopkins APL, SciTec. Updated 2 Jan 2027.**
+**81 open at 24 companies, most at Lockheed Martin, Booz Allen Hamilton, L3Harris, Johns Hopkins APL, Northrop Grumman. Updated 2 Jan 2027.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/science-imaging?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -34,11 +34,10 @@ US roles whose posting names a security clearance, read each night from each com
 | **L3Harris** | [Scientist, Systems Engineer (Innovation Chief Engineer) - Optical Payloads](https://spacejobs.now/jobs/l3harris/scientist-systems-engineer-innovation-chief-engineer-optical-payloads?utm_source=github&utm_medium=cleared-list) | Rochester, NY | $133,000–$247,000/yr | Dec 21 |
 | **Array Labs** | [HRR/ISAR Engineer](https://spacejobs.now/jobs/array-labs/hrr-isar-engineer?utm_source=github&utm_medium=cleared-list) | Redwood City, CA | $150,000–$300,000/yr | Dec 18 |
 | **Lockheed Martin** | [Research Scientist - E2](https://spacejobs.now/jobs/lockheed-martin/research-scientist-e2?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $91,200–$169,400/yr | Dec 18 |
-| **Vantor** | [Machine Learning Engineer (TS/SCI)](https://spacejobs.now/jobs/vantor/machine-learning-engineer-ts-sci?utm_source=github&utm_medium=cleared-list) | Herndon, VA | $165,000–$205,700/yr | Dec 18 |
 | **Lockheed Martin** | [Signal Image Process Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/signal-image-process-engineer-stf-e4?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $135,700–$251,900/yr | Dec 15 |
 | **Lockheed Martin** | [Satellite Mission Analysis - Data Scientist- E2](https://spacejobs.now/jobs/lockheed-martin/satellite-mission-analysis-data-scientist-e2?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $91,200–$169,400/yr | Dec 15 |
 | **Northrop Grumman** | [Principal Data Scientist/Sr. Principal Data Scientist](https://spacejobs.now/jobs/northrop-grumman/principal-data-scientist-sr-principal-data-scientist?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $129,500–$194,500/yr | Dec 15 |
-| **Northrop Grumman** | [Space Systems Principal/Sr Principal AI Engineer Software](https://spacejobs.now/jobs/northrop-grumman/space-systems-principal-sr-principal-ai-engineer-software?utm_source=github&utm_medium=cleared-list) | Linthicum Heights, MD | $136,000–$204,000/yr | Dec 15 |
+| **Northrop Grumman** | [Space Systems Principal/Sr Principal AI Engineer Software](https://spacejobs.now/jobs/northrop-grumman/space-systems-principal-sr-principal-ai-engineer-software?utm_source=github&utm_medium=cleared-list) | Linthicum, MD | $136,000–$204,000/yr | Dec 15 |
 | **Lockheed Martin** | [Electro-Optical Engineer Staff](https://spacejobs.now/jobs/lockheed-martin/electro-optical-engineer-staff?utm_source=github&utm_medium=cleared-list) | Louisville, CO and 1 more | $135,700–$280,000/yr | Dec 14 |
 | **Anduril** | [Computer Vision Engineer, Space Special Programs](https://spacejobs.now/jobs/anduril/computer-vision-engineer-space-special-programs?utm_source=github&utm_medium=cleared-list) | Chantilly, Virginia | $191,000–$254,000/yr | Dec 14 |
 | **L3Harris** | [Lead, Optical Engineering](https://spacejobs.now/jobs/l3harris/lead-optical-engineering?utm_source=github&utm_medium=cleared-list) | Fort Wayne, IN and 1 more |  | Dec 12 |

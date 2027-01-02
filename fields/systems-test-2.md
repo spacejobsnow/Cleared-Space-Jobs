@@ -1,16 +1,29 @@
 ---
 title: "Cleared systems, integration and test jobs in space, part 2"
-description: "596 open systems, integration and test roles at US space companies (Northrop Grumman, Lockheed Martin, L3Harris, BAE Systems, RTX), that name a security clearance, updated daily."
+description: "610 open systems, integration and test roles at US space companies (Northrop Grumman, Lockheed Martin, L3Harris, BAE Systems, Boeing), that name a security clearance, updated daily."
 ---
 
 # Cleared systems, integration and test jobs in space, part 2
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 348 to 596 of 596. Part [1](systems-test.md), 2
+Jobs 349 to 610 of 610. Part [1](systems-test.md), 2
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Stellar Solutions** | [Senior Systems and Integration Engineer - Space-Based Environmental Monitoring](https://spacejobs.now/jobs/stellar-solutions/senior-systems-and-integration-engineer-space-based-environmental-monitoring?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $146,000–$185,000/yr | Nov 9 |
+| **Stellar Solutions** | [Test Engineer - Missile Warning](https://spacejobs.now/jobs/stellar-solutions/test-engineer-missile-warning?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $115,000–$157,000/yr | Nov 9 |
+| **Stellar Solutions** | [Digital Systems Engineer - Space RCO](https://spacejobs.now/jobs/stellar-solutions/digital-systems-engineer-space-rco?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM | $135,000–$165,000/yr | Nov 9 |
+| **Stellar Solutions** | [Systems Engineer - Space RCO](https://spacejobs.now/jobs/stellar-solutions/systems-engineer-space-rco?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM | $151,000–$170,000/yr | Nov 9 |
+| **SciTec** | [Associate / Staff Digital Systems Engineer (EOS)](https://spacejobs.now/jobs/scitec/associate-staff-digital-systems-engineer-eos?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $88,000–$124,000/yr | Nov 9 |
+| **SciTec** | [Senior Staff / Senior Systems Integration Engineer (Clearance Required)](https://spacejobs.now/jobs/scitec/senior-staff-senior-systems-integration-engineer-clearance-required?utm_source=github&utm_medium=cleared-list) | Aurora, Colorado | $127,000–$193,000/yr | Nov 9 |
+| **SciTec** | [Staff / Senior Staff Systems Engineer](https://spacejobs.now/jobs/scitec/staff-senior-staff-systems-engineer?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $102,000–$157,000/yr | Nov 9 |
+| **SciTec** | [Staff / Senior Staff Test Automation Engineer](https://spacejobs.now/jobs/scitec/staff-senior-staff-test-automation-engineer?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $102,000–$157,000/yr | Nov 9 |
+| **SciTec** | [Staff / Senior Staff Test Automation Engineer (Clearance Required)](https://spacejobs.now/jobs/scitec/staff-senior-staff-test-automation-engineer-clearance-required?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $102,000–$157,000/yr | Nov 9 |
+| **SciTec** | [Systems Engineering Lead](https://spacejobs.now/jobs/scitec/systems-engineering-lead?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $156,000–$235,000/yr | Nov 9 |
+| **Northrop Grumman** | [Mechanical Engineer - Level 5 - Space Vehicle SE/AI&T Lead - Linthicum](https://spacejobs.now/jobs/northrop-grumman/mechanical-engineer-level-5-space-vehicle-se-ai-t-lead-linthicum?utm_source=github&utm_medium=cleared-list) | Linthicum, MD | $169,000–$253,600/yr | Nov 9 |
+| **L3Harris** | [Scientist, Systems Engineering (Chief Systems Engineer)](https://spacejobs.now/jobs/l3harris/scientist-systems-engineering-chief-systems-engineer?utm_source=github&utm_medium=cleared-list) | Fort Wayne, IN |  | Nov 7 |
+| **BAE Systems** | [Senior System Test Engineer - Mechanisms and Test Scripts - $10K Sign on Bonus](https://spacejobs.now/jobs/bae-systems-space/senior-system-test-engineer-mechanisms-and-test-scripts-10k-sign-on-bonus?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $97,008–$164,914/yr | Nov 6 |
 | **Viasat** | [Senior Systems Engineer - RF Sensing and Mission Systems](https://spacejobs.now/jobs/viasat/senior-systems-engineer-rf-sensing-and-mission-systems?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $180,500–$285,000/yr | Nov 6 |
 | **Iridium** | [Systems Engineer III](https://spacejobs.now/jobs/iridium/systems-engineer-iii?utm_source=github&utm_medium=cleared-list) | Reston, VA and 1 more | $95,000–$125,000/yr | Nov 6 |
 | **Lockheed Martin** | [Systems Engineer Senior (Level 3)](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-senior-level-3?utm_source=github&utm_medium=cleared-list) | Highlands Ranch, CO and 2 more | $95,900–$178,100/yr | Nov 6 |
@@ -213,6 +226,7 @@ Jobs 348 to 596 of 596. Part [1](systems-test.md), 2
 | **Lockheed Martin** | [EMI/EMC Engineer](https://spacejobs.now/jobs/lockheed-martin/emi-emc-engineer?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $95,900–$178,100/yr | Sep 21 |
 | **Lockheed Martin** | [Hardware in the Loop Modeling and Simulation Engineer](https://spacejobs.now/jobs/lockheed-martin/hardware-in-the-loop-modeling-and-simulation-engineer?utm_source=github&utm_medium=cleared-list) | Huntsville, AL and 1 more | $95,900–$178,100/yr | Sep 21 |
 | **SpaceX** | [Avionics Test Engineer (Starshield)](https://spacejobs.now/jobs/spacex/avionics-test-engineer-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $115,000–$140,000/yr | Sep 17 |
+| **Lockheed Martin** | [Spacecraft Integration & Test Manager](https://spacejobs.now/jobs/lockheed-martin/spacecraft-integration-test-manager?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $118,000–$219,100/yr | Sep 15 |
 | **RTX** | [Vision Systems - Principal Systems Engineer](https://spacejobs.now/jobs/rtx/vision-systems-principal-systems-engineer?utm_source=github&utm_medium=cleared-list) | Goleta, CA | $118,300–$224,900/yr | Sep 15 |
 | **Amazon Leo** | [System I&T Engineer, Amazon Leo for Government (ALG), SEIT / MFG](https://spacejobs.now/jobs/amazon-leo/system-i-t-engineer-amazon-leo-for-government-alg-seit-mfg?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $129,200–$204,600/yr | Sep 15 |
 | **Johns Hopkins APL** | [Kill Chain Engineer - El Segundo Field Office](https://spacejobs.now/jobs/johns-hopkins-apl/kill-chain-engineer-el-segundo-field-office?utm_source=github&utm_medium=cleared-list) | El Segundo, CA |  | Sep 11 |
@@ -229,7 +243,6 @@ Jobs 348 to 596 of 596. Part [1](systems-test.md), 2
 | **MITRE** | [Principal Missile Defense Space Systems Engineer](https://spacejobs.now/jobs/mitre/principal-missile-defense-space-systems-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $203,000–$243,600/yr | Aug 28 |
 | **MITRE** | [Space Systems Engineer (Intelligence Center)](https://spacejobs.now/jobs/mitre/space-systems-engineer-intelligence-center?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $203,000–$243,600/yr | Aug 28 |
 | **Lockheed Martin** | [Integration and Test - Test Engineer Mid Career](https://spacejobs.now/jobs/lockheed-martin/integration-and-test-test-engineer-mid-career?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $85,300–$158,300/yr | Aug 27 |
-| **Vantor** | [Sr. Mission Analysis Engineer – Aerospace Systems (TS/SCI)](https://spacejobs.now/jobs/vantor/sr-mission-analysis-engineer-aerospace-systems-ts-sci?utm_source=github&utm_medium=cleared-list) | Herndon, VA | $187,000–$205,700/yr | Aug 26 |
 | **Amazon Leo** | [Satellite Systems I&T Engineer, Space Networking Solutions](https://spacejobs.now/jobs/amazon-leo/satellite-systems-i-t-engineer-space-networking-solutions?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $129,200–$174,800/yr | Aug 24 |
 | **Amazon Leo** | [Space Systems Modeling and Analysis Engineer](https://spacejobs.now/jobs/amazon-leo/space-systems-modeling-and-analysis-engineer?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $129,200–$174,800/yr | Aug 24 |
 | **Amazon Leo** | [System Integration & Test Engineer, Amazon Leo for Government (ALG), SEIT / MFG](https://spacejobs.now/jobs/amazon-leo/system-integration-test-engineer-amazon-leo-for-government-alg-seit-mfg?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $151,200–$204,600/yr | Aug 21 |

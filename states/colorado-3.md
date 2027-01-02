@@ -7,7 +7,7 @@ description: "873 open space roles in Colorado (Lockheed Martin, BAE Systems, No
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 698 to 873 of 873. Part [1](colorado.md), [2](colorado-2.md), 3
+Jobs 697 to 873 of 873. Part [1](colorado.md), [2](colorado-2.md), 3
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
@@ -15,11 +15,11 @@ Jobs 698 to 873 of 873. Part [1](colorado.md), [2](colorado-2.md), 3
 | **Lockheed Martin** | [Hardware and Payload Architect](https://spacejobs.now/jobs/lockheed-martin/hardware-and-payload-architect?utm_source=github&utm_medium=cleared-list) | Highlands Ranch, CO | $166,900–$309,900/yr | Oct 6 |
 | **Lockheed Martin** | [Software Systems Architect Manager - Space Protection Programs](https://spacejobs.now/jobs/lockheed-martin/software-systems-architect-manager-space-protection-programs?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $166,900–$309,900/yr | Oct 6 |
 | **SciTec** | [Aerospace Systems Engineer](https://spacejobs.now/jobs/scitec/aerospace-systems-engineer?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $102,000–$157,000/yr | Oct 6 |
-| **Northrop Grumman** | [Electrical Engineer 3/4 (AHT)](https://spacejobs.now/jobs/northrop-grumman/electrical-engineer-3-4-aht?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $103,600–$155,400/yr | Oct 6 |
-| **Northrop Grumman** | [Electrical Engineer - Level 6](https://spacejobs.now/jobs/northrop-grumman/electrical-engineer-level-6?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $175,300–$262,900/yr | Oct 6 |
 | **Northrop Grumman** | [Sr. Principal Software Signal Processing Engineer](https://spacejobs.now/jobs/northrop-grumman/sr-principal-software-signal-processing-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $129,300–$193,900/yr | Oct 6 |
 | **Northrop Grumman** | [Kinematic Modeling & Simulation Systems Engineer - Level 2 or 3 (AHT)](https://spacejobs.now/jobs/northrop-grumman/kinematic-modeling-simulation-systems-engineer-level-2-or-3-aht?utm_source=github&utm_medium=cleared-list) | Schriever AFB, CO | $83,400–$125,200/yr | Oct 6 |
 | **Northrop Grumman** | [Sr. Principal Systems Engineer – Ground-Based Radar](https://spacejobs.now/jobs/northrop-grumman/sr-principal-systems-engineer-ground-based-radar?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $122,800–$213,400/yr | Oct 6 |
+| **Northrop Grumman** | [Electrical Engineer 3/4 (AHT)](https://spacejobs.now/jobs/northrop-grumman/electrical-engineer-3-4-aht?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $103,600–$155,400/yr | Oct 6 |
+| **Northrop Grumman** | [Electrical Engineer - Level 6](https://spacejobs.now/jobs/northrop-grumman/electrical-engineer-level-6?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $175,300–$262,900/yr | Oct 6 |
 | **True Anomaly** | [Technical Program Manager, Payloads](https://spacejobs.now/jobs/true-anomaly/technical-program-manager-payloads?utm_source=github&utm_medium=cleared-list) | Denver, CO | $120,000–$175,000/yr | Oct 5 |
 | **True Anomaly** | [Senior Propulsion Development Engineer, Test Stand](https://spacejobs.now/jobs/true-anomaly/senior-propulsion-development-engineer-test-stand?utm_source=github&utm_medium=cleared-list) | Denver, CO | $165,000/yr | Oct 5 |
 | **True Anomaly** | [Senior Propulsion Engineer, Design (Combustion Devices)](https://spacejobs.now/jobs/true-anomaly/senior-propulsion-engineer-design-combustion-devices?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $165,000/yr | Oct 5 |
@@ -95,6 +95,7 @@ Jobs 698 to 873 of 873. Part [1](colorado.md), [2](colorado-2.md), 3
 | **Lockheed Martin** | [A/AI Software & Systems Architect Sr](https://spacejobs.now/jobs/lockheed-martin/a-ai-software-systems-architect-sr?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 2 more | $110,300–$204,900/yr | Sep 17 |
 | **York Space Systems** | [DoW Skillbridge (Active US Military) - Flight Software](https://spacejobs.now/jobs/york-space-systems/dow-skillbridge-active-us-military-flight-software?utm_source=github&utm_medium=cleared-list) | Greenwood Village, CO |  | Sep 17 |
 | **RTX** | [Senior Manager, Program Management](https://spacejobs.now/jobs/rtx/senior-manager-program-management?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $132,400–$251,600/yr | Sep 16 |
+| **Lockheed Martin** | [Spacecraft Integration & Test Manager](https://spacejobs.now/jobs/lockheed-martin/spacecraft-integration-test-manager?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $118,000–$219,100/yr | Sep 15 |
 | **Lockheed Martin** | [Edge Processing and Electronics Sr. Program Manager](https://spacejobs.now/jobs/lockheed-martin/edge-processing-and-electronics-sr-program-manager?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 2 more | $205,300–$381,300/yr | Sep 15 |
 | **Lockheed Martin** | [Capture Manager - Business Development Analyst](https://spacejobs.now/jobs/lockheed-martin/capture-manager-business-development-analyst?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $145,100–$269,500/yr | Sep 15 |
 | **Ursa Major** | [Staff Design Engineer, Solid Rocket Motor Cases](https://spacejobs.now/jobs/ursa-major/staff-design-engineer-solid-rocket-motor-cases?utm_source=github&utm_medium=cleared-list) | Berthoud, Colorado | $143,360–$179,200/yr | Sep 14 |

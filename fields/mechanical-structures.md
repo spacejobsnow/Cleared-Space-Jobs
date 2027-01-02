@@ -1,11 +1,11 @@
 ---
 title: "Cleared mechanical, structures and thermal jobs in space"
-description: "204 open mechanical, structures and thermal roles at US space companies (Lockheed Martin, Northrop Grumman, Inversion Space, L3Harris, True Anomaly), that name a security clearance, updated daily."
+description: "208 open mechanical, structures and thermal roles at US space companies (Lockheed Martin, Northrop Grumman, Inversion Space, L3Harris, True Anomaly), that name a security clearance, updated daily."
 ---
 
 # Cleared mechanical, structures and thermal jobs in space
 
-**204 open at 30 companies, most at Lockheed Martin, Northrop Grumman, Inversion Space, L3Harris, True Anomaly. Updated 2 Jan 2027.**
+**208 open at 30 companies, most at Lockheed Martin, Northrop Grumman, Inversion Space, L3Harris, True Anomaly. Updated 2 Jan 2027.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/mechanical-structures?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -32,7 +32,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Republic Space** | [Sr. Mechanical Engineer (Thermal)](https://spacejobs.now/jobs/airbus-us-space-and-defense/sr-mechanical-engineer-thermal?utm_source=github&utm_medium=cleared-list) | Merritt Island, FL and 1 more |  | Dec 21 |
 | **Northrop Grumman** | [Ceramics Matrix Composite Materials & Process Engineer Level 2 or Level 3](https://spacejobs.now/jobs/northrop-grumman/ceramics-matrix-composite-materials-process-engineer-level-2-or-level-3?utm_source=github&utm_medium=cleared-list) | San Diego, CA | $85,500–$128,500/yr | Dec 21 |
 | **Northrop Grumman** | [Mechanical Design Engineer - Level 4 - Northern Virginia](https://spacejobs.now/jobs/northrop-grumman/mechanical-design-engineer-level-4-northern-virginia?utm_source=github&utm_medium=cleared-list) | Dulles, VA and 1 more | $147,500–$221,000/yr | Dec 21 |
-| **Northrop Grumman** | [Structural Analysis Engineer - Level 2/3 - Baltimore](https://spacejobs.now/jobs/northrop-grumman/structural-analysis-engineer-level-2-3-baltimore?utm_source=github&utm_medium=cleared-list) | Linthicum Heights, MD | $90,000–$135,000/yr | Dec 21 |
+| **Northrop Grumman** | [Structural Analysis Engineer - Level 2/3 - Baltimore](https://spacejobs.now/jobs/northrop-grumman/structural-analysis-engineer-level-2-3-baltimore?utm_source=github&utm_medium=cleared-list) | Linthicum, MD | $90,000–$135,000/yr | Dec 21 |
 | **Northrop Grumman** | [Structural Analysis Engineer - Level 4 - Baltimore](https://spacejobs.now/jobs/northrop-grumman/structural-analysis-engineer-level-4-baltimore?utm_source=github&utm_medium=cleared-list) | Baltimore, MD | $140,500–$211,000/yr | Dec 21 |
 | **Northrop Grumman** | [Thermal Analysis Engineer - Level 2/3 - Baltimore](https://spacejobs.now/jobs/northrop-grumman/thermal-analysis-engineer-level-2-3-baltimore?utm_source=github&utm_medium=cleared-list) | Baltimore, MD | $90,000–$135,000/yr | Dec 21 |
 | **Northrop Grumman** | [Thermal Analysis Engineer - Level 4 - Baltimore](https://spacejobs.now/jobs/northrop-grumman/thermal-analysis-engineer-level-4-baltimore?utm_source=github&utm_medium=cleared-list) | Baltimore, MD | $140,500–$211,000/yr | Dec 21 |
@@ -47,6 +47,9 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Mechanical Engineer Lead](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-lead?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $104,900–$194,700/yr | Dec 17 |
 | **Lockheed Martin** | [EGSE Lead - Electro Mechanical Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/egse-lead-electro-mechanical-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $95,900–$178,100/yr | Dec 17 |
 | **Northrop Grumman** | [Principal Adhesives and Coatings Research Scientist - 3](https://spacejobs.now/jobs/northrop-grumman/principal-adhesives-and-coatings-research-scientist-3?utm_source=github&utm_medium=cleared-list) | Corinne, UT | $101,500–$152,500/yr | Dec 17 |
+| **Boeing** | [Experienced Structural & Payload Design Engineer](https://spacejobs.now/jobs/boeing/experienced-structural-payload-design-engineer?utm_source=github&utm_medium=cleared-list) | Titusville, FL | $103,700–$140,300/yr | Dec 17 |
+| **Boeing** | [Senior Structural & Payloads Design Engineer](https://spacejobs.now/jobs/boeing/senior-structural-payloads-design-engineer?utm_source=github&utm_medium=cleared-list) | Titusville, FL | $126,650–$171,350/yr | Dec 17 |
+| **Boeing** | [Structural Analysis Engineer, Associate, Mid-Level, or Senior](https://spacejobs.now/jobs/boeing/structural-analysis-engineer-associate-mid-level-or-senior?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $90,950–$123,050/yr | Dec 17 |
 | **True Anomaly** | [Mechanical Engineer, Missile Defense (III-Senior)](https://spacejobs.now/jobs/true-anomaly/mechanical-engineer-missile-defense-iii-senior?utm_source=github&utm_medium=cleared-list) | Denver, CO | $110,000–$190,000/yr | Dec 16 |
 | **Lockheed Martin** | [Mechanical Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-asc-early-career?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $65,500–$121,700/yr | Dec 16 |
 | **Lockheed Martin** | [Mechanical Engineer Sr (Thermal Analysis III)](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-sr-thermal-analysis-iii?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 1 more | $106,600–$198,000/yr | Dec 16 |
@@ -101,7 +104,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Thermal Analyst](https://spacejobs.now/jobs/lockheed-martin/thermal-analyst?utm_source=github&utm_medium=cleared-list) | Severn, MD | $95,900–$178,100/yr | Nov 25 |
 | **Lockheed Martin** | [Electro Mechanical Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/electro-mechanical-engineer-stf-e4?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $118,000–$219,100/yr | Nov 24 |
 | **Millennium Space Systems** | [Spacecraft Thermal Engineer (Mid to Senior Career)](https://spacejobs.now/jobs/millennium-space-systems/spacecraft-thermal-engineer-mid-to-senior-career?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $102,000–$182,500/yr | Nov 24 |
-| **Northrop Grumman** | [Electromechanical Engineer Level 5 - Linthicum](https://spacejobs.now/jobs/northrop-grumman/electromechanical-engineer-level-5-linthicum?utm_source=github&utm_medium=cleared-list) | Linthicum Heights, MD | $175,000–$262,500/yr | Nov 24 |
+| **Northrop Grumman** | [Electromechanical Engineer Level 5 - Linthicum](https://spacejobs.now/jobs/northrop-grumman/electromechanical-engineer-level-5-linthicum?utm_source=github&utm_medium=cleared-list) | Linthicum, MD | $175,000–$262,500/yr | Nov 24 |
 | **Lockheed Martin** | [Mechanical/Stress Engineer](https://spacejobs.now/jobs/lockheed-martin/mechanical-stress-engineer?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $70,500–$130,900/yr | Nov 23 |
 | **Ursa Major** | [Staff Design Engineer, Thrust Vector Control](https://spacejobs.now/jobs/ursa-major/staff-design-engineer-thrust-vector-control?utm_source=github&utm_medium=cleared-list) | Berthoud, Colorado | $143,360–$179,200/yr | Nov 23 |
 | **Lockheed Martin** | [Mechanical Design Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/mechanical-design-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 1 more | $95,900–$178,100/yr | Nov 23 |
@@ -128,6 +131,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **X-Bow Systems** | [Dynamics Engineer](https://spacejobs.now/jobs/x-bow-systems/dynamics-engineer?utm_source=github&utm_medium=cleared-list) | Remote (United States) |  | Nov 9 |
 | **X-Bow Systems** | [Mechanical Engineer (5+ years): Mechanical-Fluidic Systems](https://spacejobs.now/jobs/x-bow-systems/mechanical-engineer-5-years-mechanical-fluidic-systems?utm_source=github&utm_medium=cleared-list) | Socorro, NM |  | Nov 9 |
 | **X-Bow Systems** | [Mechanical Tooling/Equipment Development Engineer](https://spacejobs.now/jobs/x-bow-systems/mechanical-tooling-equipment-development-engineer?utm_source=github&utm_medium=cleared-list) | Luling, TX |  | Nov 9 |
+| **Boeing** | [Structural & Payload Design Engineer (Senior or Principal)](https://spacejobs.now/jobs/boeing/structural-payload-design-engineer-senior-or-principal?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $165,750–$224,250/yr | Nov 9 |
 | **Lockheed Martin** | [Engineering Aide Senior Specialist](https://spacejobs.now/jobs/lockheed-martin/engineering-aide-senior-specialist?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $69,400–$128,800/yr | Nov 5 |
 | **Trinzic** | [Defense & Intel (D&I) - Mechanical Engineering Internship](https://spacejobs.now/jobs/trinzic/defense-intel-d-i-mechanical-engineering-internship?utm_source=github&utm_medium=cleared-list) | Chantilly, VA | $18–$35/hr | Nov 5 |
 | **Northrop Grumman** | [Principal/Sr. Principal Structural Analysis Engineer (Active TS or SCI)](https://spacejobs.now/jobs/northrop-grumman/principal-sr-principal-structural-analysis-engineer-active-ts-or-sci?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA | $114,000–$171,000/yr | Nov 5 |

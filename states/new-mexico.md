@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in New Mexico"
-description: "39 open space roles in New Mexico (Peraton, Lockheed Martin, Omitron, Space Dynamics Laboratory, Stellar Solutions), that name a security clearance, updated daily."
+description: "46 open space roles in New Mexico (Peraton, Boeing, Lockheed Martin, Omitron, Space Dynamics Laboratory), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in New Mexico
 
-**39 open at 10 companies, most at Peraton, Lockheed Martin, Omitron, Space Dynamics Laboratory, Stellar Solutions. Updated 2 Jan 2027.**
+**46 open at 10 companies, most at Peraton, Boeing, Lockheed Martin, Omitron, Space Dynamics Laboratory. Updated 2 Jan 2027.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/new-mexico?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -16,11 +16,18 @@ US roles whose posting names a security clearance, read each night from each com
 | **Parsons** | [Software Engineer](https://spacejobs.now/jobs/parsons/software-engineer?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM | $74,800–$130,900/yr | Dec 28 |
 | **Parsons** | [Aerospace Spacecraft Operations Controller](https://spacejobs.now/jobs/parsons/aerospace-spacecraft-operations-controller?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM | $88,400–$154,700/yr | Dec 27 |
 | **Lockheed Martin** | [Systems Administration Sr - E3](https://spacejobs.now/jobs/lockheed-martin/systems-administration-sr-e3?utm_source=github&utm_medium=cleared-list) | Boulder, CO and 3 more | $85,300–$178,100/yr | Dec 22 |
+| **Boeing** | [Software Systems Engineer (Experienced or Senior)](https://spacejobs.now/jobs/boeing/software-systems-engineer-experienced-or-senior?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM | $118,150–$171,350/yr | Dec 17 |
 | **BAE Systems** | [Principal Engineer – Space Vehicle](https://spacejobs.now/jobs/bae-systems-space/principal-engineer-space-vehicle?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM | $96,623–$164,259/yr | Dec 15 |
 | **Lockheed Martin** | [Satellite Mission Engr Stf - E4](https://spacejobs.now/jobs/lockheed-martin/satellite-mission-engr-stf-e4?utm_source=github&utm_medium=cleared-list) | Fort Belvoir, VA and 2 more | $104,900–$219,100/yr | Dec 15 |
+| **Boeing** | [Senior Software Engineer – Mission Systems Embedded Software Lead](https://spacejobs.now/jobs/boeing/senior-software-engineer-mission-systems-embedded-software-lead?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM | $198,050–$286,350/yr | Dec 15 |
+| **Boeing** | [Associate Software Engineer](https://spacejobs.now/jobs/boeing/associate-software-engineer?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM | $99,450–$143,750/yr | Dec 15 |
+| **Boeing** | [Software Engineer (Experienced or Senior)](https://spacejobs.now/jobs/boeing/software-engineer-experienced-or-senior?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM | $126,650–$182,850/yr | Dec 15 |
+| **Boeing** | [Software Test & Verification Engineer (Experienced or Senior)](https://spacejobs.now/jobs/boeing/software-test-verification-engineer-experienced-or-senior?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM | $104,550–$151,800/yr | Dec 15 |
+| **Boeing** | [ASIC/FPGA Design and Verification Engineer - (Lead, Senior, or Principal)](https://spacejobs.now/jobs/boeing/asic-fpga-design-and-verification-engineer-lead-senior-or-principal?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM | $136,850–$185,150/yr | Dec 14 |
 | **Space Dynamics Laboratory** | [Mission Engineer - Spectrum Management & RF Coordination](https://spacejobs.now/jobs/space-dynamics-laboratory/mission-engineer-spectrum-management-rf-coordination?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM and 3 more | $123,000–$200,000/yr | Dec 12 |
 | **Lockheed Martin** | [Satellite Mission Engr Sr - E3](https://spacejobs.now/jobs/lockheed-martin/satellite-mission-engr-sr-e3?utm_source=github&utm_medium=cleared-list) | Grand Forks, ND and 4 more | $76,700–$178,100/yr | Dec 10 |
 | **Lockheed Martin** | [Multifunctional Engineering & Science Mgr - L5](https://spacejobs.now/jobs/lockheed-martin/multifunctional-engineering-science-mgr-l5?utm_source=github&utm_medium=cleared-list) | Boulder, CO and 1 more | $129,000–$269,500/yr | Dec 10 |
+| **Boeing** | [Project Management Specialist (Project Planner Scheduler)](https://spacejobs.now/jobs/boeing/project-management-specialist-project-planner-scheduler?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM | $118,150–$159,850/yr | Dec 7 |
 | **Rocket Lab** | [Senior Contracts Manager](https://spacejobs.now/jobs/rocket-lab/senior-contracts-manager?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM |  | Dec 3 |
 | **Rocket Lab** | [Principal Contracts Manager](https://spacejobs.now/jobs/rocket-lab/principal-contracts-manager?utm_source=github&utm_medium=cleared-list) | Albuquerque, NM |  | Dec 3 |
 | **Peraton** | [Aerospace Engineer](https://spacejobs.now/jobs/peraton/aerospace-engineer?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM |  | Dec 2 |

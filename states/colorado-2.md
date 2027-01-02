@@ -7,10 +7,15 @@ description: "873 open space roles in Colorado (Lockheed Martin, BAE Systems, No
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 354 to 697 of 873. Part [1](colorado.md), 2, [3](colorado-3.md)
+Jobs 353 to 696 of 873. Part [1](colorado.md), 2, [3](colorado-3.md)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Lockheed Martin** | [Associate Manager - Guidance, Navigation, & Control (GNC) Hardware - Top Secret required](https://spacejobs.now/jobs/lockheed-martin/associate-manager-guidance-navigation-control-gnc-hardware-top-secret-required?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $135,700–$251,900/yr | Nov 24 |
+| **True Anomaly** | [Facility Security Officer (FSO)](https://spacejobs.now/jobs/true-anomaly/facility-security-officer-fso?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO and 1 more | $85,000–$120,000/yr | Nov 24 |
+| **True Anomaly** | [Physical Security Manager](https://spacejobs.now/jobs/true-anomaly/physical-security-manager?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $120,000–$175,000/yr | Nov 24 |
+| **Lockheed Martin** | [Dev Sec Engineering Stf - E4](https://spacejobs.now/jobs/lockheed-martin/dev-sec-engineering-stf-e4?utm_source=github&utm_medium=cleared-list) | Boulder, CO and 2 more | $120,600–$251,900/yr | Nov 24 |
+| **Redwire** | [Sr Principal Spacecraft Architect - Centennial, CO](https://spacejobs.now/jobs/redwire/sr-principal-spacecraft-architect-centennial-co?utm_source=github&utm_medium=cleared-list) | Centennial, CO | $170,000–$250,000/yr | Nov 24 |
 | **Lockheed Martin** | [Program Quality Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/program-quality-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $95,900–$178,100/yr | Nov 24 |
 | **Peraton** | [Software Architect- Space Systems](https://spacejobs.now/jobs/peraton/software-architect-space-systems?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO |  | Nov 24 |
 | **True Anomaly** | [Operations Engineer](https://spacejobs.now/jobs/true-anomaly/operations-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $70,000–$100,000/yr | Nov 24 |
@@ -47,9 +52,7 @@ Jobs 354 to 697 of 873. Part [1](colorado.md), 2, [3](colorado-3.md)
 | **RTX** | [DSP Software Developer II (Onsite)](https://spacejobs.now/jobs/rtx/dsp-software-developer-ii-onsite?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $68,900–$131,100/yr | Nov 19 |
 | **Northrop Grumman** | [Sr Principal Engineer Systems (Global Interface) (26-505)](https://spacejobs.now/jobs/northrop-grumman/sr-principal-engineer-systems-global-interface-26-505?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $134,000–$201,000/yr | Nov 19 |
 | **Northrop Grumman** | [Systems Engineer - Global SE Interface Lead - (26-504)](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-global-se-interface-lead-26-504?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $134,000–$201,000/yr | Nov 19 |
-| **L3Harris** | [Associate, Systems Engineering (Colorado Springs, CO)](https://spacejobs.now/jobs/l3harris/associate-systems-engineering-colorado-springs-co?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $62,000–$115,000/yr | Nov 19 |
 | **L3Harris** | [Senior Specialist, Systems Engineer (Colorado Springs, CO)](https://spacejobs.now/jobs/l3harris/senior-specialist-systems-engineer-colorado-springs-co?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $93,500–$171,500/yr | Nov 19 |
-| **L3Harris** | [Sr. Associate, Systems Engineering](https://spacejobs.now/jobs/l3harris/sr-associate-systems-engineering?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $70,500–$130,500/yr | Nov 19 |
 | **Lockheed Martin** | [Subcontract Administration Sr - E3](https://spacejobs.now/jobs/lockheed-martin/subcontract-administration-sr-e3?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 5 more | $72,500–$151,300/yr | Nov 18 |
 | **Lockheed Martin** | [ASIC & FPGA Design Engineering Mgr - L5](https://spacejobs.now/jobs/lockheed-martin/asic-fpga-design-engineering-mgr-l5?utm_source=github&utm_medium=cleared-list) | Highlands Ranch, CO | $166,900–$309,900/yr | Nov 18 |
 | **Lockheed Martin** | [Systems Integration/Test Engineer Asc](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-asc?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $65,500–$121,700/yr | Nov 18 |
@@ -214,16 +217,13 @@ Jobs 354 to 697 of 873. Part [1](colorado.md), 2, [3](colorado-3.md)
 | **BAE Systems** | [Engineer Senior – Quality Program](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-quality-program?utm_source=github&utm_medium=cleared-list) | Westminster, CO | $97,008–$164,914/yr | Oct 30 |
 | **BAE Systems** | [Inspector II](https://spacejobs.now/jobs/bae-systems-space/inspector-ii?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $47,614–$76,181/yr | Oct 30 |
 | **BAE Systems** | [Senior Program Quality Engineer](https://spacejobs.now/jobs/bae-systems-space/senior-program-quality-engineer?utm_source=github&utm_medium=cleared-list) | Westminster, CO | $97,008–$164,914/yr | Oct 30 |
-| **BAE Systems** | [Manager I - Capture Management](https://spacejobs.now/jobs/bae-systems-space/manager-i-capture-management?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $132,962–$226,035/yr | Oct 30 |
 | **BAE Systems** | [Principal Systems Storage Administrator](https://spacejobs.now/jobs/bae-systems-space/principal-systems-storage-administrator?utm_source=github&utm_medium=cleared-list) | Westminster, CO | $118,095–$200,762/yr | Oct 30 |
 | **BAE Systems** | [Senior Engineer - Advanced Test Software](https://spacejobs.now/jobs/bae-systems-space/senior-engineer-advanced-test-software?utm_source=github&utm_medium=cleared-list) | Westminster, CO | $97,008–$164,914/yr | Oct 30 |
 | **Northrop Grumman** | [Python Software Engineer Level 2 or 3 (AHT)](https://spacejobs.now/jobs/northrop-grumman/python-software-engineer-level-2-or-3-aht?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $91,800–$137,600/yr | Oct 30 |
 | **CACI** | [Embedded Software Engineer](https://spacejobs.now/jobs/caci/embedded-software-engineer?utm_source=github&utm_medium=cleared-list) | Florham Park, NJ and 1 more | $69,100–$198,200/yr | Oct 30 |
-| **BAE Systems** | [Engineer Sr Principal - EMI/EMC - $40,000 Sign-On Bonus](https://spacejobs.now/jobs/bae-systems-space/engineer-sr-principal-emi-emc-40-000-sign-on-bonus?utm_source=github&utm_medium=cleared-list) | Westminster, CO | $132,962–$226,035/yr | Oct 30 |
 | **BAE Systems** | [Engineer Senior Principal – GN&C - $15k Sign On Bonus](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-gn-c-15k-sign-on-bonus?utm_source=github&utm_medium=cleared-list) | Boulder, CO | $132,962–$226,035/yr | Oct 30 |
 | **BAE Systems** | [Engineer Senior Principal II – EOIR Architect](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-ii-eoir-architect?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $149,603–$254,317/yr | Oct 30 |
 | **BAE Systems** | [Engineer Senior Principal II – RF Systems Analyst - $25K Sign-On Bonus](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-ii-rf-systems-analyst-25k-sign-on-bonus?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $149,603–$254,317/yr | Oct 30 |
-| **BAE Systems** | [Manager III - Capture Management Solutions Architect](https://spacejobs.now/jobs/bae-systems-space/manager-iii-capture-management-solutions-architect?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $153,377–$260,743/yr | Oct 30 |
 | **BAE Systems** | [Principal Engineer – Ground/Application Software](https://spacejobs.now/jobs/bae-systems-space/principal-engineer-ground-application-software?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $118,095–$200,762/yr | Oct 30 |
 | **BAE Systems** | [Senior Principal Engineer – Ground/Application Software](https://spacejobs.now/jobs/bae-systems-space/senior-principal-engineer-ground-application-software?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $132,962–$226,035/yr | Oct 30 |
 | **BAE Systems** | [Chief Systems Engineer – Sr Principal SE](https://spacejobs.now/jobs/bae-systems-space/chief-systems-engineer-sr-principal-se?utm_source=github&utm_medium=cleared-list) | Broomfield, CO | $132,962–$226,035/yr | Oct 30 |

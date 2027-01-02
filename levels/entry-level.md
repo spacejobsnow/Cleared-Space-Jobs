@@ -1,11 +1,11 @@
 ---
 title: "Entry-level cleared space jobs"
-description: "113 open entry-level cleared roles at US space companies (Lockheed Martin, RTX, BAE Systems, CACI, Trinzic), updated daily."
+description: "114 open entry-level cleared roles at US space companies (Lockheed Martin, RTX, BAE Systems, Trinzic, CACI), updated daily."
 ---
 
 # Entry-level cleared space jobs
 
-**113 open at 21 companies, most at Lockheed Martin, RTX, BAE Systems, CACI, Trinzic. Updated 2 Jan 2027.**
+**114 open at 22 companies, most at Lockheed Martin, RTX, BAE Systems, Trinzic, CACI. Updated 2 Jan 2027.**
 
 Cleared roles whose posting takes people with no or little experience. The same list with pay and filters: [entry-level cleared space jobs on SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/entry-level?utm_source=github&utm_medium=cleared-list).
 
@@ -23,6 +23,7 @@ Cleared roles whose posting takes people with no or little experience. The same 
 | **MIT Lincoln Laboratory** | [Electronics for Contested Space IT Co-Op (Spring 2027) - Group 09-94](https://spacejobs.now/jobs/mit-lincoln-laboratory/electronics-for-contested-space-it-co-op-spring-2027-group-09-94?utm_source=github&utm_medium=cleared-list) | Lexington, MA | $25–$32/hr | Dec 23 |
 | **Lockheed Martin** | [Systems Engineer Intern](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-intern?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA | $25.18–$35.19/hr | Dec 23 |
 | **Lockheed Martin** | [FPGA Design or Verification Intern - Graduate Student](https://spacejobs.now/jobs/lockheed-martin/fpga-design-or-verification-intern-graduate-student?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 1 more | $33.51–$44.19/hr | Dec 23 |
+| **Boeing** | [Entry Level Command and Data Handling Network Engineer (Autonomous Navigation Systems)](https://spacejobs.now/jobs/boeing/entry-level-command-and-data-handling-network-engineer-autonomous-navigation-systems?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $80,750–$109,250/yr | Dec 23 |
 | **Lockheed Martin** | [Program Quality Engineer Asc - E1](https://spacejobs.now/jobs/lockheed-martin/program-quality-engineer-asc-e1?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $65,500–$121,700/yr | Dec 22 |
 | **Lockheed Martin** | [Mechanical Engineer - Intern](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-intern?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $20.14–$28.15/hr | Dec 22 |
 | **Lockheed Martin** | [College Student - Technical - Summer Intern](https://spacejobs.now/jobs/lockheed-martin/college-student-technical-summer-intern?utm_source=github&utm_medium=cleared-list) | Huntsville, AL | $20.14–$28.15/hr | Dec 18 |

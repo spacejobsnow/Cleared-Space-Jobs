@@ -1,16 +1,18 @@
 ---
 title: "Cleared business and programs jobs in space, part 2"
-description: "472 open business and programs roles at US space companies (Lockheed Martin, Northrop Grumman, Booz Allen Hamilton, L3Harris, Viasat), that name a security clearance, updated daily."
+description: "473 open business and programs roles at US space companies (Lockheed Martin, Northrop Grumman, Booz Allen Hamilton, L3Harris, Viasat), that name a security clearance, updated daily."
 ---
 
 # Cleared business and programs jobs in space, part 2
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 357 to 472 of 472. Part [1](business-programs.md), 2
+Jobs 357 to 473 of 473. Part [1](business-programs.md), 2
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **SciTec** | [Technical Program Manager (Radar)](https://spacejobs.now/jobs/scitec/technical-program-manager-radar?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $161,000–$232,000/yr | Oct 19 |
+| **Peraton** | [Direct-to-Earth (DTE) Project Manager / Space Programs](https://spacejobs.now/jobs/peraton/direct-to-earth-dte-project-manager-space-programs?utm_source=github&utm_medium=cleared-list) | Wallops Island, VA |  | Oct 16 |
 | **Planet** | [Senior Director, Product Management - Defense and Intelligence](https://spacejobs.now/jobs/planet/senior-director-product-management-defense-and-intelligence?utm_source=github&utm_medium=cleared-list) | Arlington, VA and 1 more | $228,700–$325,600/yr | Oct 16 |
 | **Northrop Grumman** | [Deputy Program Manager 2- ESPASat Product Line (Active Top Secret required)](https://spacejobs.now/jobs/northrop-grumman/deputy-program-manager-2-espasat-product-line-active-top-secret-required?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $161,100–$241,700/yr | Oct 16 |
 | **Rocket Lab** | [Principal Program Manager](https://spacejobs.now/jobs/rocket-lab/principal-program-manager?utm_source=github&utm_medium=cleared-list) | Tucson, AZ |  | Oct 14 |
@@ -120,7 +122,6 @@ Jobs 357 to 472 of 472. Part [1](business-programs.md), 2
 | **Inversion Space** | [Director of Business Development, Test and Targets](https://spacejobs.now/jobs/inversion-space/director-of-business-development-test-and-targets?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $220,000–$290,000/yr | Apr 17 |
 | **Planet** | [US Army Account Executive](https://spacejobs.now/jobs/planet/us-army-account-executive?utm_source=github&utm_medium=cleared-list) | Washington, DC | $105,150–$131,450/yr | Mar 16 |
 | **K2 Space** | [RF Payload Program Manager (TS//SCI)](https://spacejobs.now/jobs/k2-space/rf-payload-program-manager-ts-sci?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $125,000–$185,000/yr | Feb 17 |
-| **Amazon Leo** | [Sr. Solutions Architect, Amazon Leo for Government](https://spacejobs.now/jobs/amazon-leo/sr-solutions-architect-amazon-leo-for-government?utm_source=github&utm_medium=cleared-list) | Arlington, Virginia | $153,600–$207,800/yr | Jan 21 |
 | **SciTec** | [DoD Skillbridge Internship for Transitioning Military Service Members](https://spacejobs.now/jobs/scitec/dod-skillbridge-internship-for-transitioning-military-service-members?utm_source=github&utm_medium=cleared-list) | Princeton, California |  | Jan 8 |
 | **K2 Space** | [Spacecraft Program Manager (TS//SCI)](https://spacejobs.now/jobs/k2-space/spacecraft-program-manager-ts-sci?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $125,000–$185,000/yr | Dec 11 |
 | **Anduril** | [Senior Technical Program Manager, Space Systems](https://spacejobs.now/jobs/anduril/senior-technical-program-manager-space-systems?utm_source=github&utm_medium=cleared-list) | Costa Mesa, California | $167,000–$222,000/yr | Nov 25 |

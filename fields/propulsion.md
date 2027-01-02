@@ -1,11 +1,11 @@
 ---
 title: "Cleared propulsion jobs in space"
-description: "47 open propulsion roles at US space companies (Northrop Grumman, True Anomaly, L3Harris, Ursa Major, Voyager Technologies), that name a security clearance, updated daily."
+description: "48 open propulsion roles at US space companies (Northrop Grumman, L3Harris, True Anomaly, Ursa Major, Voyager Technologies), that name a security clearance, updated daily."
 ---
 
 # Cleared propulsion jobs in space
 
-**47 open at 18 companies, most at Northrop Grumman, True Anomaly, L3Harris, Ursa Major, Voyager Technologies. Updated 2 Jan 2027.**
+**48 open at 18 companies, most at Northrop Grumman, L3Harris, True Anomaly, Ursa Major, Voyager Technologies. Updated 2 Jan 2027.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/propulsion?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -21,6 +21,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [Propulsion Engineer - Level 2 or Level 3](https://spacejobs.now/jobs/northrop-grumman/propulsion-engineer-level-2-or-level-3?utm_source=github&utm_medium=cleared-list) | Gilbert, AZ | $81,500–$122,000/yr | Dec 21 |
 | **L3Harris** | [Specialist , Project Engineering](https://spacejobs.now/jobs/l3harris/specialist-project-engineering?utm_source=github&utm_medium=cleared-list) | Huntsville, AL |  | Dec 19 |
 | **SpaceX** | [Electric Propulsion Engineer, Mechanical (Starshield)](https://spacejobs.now/jobs/spacex/electric-propulsion-engineer-mechanical-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $115,000–$140,000/yr | Dec 16 |
+| **Boeing** | [Propulsion Systems Engineer, Mid-Career and Senior](https://spacejobs.now/jobs/boeing/propulsion-systems-engineer-mid-career-and-senior?utm_source=github&utm_medium=cleared-list) | FL | $112,200–$151,800/yr | Dec 15 |
 | **Northrop Grumman** | [Propulsion Mechanical Engineer - Level 2 - Northern Virginia](https://spacejobs.now/jobs/northrop-grumman/propulsion-mechanical-engineer-level-2-northern-virginia?utm_source=github&utm_medium=cleared-list) | Dulles, VA and 1 more | $94,000–$141,500/yr | Dec 14 |
 | **Northrop Grumman** | [Principal Engineer Propulsion](https://spacejobs.now/jobs/northrop-grumman/principal-engineer-propulsion?utm_source=github&utm_medium=cleared-list) | WV | $101,500–$152,500/yr | Dec 10 |
 | **Northrop Grumman** | [Sr Principal Engineer Propulsion](https://spacejobs.now/jobs/northrop-grumman/sr-principal-engineer-propulsion?utm_source=github&utm_medium=cleared-list) | WV | $127,000–$191,000/yr | Dec 10 |

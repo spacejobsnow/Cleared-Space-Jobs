@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Florida"
-description: "182 open space roles in Florida (Lockheed Martin, L3Harris, Republic Space, CACI, United Launch Alliance), that name a security clearance, updated daily."
+description: "191 open space roles in Florida (Lockheed Martin, L3Harris, Republic Space, Boeing, CACI), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Florida
 
-**182 open at 17 companies, most at Lockheed Martin, L3Harris, Republic Space, CACI, United Launch Alliance. Updated 2 Jan 2027.**
+**191 open at 18 companies, most at Lockheed Martin, L3Harris, Republic Space, Boeing, CACI. Updated 2 Jan 2027.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/florida?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -40,6 +40,9 @@ US roles whose posting names a security clearance, read each night from each com
 | **United Launch Alliance** | [Systems Engineer 4 (Vehicle Systems Support Engineer)](https://spacejobs.now/jobs/united-launch-alliance/systems-engineer-4-vehicle-systems-support-engineer?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL |  | Dec 22 |
 | **L3Harris** | [Senior Manager, Software Engineering (Technical Manager)](https://spacejobs.now/jobs/l3harris/senior-manager-software-engineering-technical-manager?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 22 |
 | **L3Harris** | [Senior Specialist, Structural Engineer](https://spacejobs.now/jobs/l3harris/senior-specialist-structural-engineer?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA and 1 more | $102,000–$189,000/yr | Dec 22 |
+| **Boeing** | [Associate Systems Engineer](https://spacejobs.now/jobs/boeing/associate-systems-engineer?utm_source=github&utm_medium=cleared-list) | Seal Beach, CA and 1 more | $91,800–$133,400/yr | Dec 22 |
+| **Boeing** | [Experienced Systems Engineer](https://spacejobs.now/jobs/boeing/experienced-systems-engineer?utm_source=github&utm_medium=cleared-list) | FL | $112,200–$151,800/yr | Dec 22 |
+| **Boeing** | [Senior Systems Engineer](https://spacejobs.now/jobs/boeing/senior-systems-engineer?utm_source=github&utm_medium=cleared-list) | FL | $136,850–$185,150/yr | Dec 22 |
 | **Lockheed Martin** | [Systems Engineer Staff](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-staff?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 6 more |  | Dec 21 |
 | **Lockheed Martin** | [Systems Integration/Test Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-sr-e3?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 5 more | $85,300–$198,000/yr | Dec 21 |
 | **Lockheed Martin** | [Integrated Program Planning Asc Mgr - L4](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planning-asc-mgr-l4?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 2 more | $89,100–$186,200/yr | Dec 21 |
@@ -66,6 +69,9 @@ US roles whose posting names a security clearance, read each night from each com
 | **ASRC Federal** | [Health & Safety Engineer](https://spacejobs.now/jobs/asrc-federal/health-safety-engineer?utm_source=github&utm_medium=cleared-list) | Cape Canaveral Space Force Station, FL |  | Dec 17 |
 | **L3Harris** | [Specialist, Logistics Engineer](https://spacejobs.now/jobs/l3harris/specialist-logistics-engineer?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL |  | Dec 17 |
 | **L3Harris** | [Senior Specialist, Software Engineering (DevOps/IAC)](https://spacejobs.now/jobs/l3harris/senior-specialist-software-engineering-devops-iac?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 17 |
+| **Boeing** | [Experienced Structural & Payload Design Engineer](https://spacejobs.now/jobs/boeing/experienced-structural-payload-design-engineer?utm_source=github&utm_medium=cleared-list) | Titusville, FL | $103,700–$140,300/yr | Dec 17 |
+| **Boeing** | [Senior Structural & Payloads Design Engineer](https://spacejobs.now/jobs/boeing/senior-structural-payloads-design-engineer?utm_source=github&utm_medium=cleared-list) | Titusville, FL | $126,650–$171,350/yr | Dec 17 |
+| **Boeing** | [X-37B Manufacturing Engineer (Mid-Career, Senior) - 2nd Shift](https://spacejobs.now/jobs/boeing/x-37b-manufacturing-engineer-mid-career-senior-2nd-shift?utm_source=github&utm_medium=cleared-list) | FL | $103,700–$140,300/yr | Dec 17 |
 | **Lockheed Martin** | [Finance Business Operations Mgr - L5](https://spacejobs.now/jobs/lockheed-martin/finance-business-operations-mgr-l5?utm_source=github&utm_medium=cleared-list) | Titusville, FL | $109,700–$203,700/yr | Dec 16 |
 | **Lockheed Martin** | [Reliability Engineer Intern - N5](https://spacejobs.now/jobs/lockheed-martin/reliability-engineer-intern-n5?utm_source=github&utm_medium=cleared-list) | Orlando, FL | $23.19–$39.20/hr | Dec 16 |
 | **Northrop Grumman** | [International Trade Compliance Analyst - Level 4](https://spacejobs.now/jobs/northrop-grumman/international-trade-compliance-analyst-level-4?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA and 5 more | $116,000–$182,500/yr | Dec 16 |
@@ -81,6 +87,8 @@ US roles whose posting names a security clearance, read each night from each com
 | **L3Harris** | [Specialist, Integration and Test Engineer (2nd Shift - Palm Bay, FL - Top Secret Clearance)](https://spacejobs.now/jobs/l3harris/specialist-integration-and-test-engineer-2nd-shift-palm-bay-fl-top-secret-clearance?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 15 |
 | **L3Harris** | [Specialist, Integration and Test Engineer (Palm Bay, FL - Secret Clearance)](https://spacejobs.now/jobs/l3harris/specialist-integration-and-test-engineer-palm-bay-fl-secret-clearance?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 15 |
 | **L3Harris** | [Specialist, Integration and Test Engineer (Palm Bay, FL - Top Secret Clearance)](https://spacejobs.now/jobs/l3harris/specialist-integration-and-test-engineer-palm-bay-fl-top-secret-clearance?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 15 |
+| **Boeing** | [Propulsion Systems Engineer, Mid-Career and Senior](https://spacejobs.now/jobs/boeing/propulsion-systems-engineer-mid-career-and-senior?utm_source=github&utm_medium=cleared-list) | FL | $112,200–$151,800/yr | Dec 15 |
+| **Boeing** | [Senior Integrated Planning & Scheduling Specialist](https://spacejobs.now/jobs/boeing/senior-integrated-planning-scheduling-specialist?utm_source=github&utm_medium=cleared-list) | Seal Beach, CA and 1 more | $126,650–$171,350/yr | Dec 15 |
 | **Lockheed Martin** | [Systems Engineer, Senior](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-senior?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL and 3 more | $85,300–$178,100/yr | Dec 14 |
 | **Lockheed Martin** | [Quality Engineering Asc Mgr - L4](https://spacejobs.now/jobs/lockheed-martin/quality-engineering-asc-mgr-l4?utm_source=github&utm_medium=cleared-list) | Titusville, FL and 2 more | $104,900–$243,500/yr | Dec 14 |
 | **Lockheed Martin** | [Manufacturing Engineering Mgr - L5](https://spacejobs.now/jobs/lockheed-martin/manufacturing-engineering-mgr-l5?utm_source=github&utm_medium=cleared-list) | Courtland, AL and 2 more | $129,000–$239,600/yr | Dec 14 |
@@ -110,6 +118,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Systems Engineering Associate Manager](https://spacejobs.now/jobs/lockheed-martin/systems-engineering-associate-manager?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $104,900–$194,700/yr | Dec 8 |
 | **Space Dynamics Laboratory** | [Lead Engineer](https://spacejobs.now/jobs/space-dynamics-laboratory/lead-engineer?utm_source=github&utm_medium=cleared-list) | Patrick AFB, FL | $160,000–$240,000/yr | Dec 8 |
 | **Space Dynamics Laboratory** | [Technical Advisor](https://spacejobs.now/jobs/space-dynamics-laboratory/technical-advisor?utm_source=github&utm_medium=cleared-list) | Patrick AFB, FL and 1 more | $147,000–$219,000/yr | Dec 8 |
+| **Boeing** | [X-37B Product Review, Liaison Engineer - Associate or Mid-Career – 2nd Shift](https://spacejobs.now/jobs/boeing/x-37b-product-review-liaison-engineer-associate-or-mid-career-2nd-shift?utm_source=github&utm_medium=cleared-list) | FL | $85,000–$115,000/yr | Dec 8 |
 | **Lockheed Martin** | [Technical Editor/Writer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/technical-editor-writer-sr-e3?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $72,500–$134,600/yr | Dec 7 |
 | **L3Harris** | [Specialist, Cyber Infrastructure Systems Engineer](https://spacejobs.now/jobs/l3harris/specialist-cyber-infrastructure-systems-engineer?utm_source=github&utm_medium=cleared-list) | Melbourne, FL |  | Dec 7 |
 | **L3Harris** | [Senior Specialist, Integration and Test Engineer (Palm Bay, FL - Top Secret Clearance)](https://spacejobs.now/jobs/l3harris/senior-specialist-integration-and-test-engineer-palm-bay-fl-top-secret-clearance?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 7 |

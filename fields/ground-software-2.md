@@ -1,16 +1,32 @@
 ---
 title: "Cleared software and it jobs in space, part 2"
-description: "491 open software and it roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, True Anomaly, L3Harris), that name a security clearance, updated daily."
+description: "500 open software and it roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, True Anomaly, Boeing), that name a security clearance, updated daily."
 ---
 
 # Cleared software and it jobs in space, part 2
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 348 to 491 of 491. Part [1](ground-software.md), 2
+Jobs 348 to 500 of 500. Part [1](ground-software.md), 2
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Northrop Grumman** | [Principal / Sr. Principal System Administrator](https://spacejobs.now/jobs/northrop-grumman/principal-sr-principal-system-administrator?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $94,200–$141,200/yr | Oct 22 |
+| **Northrop Grumman** | [Software Systems Engineer - Level 3/4 (AHT)](https://spacejobs.now/jobs/northrop-grumman/software-systems-engineer-level-3-4-aht?utm_source=github&utm_medium=cleared-list) | Aurora, CO | $103,600–$155,400/yr | Oct 22 |
+| **Northrop Grumman** | [Staff PLM Systems Architect - 19785*](https://spacejobs.now/jobs/northrop-grumman/staff-plm-systems-architect-19785?utm_source=github&utm_medium=cleared-list) | Roy, UT | $139,000–$208,600/yr | Oct 22 |
+| **Amazon Leo** | [Network Development Engineer II , ALG Software and Network Integration and Test](https://spacejobs.now/jobs/amazon-leo/network-development-engineer-ii-alg-software-and-network-integration-and-test?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $136,000–$184,000/yr | Oct 22 |
+| **True Anomaly** | [Software Engineer (II-III), Full Stack](https://spacejobs.now/jobs/true-anomaly/software-engineer-ii-iii-full-stack?utm_source=github&utm_medium=cleared-list) | Denver, CO and 2 more | $115,000–$165,000/yr | Oct 21 |
+| **Lockheed Martin** | [Network Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/network-engineer-stf-e4?utm_source=github&utm_medium=cleared-list) | Bethesda, MD and 1 more | $118,000–$219,100/yr | Oct 21 |
+| **Lockheed Martin** | [Systems Administrator - Infrastructure & Security (Top Secret Required))](https://spacejobs.now/jobs/lockheed-martin/systems-administrator-infrastructure-security-top-secret-required?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $79,300–$147,300/yr | Oct 21 |
+| **Lockheed Martin** | [Database Administration Sr - E3](https://spacejobs.now/jobs/lockheed-martin/database-administration-sr-e3?utm_source=github&utm_medium=cleared-list) | Herndon, VA and 2 more | $95,900–$178,100/yr | Oct 21 |
+| **SpaceX** | [Operations Engineer (Starshield Products)](https://spacejobs.now/jobs/spacex/operations-engineer-starshield-products?utm_source=github&utm_medium=cleared-list) | Palo Alto, CA and 1 more | $100,000–$145,000/yr | Oct 21 |
+| **ASRC Federal** | [Senior Radar Systems Software Developer/Engineer](https://spacejobs.now/jobs/asrc-federal/senior-radar-systems-software-developer-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO |  | Oct 21 |
+| **Lockheed Martin** | [High Performance Computing Applications Engineer Sr Stf - TS/SCI Poly Required](https://spacejobs.now/jobs/lockheed-martin/high-performance-computing-applications-engineer-sr-stf-ts-sci-poly-required?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO and 3 more | $148,300–$275,500/yr | Oct 20 |
+| **True Anomaly** | [Mission Security Administrator II](https://spacejobs.now/jobs/true-anomaly/mission-security-administrator-ii?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $85,000–$120,000/yr | Oct 20 |
+| **K2 Space** | [Principal Crypto Engineer (TS/SCI)](https://spacejobs.now/jobs/k2-space/principal-crypto-engineer-ts-sci?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $160,000–$245,000/yr | Oct 20 |
+| **SciTec** | [Software Security Engineer](https://spacejobs.now/jobs/scitec/software-security-engineer?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $102,000–$157,000/yr | Oct 20 |
+| **Firefly Aerospace** | [Application Security Engineer – Ground Software](https://spacejobs.now/jobs/firefly-aerospace/application-security-engineer-ground-software?utm_source=github&utm_medium=cleared-list) | Firefly |  | Oct 20 |
+| **Lockheed Martin** | [Senior Cyber Systems Administrator - TS/SCI with Poly Required](https://spacejobs.now/jobs/lockheed-martin/senior-cyber-systems-administrator-ts-sci-with-poly-required?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA and 1 more | $95,900–$178,100/yr | Oct 19 |
 | **L3Harris** | [Senior Specialist, Software Engineer](https://spacejobs.now/jobs/l3harris/senior-specialist-software-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO and 1 more |  | Oct 19 |
 | **L3Harris** | [Lead, Software Engineer](https://spacejobs.now/jobs/l3harris/lead-software-engineer?utm_source=github&utm_medium=cleared-list) | Chantilly, VA and 4 more |  | Oct 19 |
 | **Viasat** | [Principal Systems Security Engineer](https://spacejobs.now/jobs/viasat/principal-systems-security-engineer?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $200,000–$315,500/yr | Oct 15 |
@@ -90,7 +106,6 @@ Jobs 348 to 491 of 491. Part [1](ground-software.md), 2
 | **Anduril** | [Information Systems Security Officer, Space](https://spacejobs.now/jobs/anduril/information-systems-security-officer-space?utm_source=github&utm_medium=cleared-list) | Costa Mesa, California | $124,000–$164,000/yr | Sep 11 |
 | **SpaceX** | [New Graduate Engineer, Security Software (Starshield)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-security-software-starshield?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more | $130,000–$160,000/yr | Sep 11 |
 | **SpaceX** | [Security Software Engineer (Starshield)](https://spacejobs.now/jobs/spacex/security-software-engineer-starshield?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more | $130,000–$160,000/yr | Sep 10 |
-| **SpaceX** | [IT Security Engineer - Top Secret Clearance](https://spacejobs.now/jobs/spacex/it-security-engineer-top-secret-clearance?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $130,000–$160,000/yr | Sep 4 |
 | **Lockheed Martin** | [Cyber Systems Security Engineering Asc Mgr - L4](https://spacejobs.now/jobs/lockheed-martin/cyber-systems-security-engineering-asc-mgr-l4?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $135,700–$251,900/yr | Sep 2 |
 | **Lockheed Martin** | [Database Engineer Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/database-engineer-sr-stf-e5?utm_source=github&utm_medium=cleared-list) | Littleton, CO | $145,100–$269,500/yr | Sep 1 |
 | **Bluestaq** | [Senior Software Engineer](https://spacejobs.now/jobs/bluestaq/senior-software-engineer?utm_source=github&utm_medium=cleared-list) | Washington, DC | $110,000–$170,000/yr | Sep 1 |
@@ -107,8 +122,6 @@ Jobs 348 to 491 of 491. Part [1](ground-software.md), 2
 | **Lockheed Martin** | [Information Systems Security Officer, Classified Cybersecurity](https://spacejobs.now/jobs/lockheed-martin/information-systems-security-officer-classified-cybersecurity?utm_source=github&utm_medium=cleared-list) | King of Prussia, PA | $118,000–$219,100/yr | Aug 21 |
 | **SpaceX** | [Product Security Engineer (Starshield)](https://spacejobs.now/jobs/spacex/product-security-engineer-starshield?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more | $130,000–$160,000/yr | Aug 21 |
 | **SpaceX** | [Sr. Security Software Engineer (Starshield)](https://spacejobs.now/jobs/spacex/sr-security-software-engineer-starshield?utm_source=github&utm_medium=cleared-list) | Washington, DC and 1 more | $170,000–$265,000/yr | Aug 21 |
-| **SpaceX** | [Full Stack Software Engineer - Simulation & Flight Systems](https://spacejobs.now/jobs/spacex/full-stack-software-engineer-simulation-flight-systems?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $125,000–$160,000/yr | Aug 21 |
-| **SpaceX** | [Software Engineer - Simulation & Flight Systems](https://spacejobs.now/jobs/spacex/software-engineer-simulation-flight-systems?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $125,000–$160,000/yr | Aug 21 |
 | **Logos Space** | [Lead Security Engineering - Terminals](https://spacejobs.now/jobs/logos-space/lead-security-engineering-terminals?utm_source=github&utm_medium=cleared-list) | Mountain View and 1 more | $220,000–$280,000/yr • Offers Equity | Aug 19 |
 | **CesiumAstro** | [Senior Staff Software Engineer - Fullstack](https://spacejobs.now/jobs/cesiumastro/senior-staff-software-engineer-fullstack?utm_source=github&utm_medium=cleared-list) | Westminster, CO | $184,000–$225,000/yr | Aug 19 |
 | **CesiumAstro** | [Staff Software Engineer - Fullstack](https://spacejobs.now/jobs/cesiumastro/staff-software-engineer-fullstack?utm_source=github&utm_medium=cleared-list) | Westminster, CO | $158,000–$189,000/yr | Aug 19 |
@@ -117,12 +130,10 @@ Jobs 348 to 491 of 491. Part [1](ground-software.md), 2
 | **SpaceX** | [Sr. Site Reliability Engineer - Top Secret Clearance (Starlink)](https://spacejobs.now/jobs/spacex/sr-site-reliability-engineer-top-secret-clearance-starlink?utm_source=github&utm_medium=cleared-list) | Redmond, WA and 1 more | $165,000–$265,000/yr | Aug 12 |
 | **Muon Space** | [Senior Software Engineer, Government Programs](https://spacejobs.now/jobs/muon-space/senior-software-engineer-government-programs?utm_source=github&utm_medium=cleared-list) | Northern, VA | $202,000–$225,000/yr | Aug 11 |
 | **True Anomaly** | [Principal Mission Cloud Engineer](https://spacejobs.now/jobs/true-anomaly/principal-mission-cloud-engineer?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $230,000–$340,000/yr | Aug 10 |
-| **SpaceX** | [Sr. Software Engineer (Starshield)](https://spacejobs.now/jobs/spacex/sr-software-engineer-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $165,000–$265,000/yr | Aug 5 |
 | **Logos Space** | [Lead Product Security Engineer – Supply Chain & Hardware](https://spacejobs.now/jobs/logos-space/lead-product-security-engineer-supply-chain-hardware?utm_source=github&utm_medium=cleared-list) | Mountain View and 1 more | $190,000–$270,000/yr | Aug 5 |
 | **Bluestaq** | [Senior DevSecOps Engineer](https://spacejobs.now/jobs/bluestaq/senior-devsecops-engineer?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $115,000–$150,000/yr | Jul 31 |
 | **Anduril** | [Ground Software Engineer, Space](https://spacejobs.now/jobs/anduril/ground-software-engineer-space?utm_source=github&utm_medium=cleared-list) | Chantilly, Virginia and 3 more | $144,000–$222,000/yr | Jul 30 |
 | **Anduril** | [Senior Ground Software Engineer, Space](https://spacejobs.now/jobs/anduril/senior-ground-software-engineer-space?utm_source=github&utm_medium=cleared-list) | Chantilly, Virginia and 3 more | $165,000–$254,000/yr | Jul 30 |
-| **SpaceX** | [Software Engineer, Data - Top Secret Clearance (Starlink)](https://spacejobs.now/jobs/spacex/software-engineer-data-top-secret-clearance-starlink?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $125,000–$160,000/yr | Jul 30 |
 | **Voyager Technologies** | [Agentic GEOINT Mission Management Lead](https://spacejobs.now/jobs/voyager/agentic-geoint-mission-management-lead?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $170,000–$230,000/yr | Jul 28 |
 | **K2 Space** | [Cybersecurity Architect, (TS/SCI), CI Poly](https://spacejobs.now/jobs/k2-space/cybersecurity-architect-ts-sci-ci-poly?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $170,000–$230,000/yr | Jul 25 |
 | **Northwood Space** | [Corporate IT Security Engineer](https://spacejobs.now/jobs/northwood-space/corporate-it-security-engineer?utm_source=github&utm_medium=cleared-list) | Torrance, CA |  | Jul 24 |
@@ -131,8 +142,6 @@ Jobs 348 to 491 of 491. Part [1](ground-software.md), 2
 | **SciTec** | [Lead Software Security Engineer](https://spacejobs.now/jobs/scitec/lead-software-security-engineer?utm_source=github&utm_medium=cleared-list) | Boulder, Colorado | $155,000–$185,000/yr | Jul 20 |
 | **True Anomaly** | [Staff Platform Engineer, Infrastructure](https://spacejobs.now/jobs/true-anomaly/staff-platform-engineer-infrastructure?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $205,000–$295,000/yr | Jul 8 |
 | **True Anomaly** | [Senior Platform Engineer, Infrastructure](https://spacejobs.now/jobs/true-anomaly/senior-platform-engineer-infrastructure?utm_source=github&utm_medium=cleared-list) | Denver, CO and 2 more | $175,000–$250,000/yr | Jul 8 |
-| **SpaceX** | [Software Engineer, High Performance Computing](https://spacejobs.now/jobs/spacex/software-engineer-high-performance-computing?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $125,000–$150,000/yr | Jul 6 |
-| **SpaceX** | [Full Stack Software Engineer (Starshield)](https://spacejobs.now/jobs/spacex/full-stack-software-engineer-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $125,000–$150,000/yr | Jun 26 |
 | **SpaceX** | [Sr. Network Engineer (Starshield)](https://spacejobs.now/jobs/spacex/sr-network-engineer-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA and 1 more | $165,000–$265,000/yr | Jun 26 |
 | **SpaceX** | [Sr. Site Reliability Engineer (Starshield)](https://spacejobs.now/jobs/spacex/sr-site-reliability-engineer-starshield?utm_source=github&utm_medium=cleared-list) | Washington, DC and 2 more | $165,000–$270,000/yr | Jun 17 |
 | **SpaceX** | [Site Reliability Engineer, Kubernetes Platform (Starshield)](https://spacejobs.now/jobs/spacex/site-reliability-engineer-kubernetes-platform-starshield?utm_source=github&utm_medium=cleared-list) | Redmond, WA and 1 more | $125,000–$160,000/yr | Jun 17 |

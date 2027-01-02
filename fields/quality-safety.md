@@ -1,11 +1,11 @@
 ---
 title: "Cleared quality and mission assurance jobs in space"
-description: "99 open quality and mission assurance roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, Millennium Space Systems, K2 Space), that name a security clearance, updated daily."
+description: "99 open quality and mission assurance roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, Millennium Space Systems, NASA Jet Propulsion Laboratory (JPL)), that name a security clearance, updated daily."
 ---
 
 # Cleared quality and mission assurance jobs in space
 
-**99 open at 21 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, Millennium Space Systems, K2 Space. Updated 2 Jan 2027.**
+**99 open at 22 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, Millennium Space Systems, NASA Jet Propulsion Laboratory (JPL). Updated 2 Jan 2027.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/quality-safety?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -28,7 +28,6 @@ US roles whose posting names a security clearance, read each night from each com
 | **Lockheed Martin** | [Systems Safety Engineer Intern](https://spacejobs.now/jobs/lockheed-martin/systems-safety-engineer-intern?utm_source=github&utm_medium=cleared-list) | Grand Prairie, TX | $20.14–$28.15/hr | Dec 17 |
 | **Lockheed Martin** | [Inspector - Final Assembly - N1](https://spacejobs.now/jobs/lockheed-martin/inspector-final-assembly-n1?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $41,900–$77,700/yr | Dec 17 |
 | **ASRC Federal** | [Health & Safety Engineer](https://spacejobs.now/jobs/asrc-federal/health-safety-engineer?utm_source=github&utm_medium=cleared-list) | Cape Canaveral Space Force Station, FL |  | Dec 17 |
-| **Millennium Space Systems** | [Information Systems Security Officer](https://spacejobs.now/jobs/millennium-space-systems/information-systems-security-officer?utm_source=github&utm_medium=cleared-list) | El Segundo, CA | $92,650–$136,250/yr | Dec 17 |
 | **Lockheed Martin** | [Reliability Engineer Intern - N5](https://spacejobs.now/jobs/lockheed-martin/reliability-engineer-intern-n5?utm_source=github&utm_medium=cleared-list) | Orlando, FL | $23.19–$39.20/hr | Dec 16 |
 | **L3Harris** | [Lead, Quality Engineer - Mission Assurance](https://spacejobs.now/jobs/l3harris/lead-quality-engineer-mission-assurance?utm_source=github&utm_medium=cleared-list) | Fort Wayne, IN |  | Dec 16 |
 | **Lockheed Martin** | [Quality Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/quality-engineer-e2?utm_source=github&utm_medium=cleared-list) | Courtland, AL and 3 more | $70,500–$147,300/yr | Dec 15 |
@@ -45,6 +44,7 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [Non-Destructive Testing (NDT) Engineer - Level 2/3](https://spacejobs.now/jobs/northrop-grumman/non-destructive-testing-ndt-engineer-level-2-3?utm_source=github&utm_medium=cleared-list) | Redondo Beach, CA and 1 more | $85,500–$128,500/yr | Dec 10 |
 | **Bastion Technologies** | [System Security Assurance Engineer (BT-26238)](https://spacejobs.now/jobs/bastion-technologies/system-security-assurance-engineer-bt-26238?utm_source=github&utm_medium=cleared-list) | Pasadena, CA | $100,000–$125,000/yr | Dec 10 |
 | **L3Harris** | [Sr. Associate, Quality](https://spacejobs.now/jobs/l3harris/sr-associate-quality?utm_source=github&utm_medium=cleared-list) | Huntsville, AL |  | Dec 9 |
+| **Boeing** | [X-37B Product Review, Liaison Engineer - Associate or Mid-Career – 2nd Shift](https://spacejobs.now/jobs/boeing/x-37b-product-review-liaison-engineer-associate-or-mid-career-2nd-shift?utm_source=github&utm_medium=cleared-list) | FL | $85,000–$115,000/yr | Dec 8 |
 | **Lockheed Martin** | [Tech Non-Destruct Test - N1](https://spacejobs.now/jobs/lockheed-martin/tech-non-destruct-test-n1?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $36,400–$67,600/yr | Dec 7 |
 | **Lockheed Martin** | [Quality Inspector](https://spacejobs.now/jobs/lockheed-martin/quality-inspector?utm_source=github&utm_medium=cleared-list) | Vandenberg AFB, CA | $30.93–$58.42/hr | Dec 7 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Software Assurance Engineer II](https://spacejobs.now/jobs/jpl/software-assurance-engineer-ii?utm_source=github&utm_medium=cleared-list) | Pasadena, CA | $127,109–$134,992/yr | Dec 7 |

@@ -1,16 +1,34 @@
 ---
 title: "Apply-without-a-clearance space jobs, part 2"
-description: "635 open apply-without-a-clearance roles at US space companies (Lockheed Martin, L3Harris, Northrop Grumman, Inversion Space, Amazon Leo), updated daily."
+description: "649 open apply-without-a-clearance roles at US space companies (Lockheed Martin, L3Harris, Northrop Grumman, Inversion Space, Amazon Leo), updated daily."
 ---
 
 # Apply-without-a-clearance space jobs, part 2
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By clearance level](../README.md#by-clearance-level) · [By state](../README.md#by-state)
 
-Jobs 362 to 635 of 635. Part [1](apply-without-a-clearance.md), 2
+Jobs 360 to 649 of 649. Part [1](apply-without-a-clearance.md), 2
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Lockheed Martin** | [Full Stack Adminstrator](https://spacejobs.now/jobs/lockheed-martin/full-stack-adminstrator?utm_source=github&utm_medium=cleared-list) | Kings Bay Base, GA | $85,300–$158,300/yr | Nov 16 |
+| **L3Harris** | [Senior Associate, Manufacturing Engineer (Assembly/Welding/Machining)](https://spacejobs.now/jobs/l3harris/senior-associate-manufacturing-engineer-assembly-welding-machining?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $73,000–$136,000/yr | Nov 16 |
+| **L3Harris** | [Scientist, Electrical Engineering (Phased Array RF Design Engineer)](https://spacejobs.now/jobs/l3harris/scientist-electrical-engineering-phased-array-rf-design-engineer?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Nov 16 |
+| **L3Harris** | [Specialist, Mechanical Engineer](https://spacejobs.now/jobs/l3harris/specialist-mechanical-engineer?utm_source=github&utm_medium=cleared-list) | Huntsville, AL |  | Nov 16 |
+| **Lockheed Martin** | [ASIC & FPGA Design Engineer Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/asic-fpga-design-engineer-sr-stf-e5?utm_source=github&utm_medium=cleared-list) | Denver, CO and 1 more | $185,400–$344,400/yr | Nov 14 |
+| **Lockheed Martin** | [Stress Analyst](https://spacejobs.now/jobs/lockheed-martin/stress-analyst?utm_source=github&utm_medium=cleared-list) | Englewood, CO | $79,300–$147,300/yr | Nov 12 |
+| **Lockheed Martin** | [Program Management Sr Mgr - L6](https://spacejobs.now/jobs/lockheed-martin/program-management-sr-mgr-l6?utm_source=github&utm_medium=cleared-list) | Littleton, CO and 2 more | $205,300–$381,300/yr | Nov 12 |
+| **Lockheed Martin** | [Material Evaluator Processor](https://spacejobs.now/jobs/lockheed-martin/material-evaluator-processor?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA | $26.11–$44.50/hr | Nov 11 |
+| **Viasat** | [System Test Automation Engineer- Temp](https://spacejobs.now/jobs/viasat/system-test-automation-engineer-temp?utm_source=github&utm_medium=cleared-list) | Carlsbad, CA | $120,500–$190,000/yr | Nov 11 |
+| **Lockheed Martin** | [Subcontract Management Sr - E3](https://spacejobs.now/jobs/lockheed-martin/subcontract-management-sr-e3?utm_source=github&utm_medium=cleared-list) | Englewood, CO and 6 more | $72,500–$151,300/yr | Nov 11 |
+| **Lockheed Martin** | [Inventory & Materials Assistant Spec - N3](https://spacejobs.now/jobs/lockheed-martin/inventory-materials-assistant-spec-n3?utm_source=github&utm_medium=cleared-list) | Courtland, AL | $42,700–$79,300/yr | Nov 11 |
+| **United Launch Alliance** | [Aerospace Technician](https://spacejobs.now/jobs/united-launch-alliance/aerospace-technician?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL |  | Nov 11 |
+| **L3Harris** | [Sr Manager, Electrical TM (Technical Manager) - Space Systems : Sign-on bonus ($50K max)](https://spacejobs.now/jobs/l3harris/sr-manager-electrical-tm-technical-manager-space-systems-sign-on-bonus-50k-max?utm_source=github&utm_medium=cleared-list) | Wilmington, MA | $153,000–$284,000/yr | Nov 11 |
+| **Amazon Leo** | [HW Commodity Procurement Specialist II, Amazon Leo Government](https://spacejobs.now/jobs/amazon-leo/hw-commodity-procurement-specialist-ii-amazon-leo-government?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $79,500–$139,100/yr | Nov 11 |
+| **Lockheed Martin** | [Systems Engineer IV (Staff)](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-iv-staff?utm_source=github&utm_medium=cleared-list) | Cape Canaveral, FL | $104,900–$194,700/yr | Nov 10 |
+| **Johns Hopkins APL** | [2027 PhD Graduate - Spacecraft Mission Design, Navigation, and Guidance and Control](https://spacejobs.now/jobs/johns-hopkins-apl/2027-phd-graduate-spacecraft-mission-design-navigation-and-guidance-and-control?utm_source=github&utm_medium=cleared-list) | Laurel, MD | $105,000/yr | Nov 10 |
+| **Lockheed Martin** | [Cyber Software Eng - E2](https://spacejobs.now/jobs/lockheed-martin/cyber-software-eng-e2?utm_source=github&utm_medium=cleared-list) | Louisville, CO | $91,200–$169,400/yr | Nov 10 |
+| **Lockheed Martin** | [Labor & Employee Relations Analyst Sr - E3](https://spacejobs.now/jobs/lockheed-martin/labor-employee-relations-analyst-sr-e3?utm_source=github&utm_medium=cleared-list) | Kings Bay Base, GA | $72,500–$134,600/yr | Nov 10 |
 | **L3Harris** | [Specialist, Manufacturing Engineer (Assembly/Welding/Machining)](https://spacejobs.now/jobs/l3harris/specialist-manufacturing-engineer-assembly-welding-machining?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $84,000–$156,000/yr | Nov 10 |
 | **Amazon Leo** | [Corporate Counsel, Lawful Intercept and Law Enforcement Response, Leo Legal](https://spacejobs.now/jobs/amazon-leo/corporate-counsel-lawful-intercept-and-law-enforcement-response-leo-legal?utm_source=github&utm_medium=cleared-list) | Arlington, Virginia | $153,900–$208,200/yr | Nov 10 |
 | **Lockheed Martin** | [Guidance Navigation & Control Engineer III (Senior)](https://spacejobs.now/jobs/lockheed-martin/guidance-navigation-control-engineer-iii-senior?utm_source=github&utm_medium=cleared-list) | Sunnyvale, CA and 1 more | $110,300–$227,600/yr | Nov 9 |
@@ -254,7 +272,6 @@ Jobs 362 to 635 of 635. Part [1](apply-without-a-clearance.md), 2
 | **Ursa Major** | [Senior Test Engineer](https://spacejobs.now/jobs/ursa-major/senior-test-engineer?utm_source=github&utm_medium=cleared-list) | Berthoud, Colorado | $109,000–$136,000/yr | Jul 17 |
 | **Inversion Space** | [Senior Antenna Engineer](https://spacejobs.now/jobs/inversion-space/senior-antenna-engineer?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $161,000–$221,000/yr | Jul 13 |
 | **Amazon Leo** | [GNC Systems Engineer, Amazon Leo For Government](https://spacejobs.now/jobs/amazon-leo/gnc-systems-engineer-amazon-leo-for-government?utm_source=github&utm_medium=cleared-list) | El Segundo, California | $129,200–$174,800/yr | Jul 8 |
-| **SpaceX** | [Full Stack Software Engineer (Starshield)](https://spacejobs.now/jobs/spacex/full-stack-software-engineer-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $125,000–$150,000/yr | Jun 26 |
 | **SpaceX** | [Software Engineer (Starshield)](https://spacejobs.now/jobs/spacex/software-engineer-starshield?utm_source=github&utm_medium=cleared-list) | Hawthorne, CA | $125,000–$150,000/yr | Jun 26 |
 | **True Anomaly** | [Propulsion Development Engineer II](https://spacejobs.now/jobs/true-anomaly/propulsion-development-engineer-ii?utm_source=github&utm_medium=cleared-list) | Denver, CO | $100,000/yr | Jun 26 |
 | **Inversion Space** | [Senior Avionics Embedded Software Engineer](https://spacejobs.now/jobs/inversion-space/senior-avionics-embedded-software-engineer?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $139,000–$201,000/yr | Jun 26 |
@@ -282,6 +299,5 @@ Jobs 362 to 635 of 635. Part [1](apply-without-a-clearance.md), 2
 | **Inversion Space** | [Senior Ground Software Engineer](https://spacejobs.now/jobs/inversion-space/senior-ground-software-engineer?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $139,000–$201,000/yr | Mar 27 |
 | **K2 Space** | [Spacecraft Integration Engineering Technician](https://spacejobs.now/jobs/k2-space/spacecraft-integration-engineering-technician?utm_source=github&utm_medium=cleared-list) | Los Angeles, CA | $35–$45/hr | Mar 5 |
 | **Johns Hopkins APL** | [Radiation Belt Theory & Modeling Researcher](https://spacejobs.now/jobs/johns-hopkins-apl/radiation-belt-theory-modeling-researcher?utm_source=github&utm_medium=cleared-list) | Laurel, MD | $105,000/yr | Mar 2 |
-| **Amazon Leo** | [Sr. Solutions Architect, Amazon Leo for Government](https://spacejobs.now/jobs/amazon-leo/sr-solutions-architect-amazon-leo-for-government?utm_source=github&utm_medium=cleared-list) | Arlington, Virginia | $153,600–$207,800/yr | Jan 21 |
 | **Inversion Space** | [Senior TPS Design Engineer](https://spacejobs.now/jobs/inversion-space/senior-tps-design-engineer?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $150,000–$210,000/yr | Oct 20 |
 | **Inversion Space** | [Staff Special Projects Engineer](https://spacejobs.now/jobs/inversion-space/staff-special-projects-engineer?utm_source=github&utm_medium=cleared-list) | Los Angeles, California | $161,000–$221,000/yr | Oct 10 |

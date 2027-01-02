@@ -1,11 +1,11 @@
 ---
 title: "Cleared launch and mission operations jobs in space"
-description: "109 open launch and mission operations roles at US space companies (Northrop Grumman, L3Harris, BAE Systems, Booz Allen Hamilton, Peraton), that name a security clearance, updated daily."
+description: "110 open launch and mission operations roles at US space companies (Northrop Grumman, L3Harris, Booz Allen Hamilton, Peraton, BAE Systems), that name a security clearance, updated daily."
 ---
 
 # Cleared launch and mission operations jobs in space
 
-**109 open at 35 companies, most at Northrop Grumman, L3Harris, BAE Systems, Booz Allen Hamilton, Peraton. Updated 2 Jan 2027.**
+**110 open at 35 companies, most at Northrop Grumman, L3Harris, Booz Allen Hamilton, Peraton, BAE Systems. Updated 2 Jan 2027.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/launch-mission-ops?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 
@@ -28,8 +28,9 @@ US roles whose posting names a security clearance, read each night from each com
 | **Northrop Grumman** | [Factory Operations Liaison - Level 3](https://spacejobs.now/jobs/northrop-grumman/factory-operations-liaison-level-3?utm_source=github&utm_medium=cleared-list) | Dulles, VA | $94,000–$141,500/yr | Dec 16 |
 | **L3Harris** | [Senior Specialist, Systems Engineer - STO Planner](https://spacejobs.now/jobs/l3harris/senior-specialist-systems-engineer-sto-planner?utm_source=github&utm_medium=cleared-list) | Alexandria, VA |  | Dec 16 |
 | **BAE Systems** | [Principal Engineer – Space Vehicle](https://spacejobs.now/jobs/bae-systems-space/principal-engineer-space-vehicle?utm_source=github&utm_medium=cleared-list) | Las Cruces, NM | $96,623–$164,259/yr | Dec 15 |
-| **Northrop Grumman** | [Space Flight Operations - Engineer/Principal Engineer Systems**](https://spacejobs.now/jobs/northrop-grumman/space-flight-operations-engineer-principal-engineer-systems?utm_source=github&utm_medium=cleared-list) | Linthicum Heights, MD | $90,000–$135,000/yr | Dec 15 |
+| **Northrop Grumman** | [Space Flight Operations - Engineer/Principal Engineer Systems**](https://spacejobs.now/jobs/northrop-grumman/space-flight-operations-engineer-principal-engineer-systems?utm_source=github&utm_medium=cleared-list) | Linthicum, MD | $90,000–$135,000/yr | Dec 15 |
 | **L3Harris** | [Specialist, Systems Engineering (Wideband Global SATCOM Planner)](https://spacejobs.now/jobs/l3harris/specialist-systems-engineering-wideband-global-satcom-planner?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO |  | Dec 15 |
+| **Boeing** | [Ground MILSATCOM Systems Engineer Trainer – (Associate or Mid-Level)](https://spacejobs.now/jobs/boeing/ground-milsatcom-systems-engineer-trainer-associate-or-mid-level?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $91,800–$124,200/yr | Dec 14 |
 | **Qwaltec** | [Satellite Systems Operator](https://spacejobs.now/jobs/qwaltec/satellite-systems-operator?utm_source=github&utm_medium=cleared-list) | Schriever AFB, CO |  | Dec 11 |
 | **Northrop Grumman** | [Spacecraft Operations Technician 2/3 TS/SCI & Poly](https://spacejobs.now/jobs/northrop-grumman/spacecraft-operations-technician-2-3-ts-sci-poly?utm_source=github&utm_medium=cleared-list) | Colorado Springs, CO | $55,500–$92,500/yr | Dec 11 |
 | **L3Harris** | [Senior Specialist, Systems Engineer - Mission Planner](https://spacejobs.now/jobs/l3harris/senior-specialist-systems-engineer-mission-planner?utm_source=github&utm_medium=cleared-list) | Palm Bay, FL |  | Dec 11 |
