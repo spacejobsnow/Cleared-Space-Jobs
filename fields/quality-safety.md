@@ -1,11 +1,11 @@
 ---
 title: "Cleared quality and mission assurance jobs in space"
-description: "99 open quality and mission assurance roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, Millennium Space Systems, L3Harris), that name a security clearance, updated daily."
+description: "99 open quality and mission assurance roles at US space companies (Lockheed Martin, Northrop Grumman, SpaceX, Millennium Space Systems, K2 Space), that name a security clearance, updated daily."
 ---
 
 # Cleared quality and mission assurance jobs in space
 
-**99 open at 21 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, Millennium Space Systems, L3Harris. Updated 1 Jan 2027.**
+**99 open at 21 companies, most at Lockheed Martin, Northrop Grumman, SpaceX, Millennium Space Systems, K2 Space. Updated 2 Jan 2027.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/quality-safety?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 

@@ -5,7 +5,7 @@ description: "965 open Top Secret clearance roles at US space companies (Northro
 
 # Top Secret clearance space jobs
 
-**965 open at 66 companies, most at Northrop Grumman, Lockheed Martin, SpaceX, BAE Systems, Inversion Space. Updated 1 Jan 2027.**
+**965 open at 66 companies, most at Northrop Grumman, Lockheed Martin, SpaceX, BAE Systems, Inversion Space. Updated 2 Jan 2027.**
 
 Roles whose posting names a Top Secret clearance. The same list with pay and filters: [Top Secret clearance space jobs on SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/top-secret?utm_source=github&utm_medium=cleared-list).
 

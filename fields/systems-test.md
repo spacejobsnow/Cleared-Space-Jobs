@@ -5,7 +5,7 @@ description: "596 open systems, integration and test roles at US space companies
 
 # Cleared systems, integration and test jobs in space
 
-**596 open at 63 companies, most at Northrop Grumman, Lockheed Martin, L3Harris, BAE Systems, RTX. Updated 1 Jan 2027.**
+**596 open at 63 companies, most at Northrop Grumman, Lockheed Martin, L3Harris, BAE Systems, RTX. Updated 2 Jan 2027.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/systems-test?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 

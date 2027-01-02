@@ -5,7 +5,7 @@ description: "39 open space roles in New Mexico (Peraton, Lockheed Martin, Omitr
 
 # Security clearance space jobs in New Mexico
 
-**39 open at 10 companies, most at Peraton, Lockheed Martin, Omitron, Space Dynamics Laboratory, Stellar Solutions. Updated 1 Jan 2027.**
+**39 open at 10 companies, most at Peraton, Lockheed Martin, Omitron, Space Dynamics Laboratory, Stellar Solutions. Updated 2 Jan 2027.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/new-mexico?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 

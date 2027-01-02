@@ -1,11 +1,11 @@
 ---
 title: "Security clearance space jobs in Mississippi"
-description: "10 open space roles in Mississippi (L3Harris, Lockheed Martin, Karman Space & Defense, X-Bow Systems), that name a security clearance, updated daily."
+description: "10 open space roles in Mississippi (L3Harris, Lockheed Martin, X-Bow Systems, Karman Space & Defense), that name a security clearance, updated daily."
 ---
 
 # Security clearance space jobs in Mississippi
 
-**10 open at 4 companies, most at L3Harris, Lockheed Martin, Karman Space & Defense, X-Bow Systems. Updated 1 Jan 2027.**
+**10 open at 4 companies, most at L3Harris, Lockheed Martin, X-Bow Systems, Karman Space & Defense. Updated 2 Jan 2027.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/mississippi?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 

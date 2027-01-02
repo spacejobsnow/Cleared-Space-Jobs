@@ -5,7 +5,7 @@ description: "113 open space roles in Washington, DC (SpaceX, True Anomaly, Andu
 
 # Security clearance space jobs in Washington, DC
 
-**113 open at 25 companies, most at SpaceX, True Anomaly, Anduril, Bluestaq, Quindar. Updated 1 Jan 2027.**
+**113 open at 25 companies, most at SpaceX, True Anomaly, Anduril, Bluestaq, Quindar. Updated 2 Jan 2027.**
 
 US roles whose posting names a security clearance, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/district-of-columbia?utm_source=github&utm_medium=cleared-list). Each role's page shows the level its posting states and whether it is needed to start.
 

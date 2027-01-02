@@ -5,7 +5,7 @@ description: "265 open polygraph roles at US space companies (BAE Systems, Lockh
 
 # Polygraph space jobs
 
-**265 open at 34 companies, most at BAE Systems, Lockheed Martin, Booz Allen Hamilton, Northrop Grumman, CACI. Updated 1 Jan 2027.**
+**265 open at 34 companies, most at BAE Systems, Lockheed Martin, Booz Allen Hamilton, Northrop Grumman, CACI. Updated 2 Jan 2027.**
 
 Roles whose posting names a polygraph (CI or full-scope) beside the clearance. The same list with pay and filters: [polygraph space jobs on SpaceJobs.Now](https://spacejobs.now/space-jobs-with-security-clearance/polygraph?utm_source=github&utm_medium=cleared-list).
 
